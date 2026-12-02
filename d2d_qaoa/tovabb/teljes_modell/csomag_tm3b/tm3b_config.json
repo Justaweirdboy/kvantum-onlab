@@ -1,0 +1,21 @@
+{
+ "experiment": "tm3b", "tag": "d2d_tm3b", "backend": "ibm_kingston",
+ "jobs": ["A", "B", "C"],
+ "n_per_job": 57,
+ "models": ["L6"],
+ "seed_start": {"L6": 8000},
+ "arms": {
+   "L6": [{"role": "km", "fam": "c", "lam": null, "r": 5}, {"role": "pen", "fam": "d", "lam": "0.75gmax", "r": 8}, {"role": "km_shallow", "fam": "c", "lam": null, "r": 3}]
+ },
+ "primary": {"name": "Z_b", "a": "km", "b": "pen"},
+ "secondary": [{"name": "V_b", "a": "km_shallow", "b": "pen"}, {"name": "W_b", "a": "km_shallow", "b": "km"}],
+ "shots_cap": 8192, "budget_job_s": 30.0, "qpu_total_cap_s": 300.0,
+ "qpu_already_used_glob": "../csomag_tm3/runs/fetch_*/job_meta.json",
+ "rep_delay_s": 0.00025, "spam_shots": 512, "anchor_shots": 512, "spam_dur_s": 3e-06, "max_pubs": 175,
+ "calibration": {"name": "run15", "fetch_dir": "../csomag_tm2b/runs/fetch_A_dc71k5anj2vs73dnkd00", "job_meta": "job_meta.json", "counts": "counts_tm2b.json"},
+ "alpha": 0.05,
+ "sigma_extra_Z": 0.313,
+ "gate": {"alt_full": -0.25, "power_full_min": 0.80, "alt_half": -0.125, "power_half_min": 0.50},
+ "overlap_extra_lists": ["../csomag_tm3/instances.json"],
+ "required_account": "uj"
+}

@@ -1,0 +1,9 @@
+qiskit_runtime_service.__init__:WARNING:2026-12-01 06:17:36,527: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-01 06:17:36,527: Using instance: open-instance, plan: open
+hash-ellenőrzés OK: 58d735655d58ac58ef3159d377ab58315f4800ecca7a823bdded57ebedfd8e2a
+job B; target: ibm_kingston (VALÓDI target); dt=4e-09; granularity=1, min_length=2
+pubok: 174 (a backend korlátja 300)
+delay-ek: 42637, ebből nem 16 dt többszöröse: 0
+pubok: 174, összes lövés: 83616; modellidő 22.85 s, becsült ELSZÁMOLT idő 29.48 s (keret 30 s) -> BELEFÉR
+nincs probléma.
+Semmit nem küldtem be.

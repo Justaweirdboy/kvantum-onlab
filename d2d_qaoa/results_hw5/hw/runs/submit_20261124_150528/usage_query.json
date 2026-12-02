@@ -1,0 +1,37 @@
+{
+ "job_id": "dc2pj9ts2omc738cdalg",
+ "status": "DONE",
+ "usage": {
+  "qpu_charge_time_seconds": 23,
+  "value": 0.373597,
+  "unit": "resource_units",
+  "status": "complete",
+  "details": [
+   {
+    "value": 0.373597,
+    "unit": "resource_units",
+    "metric": {
+     "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+     "value": 23
+    }
+   }
+  ]
+ },
+ "timestamps": {
+  "created": "2026-11-24T14:05:27.659701Z",
+  "finished": "2026-11-24T14:05:57.427649Z",
+  "running": "2026-11-24T14:05:29.261821Z"
+ },
+ "instance_usage": {
+  "usage_consumed_seconds": 310,
+  "usage_consumed_ru": 5.010996,
+  "usage_period": {
+   "start_time": "2026-10-27T15:01:35.507Z",
+   "end_time": "2026-11-24T15:01:35.507Z"
+  },
+  "usage_limit_seconds": 600,
+  "usage_limit_ru": 10,
+  "usage_limit_reached": false,
+  "usage_remaining_seconds": 290
+ }
+}

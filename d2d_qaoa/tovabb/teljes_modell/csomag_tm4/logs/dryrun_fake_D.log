@@ -1,0 +1,8 @@
+hash-ellenőrzés OK: bfebf61ac49cb3c6de0cc624c4d837a0f25b8e54790f314c412b9ec16881938f
+job D; target: FakeKingston (helyi modell); dt=4e-09; granularity=1, min_length=2
+pubok: 175 (a backend korlátja 300)
+delay-ek: 51507, ebből nem 16 dt többszöröse: 0
+pubok: 175, összes lövés: 100608; modellidő 27.97 s, becsült ELSZÁMOLT idő 36.08 s (keret 36.5 s) -> BELEFÉR
+--max-exec 40 s: rendben (<= 40 s, >= ceil(becsült)+2 = 39 s, összesített 0 + 40 <= 240 s)
+nincs probléma.
+Semmit nem küldtem be.

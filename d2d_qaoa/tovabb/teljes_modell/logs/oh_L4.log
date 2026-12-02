@@ -1,0 +1,7 @@
+[02:19:40] (b) L4 r=1: f1=None f2=1.0 dg=0.870 db=0.870 selP=0.0088 int=True edge=False [4s]
+[02:19:49] (b) L4 r=2: f1=None f2=4.0 dg=1.110 db=0.545 selP=0.0173 int=True edge=True [9s]
+[02:19:58] (b) L4 r=3: f1=None f2=1.0 dg=1.940 db=0.610 selP=0.0268 int=True edge=False [9s]
+[02:20:10] (b) L4 r=4: f1=None f2=0.75 dg=2.620 db=0.620 selP=0.0667 int=True edge=False [12s]
+[02:20:26] (b) L4 r=5: f1=None f2=0.75 dg=1.490 db=0.725 selP=0.0781 int=True edge=False [16s]
+[02:20:44] (b) L4 r=6: f1=None f2=0.75 dg=1.670 db=0.620 selP=0.1273 int=True edge=False [18s]
+[02:20:45] (b) L4 done [69s]

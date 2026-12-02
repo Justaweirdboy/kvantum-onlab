@@ -1,0 +1,31 @@
+[     4s] built 1/513 L6_c_r5__i8000
+[     6s] built 21/513 L6_c_r3__i8006
+[     9s] built 41/513 L6_d_0.75gmax_r8__i8013
+[    11s] built 61/513 L6_c_r5__i8020
+[    14s] built 81/513 L6_c_r3__i8027
+[    16s] built 101/513 L6_d_0.75gmax_r8__i8034
+[    19s] built 121/513 L6_c_r5__i8041
+[    22s] built 141/513 L6_c_r3__i8047
+[    24s] built 161/513 L6_d_0.75gmax_r8__i8054
+[    27s] built 181/513 L6_c_r5__i8061
+[    29s] built 201/513 L6_c_r3__i8069
+[    32s] built 221/513 L6_d_0.75gmax_r8__i8076
+[    35s] built 241/513 L6_c_r5__i8083
+[    37s] built 261/513 L6_c_r3__i8089
+[    40s] built 281/513 L6_d_0.75gmax_r8__i8096
+[    42s] built 301/513 L6_c_r5__i8104
+[    45s] built 321/513 L6_c_r3__i8110
+[    47s] built 341/513 L6_d_0.75gmax_r8__i8117
+[    50s] built 361/513 L6_c_r5__i8124
+[    52s] built 381/513 L6_c_r3__i8130
+[    55s] built 401/513 L6_d_0.75gmax_r8__i8138
+[    58s] built 421/513 L6_c_r5__i8146
+[    60s] built 441/513 L6_c_r3__i8155
+[    63s] built 461/513 L6_d_0.75gmax_r8__i8163
+[    66s] built 481/513 L6_c_r5__i8171
+[    68s] built 501/513 L6_c_r3__i8177
+compile done [70s]
+L6 km L6_c_r5 CZ 824 824 us 31.08 31.18 delays not16 0
+L6 pen L6_d_0.75gmax_r8 CZ 816 816 us 19.99 20.06 delays not16 0
+L6 km_shallow L6_c_r3 CZ 500 500 us 19.66 19.79 delays not16 0
+shots/arm/inst 480; job A: 174 pubs, 83616 shots, model 22.854 s, billed 29.482 s; job B: 174 pubs, 83616 shots, model 22.854 s, billed 29.481 s; job C: 174 pubs, 83616 shots, model 22.854 s, billed 29.482 s; total billed 88.4 s

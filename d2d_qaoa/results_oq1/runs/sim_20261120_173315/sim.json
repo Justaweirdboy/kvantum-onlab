@@ -1,0 +1,54 @@
+{
+ "backend": "ibm:qiskit",
+ "shots": 4000,
+ "circuits": {
+  "w_only_r0_seed1013": {
+   "job_id": "534e8471-d5b3-4549-b52c-d1f0e8ad65b3",
+   "gates": {
+    "n1": 48,
+    "n2": 16,
+    "nm": 12,
+    "n_multi": 0,
+    "identity_readout": true,
+    "route": "teljes célgép"
+   },
+   "metrics": {
+    "shots": 4000.0,
+    "n_feasible": 4000.0,
+    "feasible_raw": 1.0,
+    "feasible_se": 0.0,
+    "n_opt": 69.0,
+    "p_opt_raw": 0.01725,
+    "p_opt_raw_se": 0.0020586668926759373,
+    "p_opt_post": 0.01725,
+    "p_opt_post_se": 0.0020586668926759373,
+    "rel_excess_post": 3.148249999999999,
+    "shots_per_feasible": 1.0
+   }
+  },
+  "cp_seq_r3_seed1013": {
+   "job_id": "1a5bce8b-15e3-4070-b33e-65f67e7dee4a",
+   "gates": {
+    "n1": 444,
+    "n2": 160,
+    "nm": 12,
+    "n_multi": 0,
+    "identity_readout": true,
+    "route": "teljes célgép"
+   },
+   "metrics": {
+    "shots": 4000.0,
+    "n_feasible": 4000.0,
+    "feasible_raw": 1.0,
+    "feasible_se": 0.0,
+    "n_opt": 767.0,
+    "p_opt_raw": 0.19175,
+    "p_opt_raw_se": 0.006224587084698871,
+    "p_opt_post": 0.19175,
+    "p_opt_post_se": 0.006224587084698871,
+    "rel_excess_post": 1.0308055555555558,
+    "shots_per_feasible": 1.0
+   }
+  }
+ }
+}

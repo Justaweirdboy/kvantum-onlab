@@ -1,0 +1,5 @@
+02:28:29 zzsweep 0 kHz: none valid 0.355 w2 0.128 | pauli dP0 -1.67 dP2 2.00 dV -0.99
+02:28:53 zzsweep 33 kHz: none valid 0.336 w2 0.132 | pauli dP0 -2.08 dP2 3.11 dV -2.39
+02:29:17 zzsweep 66 kHz: none valid 0.279 w2 0.151 | pauli dP0 -2.51 dP2 5.20 dV -5.24
+02:29:42 zzsweep 100 kHz: none valid 0.211 w2 0.180 | pauli dP0 -2.46 dP2 6.95 dV -6.93
+02:30:06 zzsweep 150 kHz: none valid 0.131 w2 0.229 | pauli dP0 -1.28 dP2 7.02 dV -5.53

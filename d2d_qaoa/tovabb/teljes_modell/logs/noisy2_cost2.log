@@ -1,0 +1,47 @@
+[03:44:54] cost T2_3|c|1 lam=None cz=85 dur=6.896000000000001 tr=1.5s [0s]
+[03:44:54] cost T2_3|c|2 lam=None cz=187 dur=12.684000000000001 tr=0.1s [0s]
+[03:44:54] cost T2_3|c|3 lam=None cz=294 dur=19.784000000000002 tr=0.2s [0s]
+[03:44:54] cost T2_3|c|4 lam=None cz=408 dur=24.416 tr=0.2s [0s]
+[03:44:54] cost T2_3|c|5 lam=None cz=516 dur=31.556 tr=0.3s [0s]
+[03:44:54] cost T2_3|c|6 lam=None cz=632 dur=36.856 tr=0.3s [0s]
+[03:44:54] cost T2_3|d|1 lam=0.75gmax cz=69 dur=5.996 tr=0.1s [0s]
+[03:44:54] cost T2_3|d|2 lam=0.75gmax cz=158 dur=10.488 tr=0.1s [0s]
+[03:44:54] cost T2_3|d|3 lam=0.75gmax cz=247 dur=15.044 tr=0.2s [0s]
+[03:44:54] cost T2_3|d|4 lam=0.75gmax cz=336 dur=19.6 tr=0.2s [0s]
+[03:44:54] cost T2_3|d|5 lam=0.75gmax cz=440 dur=25.928000000000004 tr=0.2s [0s]
+[03:44:54] cost T2_3|d|6 lam=0.75gmax cz=557 dur=30.788000000000004 tr=0.3s [0s]
+[03:44:54] cost T2_4|c|1 lam=None cz=170 dur=10.896 tr=0.1s [0s]
+[03:44:54] cost T2_4|c|2 lam=None cz=314 dur=15.548 tr=0.2s [0s]
+[03:44:54] cost T2_4|c|3 lam=None cz=503 dur=24.424000000000003 tr=0.3s [0s]
+[03:44:54] cost T2_4|c|4 lam=None cz=674 dur=31.244 tr=0.3s [0s]
+[03:44:54] cost T2_4|c|5 lam=None cz=867 dur=41.132000000000005 tr=0.4s [0s]
+[03:44:54] cost T2_4|c|6 lam=None cz=1058 dur=45.976 tr=0.4s [0s]
+[03:44:54] cost T2_4|d|1 lam=0.5gmax cz=128 dur=7.864000000000002 tr=0.1s [0s]
+[03:44:54] cost T2_4|d|2 lam=0.75gmax cz=268 dur=13.452000000000002 tr=0.2s [0s]
+[03:44:54] cost T2_4|d|3 lam=0.75gmax cz=427 dur=20.516000000000002 tr=0.2s [0s]
+[03:44:54] cost T2_4|d|4 lam=0.75gmax cz=589 dur=28.204000000000004 tr=0.3s [0s]
+[03:44:54] cost T2_4|d|5 lam=0.75gmax cz=749 dur=33.696000000000005 tr=0.3s [0s]
+[03:44:55] cost T2_4|d|6 lam=0.75gmax cz=899 dur=39.92 tr=0.4s [0s]
+[03:44:55] cost T4_4|c|1 lam=None cz=194 dur=9.356 tr=0.2s [0s]
+[03:44:55] cost T4_4|c|2 lam=None cz=393 dur=16.164 tr=0.3s [0s]
+[03:44:55] cost T4_4|c|3 lam=None cz=606 dur=25.668000000000003 tr=0.3s [0s]
+[03:44:55] cost T4_4|c|4 lam=None cz=840 dur=34.048 tr=0.5s [0s]
+[03:44:55] cost T4_4|c|5 lam=None cz=1102 dur=42.668000000000006 tr=0.6s [0s]
+[03:44:55] cost T4_4|c|6 lam=None cz=1313 dur=50.416 tr=0.6s [0s]
+[03:44:55] cost T4_4|d|1 lam=0.25gmax cz=163 dur=8.056000000000001 tr=0.2s [0s]
+[03:44:55] cost T4_4|d|2 lam=0.5gmax cz=377 dur=15.412 tr=0.3s [0s]
+[03:44:55] cost T4_4|d|3 lam=0.25gmax cz=614 dur=22.804000000000002 tr=0.3s [0s]
+[03:44:55] cost T4_4|d|4 lam=0.5gmax cz=854 dur=31.712000000000003 tr=0.4s [0s]
+[03:44:55] cost T4_4|d|5 lam=0.25gmax cz=1066 dur=38.044000000000004 tr=0.6s [0s]
+[03:44:56] cost T4_4|d|6 lam=0.25gmax cz=1318 dur=45.62800000000001 tr=1.5s [2s]
+
+CZ (min) / ALAP duration [us] / transpile [s]; layout 12-qubit ring; first selection instance
+T2_3 c    85/   6.9/   2 |  187/  12.7/   0 |  294/  19.8/   0 |  408/  24.4/   0 |  516/  31.6/   0 |  632/  36.9/   0
+T2_3 d    69/   6.0/   0 |  158/  10.5/   0 |  247/  15.0/   0 |  336/  19.6/   0 |  440/  25.9/   0 |  557/  30.8/   0
+T2_4 c   170/  10.9/   0 |  314/  15.5/   0 |  503/  24.4/   0 |  674/  31.2/   0 |  867/  41.1/   0 | 1058/  46.0/   0
+T2_4 d   128/   7.9/   0 |  268/  13.5/   0 |  427/  20.5/   0 |  589/  28.2/   0 |  749/  33.7/   0 |  899/  39.9/   0
+T4_4 c   194/   9.4/   0 |  393/  16.2/   0 |  606/  25.7/   0 |  840/  34.0/   0 | 1102/  42.7/   1 | 1313/  50.4/   1
+T4_4 d   163/   8.1/   0 |  377/  15.4/   0 |  614/  22.8/   0 |  854/  31.7/   0 | 1066/  38.0/   1 | 1318/  45.6/   2
+T2_3: CZ(r=2) c=187 d=158 -> eszszeru (<= 600 mindket csaladban): True
+T2_4: CZ(r=2) c=314 d=268 -> eszszeru (<= 600 mindket csaladban): True
+T4_4: CZ(r=2) c=393 d=377 -> eszszeru (<= 600 mindket csaladban): True

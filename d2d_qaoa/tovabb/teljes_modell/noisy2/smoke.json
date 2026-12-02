@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "note": "smoke: 1 kivalaszto peldany; T2_4 c r=1, d 0.75gmax r=1 (+ T4_4 c r=1 a 12q idoziteshez)",
+  "m1": "fit_M1.json, q1 kalibracio, twirl/DD nelkul",
+  "encoding": "bin"
+ },
+ "rows": [
+  {
+   "model": "T2_4",
+   "fam": "c",
+   "lam": null,
+   "r": 1,
+   "seed": 1000,
+   "role": "selection",
+   "cz": 170,
+   "dur_us": 10.896,
+   "valid": 0.8862163405111823,
+   "p_opt_raw": 0.041750107252248106,
+   "p_opt_post": 0.0471105139272946,
+   "ideal_p_opt": 0.05809267116429074,
+   "ideal_valid": 0.9999999999999994,
+   "ideal_dev": 1.0130785099704553e-15,
+   "sim_s": 12.687187910079956,
+   "transpile_s": 0.12374639511108398,
+   "dur_m1_us": 10.796000000000003
+  },
+  {
+   "model": "T2_4",
+   "fam": "d",
+   "lam": "0.75gmax",
+   "r": 1,
+   "seed": 1000,
+   "role": "selection",
+   "cz": 128,
+   "dur_us": 7.864000000000002,
+   "valid": 0.7537181203006893,
+   "p_opt_raw": 0.05233969558789799,
+   "p_opt_post": 0.06944200249161786,
+   "ideal_p_opt": 0.06506397056428682,
+   "ideal_valid": 0.8036309212809664,
+   "ideal_dev": 1.0547118733938987e-15,
+   "sim_s": 10.448420286178589,
+   "transpile_s": 1.58931565284729,
+   "dur_m1_us": 7.763999999999996
+  },
+  {
+   "model": "T4_4",
+   "fam": "c",
+   "lam": null,
+   "r": 1,
+   "seed": 1000,
+   "role": "selection",
+   "cz": 194,
+   "dur_us": 9.356,
+   "valid": 0.8732413971215793,
+   "p_opt_raw": 0.007822524885007816,
+   "p_opt_post": 0.008958032579299152,
+   "ideal_p_opt": 0.011919589258065532,
+   "ideal_valid": 0.9999999999999973,
+   "ideal_dev": 9.62771529167128e-16,
+   "sim_s": 16.149959087371826,
+   "transpile_s": 0.16476082801818848,
+   "dur_m1_us": 9.255999999999995
+  }
+ ]
+}

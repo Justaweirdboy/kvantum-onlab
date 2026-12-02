@@ -1,0 +1,11 @@
+[20:38:24] T2_5 d 0.25gmax r=1 i1000 selection cz=173 valid=0.4755 raw=0.0028 post=0.0059 ideal=0.0039 dev=2.6e-16 tr=1.5 sim=14.7s [16s]
+[20:38:39] T2_5 d 0.25gmax r=1 i1001 selection cz=173 valid=0.4267 raw=0.0047 post=0.0111 ideal=0.0060 dev=2.2e-16 tr=0.1 sim=14.5s [15s]
+[20:38:53] T2_5 d 0.25gmax r=1 i1002 selection cz=173 valid=0.3730 raw=0.0073 post=0.0196 ideal=0.0100 dev=3.9e-16 tr=0.1 sim=14.4s [15s]
+[20:39:08] T2_5 d 0.25gmax r=1 i1003 selection cz=173 valid=0.5513 raw=0.0029 post=0.0052 ideal=0.0035 dev=2.7e-16 tr=0.1 sim=14.5s [15s]
+[20:39:23] T2_5 d 0.25gmax r=1 i1004 selection cz=173 valid=0.2057 raw=0.0040 post=0.0196 ideal=0.0058 dev=4.1e-16 tr=0.1 sim=14.6s [15s]
+[20:39:37] T2_5 d 0.25gmax r=1 i1005 selection cz=173 valid=0.5759 raw=0.0036 post=0.0063 ideal=0.0049 dev=3.1e-16 tr=0.1 sim=14.3s [15s]
+[20:39:52] T2_5 d 0.25gmax r=1 i1006 selection cz=173 valid=0.4144 raw=0.0026 post=0.0062 ideal=0.0034 dev=2.9e-16 tr=0.1 sim=14.6s [15s]
+[20:40:07] T2_5 d 0.25gmax r=1 i1007 selection cz=173 valid=0.5224 raw=0.0031 post=0.0059 ideal=0.0039 dev=2.7e-16 tr=0.1 sim=14.4s [15s]
+[20:40:21] T2_5 d 0.25gmax r=1 i1008 selection cz=173 valid=0.4409 raw=0.0060 post=0.0135 ideal=0.0078 dev=2.8e-16 tr=0.1 sim=14.3s [14s]
+[20:40:36] T2_5 d 0.25gmax r=1 i1009 selection cz=173 valid=0.3987 raw=0.0028 post=0.0069 ideal=0.0040 dev=3.0e-16 tr=0.1 sim=14.3s [14s]
+[20:40:36] prefill T2_5 selection X1 done: d:0.25gmax:1

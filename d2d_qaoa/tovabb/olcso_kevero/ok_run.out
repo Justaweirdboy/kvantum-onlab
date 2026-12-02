@@ -1,0 +1,8 @@
+[23:40:50] ramp alt1: dg=1.800 db=0.320 e_rel=0.7064 interior=True [8s]
+[23:40:59] ramp star2: dg=2.860 db=0.340 e_rel=0.6246 interior=True [9s]
+[23:40:59] ideal mean: {'seq': 0.07012, 'alt1': 0.02396, 'star2': 0.06545} max seq dev vs noisy2: 9.4e-16
+[23:42:02] M1 alt1 i1010 cz=809 dur=32.188 raw=0.0153 ideal=0.0512 valid=0.723 dev=1.0e-14 [63s]
+[23:43:03] M1 alt1 i1011 cz=809 dur=32.156 raw=0.0060 ideal=0.0199 valid=0.715 dev=9.8e-15 [61s]
+[23:44:05] M1 alt1 i1012 cz=809 dur=32.096 raw=0.0027 ideal=0.0069 valid=0.720 dev=1.3e-14 [62s]
+[23:45:10] M1 alt1 i1013 cz=809 dur=32.128 raw=0.0066 ideal=0.0546 valid=0.705 dev=1.5e-14 [66s]
+[23:46:13] M1 alt1 i1014 cz=809 dur=32.124 raw=0.0040 ideal=0.0080 valid=0.698 dev=1.3e-14 [62s]

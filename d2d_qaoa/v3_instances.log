@@ -1,0 +1,6 @@
+(4,2): seeds 1000..1064, tried 65, kept 40 (10 selection + 30 test); rejected: greedy optimal 19, random P(opt)>0.02 14 (both 8), total 25; optimum refuses on 3 of the scanned  [15s]
+(5,2): seeds 1000..1053, tried 54, kept 40 (10 selection + 30 test); rejected: greedy optimal 14, random P(opt)>0.02 0 (both 0), total 14; optimum refuses on 23 of the scanned  [30s]
+(6,2): seeds 1000..1041, tried 42, kept 40 (10 selection + 30 test); rejected: greedy optimal 2, random P(opt)>0.02 0 (both 0), total 2; optimum refuses on 37 of the scanned  [48s]
+  (4,2) TEST n=30: greedy opt 0.00, greedy+1opt opt 0.03, SA restart hit 1.000, rand feasible 0.0123, no-refusal 0.0625, best shared marginal 0.0625, P(hit in 4096 uniform shots) 1.0000
+  (5,2) TEST n=30: greedy opt 0.00, greedy+1opt opt 0.23, SA restart hit 1.000, rand feasible 0.0052, no-refusal 0.0167, best shared marginal 0.0211, P(hit in 4096 uniform shots) 1.0000
+  (6,2) TEST n=30: greedy opt 0.00, greedy+1opt opt 0.43, SA restart hit 0.998, rand feasible 0.0022, no-refusal 0.0016, best shared marginal 0.0041, P(hit in 4096 uniform shots) 0.9975

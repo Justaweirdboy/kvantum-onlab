@@ -1,0 +1,30 @@
+selftest 1 OK: kézi counts -> érvényes 0.8, P(opt) 0.3, P(opt|érv.) 0.375
+selftest 2 OK: zajmentes minták mérőszámai == a csomagban tárolt ideális (egzakt) értékek, 6 áramkör, 5 szigma
+
+Gép: FakeKingston (helyi szimulátor); gyűrű: [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58] (pontszám -2.673, helyezés 1/16)
+Elrendezés (i. logikai qubit -> fizikai qubit): [75, 59, 54, 71, 58, 52, 72, 51, 53, 74, 55, 73]
+áramkör                             CZ (min/med/max 10 magon)  mélység  hossz [us]  csomagbeli CZ
+cp_seq_r2_seed1004                        271/272/276           252        10.9            271
+cp_seq_r1_seed1004                        147/151/151           175         8.2            147
+pen_r2_seed1004                           236/249/258           285        12.4            236
+
+Mintaszám-keret: 3 áramkör x 512 minta x 2 job (DD be / DD ki) = 3072 minta.
+QPU-idő BECSLÉS (nem mért érték): jobonként kb. 0.4 s tiszta mintavételi idő (minta x (áramkörhossz + 250 us ismétlési késleltetés)), a két jobra együtt kb. 0.8 s. Ebben nincs benne a twirling miatti újratöltés és az IBM saját többlete; a ténylegesen elszámolt idő ennél jellemzően nagyobb (ökölszabály: 1,5-3x).
+
+=== job local-dd1 (DD be): átlag a példányokon ===
+konfiguráció            r  n  érvényes  P(opt) nyers  P(opt|érv.)  rel. többlet  ideális P(opt)
+cp_seq                  1  1    0.5215        0.0312       0.0599        1.0574          0.0788
+cp_seq                  2  1    0.4219        0.0469       0.1111        0.7894          0.1000
+pen                     2  1    0.2812        0.0078       0.0278        1.9670          0.0080
+Kontrollok: w_only = csak W-állapot (egyenletes az érvényeseken); gamma0_* = költségréteg nélkül; wrong_* = a rámpa fordított keverő-előjellel (zajban azonos áramkör, ideálisan a LEGROSSZABB felé visz).
+nyers adatok: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_v3_quick\hw\runs\local_20261118_145932\result_local-dd1.json
+
+=== job local-dd0 (DD ki): átlag a példányokon ===
+konfiguráció            r  n  érvényes  P(opt) nyers  P(opt|érv.)  rel. többlet  ideális P(opt)
+cp_seq                  1  1    0.5273        0.0254       0.0481        0.9552          0.0788
+cp_seq                  2  1    0.4434        0.0488       0.1101        0.9207          0.1000
+pen                     2  1    0.2715        0.0039       0.0144        2.3981          0.0080
+Kontrollok: w_only = csak W-állapot (egyenletes az érvényeseken); gamma0_* = költségréteg nélkül; wrong_* = a rámpa fordított keverő-előjellel (zajban azonos áramkör, ideálisan a LEGROSSZABB felé visz).
+nyers adatok: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_v3_quick\hw\runs\local_20261118_145932\result_local-dd0.json
+selftest 3 OK: helyi SamplerV2(FakeKingston) út: nyers counts, ISA QPY, elrendezés és kalibráció elmentve -> C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_v3_quick\hw\runs\local_20261118_145932
+MINDEN ÖNELLENŐRZÉS RENDBEN

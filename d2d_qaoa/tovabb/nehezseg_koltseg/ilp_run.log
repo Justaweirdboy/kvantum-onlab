@@ -1,0 +1,363 @@
+17:13:10 d2d_p06_i00: A ('optimum', 5, 0.4, 30.999999999999996) | B optimum n=1 0.1s opt=31.0 ref=2 (cel 2) | LP glob 31.0 tri+glob 31.0 | terheles 100%
+17:13:16 d2d_p06_i01: A ('optimum', 9, 0.3, 40.5) | B optimum n=1 0.1s opt=40.5 ref=2 (cel 2) | LP glob 40.5 tri+glob 40.5 | terheles 100%
+17:13:22 d2d_p06_i02: A ('optimum', 1, 0.3, 22.0) | B optimum n=1 0.1s opt=21.999999999999996 ref=2 (cel 2) | LP glob 20.0 tri+glob 21.0 | terheles 100%
+17:13:27 d2d_p06_i03: A ('optimum', 7, 0.3, 27.0) | B optimum n=1 0.1s opt=27.0 ref=2 (cel 2) | LP glob 27.0 tri+glob 27.0 | terheles 100%
+17:13:30 d2d_p06_i04: A ('optimum', 3, 0.2, 30.0) | B optimum n=1 0.1s opt=30.0 ref=2 (cel 2) | LP glob 30.0 tri+glob 30.0 | terheles 100%
+17:13:33 d2d_p06_i05: A ('optimum', 5, 0.3, 50.0) | B optimum n=1 0.1s opt=49.99999999999862 ref=2 (cel 2) | LP glob 46.0 tri+glob 46.0 | terheles 100%
+17:13:35 d2d_p06_i06: A ('optimum', 1, 0.2, 24.0) | B optimum n=3 0.1s opt=23.999999999999996 ref=2 (cel 2) | LP glob 22.0 tri+glob 23.0 | terheles 100%
+17:13:39 d2d_p06_i07: A ('optimum', 3, 0.2, 29.0) | B optimum n=1 0.1s opt=29.0 ref=2 (cel 2) | LP glob 29.0 tri+glob 29.0 | terheles 100%
+17:13:41 d2d_p06_i08: A ('optimum', 1, 0.2, 39.0) | B optimum n=1 0.1s opt=39.0 ref=2 (cel 2) | LP glob 39.0 tri+glob 39.0 | terheles 100%
+17:13:45 d2d_p06_i09: A ('optimum', 3, 0.1, 28.0) | B optimum n=1 0.2s opt=28.000000000000007 ref=2 (cel 2) | LP glob 27.0 tri+glob 27.0 | terheles 100%
+17:13:48 d2d_p06_i10: A ('optimum', 5, 0.2, 37.0) | B optimum n=1 0.1s opt=37.0 ref=2 (cel 2) | LP glob 35.8 tri+glob 36.0 | terheles 100%
+17:13:51 d2d_p06_i11: A ('optimum', 3, 0.2, 27.0) | B optimum n=1 0.0s opt=26.999999999999996 ref=2 (cel 2) | LP glob 27.0 tri+glob 27.0 | terheles 100%
+17:13:54 d2d_p06_i12: A ('optimum', 3, 0.1, 27.0) | B optimum n=1 0.1s opt=27.0 ref=2 (cel 2) | LP glob 27.0 tri+glob 27.0 | terheles 100%
+17:13:56 d2d_p06_i13: A ('optimum', 1, 0.2, 34.99999999999999) | B optimum n=1 0.1s opt=35.0 ref=2 (cel 2) | LP glob 34.0 tri+glob 34.0 | terheles 100%
+17:14:00 d2d_p06_i14: A ('optimum', 3, 0.2, 36.000000000000014) | B optimum n=1 0.0s opt=36.0 ref=2 (cel 2) | LP glob 36.0 tri+glob 36.0 | terheles 100%
+17:14:03 d2d_p06_i15: A ('optimum', 3, 0.3, 35.0) | B optimum n=1 0.1s opt=35.0 ref=2 (cel 2) | LP glob 33.0 tri+glob 34.0 | terheles 100%
+17:14:06 d2d_p06_i16: A ('optimum', 3, 0.2, 31.0) | B optimum n=1 0.1s opt=31.0 ref=2 (cel 2) | LP glob 29.0 tri+glob 31.0 | terheles 100%
+17:14:10 d2d_p06_i17: A ('optimum', 5, 0.2, 27.999999999999996) | B optimum n=1 0.1s opt=28.0 ref=2 (cel 2) | LP glob 26.2 tri+glob 27.0 | terheles 100%
+17:14:14 d2d_p06_i18: A ('optimum', 1, 0.3, 26.0) | B optimum n=1 0.0s opt=26.0 ref=2 (cel 2) | LP glob 26.0 tri+glob 26.0 | terheles 100%
+17:14:18 d2d_p06_i19: A ('optimum', 3, 0.3, 25.0) | B optimum n=1 0.1s opt=24.999999999999982 ref=2 (cel 2) | LP glob 23.0 tri+glob 23.0 | terheles 100%
+17:14:22 d2d_p06_i20: A ('optimum', 1, 0.2, 23.0) | B optimum n=1 0.0s opt=23.0 ref=2 (cel 2) | LP glob 23.0 tri+glob 23.0 | terheles 100%
+17:14:24 d2d_p06_i21: A ('optimum', 1, 0.1, 30.0) | B optimum n=1 0.0s opt=30.0 ref=2 (cel 2) | LP glob 28.8 tri+glob 29.0 | terheles 100%
+17:14:27 d2d_p06_i22: A ('optimum', 1, 0.2, 26.0) | B optimum n=1 0.0s opt=26.0 ref=2 (cel 2) | LP glob 26.0 tri+glob 26.0 | terheles 100%
+17:14:31 d2d_p06_i23: A ('optimum', 3, 0.2, 33.0) | B optimum n=1 0.1s opt=33.0 ref=2 (cel 2) | LP glob 28.5 tri+glob 29.0 | terheles 100%
+17:14:34 d2d_p06_i24: A ('optimum', 3, 0.2, 26.999999999999996) | B optimum n=1 0.1s opt=27.0 ref=2 (cel 2) | LP glob 27.0 tri+glob 27.0 | terheles 100%
+17:14:38 d2d_p06_i25: A ('optimum', 1, 0.2, 29.0) | B optimum n=1 0.1s opt=29.0 ref=2 (cel 2) | LP glob 27.0 tri+glob 27.0 | terheles 100%
+17:14:42 d2d_p06_i26: A ('optimum', 1, 0.3, 32.99999999999999) | B optimum n=1 0.2s opt=33.0 ref=2 (cel 2) | LP glob 26.2 tri+glob 29.0 | terheles 100%
+17:14:46 d2d_p06_i27: A ('optimum', 3, 0.2, 38.0) | B optimum n=1 0.1s opt=38.0 ref=2 (cel 2) | LP glob 38.0 tri+glob 38.0 | terheles 100%
+17:14:51 d2d_p06_i28: A ('optimum', 7, 0.2, 34.0) | B optimum n=1 0.1s opt=34.00000000000001 ref=2 (cel 2) | LP glob 32.2 tri+glob 33.0 | terheles 100%
+17:14:55 d2d_p06_i29: A ('optimum', 5, 0.2, 35.99999999999997) | B optimum n=3 0.1s opt=35.999999999999964 ref=2 (cel 2) | LP glob 32.2 tri+glob 33.0 | terheles 100%
+17:14:55 == hard p=6: A nem igazolt 0/30; kovetkezo A-mod: full
+17:15:01 d2d_p08_i00: A ('optimum', 31, 0.6, 69.0) | B optimum n=1 0.2s opt=68.99999999999979 ref=2 (cel 2) | LP glob 62.0 tri+glob 67.1 | terheles 100%
+17:15:06 d2d_p08_i01: A ('optimum', 25, 0.6, 61.99999999999999) | B optimum n=7 0.4s opt=61.99999999999996 ref=2 (cel 2) | LP glob 52.0 tri+glob 59.0 | terheles 100%
+17:15:10 d2d_p08_i02: A ('optimum', 29, 0.7, 82.00000000000001) | B optimum n=3 0.2s opt=81.99999999999997 ref=2 (cel 2) | LP glob 74.3 tri+glob 79.8 | terheles 100%
+17:15:16 d2d_p08_i03: A ('optimum', 29, 0.9, 59.00000000000001) | B optimum n=11 0.4s opt=58.99999999999999 ref=2 (cel 2) | LP glob 49.0 tri+glob 54.1 | terheles 100%
+17:15:21 d2d_p08_i04: A ('optimum', 46, 0.8, 87.0) | B optimum n=15 0.3s opt=87.0 ref=2 (cel 2) | LP glob 74.3 tri+glob 80.0 | terheles 100%
+17:15:25 d2d_p08_i05: A ('optimum', 27, 0.8, 80.99999999999987) | B optimum n=9 0.3s opt=81.0 ref=2 (cel 2) | LP glob 67.7 tri+glob 75.2 | terheles 100%
+17:15:30 d2d_p08_i06: A ('optimum', 35, 0.9, 72.0) | B optimum n=7 0.2s opt=72.0 ref=2 (cel 2) | LP glob 61.0 tri+glob 70.5 | terheles 100%
+17:15:35 d2d_p08_i07: A ('optimum', 63, 1.0, 85.0) | B optimum n=15 0.4s opt=85.00000000000001 ref=2 (cel 2) | LP glob 78.0 tri+glob 81.2 | terheles 100%
+17:15:39 d2d_p08_i08: A ('optimum', 35, 0.7, 72.0) | B optimum n=1 0.2s opt=71.99999999999984 ref=2 (cel 2) | LP glob 70.0 tri+glob 72.0 | terheles 100%
+17:15:44 d2d_p08_i09: A ('optimum', 47, 0.9, 75.99999999999983) | B optimum n=17 0.4s opt=75.99999999999993 ref=2 (cel 2) | LP glob 65.3 tri+glob 71.0 | terheles 100%
+17:15:50 d2d_p08_i10: A ('optimum', 85, 0.8, 115.0) | B optimum n=7 0.2s opt=115.00000000000017 ref=2 (cel 2) | LP glob 111.0 tri+glob 112.7 | terheles 100%
+17:15:54 d2d_p08_i11: A ('optimum', 15, 0.6, 58.0) | B optimum n=1 0.2s opt=58.0 ref=2 (cel 2) | LP glob 48.0 tri+glob 56.8 | terheles 100%
+17:15:58 d2d_p08_i12: A ('optimum', 19, 0.3, 61.0) | B optimum n=3 0.2s opt=61.0 ref=2 (cel 2) | LP glob 52.0 tri+glob 58.7 | terheles 100%
+17:16:03 d2d_p08_i13: A ('optimum', 45, 1.0, 93.99999999999997) | B optimum n=17 0.5s opt=94.0 ref=2 (cel 2) | LP glob 87.0 tri+glob 89.3 | terheles 100%
+17:16:08 d2d_p08_i14: A ('optimum', 23, 0.5, 74.0) | B optimum n=5 0.3s opt=74.0 ref=2 (cel 2) | LP glob 64.0 tri+glob 70.0 | terheles 100%
+17:16:13 d2d_p08_i15: A ('optimum', 28, 0.6, 74.0) | B optimum n=1 0.3s opt=74.0 ref=2 (cel 2) | LP glob 66.0 tri+glob 72.7 | terheles 100%
+17:16:19 d2d_p08_i16: A ('optimum', 46, 0.8, 90.0) | B optimum n=17 0.5s opt=90.00000000000003 ref=2 (cel 2) | LP glob 65.0 tri+glob 80.0 | terheles 100%
+17:16:24 d2d_p08_i17: A ('optimum', 33, 1.0, 78.00000000000001) | B optimum n=5 0.4s opt=77.99999999999999 ref=2 (cel 2) | LP glob 64.0 tri+glob 73.3 | terheles 100%
+17:16:30 d2d_p08_i18: A ('optimum', 23, 0.7, 65.0) | B optimum n=7 0.3s opt=64.99999999999996 ref=2 (cel 2) | LP glob 49.0 tri+glob 60.5 | terheles 100%
+17:16:35 d2d_p08_i19: A ('optimum', 45, 0.9, 84.0) | B optimum n=15 0.4s opt=83.99999999999999 ref=2 (cel 2) | LP glob 72.2 tri+glob 77.2 | terheles 100%
+17:16:41 d2d_p08_i20: A ('optimum', 31, 1.2, 82.0) | B optimum n=13 0.3s opt=81.99999999999967 ref=2 (cel 2) | LP glob 76.0 tri+glob 78.1 | terheles 100%
+17:16:47 d2d_p08_i21: A ('optimum', 26, 0.8, 74.0) | B optimum n=13 0.4s opt=74.00000000000001 ref=2 (cel 2) | LP glob 62.0 tri+glob 71.1 | terheles 100%
+17:16:53 d2d_p08_i22: A ('optimum', 23, 1.1, 73.00000000000094) | B optimum n=3 0.1s opt=73.00000000000036 ref=2 (cel 2) | LP glob 66.0 tri+glob 70.3 | terheles 100%
+17:16:58 d2d_p08_i23: A ('optimum', 35, 0.5, 78.0) | B optimum n=7 0.2s opt=78.0 ref=2 (cel 2) | LP glob 68.0 tri+glob 72.3 | terheles 100%
+17:17:02 d2d_p08_i24: A ('optimum', 19, 0.5, 59.00000000000003) | B optimum n=9 0.2s opt=59.0 ref=2 (cel 2) | LP glob 50.0 tri+glob 55.8 | terheles 100%
+17:17:07 d2d_p08_i25: A ('optimum', 25, 0.8, 75.0) | B optimum n=15 0.6s opt=74.9999999999999 ref=2 (cel 2) | LP glob 55.0 tri+glob 68.5 | terheles 100%
+17:17:12 d2d_p08_i26: A ('optimum', 9, 0.9, 65.99999999999999) | B optimum n=4 0.3s opt=66.00000000000006 ref=2 (cel 2) | LP glob 56.7 tri+glob 63.0 | terheles 100%
+17:17:19 d2d_p08_i27: A ('optimum', 35, 2.1, 92.0) | B optimum n=13 0.5s opt=91.99999999999923 ref=2 (cel 2) | LP glob 69.0 tri+glob 81.7 | terheles 100%
+17:17:26 d2d_p08_i28: A ('optimum', 29, 0.8, 65.0) | B optimum n=9 0.3s opt=65.00000000000011 ref=2 (cel 2) | LP glob 54.0 tri+glob 60.2 | terheles 100%
+17:17:33 d2d_p08_i29: A ('optimum', 37, 1.2, 94.00000000000001) | B optimum n=11 0.4s opt=94.0 ref=2 (cel 2) | LP glob 87.0 tri+glob 90.0 | terheles 100%
+17:17:33 == hard p=8: A nem igazolt 0/30; kovetkezo A-mod: full
+17:17:41 d2d_p10_i00: A ('optimum', 114, 2.4, 139.0) | B optimum n=70 0.9s opt=139.0 ref=3 (cel 3) | LP glob 120.0 tri+glob 129.2 | terheles 100%
+17:17:51 d2d_p10_i01: A ('optimum', 157, 2.5, 123.49999999999997) | B optimum n=29 1.2s opt=123.49999999999987 ref=3 (cel 3) | LP glob 107.0 tri+glob 112.8 | terheles 100%
+17:18:01 d2d_p10_i02: A ('optimum', 182, 4.1, 126.0) | B optimum n=57 0.5s opt=125.99999999999999 ref=3 (cel 3) | LP glob 111.0 tri+glob 117.3 | terheles 100%
+17:18:12 d2d_p10_i03: A ('optimum', 125, 5.4, 107.5) | B optimum n=37 1.2s opt=107.5000000000002 ref=3 (cel 3) | LP glob 95.3 tri+glob 102.3 | terheles 100%
+17:18:23 d2d_p10_i04: A ('optimum', 253, 4.8, 114.4999999999997) | B optimum n=89 0.7s opt=114.50000000000001 ref=3 (cel 3) | LP glob 93.1 tri+glob 102.5 | terheles 100%
+17:18:35 d2d_p10_i05: A ('optimum', 278, 5.4, 102.5) | B optimum n=75 1.5s opt=102.49999999999999 ref=3 (cel 3) | LP glob 86.4 tri+glob 93.7 | terheles 100%
+17:18:45 d2d_p10_i06: A ('optimum', 346, 4.4, 159.0) | B optimum n=31 0.6s opt=158.99999999999997 ref=3 (cel 3) | LP glob 144.0 tri+glob 149.7 | terheles 100%
+17:18:54 d2d_p10_i07: A ('optimum', 145, 2.2, 99.5) | B optimum n=68 0.9s opt=99.5 ref=3 (cel 3) | LP glob 79.1 tri+glob 88.0 | terheles 100%
+17:19:04 d2d_p10_i08: A ('optimum', 128, 2.8, 110.99999999999999) | B optimum n=25 0.9s opt=111.0 ref=3 (cel 3) | LP glob 100.0 tri+glob 104.7 | terheles 100%
+17:19:18 d2d_p10_i09: A ('optimum', 400, 5.1, 147.5) | B optimum n=55 2.0s opt=147.49999999999997 ref=3 (cel 3) | LP glob 129.0 tri+glob 135.2 | terheles 100%
+17:19:30 d2d_p10_i10: A ('optimum', 222, 3.9, 112.5) | B optimum n=35 1.5s opt=112.49999999999996 ref=3 (cel 3) | LP glob 93.6 tri+glob 101.3 | terheles 100%
+17:19:39 d2d_p10_i11: A ('optimum', 155, 2.2, 116.49999999999999) | B optimum n=76 1.4s opt=116.50000000000009 ref=3 (cel 3) | LP glob 102.0 tri+glob 107.2 | terheles 100%
+17:19:51 d2d_p10_i12: A ('optimum', 286, 5.2, 135.50000000000003) | B optimum n=35 0.4s opt=135.5 ref=3 (cel 3) | LP glob 120.9 tri+glob 128.3 | terheles 100%
+17:20:04 d2d_p10_i13: A ('optimum', 342, 6.5, 148.5000000000007) | B optimum n=43 1.2s opt=148.5000000000002 ref=3 (cel 3) | LP glob 129.0 tri+glob 138.0 | terheles 100%
+17:20:14 d2d_p10_i14: A ('optimum', 337, 3.8, 122.49999999999999) | B optimum n=220 0.8s opt=122.49999999999994 ref=3 (cel 3) | LP glob 99.4 tri+glob 108.0 | terheles 100%
+17:20:23 d2d_p10_i15: A ('optimum', 171, 3.6, 109.00000000000006) | B optimum n=36 1.0s opt=108.99999999997922 ref=3 (cel 3) | LP glob 95.0 tri+glob 101.7 | terheles 100%
+17:20:31 d2d_p10_i16: A ('optimum', 177, 3.3, 112.5) | B optimum n=77 1.1s opt=112.50000000000018 ref=3 (cel 3) | LP glob 93.6 tri+glob 101.3 | terheles 100%
+17:20:40 d2d_p10_i17: A ('optimum', 324, 4.5, 150.50000000000009) | B optimum n=37 0.5s opt=150.5000000000133 ref=3 (cel 3) | LP glob 131.0 tri+glob 140.2 | terheles 100%
+17:20:49 d2d_p10_i18: A ('optimum', 313, 4.6, 144.5) | B optimum n=51 1.1s opt=144.50000000000006 ref=3 (cel 3) | LP glob 130.0 tri+glob 136.0 | terheles 100%
+17:20:58 d2d_p10_i19: A ('optimum', 205, 2.4, 124.50000000000507) | B optimum n=64 1.2s opt=124.49999999999984 ref=3 (cel 3) | LP glob 110.0 tri+glob 116.0 | terheles 100%
+17:21:09 d2d_p10_i20: A ('optimum', 279, 4.1, 138.50000000000185) | B optimum n=31 0.4s opt=138.5 ref=3 (cel 3) | LP glob 128.0 tri+glob 131.7 | terheles 100%
+17:21:19 d2d_p10_i21: A ('optimum', 140, 3.3, 125.5) | B optimum n=19 1.0s opt=125.50000000000038 ref=3 (cel 3) | LP glob 110.0 tri+glob 118.3 | terheles 100%
+17:21:33 d2d_p10_i22: A ('optimum', 177, 6.6, 134.0) | B optimum n=49 0.6s opt=134.0 ref=3 (cel 3) | LP glob 123.0 tri+glob 126.5 | terheles 100%
+17:21:46 d2d_p10_i23: A ('optimum', 207, 5.1, 141.5) | B optimum n=113 1.5s opt=141.5 ref=3 (cel 3) | LP glob 123.0 tri+glob 129.0 | terheles 100%
+17:22:00 d2d_p10_i24: A ('optimum', 165, 6.8, 109.5) | B optimum n=29 0.5s opt=109.5 ref=3 (cel 3) | LP glob 97.0 tri+glob 101.0 | terheles 100%
+17:22:11 d2d_p10_i25: A ('optimum', 123, 3.1, 122.0) | B optimum n=81 1.3s opt=122.0 ref=3 (cel 3) | LP glob 106.0 tri+glob 113.3 | terheles 100%
+17:22:23 d2d_p10_i26: A ('optimum', 174, 3.9, 82.0) | B optimum n=35 0.9s opt=82.00000000000044 ref=3 (cel 3) | LP glob 74.0 tri+glob 78.0 | terheles 100%
+17:22:33 d2d_p10_i27: A ('optimum', 282, 2.4, 150.50000000000009) | B optimum n=55 0.6s opt=150.50000000000006 ref=3 (cel 3) | LP glob 136.0 tri+glob 141.5 | terheles 100%
+17:22:47 d2d_p10_i28: A ('optimum', 299, 6.3, 143.49999999999986) | B optimum n=130 1.6s opt=143.50000000000003 ref=3 (cel 3) | LP glob 124.0 tri+glob 131.3 | terheles 100%
+17:23:02 d2d_p10_i29: A ('optimum', 186, 7.1, 110.99999999999999) | B optimum n=23 1.0s opt=111.0 ref=3 (cel 3) | LP glob 97.0 tri+glob 103.7 | terheles 100%
+17:23:02 == hard p=10: A nem igazolt 0/30; kovetkezo A-mod: full
+17:23:25 d2d_p12_i00: A ('optimum', 1026, 14.4, 179.00000000000006) | B optimum n=111 2.4s opt=178.9999999999999 ref=4 (cel 4) | LP glob 158.0 tri+glob 162.0 | terheles 100%
+17:23:44 d2d_p12_i01: A ('optimum', 904, 10.6, 168.0) | B optimum n=253 1.5s opt=168.00000000000003 ref=4 (cel 4) | LP glob 147.0 tri+glob 150.0 | terheles 100%
+17:24:04 d2d_p12_i02: A ('optimum', 940, 11.9, 196.99999999999997) | B optimum n=139 1.3s opt=196.99999999999997 ref=4 (cel 4) | LP glob 169.0 tri+glob 180.0 | terheles 100%
+17:24:29 d2d_p12_i03: A ('optimum', 1052, 15.8, 188.0) | B optimum n=205 3.1s opt=188.0 ref=4 (cel 4) | LP glob 156.0 tri+glob 165.0 | terheles 100%
+17:24:52 d2d_p12_i04: A ('optimum', 893, 14.7, 184.0) | B optimum n=97 2.3s opt=184.0 ref=4 (cel 4) | LP glob 164.0 tri+glob 169.0 | terheles 100%
+17:25:10 d2d_p12_i05: A ('optimum', 1184, 9.9, 180.0) | B optimum n=209 1.3s opt=180.0 ref=4 (cel 4) | LP glob 152.0 tri+glob 161.0 | terheles 100%
+17:25:30 d2d_p12_i06: A ('optimum', 571, 11.7, 158.0) | B optimum n=55 2.2s opt=158.0 ref=4 (cel 4) | LP glob 138.0 tri+glob 144.0 | terheles 100%
+17:25:50 d2d_p12_i07: A ('optimum', 1141, 13.2, 187.0) | B optimum n=195 1.3s opt=187.0 ref=4 (cel 4) | LP glob 167.0 tri+glob 173.0 | terheles 100%
+17:26:11 d2d_p12_i08: A ('optimum', 1005, 12.2, 164.00000000000813) | B optimum n=91 2.8s opt=163.99999999999972 ref=4 (cel 4) | LP glob 142.0 tri+glob 149.0 | terheles 100%
+17:26:29 d2d_p12_i09: A ('optimum', 504, 9.7, 190.99999999999994) | B optimum n=61 0.9s opt=191.0 ref=4 (cel 4) | LP glob 164.9 tri+glob 171.0 | terheles 100%
+17:26:44 d2d_p12_i10: A ('optimum', 546, 7.3, 151.0) | B optimum n=147 1.3s opt=151.0 ref=4 (cel 4) | LP glob 133.0 tri+glob 137.0 | terheles 100%
+17:27:10 d2d_p12_i11: A ('optimum', 1206, 15.0, 180.99999999999994) | B optimum n=215 1.4s opt=181.0 ref=4 (cel 4) | LP glob 157.0 tri+glob 162.0 | terheles 100%
+17:27:34 d2d_p12_i12: A ('optimum', 819, 15.9, 131.99999999999997) | B optimum n=163 3.1s opt=132.00000000000003 ref=4 (cel 4) | LP glob 104.0 tri+glob 114.0 | terheles 100%
+17:27:53 d2d_p12_i13: A ('optimum', 801, 10.4, 185.00000000000006) | B optimum n=214 3.1s opt=184.99999999999997 ref=4 (cel 4) | LP glob 159.9 tri+glob 168.0 | terheles 100%
+17:28:13 d2d_p12_i14: A ('optimum', 1439, 13.7, 194.99999999999986) | B optimum n=177 1.3s opt=194.99999999999986 ref=4 (cel 4) | LP glob 172.0 tri+glob 180.0 | terheles 100%
+17:28:32 d2d_p12_i15: A ('optimum', 1351, 10.9, 232.0) | B optimum n=211 2.7s opt=231.99999999999983 ref=4 (cel 4) | LP glob 214.0 tri+glob 216.0 | terheles 100%
+17:28:51 d2d_p12_i16: A ('optimum', 907, 12.6, 155.0) | B optimum n=328 3.0s opt=154.99999999999986 ref=4 (cel 4) | LP glob 137.0 tri+glob 142.0 | terheles 100%
+17:29:08 d2d_p12_i17: A ('optimum', 976, 11.2, 200.99999999999997) | B optimum n=155 2.0s opt=201.0 ref=4 (cel 4) | LP glob 177.0 tri+glob 184.0 | terheles 100%
+17:29:20 d2d_p12_i18: A ('optimum', 636, 7.6, 152.0) | B optimum n=109 1.2s opt=151.99999999999997 ref=4 (cel 4) | LP glob 133.0 tri+glob 137.0 | terheles 100%
+17:29:34 d2d_p12_i19: A ('optimum', 1154, 9.0, 201.99999999999991) | B optimum n=173 2.1s opt=202.00000000000114 ref=4 (cel 4) | LP glob 179.0 tri+glob 183.0 | terheles 100%
+17:29:50 d2d_p12_i20: A ('optimum', 888, 10.4, 187.0) | B optimum n=305 2.6s opt=187.0 ref=4 (cel 4) | LP glob 162.0 tri+glob 168.0 | terheles 100%
+17:30:05 d2d_p12_i21: A ('optimum', 597, 9.3, 179.99999999999991) | B optimum n=31 1.6s opt=179.99999999999997 ref=4 (cel 4) | LP glob 156.0 tri+glob 163.0 | terheles 100%
+17:30:25 d2d_p12_i22: A ('optimum', 1427, 15.1, 236.0) | B optimum n=261 2.0s opt=236.0 ref=4 (cel 4) | LP glob 214.0 tri+glob 217.0 | terheles 100%
+17:30:39 d2d_p12_i23: A ('optimum', 1342, 9.6, 184.0) | B optimum n=145 2.1s opt=184.0 ref=4 (cel 4) | LP glob 168.0 tri+glob 172.0 | terheles 100%
+17:30:52 d2d_p12_i24: A ('optimum', 321, 7.8, 160.0) | B optimum n=130 2.1s opt=160.00000000000006 ref=4 (cel 4) | LP glob 143.5 tri+glob 147.0 | terheles 100%
+17:31:13 d2d_p12_i25: A ('optimum', 1165, 15.1, 148.0) | B optimum n=403 1.7s opt=147.99999999999974 ref=4 (cel 4) | LP glob 132.0 tri+glob 135.0 | terheles 100%
+17:31:29 d2d_p12_i26: A ('optimum', 874, 10.4, 181.00000000000293) | B optimum n=245 1.6s opt=180.99999999999994 ref=4 (cel 4) | LP glob 156.0 tri+glob 163.0 | terheles 100%
+17:31:43 d2d_p12_i27: A ('optimum', 678, 8.2, 192.0) | B optimum n=117 1.3s opt=191.99999999999997 ref=4 (cel 4) | LP glob 166.0 tri+glob 173.7 | terheles 100%
+17:32:02 d2d_p12_i28: A ('optimum', 1702, 13.4, 235.0) | B optimum n=224 1.3s opt=234.99999999999983 ref=4 (cel 4) | LP glob 215.0 tri+glob 221.0 | terheles 100%
+17:32:15 d2d_p12_i29: A ('optimum', 886, 9.2, 145.9999999999978) | B optimum n=135 1.1s opt=146.0 ref=4 (cel 4) | LP glob 132.0 tri+glob 134.0 | terheles 100%
+17:32:15 == hard p=12: A nem igazolt 0/30; kovetkezo A-mod: full
+17:32:24 v2_p06_s2000: A ('optimum', 1, 0.4, 45.999999999999325) | B optimum n=1 0.0s opt=46.0 ref=2 (cel None) | LP glob 44.0 tri+glob 46.0 | terheles 100%
+17:32:28 v2_p06_s2001: A ('optimum', 1, 0.2, 40.0) | B optimum n=1 0.1s opt=39.99999999999999 ref=1 (cel None) | LP glob 34.5 tri+glob 40.0 | terheles 100%
+17:32:33 v2_p06_s2002: A ('optimum', 2, 0.4, 38.00000000000002) | B optimum n=1 0.1s opt=38.0 ref=2 (cel None) | LP glob 32.0 tri+glob 38.0 | terheles 100%
+17:32:36 v2_p06_s2003: A ('optimum', 5, 0.2, 34.00000000000057) | B optimum n=1 0.1s opt=34.0 ref=0 (cel None) | LP glob 24.0 tri+glob 34.0 | terheles 100%
+17:32:39 v2_p06_s2004: A ('optimum', 1, 0.3, 34.0) | B optimum n=1 0.1s opt=34.0 ref=2 (cel None) | LP glob 30.0 tri+glob 33.5 | terheles 100%
+17:32:43 v2_p06_s2005: A ('optimum', 3, 0.2, 37.00000000000004) | B optimum n=1 0.1s opt=37.0 ref=0 (cel None) | LP glob 29.0 tri+glob 37.0 | terheles 100%
+17:32:46 v2_p06_s2006: A ('optimum', 1, 0.1, 31.0) | B optimum n=1 0.0s opt=31.0 ref=1 (cel None) | LP glob 25.0 tri+glob 30.2 | terheles 100%
+17:32:49 v2_p06_s2007: A ('optimum', 5, 0.1, 44.0) | B optimum n=1 0.1s opt=44.0 ref=2 (cel None) | LP glob 37.0 tri+glob 44.0 | terheles 100%
+17:32:53 v2_p06_s2008: A ('optimum', 5, 0.3, 40.0) | B optimum n=1 0.1s opt=39.99999999999999 ref=2 (cel None) | LP glob 34.0 tri+glob 38.0 | terheles 100%
+17:32:57 v2_p06_s2009: A ('optimum', 3, 0.2, 49.0) | B optimum n=1 0.1s opt=48.999999999999886 ref=0 (cel None) | LP glob 36.0 tri+glob 48.5 | terheles 100%
+17:32:57 == v2 p=6: A nem igazolt 0/10; kovetkezo A-mod: full
+17:33:01 v2_p08_s2000: A ('optimum', 13, 0.3, 69.0) | B optimum n=1 0.1s opt=69.0 ref=3 (cel None) | LP glob 60.0 tri+glob 67.8 | terheles 100%
+17:33:06 v2_p08_s2001: A ('optimum', 21, 0.6, 80.0) | B optimum n=1 0.5s opt=79.99999999999977 ref=1 (cel None) | LP glob 61.0 tri+glob 78.8 | terheles 100%
+17:33:09 v2_p08_s2002: A ('optimum', 9, 0.4, 65.0) | B optimum n=1 0.1s opt=65.0 ref=4 (cel None) | LP glob 52.0 tri+glob 62.9 | terheles 100%
+17:33:13 v2_p08_s2003: A ('optimum', 35, 0.8, 86.0) | B optimum n=11 0.2s opt=86.0 ref=2 (cel None) | LP glob 74.0 tri+glob 82.5 | terheles 100%
+17:33:18 v2_p08_s2004: A ('optimum', 15, 0.4, 71.99999999999997) | B optimum n=1 0.5s opt=71.99999999999694 ref=3 (cel None) | LP glob 58.0 tri+glob 69.7 | terheles 100%
+17:33:23 v2_p08_s2005: A ('optimum', 9, 0.5, 55.0) | B optimum n=1 0.3s opt=54.99999999999977 ref=3 (cel None) | LP glob 48.0 tri+glob 54.1 | terheles 100%
+17:33:26 v2_p08_s2006: A ('optimum', 19, 0.4, 68.00000000000048) | B optimum n=3 0.1s opt=67.99999999999994 ref=3 (cel None) | LP glob 55.0 tri+glob 64.4 | terheles 100%
+17:33:31 v2_p08_s2007: A ('optimum', 11, 0.4, 52.00000000000002) | B optimum n=1 0.2s opt=52.0 ref=2 (cel None) | LP glob 42.0 tri+glob 51.6 | terheles 100%
+17:33:35 v2_p08_s2008: A ('optimum', 7, 0.5, 64.0) | B optimum n=1 0.3s opt=63.99999999999986 ref=3 (cel None) | LP glob 52.0 tri+glob 63.3 | terheles 100%
+17:33:39 v2_p08_s2009: A ('optimum', 11, 0.6, 66.00000000000006) | B optimum n=1 0.1s opt=66.0 ref=3 (cel None) | LP glob 57.0 tri+glob 66.0 | terheles 100%
+17:33:39 == v2 p=8: A nem igazolt 0/10; kovetkezo A-mod: full
+17:33:43 v2_p10_s2000: A ('optimum', 29, 1.0, 99.0) | B optimum n=1 0.3s opt=98.99999999999932 ref=3 (cel None) | LP glob 83.0 tri+glob 99.0 | terheles 100%
+17:33:48 v2_p10_s2001: A ('optimum', 26, 1.3, 88.0) | B optimum n=5 0.7s opt=87.99999999999993 ref=2 (cel None) | LP glob 71.0 tri+glob 85.9 | terheles 100%
+17:33:54 v2_p10_s2002: A ('optimum', 84, 2.0, 105.00000000000001) | B optimum n=3 0.3s opt=104.99999999999987 ref=4 (cel None) | LP glob 92.0 tri+glob 100.3 | terheles 100%
+17:33:59 v2_p10_s2003: A ('optimum', 55, 1.2, 96.0) | B optimum n=7 0.3s opt=95.99999999999962 ref=4 (cel None) | LP glob 82.5 tri+glob 91.5 | terheles 100%
+17:34:04 v2_p10_s2004: A ('optimum', 39, 1.1, 103.0) | B optimum n=1 0.8s opt=103.0 ref=4 (cel None) | LP glob 87.0 tri+glob 101.7 | terheles 100%
+17:34:11 v2_p10_s2005: A ('optimum', 115, 3.1, 119.00000000000013) | B optimum n=9 0.7s opt=118.99999999999994 ref=3 (cel None) | LP glob 102.0 tri+glob 114.2 | terheles 100%
+17:34:16 v2_p10_s2006: A ('optimum', 39, 1.4, 93.0) | B optimum n=11 0.6s opt=92.99999999999973 ref=2 (cel None) | LP glob 69.0 tri+glob 90.5 | terheles 100%
+17:34:20 v2_p10_s2007: A ('optimum', 26, 0.8, 94.0) | B optimum n=1 0.6s opt=93.99999999998977 ref=4 (cel None) | LP glob 81.0 tri+glob 91.6 | terheles 100%
+17:34:24 v2_p10_s2008: A ('optimum', 23, 0.8, 95.0) | B optimum n=1 0.1s opt=95.0 ref=4 (cel None) | LP glob 86.0 tri+glob 95.0 | terheles 100%
+17:34:30 v2_p10_s2009: A ('optimum', 55, 1.7, 103.0) | B optimum n=1 0.4s opt=102.9999999999999 ref=4 (cel None) | LP glob 93.7 tri+glob 101.0 | terheles 100%
+17:34:30 == v2 p=10: A nem igazolt 0/10; kovetkezo A-mod: full
+17:34:35 v2_p12_s2000: A ('optimum', 47, 1.5, 122.0) | B optimum n=3 0.8s opt=121.99999999999827 ref=6 (cel None) | LP glob 105.0 tri+glob 117.9 | terheles 100%
+17:34:41 v2_p12_s2001: A ('optimum', 110, 2.4, 123.0) | B optimum n=5 0.8s opt=123.0 ref=6 (cel None) | LP glob 109.0 tri+glob 119.3 | terheles 100%
+17:34:50 v2_p12_s2002: A ('optimum', 283, 5.3, 150.00000000000003) | B optimum n=5 0.5s opt=149.99999999999926 ref=6 (cel None) | LP glob 133.0 tri+glob 144.3 | terheles 100%
+17:34:55 v2_p12_s2003: A ('optimum', 103, 2.5, 137.0) | B optimum n=9 0.6s opt=137.00000000000014 ref=5 (cel None) | LP glob 115.0 tri+glob 133.3 | terheles 100%
+17:35:05 v2_p12_s2004: A ('optimum', 372, 6.7, 151.0) | B optimum n=19 0.6s opt=151.0000000000002 ref=5 (cel None) | LP glob 133.0 tri+glob 141.8 | terheles 100%
+17:35:09 v2_p12_s2005: A ('optimum', 61, 1.4, 132.0) | B optimum n=1 0.2s opt=131.99999999999997 ref=6 (cel None) | LP glob 125.0 tri+glob 132.0 | terheles 100%
+17:35:17 v2_p12_s2006: A ('optimum', 117, 4.1, 138.0) | B optimum n=9 0.8s opt=137.99999999999997 ref=6 (cel None) | LP glob 123.0 tri+glob 131.9 | terheles 100%
+17:35:24 v2_p12_s2007: A ('optimum', 95, 3.4, 136.99999999999997) | B optimum n=7 0.5s opt=137.0 ref=6 (cel None) | LP glob 119.0 tri+glob 133.3 | terheles 100%
+17:35:30 v2_p12_s2008: A ('optimum', 105, 3.1, 129.99999999999997) | B optimum n=9 0.8s opt=129.99999999999957 ref=6 (cel None) | LP glob 109.0 tri+glob 122.5 | terheles 100%
+17:35:35 v2_p12_s2009: A ('optimum', 91, 1.4, 129.99999999999991) | B optimum n=5 0.6s opt=129.99999999999991 ref=5 (cel None) | LP glob 108.0 tri+glob 125.0 | terheles 100%
+17:35:35 == v2 p=12: A nem igazolt 0/10; kovetkezo A-mod: full
+17:35:49 v2_p15_s2000: A ('optimum', 523, 9.2, 186.0) | B optimum n=15 1.1s opt=185.99999999999994 ref=9 (cel None) | LP glob 164.0 tri+glob 177.0 | terheles 100%
+17:35:59 v2_p15_s2001: A ('optimum', 305, 6.8, 173.0) | B optimum n=5 1.0s opt=172.9999999999973 ref=9 (cel None) | LP glob 150.3 tri+glob 167.5 | terheles 100%
+17:36:13 v2_p15_s2002: A ('optimum', 245, 8.9, 173.0) | B optimum n=5 2.0s opt=172.99999999998025 ref=9 (cel None) | LP glob 153.0 tri+glob 170.2 | terheles 100%
+17:36:26 v2_p15_s2003: A ('optimum', 313, 7.7, 169.0) | B optimum n=11 1.4s opt=168.99999999998496 ref=9 (cel None) | LP glob 150.3 tri+glob 163.1 | terheles 100%
+17:36:43 v2_p15_s2004: A ('optimum', 503, 12.9, 180.0) | B optimum n=29 1.1s opt=179.9999999999996 ref=7 (cel None) | LP glob 149.0 tri+glob 170.9 | terheles 100%
+17:37:02 v2_p15_s2005: A ('optimum', 792, 13.2, 192.00000000001276) | B optimum n=5 1.5s opt=191.9999999999999 ref=9 (cel None) | LP glob 180.0 tri+glob 188.5 | terheles 100%
+17:37:13 v2_p15_s2006: A ('optimum', 363, 8.4, 181.0) | B optimum n=11 0.7s opt=181.0 ref=9 (cel None) | LP glob 163.0 tri+glob 175.5 | terheles 100%
+17:37:27 v2_p15_s2007: A ('optimum', 417, 10.3, 183.0) | B optimum n=9 1.0s opt=182.99999999999918 ref=8 (cel None) | LP glob 163.0 tri+glob 178.4 | terheles 100%
+17:37:45 v2_p15_s2008: A ('optimum', 1170, 13.5, 189.0) | B optimum n=19 1.5s opt=188.99999999999994 ref=8 (cel None) | LP glob 166.0 tri+glob 179.0 | terheles 100%
+17:37:58 v2_p15_s2009: A ('optimum', 569, 8.4, 185.00000000000003) | B optimum n=5 1.6s opt=184.99999999999997 ref=9 (cel None) | LP glob 170.0 tri+glob 178.8 | terheles 100%
+17:37:58 == v2 p=15: A nem igazolt 0/10; kovetkezo A-mod: full
+17:38:24 v2_p18_s2000: A ('optimum', 1690, 19.4, 226.0) | B optimum n=75 4.0s opt=225.9999999999999 ref=11 (cel None) | LP glob 196.0 tri+glob 210.7 | terheles 100%
+17:39:06 v2_p18_s2001: A ('optimum', 3880, 35.3, 271.9999999999991) | B optimum n=39 3.9s opt=271.9999999999945 ref=10 (cel None) | LP glob 248.0 tri+glob 261.1 | terheles 100%
+17:39:44 v2_p18_s2002: A ('optimum', 2523, 29.9, 239.0) | B optimum n=75 4.9s opt=238.99999999999991 ref=10 (cel None) | LP glob 208.0 tri+glob 226.3 | terheles 100%
+17:40:07 v2_p18_s2003: A ('optimum', 1176, 19.1, 234.0) | B optimum n=19 1.7s opt=233.9999999999992 ref=11 (cel None) | LP glob 210.8 tri+glob 224.0 | terheles 100%
+17:40:29 v2_p18_s2004: A ('optimum', 1093, 16.7, 216.0) | B optimum n=27 2.0s opt=215.9999999999953 ref=10 (cel None) | LP glob 189.0 tri+glob 207.5 | terheles 100%
+17:41:01 v2_p18_s2005: A ('optimum', 1753, 26.8, 246.0) | B optimum n=31 2.5s opt=245.99999999999943 ref=11 (cel None) | LP glob 225.0 tri+glob 236.8 | terheles 100%
+17:41:23 v2_p18_s2006: A ('optimum', 573, 17.6, 208.00000000000054) | B optimum n=5 1.0s opt=208.0 ref=12 (cel None) | LP glob 189.0 tri+glob 202.6 | terheles 100%
+17:42:07 v2_p18_s2007: A ('csomopontkorlat', 5000, 39.0, 255.99999999999994) | B optimum n=117 2.4s opt=255.99999999999895 ref=12 (cel None) | LP glob 226.0 tri+glob 238.9 | terheles 100%
+17:42:36 v2_p18_s2008: A ('optimum', 2014, 24.1, 248.0) | B optimum n=47 2.0s opt=247.99999999999963 ref=10 (cel None) | LP glob 226.0 tri+glob 237.7 | terheles 100%
+17:42:55 v2_p18_s2009: A ('optimum', 685, 15.8, 211.0) | B optimum n=13 1.2s opt=210.99999999998929 ref=12 (cel None) | LP glob 192.0 tri+glob 204.0 | terheles 100%
+17:42:55 == v2 p=18: A nem igazolt 1/10; kovetkezo A-mod: full
+17:43:48 v2_p21_s2000: A ('optimum', 3809, 47.5, 296.0) | B optimum n=25 2.5s opt=296.0 ref=13 (cel None) | LP glob 270.0 tri+glob 287.5 | terheles 100%
+17:44:54 v2_p21_s2001: A ('csomopontkorlat', 5000, 58.5, 334.0) | B optimum n=53 4.2s opt=333.99999999999994 ref=13 (cel None) | LP glob 297.0 tri+glob 317.7 | terheles 100%
+17:45:38 v2_p21_s2002: A ('optimum', 2722, 37.1, 284.0) | B optimum n=33 3.2s opt=283.99999999999915 ref=13 (cel None) | LP glob 256.0 tri+glob 274.2 | terheles 100%
+17:46:14 v2_p21_s2003: A ('optimum', 1962, 30.4, 283.0) | B optimum n=19 3.0s opt=282.99999999999983 ref=13 (cel None) | LP glob 254.0 tri+glob 272.7 | terheles 100%
+17:47:01 v2_p21_s2004: A ('optimum', 2711, 39.2, 277.0) | B optimum n=35 4.5s opt=276.9999999999995 ref=13 (cel None) | LP glob 241.0 tri+glob 263.0 | terheles 100%
+17:47:40 v2_p21_s2005: A ('optimum', 2065, 34.2, 249.99999999999997) | B optimum n=25 2.1s opt=249.99999999999986 ref=15 (cel None) | LP glob 221.0 tri+glob 240.5 | terheles 100%
+17:48:29 v2_p21_s2006: A ('optimum', 2813, 41.7, 278.99999999999994) | B optimum n=31 4.2s opt=278.9999999999999 ref=13 (cel None) | LP glob 238.0 tri+glob 267.0 | terheles 100%
+17:49:00 v2_p21_s2007: A ('optimum', 1294, 24.5, 244.0) | B optimum n=33 2.8s opt=243.9999999999996 ref=13 (cel None) | LP glob 209.0 tri+glob 233.8 | terheles 100%
+17:49:47 v2_p21_s2008: A ('csomopontkorlat', 5000, 41.5, 326.0) | B optimum n=37 2.7s opt=326.0 ref=13 (cel None) | LP glob 302.0 tri+glob 315.5 | terheles 100%
+17:50:24 v2_p21_s2009: A ('optimum', 2830, 30.9, 314.0) | B optimum n=35 3.2s opt=313.99999999999994 ref=15 (cel None) | LP glob 278.0 tri+glob 296.2 | terheles 100%
+17:50:24 == v2 p=21: A nem igazolt 2/10; kovetkezo A-mod: full
+17:51:29 v2_p24_s2000: A ('csomopontkorlat', 5000, 53.4, 368.0) | B optimum n=121 8.5s opt=363.99999999999994 ref=14 (cel None) | LP glob 325.1 tri+glob 347.3 | terheles 100%
+17:52:22 v2_p24_s2001: A ('optimum', 3497, 45.2, 308.0) | B optimum n=7 3.5s opt=308.0 ref=16 (cel None) | LP glob 293.0 tri+glob 302.1 | terheles 100%
+17:53:06 v2_p24_s2002: A ('csomopontkorlat', 5000, 37.2, 400.0) | B optimum n=313 3.8s opt=398.0 ref=16 (cel None) | LP glob 374.8 tri+glob 382.7 | terheles 100%
+17:53:54 v2_p24_s2003: A ('optimum', 4947, 41.6, 313.0) | B optimum n=53 3.5s opt=312.9999999999997 ref=16 (cel None) | LP glob 279.5 tri+glob 299.0 | terheles 80%
+17:54:39 v2_p24_s2004: A ('csomopontkorlat', 5000, 36.9, 379.0) | B optimum n=644 6.6s opt=378.99999999999994 ref=16 (cel None) | LP glob 335.0 tri+glob 353.0 | terheles 38%
+17:55:38 v2_p24_s2005: A ('csomopontkorlat', 5000, 47.0, 353.9999999999999) | B optimum n=65 8.2s opt=353.999999999999 ref=16 (cel None) | LP glob 323.0 tri+glob 340.5 | terheles 28%
+17:56:48 v2_p24_s2006: A ('csomopontkorlat', 5000, 62.9, 336.0) | B optimum n=59 4.7s opt=334.9999999999995 ref=16 (cel None) | LP glob 298.0 tri+glob 318.4 | terheles 100%
+17:57:57 v2_p24_s2007: A ('csomopontkorlat', 5000, 57.6, 387.0) | B optimum n=333 8.3s opt=383.9999999999998 ref=16 (cel None) | LP glob 348.0 tri+glob 363.0 | terheles 100%
+17:59:03 v2_p24_s2008: A ('optimum', 4729, 58.0, 324.99999999999994) | B optimum n=25 3.9s opt=324.99999999999835 ref=18 (cel None) | LP glob 298.5 tri+glob 311.0 | terheles 99%
+18:00:05 v2_p24_s2009: A ('csomopontkorlat', 5000, 52.5, 379.0) | B optimum n=147 7.4s opt=374.99999999999983 ref=16 (cel None) | LP glob 342.0 tri+glob 358.7 | terheles 99%
+18:00:05 == v2 p=24: A nem igazolt 7/10; kovetkezo A-mod: few
+18:01:29 v2_p30_s2000: A ('csomopontkorlat', 5000, 73.1, 397.9999999999989) | B optimum n=47 7.4s opt=397.99999999999943 ref=22 (cel None) | LP glob 370.0 tri+glob 384.5 | terheles 100%
+18:03:01 v2_p30_s2001: A ('csomopontkorlat', 5000, 76.6, 463.0) | B optimum n=290 11.1s opt=462.9999999999999 ref=22 (cel None) | LP glob 429.0 tri+glob 441.2 | terheles 100%
+18:04:23 v2_p30_s2002: A ('csomopontkorlat', 5000, 68.3, 496.0) | B optimum n=249 10.7s opt=492.9999999999982 ref=22 (cel None) | LP glob 455.0 tri+glob 469.3 | terheles 100%
+18:04:36 v2_p30_s2003: A - | B optimum n=35 10.0s opt=497.0 ref=22 (cel None) | LP glob 465.0 tri+glob 479.9 | terheles 100%
+18:04:52 v2_p30_s2004: A - | B optimum n=181 11.8s opt=426.9999999999912 ref=21 (cel None) | LP glob 386.0 tri+glob 409.3 | terheles 100%
+18:05:03 v2_p30_s2005: A - | B optimum n=95 8.0s opt=460.9999999999999 ref=23 (cel None) | LP glob 431.2 tri+glob 444.0 | terheles 100%
+18:05:23 v2_p30_s2006: A - | B optimum n=477 15.8s opt=459.9999999999996 ref=20 (cel None) | LP glob 414.1 tri+glob 433.0 | terheles 100%
+18:05:39 v2_p30_s2007: A - | B optimum n=119 11.3s opt=446.9999999999999 ref=22 (cel None) | LP glob 418.0 tri+glob 433.3 | terheles 100%
+18:05:53 v2_p30_s2008: A - | B optimum n=193 11.0s opt=447.0 ref=22 (cel None) | LP glob 414.0 tri+glob 431.5 | terheles 100%
+18:06:07 v2_p30_s2009: A - | B optimum n=103 10.2s opt=481.9999999999999 ref=22 (cel None) | LP glob 447.0 tri+glob 462.3 | terheles 100%
+18:06:07 == v2 p=30: A nem igazolt 3/3; kovetkezo A-mod: off
+18:06:44 v2_p36_s2000: A - | B optimum n=1054 31.1s opt=613.9999999999999 ref=28 (cel None) | LP glob 580.0 tri+glob 592.5 | terheles 100%
+18:07:42 v2_p36_s2001: A - | B optimum n=1968 53.2s opt=569.9999999999995 ref=27 (cel None) | LP glob 524.0 tri+glob 539.0 | terheles 100%
+18:07:56 v2_p36_s2002: A - | B optimum n=45 9.2s opt=498.9999999999995 ref=28 (cel None) | LP glob 467.0 tri+glob 484.2 | terheles 100%
+18:08:24 v2_p36_s2003: A - | B optimum n=607 22.8s opt=573.0 ref=28 (cel None) | LP glob 527.1 tri+glob 541.5 | terheles 100%
+18:08:40 v2_p36_s2004: A - | B optimum n=127 12.7s opt=584.9999999999997 ref=28 (cel None) | LP glob 559.0 tri+glob 571.3 | terheles 100%
+18:09:19 v2_p36_s2005: A - | B optimum n=1675 35.7s opt=587.9999999999999 ref=28 (cel None) | LP glob 546.0 tri+glob 558.0 | terheles 100%
+18:09:52 v2_p36_s2006: A - | B optimum n=1123 29.2s opt=599.9999999999999 ref=26 (cel None) | LP glob 556.0 tri+glob 570.3 | terheles 100%
+18:10:49 v2_p36_s2007: A - | B optimum n=3125 53.4s opt=612.9999999999999 ref=27 (cel None) | LP glob 562.0 tri+glob 575.3 | terheles 100%
+18:11:20 v2_p36_s2008: A - | B optimum n=1122 27.6s opt=574.9999999999998 ref=28 (cel None) | LP glob 531.0 tri+glob 545.0 | terheles 100%
+18:11:39 v2_p36_s2009: A - | B optimum n=357 15.5s opt=569.999999999998 ref=27 (cel None) | LP glob 530.0 tri+glob 546.3 | terheles 100%
+18:11:39 == v2 p=36: A nem igazolt 0/0; kovetkezo A-mod: off
+18:12:03 v2_p40_s2000: A - | B optimum n=279 20.4s opt=607.9999999999997 ref=32 (cel None) | LP glob 563.0 tri+glob 581.7 | terheles 100%
+18:12:32 v2_p40_s2001: A - | B optimum n=561 24.3s opt=597.9999999999997 ref=32 (cel None) | LP glob 552.0 tri+glob 570.7 | terheles 100%
+18:13:04 v2_p40_s2002: A - | B optimum n=365 28.1s opt=606.9999999999998 ref=32 (cel None) | LP glob 563.0 tri+glob 581.4 | terheles 100%
+18:13:38 v2_p40_s2003: A - | B optimum n=756 30.3s opt=690.0 ref=32 (cel None) | LP glob 652.0 tri+glob 662.3 | terheles 100%
+18:14:05 v2_p40_s2004: A - | B optimum n=325 21.7s opt=669.9999999999992 ref=32 (cel None) | LP glob 644.0 tri+glob 652.0 | terheles 100%
+18:14:32 v2_p40_s2005: A - | B optimum n=335 22.3s opt=638.9999999999982 ref=32 (cel None) | LP glob 602.0 tri+glob 619.0 | terheles 100%
+18:14:59 v2_p40_s2006: A - | B optimum n=467 23.7s opt=676.9999999999998 ref=32 (cel None) | LP glob 636.0 tri+glob 648.7 | terheles 100%
+18:15:31 v2_p40_s2007: A - | B optimum n=635 27.9s opt=675.9999999999998 ref=32 (cel None) | LP glob 645.0 tri+glob 654.3 | terheles 99%
+18:16:04 v2_p40_s2008: A - | B optimum n=701 29.9s opt=642.9999999999937 ref=30 (cel None) | LP glob 603.0 tri+glob 617.3 | terheles 100%
+18:16:36 v2_p40_s2009: A - | B optimum n=810 27.1s opt=666.9999999999999 ref=31 (cel None) | LP glob 631.0 tri+glob 645.7 | terheles 100%
+18:16:36 == v2 p=40: A nem igazolt 0/0; kovetkezo A-mod: off
+18:17:10 hardx_p14_i00: A ('optimum', 3684, 26.3, 293.99999999999983) | B optimum n=625 5.2s opt=294.0000000000001 ref=4 (cel 4) | LP glob 260.0 tri+glob 268.8 | terheles 100%
+18:17:53 hardx_p14_i01: A ('optimum', 4514, 34.2, 249.00000000000017) | B optimum n=471 2.6s opt=249.00000000000014 ref=4 (cel 4) | LP glob 211.0 tri+glob 225.8 | terheles 100%
+18:18:27 hardx_p14_i02: A ('optimum', 3235, 24.2, 251.0) | B optimum n=845 3.9s opt=250.99999999999923 ref=4 (cel 4) | LP glob 200.2 tri+glob 221.2 | terheles 100%
+18:19:16 hardx_p14_i03: A ('csomopontkorlat', 5000, 39.3, 283.9999999999999) | B optimum n=809 3.8s opt=283.9999999999999 ref=4 (cel 4) | LP glob 252.0 tri+glob 261.7 | terheles 100%
+18:20:05 hardx_p14_i04: A ('optimum', 4333, 38.6, 277.99999999999966) | B optimum n=905 4.5s opt=278.00000000000006 ref=4 (cel 4) | LP glob 247.0 tri+glob 256.5 | terheles 100%
+18:20:55 hardx_p14_i05: A ('csomopontkorlat', 5000, 38.0, 286.99999999999994) | B optimum n=778 4.6s opt=287.0 ref=4 (cel 4) | LP glob 255.0 tri+glob 263.7 | terheles 100%
+18:21:36 hardx_p14_i06: A ('optimum', 2978, 28.6, 266.0) | B optimum n=577 3.7s opt=265.99999999999994 ref=4 (cel 4) | LP glob 231.0 tri+glob 243.3 | terheles 100%
+18:22:10 hardx_p14_i07: A ('optimum', 3076, 24.6, 243.99999999999994) | B optimum n=472 5.1s opt=244.00000000000003 ref=4 (cel 4) | LP glob 219.0 tri+glob 223.3 | terheles 100%
+18:23:07 hardx_p14_i08: A ('optimum', 2621, 43.5, 275.0) | B optimum n=393 6.5s opt=274.9999999999994 ref=4 (cel 4) | LP glob 246.6 tri+glob 257.2 | terheles 100%
+18:23:55 hardx_p14_i09: A ('optimum', 2891, 39.0, 286.0) | B optimum n=505 2.9s opt=286.0000000000008 ref=4 (cel 4) | LP glob 240.3 tri+glob 263.0 | terheles 100%
+18:23:55 == hardx p=14: A nem igazolt 2/10; kovetkezo A-mod: full
+18:24:52 hardx_p16_i00: A ('csomopontkorlat', 5000, 41.5, 354.9999999999997) | B optimum n=955 10.3s opt=349.0000000000028 ref=5 (cel 5) | LP glob 307.0 tri+glob 320.8 | terheles 100%
+18:25:56 hardx_p16_i01: A ('csomopontkorlat', 5000, 42.4, 341.00000000000017) | B optimum n=2563 10.9s opt=340.99999999999983 ref=5 (cel 5) | LP glob 298.0 tri+glob 304.2 | terheles 100%
+18:26:54 hardx_p16_i02: A ('csomopontkorlat', 5000, 39.0, 341.0) | B optimum n=2148 11.2s opt=339.9999999999999 ref=5 (cel 5) | LP glob 303.0 tri+glob 311.0 | terheles 100%
+18:28:05 hardx_p16_i03: A ('csomopontkorlat', 5000, 45.1, 347.0) | B optimum n=1786 19.6s opt=346.00000000000017 ref=5 (cel 5) | LP glob 294.0 tri+glob 306.5 | terheles 100%
+18:29:01 hardx_p16_i04: A ('csomopontkorlat', 5000, 42.9, 330.0) | B optimum n=1304 6.5s opt=328.49999999999994 ref=5 (cel 5) | LP glob 281.4 tri+glob 297.0 | terheles 100%
+18:30:21 hardx_p16_i05: A ('csomopontkorlat', 5000, 48.8, 409.0) | B optimum n=2745 25.0s opt=407.49999999999807 ref=5 (cel 5) | LP glob 363.4 tri+glob 374.0 | terheles 100%
+18:31:39 hardx_p16_i06: A ('csomopontkorlat', 5000, 57.8, 340.5) | B optimum n=2000 13.1s opt=340.4999999999999 ref=5 (cel 5) | LP glob 286.0 tri+glob 305.3 | terheles 100%
+18:33:09 hardx_p16_i07: A ('csomopontkorlat', 5000, 60.3, 430.0) | B optimum n=3452 22.2s opt=428.9999999999992 ref=5 (cel 5) | LP glob 376.0 tri+glob 389.8 | terheles 100%
+18:34:04 hardx_p16_i08: A ('csomopontkorlat', 5000, 38.9, 361.0) | B optimum n=1387 10.8s opt=359.49999999999955 ref=5 (cel 5) | LP glob 305.0 tri+glob 321.0 | terheles 100%
+18:35:06 hardx_p16_i09: A ('csomopontkorlat', 5000, 43.3, 418.0) | B optimum n=2591 14.1s opt=415.5 ref=5 (cel 5) | LP glob 371.8 tri+glob 385.3 | terheles 100%
+18:35:06 == hardx p=16: A nem igazolt 10/10; kovetkezo A-mod: few
+18:36:42 hardx_p18_i00: A ('csomopontkorlat', 5000, 57.7, 431.0) | B optimum n=4082 33.9s opt=422.4999999999937 ref=5 (cel 5) | LP glob 346.5 tri+glob 382.5 | terheles 100%
+18:38:21 hardx_p18_i01: A ('csomopontkorlat', 5000, 60.8, 474.99999999999994) | B optimum n=3435 35.1s opt=472.49999999999966 ref=5 (cel 5) | LP glob 403.0 tri+glob 429.0 | terheles 100%
+18:40:15 hardx_p18_i02: A ('csomopontkorlat', 5000, 70.0, 454.5) | B optimum n=4571 38.3s opt=451.4999999999846 ref=5 (cel 5) | LP glob 387.0 tri+glob 406.0 | terheles 100%
+18:40:55 hardx_p18_i03: A - | B optimum n=3670 34.5s opt=479.4999999999998 ref=5 (cel 5) | LP glob 413.3 tri+glob 439.2 | terheles 100%
+18:41:35 hardx_p18_i04: A - | B optimum n=3462 33.1s opt=491.9999999999994 ref=5 (cel 5) | LP glob 425.9 tri+glob 448.0 | terheles 100%
+18:42:44 hardx_p18_i05: A - | B optimum n=5594 62.8s opt=550.4999999999992 ref=5 (cel 5) | LP glob 486.0 tri+glob 514.5 | terheles 100%
+18:43:34 hardx_p18_i06: A - | B optimum n=4191 42.5s opt=397.0000000000006 ref=5 (cel 5) | LP glob 332.0 tri+glob 356.2 | terheles 100%
+18:44:18 hardx_p18_i07: A - | B optimum n=3247 37.9s opt=558.4999999999999 ref=5 (cel 5) | LP glob 495.5 tri+glob 522.0 | terheles 100%
+18:44:55 hardx_p18_i08: A - | B optimum n=4595 32.2s opt=449.4999999999996 ref=5 (cel 5) | LP glob 402.0 tri+glob 415.3 | terheles 100%
+18:45:40 hardx_p18_i09: A - | B optimum n=3690 39.0s opt=537.4999999999958 ref=5 (cel 5) | LP glob 471.0 tri+glob 494.7 | terheles 100%
+18:45:40 == hardx p=18: A nem igazolt 3/3; kovetkezo A-mod: off
+18:47:45 hardx_p20_i00: A - | B csomopontkorlat n=10000 117.6s opt=556.9999999999987 ref=6 (cel 6) | LP glob 475.0 tri+glob 492.8 | terheles 100%
+18:49:39 hardx_p20_i01: A - | B optimum n=7632 106.6s opt=536.9999999999999 ref=6 (cel 6) | LP glob 473.0 tri+glob 488.8 | terheles 100%
+18:50:54 hardx_p20_i02: A - | B optimum n=5872 70.1s opt=582.999999999991 ref=6 (cel 6) | LP glob 508.0 tri+glob 532.3 | terheles 100%
+18:51:52 hardx_p20_i03: A - | B optimum n=5984 53.8s opt=526.0000000000003 ref=6 (cel 6) | LP glob 459.0 tri+glob 478.8 | terheles 100%
+18:53:22 hardx_p20_i04: A - | B csomopontkorlat n=10000 86.5s opt=513.0000000000006 ref=6 (cel 6) | LP glob 437.8 tri+glob 465.3 | terheles 100%
+18:54:41 hardx_p20_i05: A - | B csomopontkorlat n=10000 75.5s opt=636.9999999999972 ref=6 (cel 6) | LP glob 531.4 tri+glob 562.7 | terheles 100%
+18:56:06 hardx_p20_i06: A - | B csomopontkorlat n=10000 80.8s opt=539.0 ref=6 (cel 6) | LP glob 462.0 tri+glob 481.8 | terheles 100%
+18:57:05 hardx_p20_i07: A - | B csomopontkorlat n=10000 56.9s opt=525.9999999999985 ref=6 (cel 6) | LP glob 446.1 tri+glob 471.3 | terheles 100%
+18:57:44 hardx_p20_i08: A - | B optimum n=6291 37.4s opt=472.99999999999966 ref=6 (cel 6) | LP glob 400.0 tri+glob 418.2 | terheles 97%
+18:58:45 hardx_p20_i09: A - | B csomopontkorlat n=10000 58.5s opt=617.0000000000003 ref=6 (cel 6) | LP glob 535.0 tri+glob 562.7 | terheles 58%
+18:58:45 == hardx p=20: A nem igazolt 0/0; kovetkezo A-mod: off
+18:59:03 == hard p=6: A nem igazolt 0/30; kovetkezo A-mod: full | B nem igazolt 0/30; kovetkezo B-mod: full
+18:59:03 == hard p=8: A nem igazolt 0/30; kovetkezo A-mod: full | B nem igazolt 0/30; kovetkezo B-mod: full
+18:59:03 == hard p=10: A nem igazolt 0/30; kovetkezo A-mod: full | B nem igazolt 0/30; kovetkezo B-mod: full
+18:59:03 == hard p=12: A nem igazolt 0/30; kovetkezo A-mod: full | B nem igazolt 0/30; kovetkezo B-mod: full
+18:59:03 == v2 p=6: A nem igazolt 0/10; kovetkezo A-mod: full | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == v2 p=8: A nem igazolt 0/10; kovetkezo A-mod: full | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == v2 p=10: A nem igazolt 0/10; kovetkezo A-mod: full | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == v2 p=12: A nem igazolt 0/10; kovetkezo A-mod: full | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == v2 p=15: A nem igazolt 0/10; kovetkezo A-mod: full | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == v2 p=18: A nem igazolt 1/10; kovetkezo A-mod: full | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == v2 p=21: A nem igazolt 2/10; kovetkezo A-mod: full | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == v2 p=24: A nem igazolt 7/10; kovetkezo A-mod: few | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == v2 p=30: A nem igazolt 3/3; kovetkezo A-mod: off | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == v2 p=36: A nem igazolt 0/0; kovetkezo A-mod: off | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == v2 p=40: A nem igazolt 0/0; kovetkezo A-mod: off | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == hardx p=14: A nem igazolt 2/10; kovetkezo A-mod: full | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == hardx p=16: A nem igazolt 10/10; kovetkezo A-mod: few | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == hardx p=18: A nem igazolt 3/3; kovetkezo A-mod: off | B nem igazolt 0/10; kovetkezo B-mod: full
+18:59:03 == hardx p=20: A nem igazolt 0/0; kovetkezo A-mod: off | B nem igazolt 6/10; kovetkezo B-mod: few
+19:00:26 hardx_p24_i00: A - | B ('csomopontkorlat', 10000, 80.6, 731.4999999999999, 7) (cel 7) | LP glob 630.3 tri+glob 662.7 | terheles 94%
+19:01:44 hardx_p24_i01: A - | B ('csomopontkorlat', 10000, 75.9, 944.9999999999989, 6) (cel 7) | LP glob 826.0 tri+glob 852.0 | terheles 93%
+19:03:04 hardx_p24_i02: A - | B ('csomopontkorlat', 10000, 78.2, 972.0000000000005, 6) (cel 7) | LP glob 870.0 tri+glob 902.2 | terheles 43%
+19:03:07 hardx_p24_i03: A - | B - (cel 7) | LP glob 758.2 tri+glob 798.8 | terheles 54%
+19:03:09 hardx_p24_i04: A - | B - (cel 7) | LP glob 718.0 tri+glob 751.5 | terheles 74%
+19:03:12 hardx_p24_i05: A - | B - (cel 7) | LP glob 918.0 tri+glob 948.3 | terheles 42%
+19:03:14 hardx_p24_i06: A - | B - (cel 7) | LP glob 781.0 tri+glob 825.5 | terheles 37%
+19:03:16 hardx_p24_i07: A - | B - (cel 7) | LP glob 949.0 tri+glob 970.7 | terheles 50%
+19:03:19 hardx_p24_i08: A - | B - (cel 7) | LP glob 771.3 tri+glob 813.8 | terheles 62%
+19:03:21 hardx_p24_i09: A - | B - (cel 7) | LP glob 868.0 tri+glob 900.0 | terheles 38%
+19:03:21 == hardx p=24: A nem igazolt 0/0; kovetkezo A-mod: off | B nem igazolt 3/3; kovetkezo B-mod: off
+19:03:24 hardx_p28_i00: A - | B - (cel 8) | LP glob 977.0 tri+glob 1007.7 | terheles 48%
+19:03:27 hardx_p28_i01: A - | B - (cel 8) | LP glob 1011.0 tri+glob 1051.2 | terheles 42%
+19:03:29 hardx_p28_i02: A - | B - (cel 8) | LP glob 1057.0 tri+glob 1099.5 | terheles 42%
+19:03:32 hardx_p28_i03: A - | B - (cel 8) | LP glob 1237.7 tri+glob 1308.0 | terheles 67%
+19:03:35 hardx_p28_i04: A - | B - (cel 8) | LP glob 926.7 tri+glob 977.8 | terheles 58%
+19:03:38 hardx_p28_i05: A - | B - (cel 8) | LP glob 974.0 tri+glob 1007.0 | terheles 50%
+19:03:41 hardx_p28_i06: A - | B - (cel 8) | LP glob 1017.0 tri+glob 1067.0 | terheles 48%
+19:03:43 hardx_p28_i07: A - | B - (cel 8) | LP glob 1143.0 tri+glob 1188.7 | terheles 40%
+19:03:46 hardx_p28_i08: A - | B - (cel 8) | LP glob 1384.5 tri+glob 1436.0 | terheles 44%
+19:03:49 hardx_p28_i09: A - | B - (cel 8) | LP glob 1105.0 tri+glob 1169.7 | terheles 56%
+19:03:49 == hardx p=28: A nem igazolt 0/0; kovetkezo A-mod: off | B nem igazolt 0/0; kovetkezo B-mod: off
+19:03:52 hardx_p32_i00: A - | B - (cel 10) | LP glob 1285.0 tri+glob 1301.5 | terheles 49%
+19:03:55 hardx_p32_i01: A - | B - (cel 10) | LP glob 1598.3 tri+glob 1650.0 | terheles 69%
+19:03:58 hardx_p32_i02: A - | B - (cel 10) | LP glob 1355.0 tri+glob 1407.2 | terheles 64%
+19:04:01 hardx_p32_i03: A - | B - (cel 10) | LP glob 1675.0 tri+glob 1707.7 | terheles 43%
+19:04:05 hardx_p32_i04: A - | B - (cel 10) | LP glob 1306.0 tri+glob 1332.5 | terheles 65%
+19:04:08 hardx_p32_i05: A - | B - (cel 10) | LP glob 1286.0 tri+glob 1315.0 | terheles 45%
+19:04:11 hardx_p32_i06: A - | B - (cel 10) | LP glob 1288.0 tri+glob 1316.0 | terheles 45%
+19:04:14 hardx_p32_i07: A - | B - (cel 10) | LP glob 1298.0 tri+glob 1319.5 | terheles 52%
+19:04:17 hardx_p32_i08: A - | B - (cel 10) | LP glob 1416.7 tri+glob 1471.8 | terheles 54%
+19:04:20 hardx_p32_i09: A - | B - (cel 10) | LP glob 1568.0 tri+glob 1626.5 | terheles 46%
+19:04:20 == hardx p=32: A nem igazolt 0/0; kovetkezo A-mod: off | B nem igazolt 0/0; kovetkezo B-mod: off
+19:04:24 hardx_p36_i00: A - | B - (cel 11) | LP glob 1767.1 tri+glob 1841.7 | terheles 95%
+19:04:29 hardx_p36_i01: A - | B - (cel 11) | LP glob 1980.0 tri+glob 2032.8 | terheles 54%
+19:04:33 hardx_p36_i02: A - | B - (cel 11) | LP glob 1474.0 tri+glob 1547.7 | terheles 68%
+19:04:37 hardx_p36_i03: A - | B - (cel 11) | LP glob 1714.0 tri+glob 1778.3 | terheles 53%
+19:04:42 hardx_p36_i04: A - | B - (cel 11) | LP glob 1701.0 tri+glob 1770.0 | terheles 90%
+19:04:46 hardx_p36_i05: A - | B - (cel 11) | LP glob 1704.0 tri+glob 1753.3 | terheles 79%
+19:04:50 hardx_p36_i06: A - | B - (cel 11) | LP glob 1700.0 tri+glob 1754.7 | terheles 100%
+19:04:54 hardx_p36_i07: A - | B - (cel 11) | LP glob 1821.4 tri+glob 1879.8 | terheles 100%
+19:04:59 hardx_p36_i08: A - | B - (cel 11) | LP glob 1861.0 tri+glob 1900.8 | terheles 100%
+19:05:03 hardx_p36_i09: A - | B - (cel 11) | LP glob 1654.0 tri+glob 1695.8 | terheles 100%
+19:05:03 == hardx p=36: A nem igazolt 0/0; kovetkezo A-mod: off | B nem igazolt 0/0; kovetkezo B-mod: off
+19:05:10 hardx_p40_i00: A - | B - (cel 12) | LP glob 2191.0 tri+glob 2284.0 | terheles 85%
+19:05:16 hardx_p40_i01: A - | B - (cel 12) | LP glob 2058.0 tri+glob 2101.7 | terheles 64%
+19:05:24 hardx_p40_i02: A - | B - (cel 12) | LP glob 2344.0 tri+glob 2404.0 | terheles 85%
+19:05:30 hardx_p40_i03: A - | B - (cel 12) | LP glob 2411.0 tri+glob 2473.8 | terheles 100%
+19:05:37 hardx_p40_i04: A - | B - (cel 12) | LP glob 2554.0 tri+glob 2618.8 | terheles 100%
+19:05:43 hardx_p40_i05: A - | B - (cel 12) | LP glob 2439.0 tri+glob 2490.7 | terheles 100%
+19:05:50 hardx_p40_i06: A - | B - (cel 12) | LP glob 2145.0 tri+glob 2219.0 | terheles 100%
+19:05:56 hardx_p40_i07: A - | B - (cel 12) | LP glob 2480.0 tri+glob 2546.2 | terheles 100%
+19:06:01 hardx_p40_i08: A - | B - (cel 12) | LP glob 2513.0 tri+glob 2612.3 | terheles 99%
+19:06:08 hardx_p40_i09: A - | B - (cel 12) | LP glob 2641.0 tri+glob 2715.3 | terheles 100%
+19:06:08 == hardx p=40: A nem igazolt 0/0; kovetkezo A-mod: off | B nem igazolt 0/0; kovetkezo B-mod: off

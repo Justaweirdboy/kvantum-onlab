@@ -1,0 +1,35 @@
+=== 1. timing model ===
+package model (shots x (duration + 250 us)), real-calibration durations: 16.27 s per job; job metrics: circuits_execution_time 17.05 s, billed 21 s
+  billed/model = 1.290; billed - model = 4.73 s; execution/model = 1.047
+  IBM's documented formula: ~2 s per sub-job + (rep_delay + circuit length) x executions -> the 4.7 s excess = about two sub-job overheads (30 circuits x 32 twirl randomizations)
+  planning rule used below: billed = max(1.047*model + 3.95 s, 1.290*model)
+  NOTE: result_dbus7qff8rhs73bmt1rg.json (DD on) recorded usage 0 s / finished=None at fetch time; only the DD-off job's 21 s is in the files.
+  E1 replicate package + 5 SPAM + 2 W+delay (per day): model 19.9 s -> billed ~26 s per job; x4 jobs = ~103 s
+  E2 one arm: 5 x {cp r3, gamma0, w_only}: model 7.9 s -> billed ~12 s per job; x7 jobs = ~86 s
+  E3 depth sweep: 5 x cp r={1,2,3,4,6} + 5 x pen r=3 + 5 SPAM: model 18.9 s -> billed ~24 s per job; x1 jobs = ~24 s
+  E4 15 qubits: 5 x {cp r2, cp r3, wrong r3, w_only} @4096: model 22.0 s -> billed ~28 s per job; x1 jobs = ~28 s
+  E5 one arm: 5 x {cp r3, pen r6}, twirling off: model 5.6 s -> billed ~10 s per job; x2 jobs = ~20 s
+  total ~261 s of the ~558 s left
+
+=== 2. DD pulses / idle time in the submitted ISA circuits (local PadDynamicalDecoupling XX, FakeKingston durations; the server-side pass may differ) ===
+  w_only_r0_seed1013           duration   3.5 us, idle    7.5 qubit-us (18% of 12 x duration), idle T1/T2 exponent 0.044, DD X pulses 16; hardware feasible DD on/off ratio 0.984 -> 0.104% loss per pulse (calibrated sx error ~0.024%)
+  gamma0_cp_seq_r1_seed1013    duration   5.7 us, idle   26.4 qubit-us (38% of 12 x duration), idle T1/T2 exponent 0.157, DD X pulses 58; hardware feasible DD on/off ratio 0.923 -> 0.139% loss per pulse (calibrated sx error ~0.024%)
+  cp_seq_r3_seed1013           duration  15.9 us, idle   82.4 qubit-us (43% of 12 x duration), idle T1/T2 exponent 0.505, DD X pulses 264; hardware feasible DD on/off ratio 0.903 -> 0.039% loss per pulse (calibrated sx error ~0.024%)
+  cp_seq_r4_seed1013           duration  20.9 us, idle  116.8 qubit-us (46% of 12 x duration), idle T1/T2 exponent 0.715, DD X pulses 354; hardware feasible DD on/off ratio 0.826 -> 0.054% loss per pulse (calibrated sx error ~0.024%)
+  pen_r6_seed1013              duration  27.4 us, idle  164.0 qubit-us (50% of 12 x duration), idle T1/T2 exponent 1.000, DD X pulses 462; hardware feasible DD on/off ratio 0.856 -> 0.034% loss per pulse (calibrated sx error ~0.024%)
+  static ZZ in the calibration: median 6.4 kHz over the device -> a pair idle together for 1 us accumulates 0.040 rad of ZZ phase (not in the Aer noise model; XX-type DD on both qubits simultaneously does not cancel it)
+
+=== 3. predictions from the hardware decay fit (feasible = floor + A exp(b CZ); DD off, raw) ===
+  A = 76.0%, b = -0.00286/CZ; post-selected/ideal at r=3 on hardware = 0.69 (r=4: 0.60)
+   r   CZ   pred. feasible   ideal P(opt) (30 test inst.)   pred. raw P(opt) if post/ideal = 0.69 .. 0.60
+   1   147    51.9%            8.0%                        2.86% .. 2.49%
+   2   269    37.2%           10.6%                        2.72% .. 2.37%
+   3   393    26.7%           14.5%                        2.68% .. 2.33%
+   4   522    19.1%           17.4%                        2.29% .. 1.99%
+   6   807     9.6%           22.0%                        1.45% .. 1.26%
+   8  1089     5.4%           26.3%                        0.97% .. 0.85%
+  larger sizes on Kingston (free layout CZ counts from cost_counts.py; intercept scaled as A^(n/12); per-CZ loss of the pinned ring assumed):
+   n=15 r=2: CZ 397, predicted feasible 23.6% -> 966 feasible of 4096 shots
+   n=15 r=3: CZ 597, predicted feasible 13.6% -> 559 feasible of 4096 shots
+   n=18 r=2: CZ 586, predicted feasible 12.7% -> 521 feasible of 4096 shots
+   n=18 r=3: CZ 874, predicted feasible 5.7% -> 235 feasible of 4096 shots

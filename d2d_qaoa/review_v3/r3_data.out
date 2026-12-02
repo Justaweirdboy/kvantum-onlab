@@ -1,0 +1,70 @@
+== split
+(4, 2) sel 10 test 30 overlap set() max sel 1012 min test 1013
+   fixed_ramp rows use only test seeds: True | interp: True | n_selection_instances used: {10}
+(5, 2) sel 10 test 30 overlap set() max sel 1015 min test 1016
+   fixed_ramp rows use only test seeds: True | interp: True | n_selection_instances used: {10}
+(6, 2) sel 10 test 30 overlap set() max sel 1010 min test 1011
+   fixed_ramp rows use only test seeds: True | interp: True | n_selection_instances used: {10, 5}
+== 'applied unchanged': dg/db/lam in sel12 test rows identical to 12q selection entry at every size
+   mismatches: 0 of 2160
+== headline means recomputed (P(opt) %, sel12)
+(4, 2) {'cp_seq': [np.float64(17.4), np.float64(26.3), np.float64(33.9)], 'cp_exact': [np.float64(17.2), np.float64(27.7), np.float64(35.2)], 'pen': [np.float64(2.1), np.float64(6.1), np.float64(10.5)]} own-sel12 diff cp_seq/cp_exact: 
+(5, 2) {'cp_seq': [np.float64(9.6), np.float64(19.3), np.float64(26.7)], 'cp_exact': [np.float64(9.3), np.float64(19.1), np.float64(26.7)], 'pen': [np.float64(0.7), np.float64(2.5), np.float64(4.5)]} own-sel12 diff cp_seq/cp_exact: [np.float64(0.03), np.float64(0.48), np.float64(0.71), np.float64(1.51), np.float64(0.04), np.float64(0.85), np.float64(1.23), np.float64(1.91)]
+(6, 2) {'cp_seq': [np.float64(5.6), np.float64(15.3), np.float64(22.9)], 'cp_exact': [np.float64(5.5), np.float64(14.8), np.float64(22.3)], 'pen': [np.float64(0.2), np.float64(1.0), np.float64(1.9)]} own-sel12 diff cp_seq/cp_exact: [np.float64(-0.02), np.float64(0.27), np.float64(0.75), np.float64(1.28), np.float64(-0.04), np.float64(0.47), np.float64(1.05), np.float64(1.97)]
+== per-instance spread at r=12 cp_seq (min / median / max P(opt) %)
+   (4, 2) 18.5 34.0 54.1
+   (5, 2) 8.0 28.1 45.8
+   (6, 2) 8.0 20.8 46.7
+== ramp r=12 vs trained r=6 (per instance)
+   (4, 2) cp_seq   ramp12 33.9 vs INTERP6-energy   29.6: ramp better on 93% , Wilcoxon p=2.69e-05
+   (4, 2) cp_seq   ramp12 33.9 vs INTERP6-cvar0.25 26.3: ramp better on 87% , Wilcoxon p=8.01e-08
+   (4, 2) cp_exact ramp12 35.2 vs INTERP6-energy   31.5: ramp better on 93% , Wilcoxon p=3.45e-05
+   (4, 2) cp_exact ramp12 35.2 vs INTERP6-cvar0.25 26.5: ramp better on 97% , Wilcoxon p=2.61e-08
+   (5, 2) cp_seq   ramp12 26.7 vs INTERP6-energy   20.2: ramp better on 100% , Wilcoxon p=1.86e-09
+   (5, 2) cp_seq   ramp12 26.7 vs INTERP6-cvar0.25 21.8: ramp better on 80% , Wilcoxon p=8.86e-05
+   (5, 2) cp_exact ramp12 26.7 vs INTERP6-energy   19.9: ramp better on 100% , Wilcoxon p=1.86e-09
+   (5, 2) cp_exact ramp12 26.7 vs INTERP6-cvar0.25 21.2: ramp better on 87% , Wilcoxon p=2.37e-05
+   (6, 2) cp_seq   ramp12 22.9 vs INTERP6-energy   16.1: ramp better on 97% , Wilcoxon p=3.73e-09
+   (6, 2) cp_seq   ramp12 22.9 vs INTERP6-cvar0.25 18.9: ramp better on 87% , Wilcoxon p=9.9e-05
+   (6, 2) cp_exact ramp12 22.3 vs INTERP6-energy   15.4: ramp better on 100% , Wilcoxon p=1.86e-09
+   (6, 2) cp_exact ramp12 22.3 vs INTERP6-cvar0.25 19.3: ramp better on 73% , Wilcoxon p=0.000608
+== INTERP diagnostics: nfev vs maxiter, does trained energy beat the ramp's energy?
+   (4, 2) energy hit_maxiter 0.78 by r: [0.0, 0.65, 1.0, 1.0, 1.0, 1.0] | trained P(opt) < ramp P(opt) in 3.6% of rows | r=6: 1.7%
+   (4, 2) cvar0.25 hit_maxiter 0.51 by r: [0.07, 0.97, 0.78, 0.63, 0.38, 0.2] | trained P(opt) < ramp P(opt) in 0.3% of rows | r=6: 1.7%
+   (5, 2) energy hit_maxiter 0.79 by r: [0.02, 0.75, 1.0, 1.0, 1.0, 1.0] | trained P(opt) < ramp P(opt) in 6.9% of rows | r=6: 3.3%
+   (5, 2) cvar0.25 hit_maxiter 0.65 by r: [0.17, 0.92, 0.85, 0.82, 0.63, 0.5] | trained P(opt) < ramp P(opt) in 1.1% of rows | r=6: 5.0%
+   (6, 2) energy hit_maxiter 0.84 by r: [0.15, 0.88, 1.0, 1.0, 1.0, 1.0] | trained P(opt) < ramp P(opt) in 11.9% of rows | r=6: 0.0%
+   (6, 2) cvar0.25 hit_maxiter 0.87 by r: [0.75, 1.0, 0.98, 0.92, 0.83, 0.75] | trained P(opt) < ramp P(opt) in 0.0% of rows | r=6: 0.0%
+== statistics
+  number of tests: 107 | p<0.05 uncorrected: 91 | Bonferroni (p<0.05/n): 84 | Holm survivors: 85
+  tests with 0.05/n < p < 0.05 (significant only without correction):
+      [4, 2] B r=4: INTERP (energia): CP pontos vs CP sorozatos 0.0197 A>B 0.63
+      [4, 2] B r=6: CP, pontos (vonal) keverő: CVaR 0,25 vs energia 0.0054 A>B 0.33
+      [5, 2] B r=6: CP, sorozatos gyűrűkeverő: CVaR 0,25 vs energia 0.031 A>B 0.73
+      [6, 2] A r=4: Büntetőtagos: saját méreten vs 12 qubiten választott rámpa 0.0234 A>B 0.67
+      [6, 2] A r=12: CP pontos vs CP sorozatos (rögzített rámpa) 0.0221 A>B 0.33
+      [6, 2] B r=2: INTERP (energia): CP pontos vs CP sorozatos 0.0008 A>B 0.77
+      [6, 2] B r=6: INTERP (energia): CP pontos vs CP sorozatos 0.012 A>B 0.3
+  min possible two-sided exact Wilcoxon p: n=30 -> 1.862645149230957e-09  n=10 -> 0.001953125
+== depth choice: what if P_ideal came from the SELECTION instances (no test data)?
+   cp_seq (r, est from test, est from selection): [(1, 5.18, 4.74), (2, 5.57, 5.13), (3, 6.09, 5.41), (4, 5.78, 5.06), (6, 4.61, 4.12), (8, 3.53, 3.27)] -> test-based top: [(3, 6.09, 5.41), (4, 5.78, 5.06)] selection-based top: [(3, 6.09, 5.41), (2, 5.57, 5.13)]
+   cp_exact (r, est from test, est from selection): [(1, 4.91, 4.27), (2, 4.86, 4.35), (3, 5.79, 5.06), (4, 5.47, 4.84), (6, 4.55, 4.16), (8, 3.53, 3.35)] -> test-based top: [(3, 5.79, 5.06), (4, 5.47, 4.84)] selection-based top: [(3, 5.79, 5.06), (4, 5.47, 4.84)]
+   pen (r, est from test, est from selection): [(1, 0.25, 0.25), (2, 0.42, 0.41), (3, 0.48, 0.46), (4, 0.71, 0.63), (6, 0.93, 0.81), (8, 0.82, 0.73)] -> test-based top: [(6, 0.93, 0.81), (8, 0.82, 0.73)] selection-based top: [(6, 0.93, 0.81), (8, 0.82, 0.73)]
+  seeds costed in H2': [1013, 1016, 1019] | free-routing seeds: [1013]
+== F*P_ideal+(1-F)*bg prediction vs noisy simulation (raw P(opt) %, pinned, DD on)
+   cp_seq r=3: predicted 6.09  simulated 4.45  feasible 33.9  F 36.6  n=10
+   cp_seq r=4: predicted 5.78  simulated 3.63  feasible 25.5  F 28.2  n=10
+   pen r=6: predicted 0.93  simulated 1.04  feasible 24.4  F 20.6  n=10
+== noisy sim instances / package instances are the first test seeds (not picked by performance)
+   noisy seeds: [1013, 1016, 1019, 1020, 1021, 1022, 1026, 1029, 1031, 1032] == first 10: True
+   package seeds: [1013, 1016, 1019, 1020, 1021] == first 5: True
+   ideal cp_seq r=3 P(opt): first 5 16.09%, first 10 16.19%, all 30 14.53%
+== noisy: effective sampling cost. shots per optimum = 1/P(opt raw); uniform feasible classical sampling needs 81
+   cp_seq r=3: raw P(opt) 4.45% -> 22 shots per optimum; post-selected 13.12%
+   cp_seq r=4: raw P(opt) 3.63% -> 28 shots per optimum; post-selected 14.20%
+   pen r=6: raw P(opt) 1.04% -> 96 shots per optimum; post-selected 4.24%
+   w_only r=0: raw P(opt) 0.88% -> 114 shots per optimum; post-selected 1.22%
+== package
+   keys: ['backend_target', 'prepared_on', 'convention', 'qubit_meaning', 'ring', 'layout', 'physical_layout', 'layout_meaning', 'ring_score_fake', 'ring_detail_fake', 'region_rule', 'chosen', 'shots', 'jobs', 'mode', 'configs', 'instances', 'circuits', 'qpu_time_estimate']
+   qpu estimate: {'n_circuits': 30, 'shots_per_circuit': 2048, 'jobs': 2, 'total_shots': 122880, 'rep_delay_s': 0.00025, 'mean_circuit_duration_us': 14.973333333333336, 'max_circuit_duration_us': 27.524000000000004, 'est_pure_shot_time_per_job_s': 16.2799616, 'est_pure_shot_time_total_s': 32.5599232, 'note': 'ESTIMATE, not a measurement: shots x (ALAP circuit duration on FakeKingston + 250 us repetition delay), summed over circuits, times 2 jobs. Excludes twirling re-binding and IBM-side overhead; billed usage is typically larger (rule of thumb 1.5-3x).'}
+   any token-like string in package_meta: False

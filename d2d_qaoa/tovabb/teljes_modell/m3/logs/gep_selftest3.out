@@ -1,0 +1,54 @@
+{
+ "smoke_verify": "hash-ellenőrzés OK: a80196c9c461efb98928ab6f77550f2b805d222e63f5cae7c6a0744cbacfc2b3",
+ "smoke_dry_run": "ok (FakeKingston)",
+ "smoke_submit_refused": true,
+ "tamper_detected": true,
+ "reading_rule": "ok",
+ "five_jobs": {
+  "Z": 0.08249097015545363,
+  "se": 0.09943409026402635,
+  "ci": [
+   -0.11713521973284387,
+   0.28211716004375115
+  ],
+  "reading": "uninformative"
+ },
+ "null": {
+  "n": 40,
+  "false_rejections": 3
+ },
+ "injected_A_0.6": {
+  "Z": -0.24432829787355978,
+  "reading": "van M1-en felüli KM-többletveszteség az m = 3-as áramkörön"
+ },
+ "branches": {
+  "five": "ítélet",
+  "four": {
+   "used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "reading": "uninformative"
+  },
+  "one": {
+   "branch": "egy job, nincs ítélet",
+   "Z": -0.07384423351942984
+  },
+  "none": "nincs adat"
+ },
+ "refusals": {
+  "wrong job tag (hash)": "job tags ['d2d_m3_synth', 'd2d_m3_synth_E', 'psha_a_00000000000000000000000000000000', 'psha_b_0000000000000000000000000",
+  "swapped job letters": "job tags ['d2d_m3_synth', 'd2d_m3_synth_A', 'psha_a_28be9b4a30c59d46d6c1877aa8fe3a4c', 'psha_b_5b8666f7845ef8ed9d72e494e",
+  "missing pub": "26 pubs instead of the manifest's 27",
+  "duplicate pub": "28 pubs instead of the manifest's 27",
+  "unknown pub": "unknown pub (not in this job's manifest): unknown_pub",
+  "non-empty problems": "fetch problems: ['x']",
+  "missing problems key": "missing 'problems' key",
+  "wrong backend": "backend ibm_other is not ibm_kingston"
+ },
+ "cli_four_jobs": "nem informatív (a CI a −0,10-et is tartalmazza)",
+ "cli_guards": "ok"
+}
+SELFTEST m3gep OK

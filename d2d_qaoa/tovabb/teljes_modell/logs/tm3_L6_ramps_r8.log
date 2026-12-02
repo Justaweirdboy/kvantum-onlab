@@ -1,0 +1,9 @@
+[02:45:24] extra ramp L6|0.5gmax|8: dg=1.640 db=0.600 [15s]
+0.5gmax (1.64, 0.6)
+[02:45:43] extra ramp L6|0.75gmax|8: dg=1.620 db=0.640 [18s]
+0.75gmax (1.62, 0.64)
+[02:45:59] extra ramp L6|gmax+1|8: dg=1.560 db=0.630 [16s]
+gmax+1 (1.56, 0.63)
+[02:46:15] extra ramp L6|1.5gmax|8: dg=1.540 db=0.620 [16s]
+1.5gmax (1.54, 0.62)
+ramps r8 done

@@ -1,0 +1,22 @@
+selftest 1 OK: kézi counts (12 és 15 qubit) -> érvényes 0.8, P(opt) 0.3, P(opt|érv.) 0.375, SE-k, regiszterenkénti Hamming-súlyok, bitsor-vektor maszkok
+selftest 2 OK: SPAM-korrekció szintetikus kiolvasási mátrixszal: nyers érvényes 0.3937 -> korrigált 0.5293 = igazi 0.5293 (1e-9); mintákból becsült rátákkal 0.004-en belül; a bit -> fizikai qubit permutáció kezelve; az egy-forró szorzatállapot tenzormodell-jóslata egzakt
+selftest 3 OK: zajmentes minták mérőszámai == a csomagban tárolt ideális (egzakt) értékek, 14 áramkör (12 és 15 qubit), 5 szigma; a SPAM-áramkörök pontosan a megadott bitsort adják
+selftest 4 OK: elszámolási szabály: 16,27 s modell -> 21,0 s (az első futás mért jobja); kis jobnál a fix tag dominál
+selftest 5 OK: W + várakozás: ugyanaz a W-áramkör + késleltetés a mérés előtt, a hossza 16 dt-n belül egyezik a KM r=3 / r=4 áramkörökével; a SPAM-áramkörök az elrendezés szerinti fizikai qubiteken mérnek
+selftest 6 OK: régióválasztás (12-es gyűrű és 15 qubites régió): a rögzített marad (a legrosszabb helyezésű is), hibás élnél a legjobb használható jelöltre vált, --ring auto a legjobbat adja; a 12-es gyűrű pontszáma == a v3-é
+selftest 7 OK: a --submit megerősítése: csak az 'igen' válasz küld; üres / EOF / más válasz megszakít; --yes kihagyja; napi keret vagy időkorlát fölött nem küld; karonként és összesen kiírja a becsült elszámolt időt
+selftest 8 OK: karonkénti Sampler-beállítások (DD ki / XpXm / XY4, twirling be / ki) beállítva és visszaolvasva; a submission.json karnévvel rögzíti a jobokat; --fetch ellenőrzések: áramkör- és mintaszám, mentett sorrend, DD, DD-sorozat, twirling, kar (hibás esetben megáll)
+selftest 9 OK: karok összevetése: különbség, binomiális SE, A/A különbség, 'kimutatható' jelölés
+
+[stderr]
+Traceback (most recent call last):
+  File "C:\Users\Laszlo\AppData\Local\Temp\hw4_selftest_6q90j0ll\run_ibm_hw2.py", line 1508, in <module>
+    main()
+  File "C:\Users\Laszlo\AppData\Local\Temp\hw4_selftest_6q90j0ll\run_ibm_hw2.py", line 1457, in main
+    selftest()
+  File "C:\Users\Laszlo\AppData\Local\Temp\hw4_selftest_6q90j0ll\run_ibm_hw2.py", line 1425, in selftest
+    assert r["metrics"]["feasible_raw"] > 0.6 and abs(r["metrics"]["feasible_raw"] - r["metrics"]["feasible_pred_tensor"]) < 0.12
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+[megjegyzés, 2026-11-20] A 10. lépés (helyi FakeKingston-szimuláció, SPAM egy-forró érvényes arány > 0,6) a VÁLTOZATLAN results_hw2/hw/run_ibm_hw2.py-vel is ugyanezen az assert-en bukik el ebben a környezetben (külön, ideiglenes másolaton ellenőrizve); nem a hw4-bővítés okozza. Az 1-9. lépés átmegy.

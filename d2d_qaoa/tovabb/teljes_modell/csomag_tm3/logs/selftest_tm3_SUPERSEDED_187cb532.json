@@ -1,0 +1,169 @@
+{
+ "prediction_hash": "187cb532f2cec2c5ff24c98e597970741ab6223b66e127417ab17da3647046e0",
+ "shots": 480,
+ "jobs": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "pred_vs_evaluator_max_dev": 2.8757772399523596e-08,
+ "from_predictions": {
+  "verdict": "a KM–büntetőtagos különbség a teljes modellen kedvezőbb a KM-nek, mint a csak párokból álló modellen",
+  "I": -0.00931372549019608,
+  "se": 0.0013374103692328457,
+  "p": 2.7969360564051956e-11,
+  "predicted_I": -0.008982791265621409,
+  "z_vs_pred": -0.24744403975609883
+ },
+ "ratio_tests_from_predictions": {
+  "Z_T": {
+   "est": 0.010400277926720877,
+   "se": 0.07099762686608818,
+   "est_over_se": 0.1464876839663572,
+   "p": 0.883771147480622
+  },
+  "Z_L": {
+   "est": 0.005726021146965764,
+   "se": 0.04797837034948312,
+   "est_over_se": 0.11934588659965711,
+   "p": 0.9051946790304318
+  },
+  "Z_L_minus_Z_T": {
+   "est": -0.004674256779755113,
+   "se": 0.0856888968420556,
+   "est_over_se": -0.05454915341448316,
+   "p": 0.9565471330359153
+  },
+  "W_T": {
+   "est": -0.018490646772281273,
+   "se": 0.05489614534016179,
+   "est_over_se": -0.33682960174534504,
+   "p": 0.7368337054960523
+  }
+ },
+ "injected_X": {
+  "X": 0.005349641476931383,
+  "over_predicted_se": 3.6553433846516548,
+  "over_synthetic_se": 4.0,
+  "note": "max(3 x predicted SE, 4 x the SE of the synthetic data, which has no sigma_extra)"
+ },
+ "L6_km_plus_X": {
+  "want": "a KM–büntetőtagos különbség a csak párokból álló modellen kedvezőbb a KM-nek, mint a teljes modellen",
+  "n_ok": 10,
+  "n": 10,
+  "verdicts": [
+   "a KM–büntetőtagos különbség a csak párokból álló modellen kedvezőbb a KM-nek, mint a teljes modellen",
+   "a KM–büntetőtagos különbség a csak párokból álló modellen kedvezőbb a KM-nek, mint a teljes modellen",
+   "a KM–büntetőtagos különbség a csak párokból álló modellen kedvezőbb a KM-nek, mint a teljes modellen",
+   "a KM–büntetőtagos különbség a csak párokból álló modellen kedvezőbb a KM-nek, mint a teljes modellen",
+   "a KM–büntetőtagos különbség a csak párokból álló modellen kedvezőbb a KM-nek, mint a teljes modellen",
+   "a KM–büntetőtagos különbség a csak párokból álló modellen kedvezőbb a KM-nek, mint a teljes modellen",
+   "a KM–büntetőtagos különbség a csak párokból álló modellen kedvezőbb a KM-nek, mint a teljes modellen",
+   "a KM–büntetőtagos különbség a csak párokból álló modellen kedvezőbb a KM-nek, mint a teljes modellen",
+   "a KM–büntetőtagos különbség a csak párokból álló modellen kedvezőbb a KM-nek, mint a teljes modellen",
+   "a KM–büntetőtagos különbség a csak párokból álló modellen kedvezőbb a KM-nek, mint a teljes modellen"
+  ],
+  "I": [
+   0.004687500000000001,
+   0.004595588235294117,
+   0.005851715686274509,
+   0.006341911764705882,
+   0.0046262254901960785,
+   0.0038296568627450983,
+   0.005269607843137254,
+   0.004457720588235295,
+   0.008026960784313725,
+   0.0046875
+  ]
+ },
+ "T4_4_km_plus_X": {
+  "want": "a KM–büntetőtagos különbség a teljes modellen kedvezőbb a KM-nek, mint a csak párokból álló modellen",
+  "n_ok": 10,
+  "n": 10,
+  "verdicts": [
+   "a KM–büntetőtagos különbség a teljes modellen kedvezőbb a KM-nek, mint a csak párokból álló modellen",
+   "a KM–büntetőtagos különbség a teljes modellen kedvezőbb a KM-nek, mint a csak párokból álló modellen",
+   "a KM–büntetőtagos különbség a teljes modellen kedvezőbb a KM-nek, mint a csak párokból álló modellen",
+   "a KM–büntetőtagos különbség a teljes modellen kedvezőbb a KM-nek, mint a csak párokból álló modellen",
+   "a KM–büntetőtagos különbség a teljes modellen kedvezőbb a KM-nek, mint a csak párokból álló modellen",
+   "a KM–büntetőtagos különbség a teljes modellen kedvezőbb a KM-nek, mint a csak párokból álló modellen",
+   "a KM–büntetőtagos különbség a teljes modellen kedvezőbb a KM-nek, mint a csak párokból álló modellen",
+   "a KM–büntetőtagos különbség a teljes modellen kedvezőbb a KM-nek, mint a csak párokból álló modellen",
+   "a KM–büntetőtagos különbség a teljes modellen kedvezőbb a KM-nek, mint a csak párokból álló modellen",
+   "a KM–büntetőtagos különbség a teljes modellen kedvezőbb a KM-nek, mint a csak párokból álló modellen"
+  ],
+  "I": [
+   -0.003569240196078431,
+   -0.00585171568627451,
+   -0.0050398284313725485,
+   -0.0043504901960784315,
+   -0.005208333333333333,
+   -0.004381127450980392,
+   -0.006066176470588236,
+   -0.006127450980392158,
+   -0.005698529411764706,
+   -0.00470281862745098
+  ]
+ },
+ "null": {
+  "n_seeds": 40,
+  "false_rejections": 0,
+  "rate": 0.0,
+  "nominal": 0.05,
+  "I_mean": -4.21262254901968e-06
+ },
+ "two_complete_jobs": {
+  "used": [
+   "A",
+   "B"
+  ],
+  "excluded": [
+   "C",
+   "D"
+  ],
+  "verdict": "nincs kimutatható különbség",
+  "I": -0.0030024509803921566,
+  "se": 0.0021611886622146573
+ },
+ "incomplete": {
+  "last_job_one_pub_16_short": {
+   "branch": "ítélet",
+   "used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "excluded": {
+    "D": [
+     "1 pub(s) with a shot total different from the manifest's: T4_4_c_r4__i7003: 464 instead of 480"
+    ]
+   },
+   "verdict": "nincs kimutatható különbség"
+  },
+  "single_job": {
+   "branch": "egy job, leíró, nincs ítélet",
+   "I_j": -0.0005514705882352935,
+   "ci95": [
+    -0.006366800502035953,
+    0.005263859325565367
+   ]
+  },
+  "none": "nincs adat",
+  "one_bad_no_other": "nincs adat"
+ },
+ "refusals": {
+  "wrong job tag (wrong predictions hash)": "job tags ['d2d_tm3', 'd2d_tm3_D', 'psha_a_00000000000000000000000000000000', 'psha_b_00000000000000000000000000000000'] differ from the expe",
+  "wrong job tag (tag name)": "job tags ['d2d_other', 'd2d_tm3_D', 'psha_a_187cb532f2cec2c5ff24c98e59797074', 'psha_b_1ab6223b66e127417ab17da3647046e0'] differ from the ex",
+  "swapped job letters (job A's tags on job D's file)": "job tags ['d2d_tm3', 'd2d_tm3_A', 'psha_a_187cb532f2cec2c5ff24c98e59797074', 'psha_b_1ab6223b66e127417ab17da3647046e0'] differ from the expe",
+  "missing pub": "172 pubs instead of the manifest's 173",
+  "duplicate pub": "174 pubs instead of the manifest's 173",
+  "unknown pub": "unknown pub (not in this job's manifest): unknown_pub",
+  "pub of another job": "unknown pub (not in this job's manifest): T4_4_c_r4__i7000",
+  "non-empty problems": "fetch problems: ['x']",
+  "missing problems key": "missing 'problems' key",
+  "wrong backend": "backend ibm_other is not ibm_kingston",
+  "wrong shot count": "1 pub(s) with a shot total different from the manifest's: T4_4_c_r4__i7003: 464 instead of 480",
+  "wrong predictions hash": "predictions_tm3.json SHA-256 (187cb532f2cec2c5ff24c98e597970741ab6223b66e127417ab17da3647046e0) does not match predictions_tm3.sha256 (00000"
+ }
+}

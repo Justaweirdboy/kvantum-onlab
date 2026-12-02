@@ -1,0 +1,18 @@
+C:\Users\Laszlo\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\7c157b97-f3fc-480c-a5d8-182f56403182\eccf8ea2-ee7f-4bc9-9af3-f2b03ee34f5f\scratch-2026-11-02-c2f934\d2d_qaoa\d2d_hw.py:175: DeprecationWarning: The property ``qiskit.circuit.quantumcircuit.QuantumCircuit.duration`` is deprecated as of Qiskit 1.3.0. It will be removed in Qiskit 3.0.0.
+  dur = s.duration
+[  22.8s] seed 0 pen      alap_dd r=1 CZ=87 feas=0.251 Popt=0.0046 post=0.0185 [22.6s]
+[  63.3s] seed 0 pen      alap_dd r=2 CZ=218 feas=0.192 Popt=0.0034 post=0.0178 [39.0s]
+[ 130.7s] seed 0 pen      alap_dd r=3 CZ=342 feas=0.139 Popt=0.0022 post=0.0158 [65.2s]
+[ 156.8s] seed 2 pen      alap_dd r=1 CZ=87 feas=0.226 Popt=0.0037 post=0.0162 [25.2s]
+[ 210.0s] seed 2 pen      alap_dd r=2 CZ=218 feas=0.312 Popt=0.0046 post=0.0149 [51.3s]
+[ 269.6s] seed 2 pen      alap_dd r=3 CZ=342 feas=0.236 Popt=0.0103 post=0.0435 [58.3s]
+[ 305.9s] seed 3 pen      alap_dd r=1 CZ=87 feas=0.292 Popt=0.0044 post=0.0151 [34.9s]
+[ 363.1s] seed 3 pen      alap_dd r=2 CZ=218 feas=0.239 Popt=0.0022 post=0.0092 [56.0s]
+[ 455.4s] seed 3 pen      alap_dd r=3 CZ=342 feas=0.231 Popt=0.0049 post=0.0211 [89.2s]
+[ 492.8s] seed 5 pen      alap_dd r=1 CZ=87 feas=0.260 Popt=0.0049 post=0.0188 [34.4s]
+[ 550.8s] seed 5 pen      alap_dd r=2 CZ=218 feas=0.258 Popt=0.0042 post=0.0161 [56.0s]
+[ 601.1s] seed 5 pen      alap_dd r=3 CZ=342 feas=0.281 Popt=0.0105 post=0.0374 [48.8s]
+[ 637.7s] seed 7 pen      alap_dd r=1 CZ=87 feas=0.288 Popt=0.0051 post=0.0178 [35.3s]
+[ 679.0s] seed 7 pen      alap_dd r=2 CZ=218 feas=0.171 Popt=0.0117 post=0.0686 [40.2s]
+[ 745.8s] seed 7 pen      alap_dd r=3 CZ=342 feas=0.228 Popt=0.0149 post=0.0652 [65.4s]
+H3 (pen) done in 745.8s

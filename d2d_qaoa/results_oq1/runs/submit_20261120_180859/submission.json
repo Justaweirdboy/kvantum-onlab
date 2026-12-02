@@ -1,0 +1,128 @@
+{
+ "backend": "ionq:forte-1",
+ "organization_id": "eb7fbc2e-9258-46bc-a7f8-11d0c0767769",
+ "plan": "public",
+ "priority": "standard",
+ "shots": {
+  "cp_seq_r3_seed1013": 300
+ },
+ "configuration_data": {},
+ "debias_keys": [],
+ "allow_debias": false,
+ "route_arg": "cx",
+ "allow_nonstd_gates": false,
+ "expect_credits": 15.0,
+ "expect_n2": {
+  "cp_seq_r3_seed1013": 160
+ },
+ "predictions_file": "predictions_oq1.md",
+ "predictions_sha256": "2ffc41540e1e3d02b68635dc046f53923f258b344fcef85dab3100a6b0db92a7",
+ "script_file": "run_openquantum_ionq.py",
+ "script_sha256": "b467caeb9a6195b24036b4be3095c2212b449ccbcc6cb69a35f32a0d2dccc816",
+ "ibm_result_sha256": "7e124e0dd8e41c35a431b53e51c89efb9819d601892ae5bbdfe8a6188f9b523b",
+ "created_local": "2026-11-20T18:08:59",
+ "balance_before": [
+  25.0,
+  0.0
+ ],
+ "total_quoted_credits": 15,
+ "target_ops": [
+  "barrier",
+  "cx",
+  "gpi",
+  "gpi2",
+  "h",
+  "measure",
+  "rx",
+  "rxx",
+  "ry",
+  "ryy",
+  "rz",
+  "rzz",
+  "s",
+  "sdg",
+  "swap",
+  "sx",
+  "sxdg",
+  "t",
+  "tdg",
+  "x",
+  "y",
+  "z"
+ ],
+ "circuits": [
+  "cp_seq_r3_seed1013"
+ ],
+ "transpiled": {
+  "cp_seq_r3_seed1013": {
+   "n1": 385,
+   "n2": 160,
+   "nm": 12,
+   "n_multi": 0,
+   "identity_readout": true,
+   "route": "csak CX-kapuk",
+   "nonstd_ops": [],
+   "seed": 0,
+   "predicted_valid": 0.4958737477480631
+  }
+ },
+ "jobs": [
+  {
+   "circuit": "cp_seq_r3_seed1013",
+   "job_id": "f78d84b9-a882-458a-921d-d4b09cf8428c",
+   "status": "Completed",
+   "preparation_id": "16001bba-7092-4115-9630-4c10b53f102c",
+   "quote": [
+    {
+     "plan": "Public Plan",
+     "price": 15,
+     "priorities": [
+      [
+       "Standard Queue",
+       0
+      ],
+      [
+       "Priority Queue",
+       2
+      ]
+     ]
+    },
+    {
+     "plan": "Private Plan",
+     "price": 30,
+     "priorities": [
+      [
+       "Standard Queue",
+       0
+      ],
+      [
+       "Priority Queue",
+       2
+      ]
+     ]
+    }
+   ],
+   "selection": {
+    "execution_plan_id": "072f7eb6-574b-4bae-aafa-d3399c4abe7a",
+    "queue_priority_id": "0f7b91a3-d1bf-46fb-af9c-55b77fa72bed",
+    "plan": "Public Plan",
+    "priority": "Standard Queue",
+    "total_credits": 15
+   },
+   "shots": 300,
+   "shots_echo": 300,
+   "configuration_data": {
+    "shots": 300,
+    "disable_qubit_rewiring": false
+   },
+   "route": "csak CX-kapuk",
+   "n2": 160,
+   "nonstd_ops": [],
+   "uploaded_sha256": "1e061c436f76d92f88993f64f06182844cc1a38b0d5e4e6197b3f92249bf7e98",
+   "message": null,
+   "output_file": "output_cp_seq_r3_seed1013.json",
+   "format": "bináris 12 bit; darabszám"
+  }
+ ],
+ "note": "A kétqubites kapuszám a kliensoldali fordításé; az IonQ fordítója újrafordíthatja."
+}

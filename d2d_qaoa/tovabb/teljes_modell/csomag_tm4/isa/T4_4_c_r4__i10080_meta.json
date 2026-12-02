@@ -1,0 +1,53 @@
+{
+ "name": "T4_4_c_r4__i10080",
+ "n_cz": 840,
+ "cz_all_seeds": [
+  903,
+  949,
+  880,
+  931,
+  840,
+  877,
+  898,
+  906,
+  916,
+  924
+ ],
+ "best_tseed": 4,
+ "n_1q_pulses": 1815,
+ "n_clbits": 12,
+ "duration_us": 34.08,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  71,
+  58,
+  51,
+  54,
+  52,
+  53,
+  72,
+  55,
+  74,
+  75,
+  73,
+  59
+ ],
+ "layout": [
+  1,
+  4,
+  5,
+  6,
+  2,
+  3,
+  0,
+  11,
+  10,
+  9,
+  8,
+  7
+ ],
+ "ideal_dev": 1.3579415369946446e-14,
+ "build_key": "315d5d4535b70f9d0b13d56ec9fe98fdf5e84da9166cb81ab2fbacea060680d8",
+ "qpy_sha256": "4910edbe84b15ebadeed44668ae86c36ccb328a74ca953ebafbc3915f83f1081",
+ "t12_sha256": "06119a5627377bd27cd02f91da292fdaaa1dda8e3a09c06f507175563cde9710"
+}

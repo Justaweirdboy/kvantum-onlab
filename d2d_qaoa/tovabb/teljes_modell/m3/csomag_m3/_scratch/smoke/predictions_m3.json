@@ -1,0 +1,331 @@
+{
+ "title": "m3gep: T2_3 c3 (A) vs d3 (B), r = 1, 1 jobs; pre-registered descriptive M1 prediction",
+ "status": "frozen BEFORE any hardware data; submission is decided by the parent session",
+ "terv": {
+  "terv_m3_md": "7a60124b4cdb32a6d63e1a0d2df648f659fe36dfab3746cbb9cdf1f72c1cb7c4",
+  "terv_m3_kieg_md": "8f809fce55a694fe8142282f6c5a5295848e7f1be7315c0d80945debd177a7e9",
+  "terv_m3_gep_md": "6e7e6c167e96b96b047b172fb06965180904d808682475f055f189128fbb91fe",
+  "m3gep_config_sha256": "f4fd16a405898bef4a24016c4929081a8785163cca51ced126bf4ee6213bd801"
+ },
+ "jobs": {
+  "A": {
+   "instances": [
+    20000,
+    20001
+   ],
+   "n_pubs": 7,
+   "total_shots": 3456,
+   "billed_estimate_s": 4.917257933696
+  }
+ },
+ "shots_per_arm_instance": 480,
+ "decision_rules": {
+  "alpha": 0.05,
+  "jobs": [
+   "A"
+  ],
+  "n_per_job": 2,
+  "model": "T2_3",
+  "arm_a": "c3",
+  "arm_b": "d3",
+  "r": 1,
+  "reading_kind": "KM",
+  "method": "Z_i = P_A,i/Mbar_A - P_B,i/Mbar_B (raw hw P(opt)); Mbar = mean frozen M1 raw P(opt) of the arm over ALL run instances (summary.Mbar_M1); primary: Zbar job-blocked (Zbar = mean_j Zbar_j, SE^2 = 1/J^2 sum_j s2_j/n_j), Welch-Satterthwaite df, two-sided t, alpha 5%",
+  "reading": {
+   "none": "nincs kimutatható M1-en felüli KM-többletveszteség (a CI kizárja a −0,10-et)",
+   "yes": "van M1-en felüli KM-többletveszteség az m = 3-as áramkörön",
+   "uninformative": "nem informatív (a CI a −0,10-et is tartalmazza)",
+   "positive": "a KM az M1-hez mérve kevesebbet veszít, mint a büntetőtagos"
+  },
+  "reading_rule": "Z significantly < 0 -> yes; Z significantly > 0 -> positive; else CI excludes -0.10 -> none; else uninformative",
+  "no_data": "nincs adat",
+  "one_job": "egy job, nincs ítélet",
+  "completeness": "a job counts only if every pub has exactly the manifest's shots, empty problems, correct tags; >= 2 complete jobs: verdict; exactly one: descriptive; none: nincs adat"
+ },
+ "model": {
+  "name": "M1 (fit_M1.json), central",
+  "calibration": "q1: noisy8.cal('q1') (8. kingstoni futas) + fit_M1 params, as m3_noisy.one"
+ },
+ "summary": {
+  "arms": {
+   "A": {
+    "arm": "c3",
+    "n": 2,
+    "mean_raw": 0.010099260149074203,
+    "mean_valid": 0.8741370740807443,
+    "mean_post": 0.011549182593663027,
+    "mean_ideal": 0.029398074601786728,
+    "mean_leak11": 0.12586292591925574,
+    "mean_leak11_ideal": -1.4277468096679513e-13
+   },
+   "B": {
+    "arm": "d3",
+    "n": 2,
+    "mean_raw": 0.007007488195738025,
+    "mean_valid": 0.7485210638409957,
+    "mean_post": 0.009370001443355917,
+    "mean_ideal": 0.017554494574411227,
+    "mean_leak11": 0.2514789361590043,
+    "mean_leak11_ideal": 0.17992684386719932
+   }
+  },
+  "Mbar_M1": {
+   "A": 0.010099260149074203,
+   "B": 0.007007488195738025
+  },
+  "groups": {
+   "A": {
+    "n": 2,
+    "var_between_M1": 0.05002573482065647,
+    "shot_var": 0.49936821386314634,
+    "sigma_extra": 0.645,
+    "var_total": 0.9654189486838027,
+    "mean_Z_M1": 1.1102230246251565e-16
+   }
+  },
+  "gate": {
+   "shots": 480,
+   "jobs": [
+    "A"
+   ],
+   "alpha": 0.05,
+   "N": 2,
+   "J": 1,
+   "Mbar_M1": {
+    "A": 0.010099260149074203,
+    "B": 0.007007488195738025
+   },
+   "primary": {
+    "sigma_extra_Z": 0.645,
+    "se": 0.6947729660413546,
+    "df": 1.0,
+    "Zbar_M1": 1.1102230246251565e-16,
+    "power": {
+     "-0.20": 0.052048826583883656,
+     "-0.10": 0.050514883138852565
+    },
+    "power_at_half_M1_Zbar": 0.050000000000000044,
+    "pooled_m3_gate_form": {
+     "se": 0.6947729660413546,
+     "df": 1,
+     "power": {
+      "-0.20": 0.052048826583883656,
+      "-0.10": 0.050514883138852565
+     }
+    }
+   },
+   "sensitivity": {
+    "sigma_extra_0.34": {
+     "sigma_extra_Z": 0.34,
+     "se": 0.5766255061492697,
+     "df": 1.0,
+     "Zbar_M1": 1.1102230246251565e-16,
+     "power": {
+      "-0.20": 0.052965156778733466,
+      "-0.10": 0.050746904210050355
+     },
+     "power_at_half_M1_Zbar": 0.050000000000000044,
+     "pooled_m3_gate_form": {
+      "se": 0.5766255061492697,
+      "df": 1,
+      "power": {
+       "-0.20": 0.052965156778733466,
+       "-0.10": 0.050746904210050355
+      }
+     }
+    },
+    "sigma_extra_0.0": {
+     "sigma_extra_Z": 0.0,
+     "se": 0.5241154208205492,
+     "df": 1.0,
+     "Zbar_M1": 1.1102230246251565e-16,
+     "power": {
+      "-0.20": 0.053581526028752643,
+      "-0.10": 0.05090358240173334
+     },
+     "power_at_half_M1_Zbar": 0.050000000000000044,
+     "pooled_m3_gate_form": {
+      "se": 0.5241154208205492,
+      "df": 1,
+      "power": {
+       "-0.20": 0.053581526028752643,
+       "-0.10": 0.05090358240173334
+      }
+     }
+    }
+   },
+   "groups_M1": {
+    "A": {
+     "n": 2,
+     "var_between_M1": 0.05002573482065647,
+     "shot_var": 0.49936821386314634,
+     "sigma_extra": 0.645,
+     "var_total": 0.9654189486838027,
+     "mean_Z_M1": 1.1102230246251565e-16
+    }
+   },
+   "floor": {
+    "mean_M1": {
+     "A": 0.010099260149074203,
+     "B": 0.007007488195738025
+    },
+    "mean_rand": {
+     "A": 0.001953125,
+     "B": 0.001953125
+    },
+    "p_min": 0.0,
+    "rand_mult": 0.0,
+    "ok": true
+   },
+   "gate": {
+    "power_at_m0_20": 0.052048826583883656,
+    "power_at_m0_10": 0.050514883138852565,
+    "power_at_half_M1_Zbar": 0.050000000000000044,
+    "min_main": 0.0,
+    "min_half": 0.0,
+    "cond1_power": true,
+    "cond_floor": true,
+    "claude_usage_pct": 0.0,
+    "claude_usage_max_pct": 45.0,
+    "cond2_usage": true,
+    "qpu_remaining_s": 1000.0,
+    "qpu_cap_used_s": 150.0,
+    "billed_total_estimate_s": 4.917257933696,
+    "cond_qpu": true,
+    "cond_review": "nem ez a program dönti el (a freeze --review-ok jelzőjével rögzítendő)",
+    "decides": "a munkabeli (job-blokkolt) lincomb-próba = az értékelő próbája; a pooled forma csak összehasonlítás",
+    "go_machine_conditions": true
+   },
+   "manifest_sha256": "d238127b7a98465940d32af4cd4f5f835560a4856e38c52d942d3997b373ae81",
+   "config_sha256": "f4fd16a405898bef4a24016c4929081a8785163cca51ced126bf4ee6213bd801",
+   "pred_raw_sha256": "45c796c3510880255316f20c7b51d5574c98e1979ec07c20388190f63f9cccd0",
+   "terv_m3_gep_sha256": "6e7e6c167e96b96b047b172fb06965180904d808682475f055f189128fbb91fe"
+  },
+  "anchor": {
+   "M1_p_opt_raw": 0.09356306489529524,
+   "M1_valid": 0.7784151330244072,
+   "ideal": 0.18352619619419233
+  }
+ },
+ "per_circuit": {
+  "c8_r3__i1013": {
+   "M1": {
+    "p_opt_raw": 0.09356306489529524,
+    "valid": 0.7784151330244072,
+    "p_opt_post": 0.12019687301269562
+   },
+   "ideal": {
+    "p_opt_raw": 0.18352619619419233,
+    "valid": 1.0000000000000921,
+    "p_opt_post": 0.18352619619417543
+   },
+   "M1_dur_us": 13.304000000000022,
+   "qpy_sha256": "d435c01a4246d1316925efd5c239d1674bdd454968b41dcf91c6b8287b243cc2"
+  },
+  "T2_3_c3_r1__i20000": {
+   "M1": {
+    "p_opt_raw": 0.011692810190534069,
+    "valid": 0.876192641151601,
+    "p_opt_post": 0.013345022134819494,
+    "leak11": 0.123807358848399
+   },
+   "ideal": {
+    "p_opt_raw": 0.030603649851649893,
+    "valid": 1.000000000000143,
+    "p_opt_post": 0.030603649851645518,
+    "leak11": -1.4299672557172016e-13
+   },
+   "M1_dur_us": 25.224,
+   "qpy_sha256": "c0c274491e80f4875221cc2f21674de027109e6b32787c9a5c6c426213c21ead"
+  },
+  "T2_3_d3_r1__i20000": {
+   "M1": {
+    "p_opt_raw": 0.007004925011865968,
+    "valid": 0.7262092997469456,
+    "p_opt_post": 0.009645876215447666,
+    "leak11": 0.2737907002530544
+   },
+   "ideal": {
+    "p_opt_raw": 0.017315855041161204,
+    "valid": 0.794034431445584,
+    "p_opt_post": 0.021807435994477875,
+    "leak11": 0.20596556855441595
+   },
+   "M1_dur_us": 25.959999999999994,
+   "qpy_sha256": "2b49dcec93d5abf02da5bd29e0e4bdbcdc6553a37ee49b8366966af66deff30b"
+  },
+  "T2_3_c3_r1__i20001": {
+   "M1": {
+    "p_opt_raw": 0.008505710107614337,
+    "valid": 0.8720815070098875,
+    "p_opt_post": 0.00975334305250656,
+    "leak11": 0.1279184929901125
+   },
+   "ideal": {
+    "p_opt_raw": 0.028192499351923566,
+    "valid": 1.0000000000001426,
+    "p_opt_post": 0.02819249935191955,
+    "leak11": -1.425526363618701e-13
+   },
+   "M1_dur_us": 25.787999999999993,
+   "qpy_sha256": "9c3177e637ace60d7f5d93c3028584f1f3053c5df8114c5e589d0011c8278aef"
+  },
+  "T2_3_d3_r1__i20001": {
+   "M1": {
+    "p_opt_raw": 0.007010051379610082,
+    "valid": 0.7708328279350458,
+    "p_opt_post": 0.009094126671264167,
+    "leak11": 0.22916717206495418
+   },
+   "ideal": {
+    "p_opt_raw": 0.01779313410766125,
+    "valid": 0.8461118808200173,
+    "p_opt_post": 0.021029292356014275,
+    "leak11": 0.15388811917998269
+   },
+   "M1_dur_us": 26.59199999999997,
+   "qpy_sha256": "6c74484c16ea2025f14b9a6153a11764f0848d2a81fe47cedc7f349849a40645"
+  }
+ },
+ "hashes": {
+  "m3gep_config.json": "f4fd16a405898bef4a24016c4929081a8785163cca51ced126bf4ee6213bd801",
+  "terv_m3_gep.md": "6e7e6c167e96b96b047b172fb06965180904d808682475f055f189128fbb91fe",
+  "circuits_manifest_m3.json": "d238127b7a98465940d32af4cd4f5f835560a4856e38c52d942d3997b373ae81",
+  "gate_m3.json": "7d4dcfd340e52ed358eb19b27fa384a8e6d24bb50053cc54854226dd1a026fca",
+  "eval_m3.py": "bb4af3697aade7bc1105014adefaae8c3623dd6e6088a4b5e828e63beae34cfc",
+  "run_ibm_m3.py": "6313b3fc1fcba1a86377527470201c2ac13246eec3eca331a2589ad24e09e197",
+  "pkg_m3.py": "ff6702a7ea40f8183909517c82328bd586191965e476546d82feccecf5545590",
+  "distributions_m3.npz": "f1637abf3ddbd16d9abd92b6e0e5be72dc93e004ea8801e1150f3f9a1e7c26fd",
+  "pred_raw_m3.json": "45c796c3510880255316f20c7b51d5574c98e1979ec07c20388190f63f9cccd0",
+  "instances_m3gep.json": "0f61fa3582042af9726e6469b85c22a78d9788824e7e9f1cda3b3182fb2f010e",
+  "qpy/c8_r3__i1013.qpy": "d435c01a4246d1316925efd5c239d1674bdd454968b41dcf91c6b8287b243cc2",
+  "qpy/T2_3_c3_r1__i20000.qpy": "c0c274491e80f4875221cc2f21674de027109e6b32787c9a5c6c426213c21ead",
+  "qpy/T2_3_d3_r1__i20000.qpy": "2b49dcec93d5abf02da5bd29e0e4bdbcdc6553a37ee49b8366966af66deff30b",
+  "qpy/T2_3_c3_r1__i20001.qpy": "9c3177e637ace60d7f5d93c3028584f1f3053c5df8114c5e589d0011c8278aef",
+  "qpy/T2_3_d3_r1__i20001.qpy": "6c74484c16ea2025f14b9a6153a11764f0848d2a81fe47cedc7f349849a40645",
+  "qpy/spam12_zeros.qpy": "71826655d5bdfb8fbb39f05b33c1c680aca78a89bf21131007e2e52993f9b49c",
+  "qpy/spam12_ones.qpy": "a25659efdf48bc9baafba04256c58f0148d6bb55a36bdeaf1e561f7f8b241796"
+ },
+ "external_hashes": {
+  "M3/terv_m3.md": "7a60124b4cdb32a6d63e1a0d2df648f659fe36dfab3746cbb9cdf1f72c1cb7c4",
+  "M3/terv_m3_kieg.md": "8f809fce55a694fe8142282f6c5a5295848e7f1be7315c0d80945debd177a7e9",
+  "M3/m3_core.py": "685cb39ade518eb7df1072b684a48cadc54b4dc82747f5cafb9b45cb9aad8305",
+  "M3/m3_o3.py": "ef5608c9210218a0baec98c76bbaff1d4f05e5e2581add4cc3d14de2ddb0662d",
+  "M3/m3_noisy.py": "7fb20f1b042a022e7eccc7a28364b689f6e3d1e6613a58decaa699b6685f4de2",
+  "M3/m3_gate.py": "c8096751cc0060de0936223215b52681635ff3291a68ffd0cf446d22409a125c",
+  "M3/noisy/layouts.json": "9d5680bde573944c29b5d098c9255eeeef1232c54cefbc1092ba001387a7d02a",
+  "M3/sel_d3_T2_3.json": "39f2fa3bc0538afddfa16eb329305e892391d4a7c79ed6787d450e4853f97dc3",
+  "M3/sel_c3_T2_3.json": "4cb2eda47c974d6e6a93c168331a181899c6a441b1732a6d21d0dd54fb219190",
+  "TM/tm_core.py": "f3e587390438782c85cacc7cbb61f01009ade31b44d512e23674e57463c3a366",
+  "TM/tm_noisy.py": "63212c616d0773f65e8358d6cf83702c5ae8a52d0d6f66b4dcaccedaafbf39e0",
+  "TM/tm_noisy2.py": "eb61f1db0293d6320c269ff77cfbb2b8dd18e3233827f2799a2ec42b9099a422",
+  "K8/pkg8q3.py": "bb5c01315ef6134771f81c2f6ba5ccc368e5359f15d5dc938252a0f39a8eb6c3",
+  "K8/pkg8.py": "607c860111448152c502429828a1e980618898907ab9b96c05975b16af587527",
+  "K8/noisy8.py": "01b930f5ed8fec3b9a20ee86a66c56a0b7e2bf84b9e77dbff04ea78b8d747d4f",
+  "K8/enc8.py": "e23f8c86101970e6dcfa1a35ee8a6232dae770dd41fe4d0abb6eca4ed42e63a1",
+  "K8/csomag/circuits_manifest.json": "3106368089fa4628e0f68ce503b9c196eb9aba168cbb57f9059344e530cd7210",
+  "ROOT/hullam2/aer_ablacio/core.py": "55b7b8128ebeff634917c120679eff9587d29bf5411d4fb52f4249d34a7cd8d4",
+  "ROOT/hullam2/aer_ablacio/fit_M1.json": "0ab234986dce871e4b7ef624800e80558f87db0a02fa556290a6ece96c89b5e7"
+ },
+ "trial_package": true
+}

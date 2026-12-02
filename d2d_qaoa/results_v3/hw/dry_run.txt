@@ -1,0 +1,40 @@
+
+Gép: FakeKingston (helyi modell, SZÁRAZ FUTÁS); gyűrű: [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58] (pontszám -2.673, helyezés 1/16 - csak tájékoztatás; a rögzített gyűrű)
+Elrendezés (i. logikai qubit -> fizikai qubit): [52, 53, 55, 71, 72, 74, 58, 73, 75, 51, 54, 59]
+áramkör                             CZ (min/med/max 10 magon)  mélység  hossz [us]  csomagbeli CZ
+cp_seq_r3_seed1013                        393/408/422           406        16.0            393
+cp_seq_r4_seed1013                        522/540/556           562        21.0            522
+pen_r6_seed1013                           682/700/730           728        27.4            682
+w_only_r0_seed1013                         40/40/40             42         3.6             40
+gamma0_cp_seq_r1_seed1013                  76/78/80            105         5.8             76
+wrong_cp_seq_r3_seed1013                  393/408/422           409        15.9            393
+cp_seq_r3_seed1016                        393/408/422           411        16.0            393
+cp_seq_r4_seed1016                        522/540/556           563        21.0            522
+pen_r6_seed1016                           682/700/730           725        27.5            682
+w_only_r0_seed1016                         40/40/40             42         3.6             40
+gamma0_cp_seq_r1_seed1016                  76/78/80            103         5.9             76
+wrong_cp_seq_r3_seed1016                  393/408/422           407        15.9            393
+cp_seq_r3_seed1019                        393/408/422           408        16.0            393
+cp_seq_r4_seed1019                        522/540/556           563        21.0            522
+pen_r6_seed1019                           682/700/730           723        27.5            682
+w_only_r0_seed1019                         40/40/40             42         3.6             40
+gamma0_cp_seq_r1_seed1019                  76/78/80            104         5.9             76
+wrong_cp_seq_r3_seed1019                  393/408/422           409        15.9            393
+cp_seq_r3_seed1020                        393/408/422           403        15.9            393
+cp_seq_r4_seed1020                        522/540/556           563        21.0            522
+pen_r6_seed1020                           682/700/730           720        27.5            682
+w_only_r0_seed1020                         40/40/40             42         3.6             40
+gamma0_cp_seq_r1_seed1020                  76/78/80            104         5.9             76
+wrong_cp_seq_r3_seed1020                  393/408/422           410        15.9            393
+cp_seq_r3_seed1021                        393/408/422           406        16.0            393
+cp_seq_r4_seed1021                        522/540/556           559        21.0            522
+pen_r6_seed1021                           682/700/730           728        27.5            682
+w_only_r0_seed1021                         40/40/40             42         3.6             40
+gamma0_cp_seq_r1_seed1021                  76/78/80            110         5.9             76
+wrong_cp_seq_r3_seed1021                  393/408/422           408        15.9            393
+
+Mintaszám-keret: 30 áramkör x 2048 minta x 2 job (DD be / DD ki) = 122880 minta.
+QPU-idő BECSLÉS (nem mért érték): jobonként kb. 16.3 s tiszta mintavételi idő (minta x (áramkörhossz + 250 us ismétlési késleltetés)), a két jobra együtt kb. 32.6 s. Ebben nincs benne a twirling miatti újratöltés és az IBM saját többlete; a ténylegesen elszámolt idő ennél jellemzően nagyobb (ökölszabály: 1,5-3x).
+Jobonkénti végrehajtási időkorlát beküldéskor: 120 s (max_execution_time).
+
+Semmit nem küldtem be. Valódi gépre fordítás beküldés nélkül: --real-dryrun; tényleges beküldés: --submit (megerősítést kér: 'igen')

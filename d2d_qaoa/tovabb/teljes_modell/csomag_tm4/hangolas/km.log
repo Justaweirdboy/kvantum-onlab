@@ -1,0 +1,7 @@
+[17:37:07] KM T2_5 r=1: dg=1.740 db=0.230 selP=0.0100 int=True [2s]
+[17:37:10] KM T2_5 r=2: dg=2.130 db=0.205 selP=0.0189 int=True [4s]
+[17:37:16] KM T2_5 r=3: dg=2.300 db=0.215 selP=0.0349 int=True [6s]
+[17:37:22] KM T2_5 r=4: dg=2.350 db=0.210 selP=0.0519 int=True [6s]
+[17:37:29] KM T2_5 r=5: dg=2.430 db=0.205 selP=0.0705 int=True [7s]
+[17:37:39] KM T2_5 r=6: dg=2.480 db=0.195 selP=0.0891 int=True [9s]
+[17:37:39] KM T2_5 done [34s]

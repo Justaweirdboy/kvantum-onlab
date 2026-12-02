@@ -1,0 +1,27 @@
+
+=== kar J7_pen_lam12 (job dc3hbr2nj2vs73dibgh0; DD ki, twirling ki): átlag a példányokon, % (zárójelben a binomiális mintavételi SE) ===
+konfiguráció            r  n    CZ       érvényes   P(opt) nyers    P(opt|érv.) érv. RO-korr. P(opt|érv.) RO  ideális         súly 0/1/2/3 %
+cp_seq                  3 16   393   36.46 (0.27)    4.10 (0.11)   11.19 (0.29)         41.24          11.37    13.70     11.0/74.2/12.9/1.9
+pen                     3  1   338   31.15 (1.02)    0.34 (0.13)    1.10 (0.41)         34.85           1.07     1.29     11.9/72.3/12.8/3.0
+pen_lam0.5gmax          3 15   338    9.76 (0.17)    0.81 (0.05)    7.89 (0.49)         10.25           8.13     0.92     28.8/56.6/11.4/3.1
+pen_lam0.5gmax          6 15   682   12.79 (0.19)    1.26 (0.06)    9.77 (0.47)         13.90          10.17     4.85     17.6/56.3/20.4/5.8
+pen_lamgmax+1           3 15   338   21.44 (0.23)    0.68 (0.05)    3.15 (0.21)         23.65           3.17     1.06     18.7/65.9/12.7/2.7
+spam_onehot0            0  1     0   86.57 (0.75)     n/a (   n/a)     n/a (   n/a)        100.35            n/a      n/a       1.6/96.4/2.0/0.0
+spam_onehot1            0  1     0   86.72 (0.75)     n/a (   n/a)     n/a (   n/a)        100.14            n/a      n/a       2.5/96.4/1.1/0.0
+spam_onehot2            0  1     0   87.79 (0.72)     n/a (   n/a)     n/a (   n/a)        100.51            n/a      n/a       1.1/96.7/2.1/0.0
+spam_ones               0  1     0    0.00 (0.00)     n/a (   n/a)     n/a (   n/a)         -0.00            n/a      n/a       0.0/0.1/5.1/94.8
+spam_zeros              0  1     0    0.00 (0.00)     n/a (   n/a)     n/a (   n/a)         -0.00            n/a      n/a       97.3/2.7/0.0/0.0
+nyers adatok: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw6\hw\runs\submit_20261125_180758\result_J7_pen_lam12__dc3hbr2nj2vs73dibgh0.json
+elszámolt gépidő: 40 s (becslés volt: 47.3 s) - kar J7_pen_lam12
+
+=== SPAM-áramkörök: érvényes arány, % (onehot*: szorzatállapot, regiszterenként egy 1-es) ===
+kar          áramkör                 mért érvényes     SE  tenzormodell jóslata
+J7_pen_lam12 spam12_zeros                     0.00   0.00                  0.00
+J7_pen_lam12 spam12_ones                      0.00   0.00                  0.00
+J7_pen_lam12 spam12_onehot0                  86.57   0.75                 86.30
+J7_pen_lam12 spam12_onehot1                  86.72   0.75                 86.62
+J7_pen_lam12 spam12_onehot2                  87.79   0.72                 87.35
+  J7_pen_lam12: átlagos P(1|0) = 0.90%, P(0|1) = 1.75%
+  (a |0...0> és |1...1> soha nem érvényes; az onehot-sorok jóslata a |0...0>, |1...1> áramkörből becsült, qubitenként független kiolvasási modellből jön - eltérés = állapotfüggő kiolvasási hiba / áthallás)
+futás szintű kiértékelés: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw6\hw\runs\submit_20261125_180758\analysis.json
+jóslatok összevetése:  python C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw6\compare_hw2.py C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw6\hw\runs\submit_20261125_180758

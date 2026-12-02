@@ -1,0 +1,824 @@
+{
+ "contrasts": {
+  "explicit - explicit_delay": {
+   "p_opt_post": {
+    "ci95": [
+     -0.040723726577545014,
+     0.011713123535044804
+    ],
+    "envelope": 0.03222393568035503,
+    "measured": -0.014505301521250106,
+    "pred": -0.013204408337812825,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.011912051365876832,
+    "within_b": null,
+    "within_ci": null
+   },
+   "p_opt_raw": {
+    "ci95": [
+     -0.01327430986120684,
+     0.0009045181945401748
+    ],
+    "envelope": 0.014075442980945908,
+    "measured": -0.006184895833333333,
+    "pred": -0.014331261161317327,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0032209968322914617,
+    "within_b": null,
+    "within_ci": null
+   },
+   "valid": {
+    "ci95": [
+     -0.03590736119586417,
+     -0.004077447831913616
+    ],
+    "envelope": 0.08745816294285008,
+    "measured": -0.01999240451388889,
+    "pred": -0.11045397219682562,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0072307844988529196,
+    "within_b": false,
+    "within_ci": false
+   },
+   "w0": {
+    "ci95": [
+     0.0035108463628811077,
+     0.013172096345452206
+    ],
+    "envelope": 0.044216853023396355,
+    "measured": 0.008341471354166657,
+    "pred": 0.03983946748769947,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.002194741022846683,
+    "within_b": true,
+    "within_ci": false
+   },
+   "w2": {
+    "ci95": [
+     -0.003745008715011949,
+     0.006322048645567465
+    ],
+    "envelope": 0.05042745390573064,
+    "measured": 0.0012885199652777578,
+    "pred": 0.03438892643274172,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0022869280691911434,
+    "within_b": true,
+    "within_ci": false
+   }
+  },
+  "explicit - none": {
+   "p_opt_post": {
+    "ci95": [
+     -0.05177626583461467,
+     -0.005332735625373088
+    ],
+    "envelope": 0.035812519421453054,
+    "measured": -0.02855450072999388,
+    "pred": -0.019526886631488254,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.010550552069341568,
+    "within_b": null,
+    "within_ci": null
+   },
+   "p_opt_raw": {
+    "ci95": [
+     -0.031445592030175634,
+     -0.015646421858713254
+    ],
+    "envelope": 0.010519726463011164,
+    "measured": -0.023546006944444444,
+    "pred": -0.024335988736628827,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0035890890893826395,
+    "within_b": null,
+    "within_ci": null
+   },
+   "valid": {
+    "ci95": [
+     -0.14009696614624245,
+     -0.09861831163153534
+    ],
+    "envelope": 0.07586055921244478,
+    "measured": -0.1193576388888889,
+    "pred": -0.18204942966550056,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.009422683897025698,
+    "within_b": true,
+    "within_ci": false
+   },
+   "w0": {
+    "ci95": [
+     -0.005629167339303907,
+     0.008775868728192783
+    ],
+    "envelope": 0.037751760735170864,
+    "measured": 0.0015733506944444382,
+    "pred": 0.036503685792006246,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0032723843860737595,
+    "within_b": true,
+    "within_ci": false
+   },
+   "w2": {
+    "ci95": [
+     0.04995055964684081,
+     0.07016662785315919
+    ],
+    "envelope": 0.041152739872666336,
+    "measured": 0.06005859375,
+    "pred": 0.07306649111858236,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.004592473468041431,
+    "within_b": true,
+    "within_ci": false
+   }
+  },
+  "explicit_delay - merged": {
+   "p_opt_post": {
+    "ci95": [
+     -0.03019525068023222,
+     0.03727152198003416
+    ],
+    "envelope": 0.004642076892978991,
+    "measured": 0.003538135649900969,
+    "pred": -0.007824496124894748,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.015326390881478049,
+    "within_b": null,
+    "within_ci": null
+   },
+   "p_opt_raw": {
+    "ci95": [
+     -0.015785859996009035,
+     0.004284123884897922
+    ],
+    "envelope": 0.0018321648297914273,
+    "measured": -0.005750868055555557,
+    "pred": -0.008962495297306942,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.004559287569492721,
+    "within_b": null,
+    "within_ci": null
+   },
+   "valid": {
+    "ci95": [
+     -0.06728147615451888,
+     -0.0429073259288145
+    ],
+    "envelope": 0.0035066618811794847,
+    "measured": -0.055094401041666685,
+    "pred": -0.05752284751463882,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.005537062750046427,
+    "within_b": true,
+    "within_ci": true
+   },
+   "w0": {
+    "ci95": [
+     0.00483729190074923,
+     0.015100859140917453
+    ],
+    "envelope": 0.003181654596134398,
+    "measured": 0.00996907552083334,
+    "pred": 0.015716305451696194,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.002331569114077288,
+    "within_b": true,
+    "within_ci": false
+   },
+   "w2": {
+    "ci95": [
+     0.015086178275679929,
+     0.02639060123820898
+    ],
+    "envelope": 0.0022471145366902423,
+    "measured": 0.020738389756944454,
+    "pred": 0.014714170987208702,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0025680197552314975,
+    "within_b": true,
+    "within_ci": false
+   }
+  },
+  "explicit_delay - none": {
+   "p_opt_post": {
+    "ci95": [
+     -0.03351454006610104,
+     0.005416141648613483
+    ],
+    "envelope": 0.0035885837410980226,
+    "measured": -0.014049199208743776,
+    "pred": -0.006322478293675428,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.008843862270493984,
+    "within_b": null,
+    "within_ci": null
+   },
+   "p_opt_raw": {
+    "ci95": [
+     -0.023799293946151365,
+     -0.010922928276070859
+    ],
+    "envelope": 0.003555716517934744,
+    "measured": -0.017361111111111112,
+    "pred": -0.010004727575311498,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0029251171444980707,
+    "within_b": null,
+    "within_ci": null
+   },
+   "valid": {
+    "ci95": [
+     -0.11412885559087857,
+     -0.08460161315912143
+    ],
+    "envelope": 0.030872679725901297,
+    "measured": -0.099365234375,
+    "pred": -0.07159545746867496,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.006707687967232427,
+    "within_b": true,
+    "within_ci": false
+   },
+   "w0": {
+    "ci95": [
+     -0.014675686014249945,
+     0.0011394446948055055
+    ],
+    "envelope": 0.006465092288225491,
+    "measured": -0.006768120659722219,
+    "pred": -0.0033357816956932212,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.00359271483622341,
+    "within_b": true,
+    "within_ci": true
+   },
+   "w2": {
+    "ci95": [
+     0.0510754946486038,
+     0.06646465292084065
+    ],
+    "envelope": 0.009274714033064305,
+    "measured": 0.05877007378472223,
+    "pred": 0.038677564685840646,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.00349594690418829,
+    "within_b": false,
+    "within_ci": false
+   }
+  },
+  "leak_mask - leak_nomask": {
+   "p_opt_post": {
+    "ci95": [
+     -0.02047068992393065,
+     0.028670249095971417
+    ],
+    "envelope": 0.0,
+    "measured": 0.004099779586020383,
+    "pred": 0.00011057440660378522,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.011163320994980025,
+    "within_b": null,
+    "within_ci": null
+   },
+   "p_opt_raw": {
+    "ci95": [
+     -0.006537140369922557,
+     0.00881578620325589
+    ],
+    "envelope": 0.0,
+    "measured": 0.0011393229166666667,
+    "pred": -0.00041710916769747394,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.003487716168373114,
+    "within_b": null,
+    "within_ci": null
+   },
+   "valid": {
+    "ci95": [
+     -0.022810004260412527,
+     0.01857823342707919
+    ],
+    "envelope": 0.0,
+    "measured": -0.0021158854166666665,
+    "pred": -0.004033906050835552,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.00940214395445064,
+    "within_b": true,
+    "within_ci": true
+   },
+   "w0": {
+    "ci95": [
+     -0.012897644577655194,
+     0.001748556035988529
+    ],
+    "envelope": 0.0,
+    "measured": -0.005574544270833333,
+    "pred": -0.004931362453524925,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0033271696078245624,
+    "within_b": true,
+    "within_ci": true
+   },
+   "w2": {
+    "ci95": [
+     0.0009497627294910195,
+     0.014593857062175647
+    ],
+    "envelope": 0.0,
+    "measured": 0.007771809895833333,
+    "pred": 0.006413737517416714,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.00309952165667529,
+    "within_b": true,
+    "within_ci": true
+   }
+  },
+  "leak_nomask - merged": {
+   "p_opt_post": {
+    "ci95": [
+     -0.022345491734577526,
+     0.028135488316805173
+    ],
+    "envelope": 0.0,
+    "measured": 0.0028949982911138246,
+    "pred": -0.0009271517764481938,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.011467737403767083,
+    "within_b": null,
+    "within_ci": null
+   },
+   "p_opt_raw": {
+    "ci95": [
+     -0.007416777883001771,
+     0.008935875105223992
+    ],
+    "envelope": 0.0,
+    "measured": 0.000759548611111111,
+    "pred": -0.0013150971389649217,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.003714823486648288,
+    "within_b": null,
+    "within_ci": null
+   },
+   "valid": {
+    "ci95": [
+     -0.020254915750057837,
+     0.023510124083391145
+    ],
+    "envelope": 0.0,
+    "measured": 0.0016276041666666529,
+    "pred": -0.00863411293940769,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.009942080834495453,
+    "within_b": true,
+    "within_ci": true
+   },
+   "w0": {
+    "ci95": [
+     -0.003324943336208321,
+     0.007963615211208336
+    ],
+    "envelope": 0.0,
+    "measured": 0.002319335937500007,
+    "pred": -0.0025989624658997873,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0025644158444835656,
+    "within_b": true,
+    "within_ci": true
+   },
+   "w2": {
+    "ci95": [
+     -0.012262940646796002,
+     0.003772272244018246
+    ],
+    "envelope": 0.0,
+    "measured": -0.004245334201388879,
+    "pred": 0.006910944242081607,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.003642710788463028,
+    "within_b": false,
+    "within_ci": false
+   }
+  },
+  "merged - none": {
+   "p_opt_post": {
+    "ci95": [
+     -0.0497784280491074,
+     0.014603758331817911
+    ],
+    "envelope": 0.0050872494704641835,
+    "measured": -0.017587334858644745,
+    "pred": 0.0015020178312193193,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.014625667056093892,
+    "within_b": null,
+    "within_ci": null
+   },
+   "p_opt_raw": {
+    "ci95": [
+     -0.024375592170476995,
+     0.001155106059365878
+    ],
+    "envelope": 0.0017235516881433169,
+    "measured": -0.011610243055555558,
+    "pred": -0.0010422322780045564,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0057997951453527645,
+    "within_b": null,
+    "within_ci": null
+   },
+   "valid": {
+    "ci95": [
+     -0.06227573353834916,
+     -0.026265933128317473
+    ],
+    "envelope": 0.027805043302578103,
+    "measured": -0.044270833333333315,
+    "pred": -0.014072609954036142,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.00818032721718121,
+    "within_b": true,
+    "within_ci": false
+   },
+   "w0": {
+    "ci95": [
+     -0.02422956255521623,
+     -0.009244829805894896
+    ],
+    "envelope": 0.009646746884359889,
+    "measured": -0.016737196180555563,
+    "pred": -0.019052087147389415,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.003404073773130698,
+    "within_b": true,
+    "within_ci": true
+   },
+   "w2": {
+    "ci95": [
+     0.03157570681987845,
+     0.0444876612356771
+    ],
+    "envelope": 0.007083996566977169,
+    "measured": 0.038031684027777776,
+    "pred": 0.023963393698631943,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0029332018209447196,
+    "within_b": false,
+    "within_ci": false
+   }
+  },
+  "none_C - none": {
+   "p_opt_post": {
+    "ci95": [
+     -0.023054639000941332,
+     0.025545702840388852
+    ],
+    "envelope": 0.0,
+    "measured": 0.001245531919723759,
+    "pred": 0.0,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.011040513821292636,
+    "within_b": null,
+    "within_ci": null
+   },
+   "p_opt_raw": {
+    "ci95": [
+     -0.009852221248346848,
+     0.009852221248346844
+    ],
+    "envelope": 0.0,
+    "measured": -8.673617379884035e-19,
+    "pred": 0.0,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0044762477275542235,
+    "within_b": null,
+    "within_ci": null
+   },
+   "valid": {
+    "ci95": [
+     -0.02010140603153976,
+     0.013590989364873102
+    ],
+    "envelope": 0.0,
+    "measured": -0.0032552083333333287,
+    "pred": 0.0,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.007653883552115597,
+    "within_b": true,
+    "within_ci": true
+   },
+   "w0": {
+    "ci95": [
+     -0.01094054838853905,
+     0.006708777555205707
+    ],
+    "envelope": 0.0,
+    "measured": -0.0021158854166666713,
+    "pred": 0.0,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.004009387992672593,
+    "within_b": true,
+    "within_ci": true
+   },
+   "w2": {
+    "ci95": [
+     -0.008724971677853856,
+     0.01263122167785385
+    ],
+    "envelope": 0.0,
+    "measured": 0.0019531249999999965,
+    "pred": 0.0,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.004851475092164404,
+    "within_b": true,
+    "within_ci": true
+   }
+  },
+  "none_aa - none": {
+   "p_opt_post": {
+    "ci95": [
+     -0.033007816146622355,
+     0.0031732093549643927
+    ],
+    "envelope": 0.0,
+    "measured": -0.014917303395828982,
+    "pred": 0.0,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.00821922433021053,
+    "within_b": null,
+    "within_ci": null
+   },
+   "p_opt_raw": {
+    "ci95": [
+     -0.013222660703284466,
+     0.0006358551477289084
+    ],
+    "envelope": 0.0,
+    "measured": -0.006293402777777779,
+    "pred": 0.0,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0031482316790125793,
+    "within_b": null,
+    "within_ci": null
+   },
+   "valid": {
+    "ci95": [
+     -0.023371400425741554,
+     0.008614455981297071
+    ],
+    "envelope": 0.0,
+    "measured": -0.007378472222222242,
+    "pred": 0.0,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.007266209997055571,
+    "within_b": true,
+    "within_ci": true
+   },
+   "w0": {
+    "ci95": [
+     -0.008475935729050706,
+     0.006197289895717364
+    ],
+    "envelope": 0.0,
+    "measured": -0.0011393229166666713,
+    "pred": 0.0,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.003333308865235818,
+    "within_b": true,
+    "within_ci": true
+   },
+   "w2": {
+    "ci95": [
+     -3.004204138927491e-05,
+     0.013050875374722612
+    ],
+    "envelope": 0.0,
+    "measured": 0.006510416666666669,
+    "pred": 0.0,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0029715850559091064,
+    "within_b": true,
+    "within_ci": true
+   }
+  },
+  "runtime_twirl - none": {
+   "p_opt_post": {
+    "ci95": [
+     -0.07309287872569965,
+     -0.005815315320652881
+    ],
+    "envelope": 0.021028904462707575,
+    "measured": -0.03945409702317627,
+    "pred": 0.0015020178312193193,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.015283408315549018,
+    "within_b": null,
+    "within_ci": null
+   },
+   "p_opt_raw": {
+    "ci95": [
+     -0.040687969798452475,
+     -0.019641891312658637
+    ],
+    "envelope": 0.02329375645862427,
+    "measured": -0.030164930555555556,
+    "pred": -0.0010422322780045564,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.004781026462015865,
+    "within_b": null,
+    "within_ci": null
+   },
+   "valid": {
+    "ci95": [
+     -0.1775508265506188,
+     -0.14753597900493673
+    ],
+    "envelope": 0.16797681971146441,
+    "measured": -0.16254340277777776,
+    "pred": -0.014072609954036142,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.006818456961763304,
+    "within_b": true,
+    "within_ci": false
+   },
+   "w0": {
+    "ci95": [
+     0.008663040217380243,
+     0.025082619504841967
+    ],
+    "envelope": 0.05555577293939566,
+    "measured": 0.016872829861111105,
+    "pred": -0.019052087147389415,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.003730027098469269,
+    "within_b": true,
+    "within_ci": false
+   },
+   "w2": {
+    "ci95": [
+     0.061232911986634,
+     0.07722194912447708
+    ],
+    "envelope": 0.04910309741995042,
+    "measured": 0.06922743055555554,
+    "pred": 0.023963393698631943,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0036322210672065174,
+    "within_b": true,
+    "within_ci": false
+   }
+  },
+  "runtime_twirl - none_C": {
+   "p_opt_post": {
+    "ci95": [
+     -0.06479484612902559,
+     -0.016604411756774483
+    ],
+    "envelope": 0.021028904462707575,
+    "measured": -0.04069962894290003,
+    "pred": 0.0015020178312193193,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.01094739535943914,
+    "within_b": null,
+    "within_ci": null
+   },
+   "p_opt_raw": {
+    "ci95": [
+     -0.03687521826442819,
+     -0.023454642846682923
+    ],
+    "envelope": 0.02329375645862427,
+    "measured": -0.030164930555555556,
+    "pred": -0.0010422322780045564,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.0030487449835859305,
+    "within_b": null,
+    "within_ci": null
+   },
+   "valid": {
+    "ci95": [
+     -0.17270876986218972,
+     -0.14586761902669917
+    ],
+    "envelope": 0.16797681971146441,
+    "measured": -0.15928819444444445,
+    "pred": -0.014072609954036142,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.006097489967171868,
+    "within_b": true,
+    "within_ci": false
+   },
+   "w0": {
+    "ci95": [
+     0.009876633982812189,
+     0.028100796572743357
+    ],
+    "envelope": 0.05555577293939566,
+    "measured": 0.018988715277777773,
+    "pred": -0.019052087147389415,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.004139973328017076,
+    "within_b": true,
+    "within_ci": false
+   },
+   "w2": {
+    "ci95": [
+     0.05858785049992221,
+     0.07596076061118892
+    ],
+    "envelope": 0.04910309741995042,
+    "measured": 0.06727430555555557,
+    "pred": 0.023963393698631943,
+    "pred_label": "1013-m\u00e1solat (valid/w0/w2); p_opt: nincs \u00e9rt\u00e9kelve",
+    "se": 0.003946594754944733,
+    "within_b": true,
+    "within_ci": false
+   }
+  }
+ },
+ "decisions": {
+  "H1_desc": {
+   "s": 0.266257225433526,
+   "s_status": "\u00e9rtelmezett",
+   "total_ci95_pt": [
+    -10.01687818596007,
+    -5.0004829251510445
+   ],
+   "total_explicit_minus_merged_pt": -7.508680555555558
+  },
+  "H1a": {
+   "ci95_pt": [
+    -3.590736119586417,
+    -0.4077447831913616
+   ],
+   "mean_pt": -1.999240451388889,
+   "name": "\u0394_imp = explicit \u2212 explicit_delay (\u00e9rv.)",
+   "se_pt": 0.7230784498852919,
+   "verdict": "impulzushat\u00e1s kimutatva"
+  },
+  "H1b": {
+   "ci95_pt": [
+    -6.7281476154518876,
+    -4.29073259288145
+   ],
+   "mean_pt": -5.509440104166669,
+   "name": "\u0394_id\u0151 = explicit_delay \u2212 merged (\u00e9rv.)",
+   "se_pt": 0.5537062750046426,
+   "verdict": "id\u0151hat\u00e1s kimutatva"
+  },
+  "H1c": {
+   "ci95_pt": [
+    2.1891555328702745,
+    4.831243772685285
+   ],
+   "mean_pt": 3.51019965277778,
+   "name": "D = explicit + merged \u2212 2\u00b7explicit_delay",
+   "se_pt": 0.6002017809666085,
+   "verdict": "f\u0151leg id\u0151"
+  },
+  "H2": {
+   "M_pt": -7.910156250000002,
+   "M_se_pt": 0.9359485191510128,
+   "SD_d_pt": 0.5,
+   "ci95_pt": [
+    -10.245706235763215,
+    -5.574606264236788
+   ],
+   "delta_e_pt": -11.93576388888889,
+   "delta_m_pt": -4.427083333333331,
+   "delta_rt_pt": -16.091579861111114,
+   "lambda_ci95": [
+    1.223347625194955,
+    2.1120655352099695
+   ],
+   "lambda_desc": 1.5534682080924855,
+   "name": "Runtime-twirl besorol\u00e1s (M = \u0394_rt \u2212 (\u0394_m+\u0394_e)/2)",
+   "note": "\u03bb\u22480,72 (Q1 Runtime-szer\u0171 50%) mellett a 0,5-\u00f6s v\u00e1g\u00e1s az eg\u00e9szen explicit \u00e9s a f\u00e9lig esetet nem v\u00e1lasztja sz\u00e9t",
+   "verdict": "explicit-szer\u0171"
+  },
+  "H3": {
+   "E_mean": 0.002780490451388886,
+   "E_se": 0.0036157421231031,
+   "detection_2se_pt": 0.72314842462062,
+   "interpretable": true,
+   "n_qubits": 12,
+   "name": "sziv\u00e1rg\u00e1s (kiegyens\u00falyozott, azonos \u00e1ramk\u00f6r)",
+   "reading": "E ~ L*(2*r2-1); r2 ~ 1/2 eset\u00e9n a pr\u00f3ba vak",
+   "significant_2se": false,
+   "unmasked_consistency_mean": 0.001627604166666667,
+   "unmasked_consistency_se": 0.003443188026603377,
+   "verdict": "nincs kimutathat\u00f3 sziv\u00e1rg\u00e1s"
+  },
+  "H4": {
+   "AA_pt": 0.737847222222221,
+   "C_minus_A_pt": 0.3255208333333315,
+   "holds": true,
+   "name": "sodr\u00f3d\u00e1s",
+   "rule": "|C\u2212A|<2 pont \u00e9s |none_aa\u2212none|<2 pont"
+  }
+ },
+ "df": 11,
+ "t975": 2.201
+}

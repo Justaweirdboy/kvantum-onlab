@@ -1,0 +1,94 @@
+rámpák (JSON-ból; a megadott számokkal egyeznek): {'cp_seq_r3': (2.01, 0.235, 3, None), 'pen_r3_lam0.5gmax': (2.6, 0.85, 3, '0.5gmax'), 'pen_r6_lam0.5gmax': (3.2, 0.9, 6, '0.5gmax'), 'pen_r3_lamgmax+1': (1.94, 0.58, 3, 'gmax+1')}
+horgony cp_seq_r3_seed1013: a hw5 qpy-jából betöltve, megegyezik a frissen épített áramkörrel (QuantumCircuit ==), a QPY-fájl bájtra azonos
+horgony pen_r3_seed1013: a hw5 qpy-jából betöltve, megegyezik a frissen épített áramkörrel (QuantumCircuit ==), a QPY-fájl bájtra azonos
+csomag: 67 áramkör, becsült elszámolt idő 47.4 s (modellidő 36.7 s; keret 200 s) [47s]
+a hw5 mért aránya (23 s elszámolt / 20,0 s modell = 1,15) szerint: 42.2 s
+
+CZ és áramkörhossz karonként (a 15 új példányon; legjobb a 10 fordítómagból, FakeKingston):
+  cp_seq_r3            CZ min/med/max 393/393/393   hossz [us] min/med/max 16.0/16.0/16.0   mélység min/med/max 405/409/411
+  pen_r3_lam0.5gmax    CZ min/med/max 338/338/338   hossz [us] min/med/max 16.1/16.1/16.1   mélység min/med/max 394/396/397
+  pen_r6_lam0.5gmax    CZ min/med/max 682/682/682   hossz [us] min/med/max 27.4/27.5/27.5   mélység min/med/max 723/729/734
+  pen_r3_lamgmax+1     CZ min/med/max 338/338/338   hossz [us] min/med/max 16.1/16.1/16.1   mélység min/med/max 391/395/400
+  horgony cp_seq_r3_seed1013: CZ 393, hossz 16.0 us, mélység 406
+  horgony pen_r3_seed1013: CZ 338, hossz 16.1 us, mélység 399
+   1 spam12_zeros                 CZ    0  hossz   2.3 us  ideális P(opt) nan valid nan utószűrt nan
+   2 spam12_ones                  CZ    0  hossz   2.3 us  ideális P(opt) nan valid nan utószűrt nan
+   3 cp_seq_r3_seed1039           CZ  393  hossz  16.0 us  ideális P(opt) 0.1525 valid 1.000 utószűrt 0.1525
+   4 pen_r3_lam0.5gmax_seed1039   CZ  338  hossz  16.1 us  ideális P(opt) 0.0145 valid 0.128 utószűrt 0.1134
+   5 pen_r6_lam0.5gmax_seed1039   CZ  682  hossz  27.5 us  ideális P(opt) 0.0661 valid 0.301 utószűrt 0.2199
+   6 pen_r3_lamgmax+1_seed1039    CZ  338  hossz  16.1 us  ideális P(opt) 0.0131 valid 0.294 utószűrt 0.0446
+   7 pen_r3_lam0.5gmax_seed1040   CZ  338  hossz  16.1 us  ideális P(opt) 0.0049 valid 0.054 utószűrt 0.0902
+   8 pen_r6_lam0.5gmax_seed1040   CZ  682  hossz  27.5 us  ideális P(opt) 0.0260 valid 0.108 utószűrt 0.2404
+   9 pen_r3_lamgmax+1_seed1040    CZ  338  hossz  16.1 us  ideális P(opt) 0.0079 valid 0.241 utószűrt 0.0327
+  10 cp_seq_r3_seed1040           CZ  393  hossz  16.0 us  ideális P(opt) 0.1155 valid 1.000 utószűrt 0.1155
+  11 pen_r6_lam0.5gmax_seed1041   CZ  682  hossz  27.5 us  ideális P(opt) 0.0253 valid 0.137 utószűrt 0.1840
+  12 pen_r3_lamgmax+1_seed1041    CZ  338  hossz  16.1 us  ideális P(opt) 0.0081 valid 0.274 utószűrt 0.0295
+  13 cp_seq_r3_seed1041           CZ  393  hossz  16.0 us  ideális P(opt) 0.0995 valid 1.000 utószűrt 0.0995
+  14 pen_r3_lam0.5gmax_seed1041   CZ  338  hossz  16.1 us  ideális P(opt) 0.0061 valid 0.067 utószűrt 0.0904
+  15 pen_r3_lamgmax+1_seed1044    CZ  338  hossz  16.1 us  ideális P(opt) 0.0111 valid 0.313 utószűrt 0.0355
+  16 cp_seq_r3_seed1044           CZ  393  hossz  16.0 us  ideális P(opt) 0.1157 valid 1.000 utószűrt 0.1157
+  17 pen_r3_lam0.5gmax_seed1044   CZ  338  hossz  16.1 us  ideális P(opt) 0.0088 valid 0.106 utószűrt 0.0830
+  18 pen_r6_lam0.5gmax_seed1044   CZ  682  hossz  27.5 us  ideális P(opt) 0.0539 valid 0.270 utószűrt 0.1993
+  19 pen_r3_lamgmax+1_seed1045    CZ  338  hossz  16.1 us  ideális P(opt) 0.0120 valid 0.285 utószűrt 0.0421
+  20 pen_r6_lam0.5gmax_seed1045   CZ  682  hossz  27.5 us  ideális P(opt) 0.0658 valid 0.285 utószűrt 0.2306
+  21 pen_r3_lam0.5gmax_seed1045   CZ  338  hossz  16.1 us  ideális P(opt) 0.0118 valid 0.098 utószűrt 0.1211
+  22 cp_seq_r3_seed1045           CZ  393  hossz  16.0 us  ideális P(opt) 0.1499 valid 1.000 utószűrt 0.1499
+  23 cp_seq_r3_seed1047           CZ  393  hossz  16.0 us  ideális P(opt) 0.1223 valid 1.000 utószűrt 0.1223
+  24 pen_r3_lamgmax+1_seed1047    CZ  338  hossz  16.1 us  ideális P(opt) 0.0106 valid 0.274 utószűrt 0.0386
+  25 pen_r6_lam0.5gmax_seed1047   CZ  682  hossz  27.5 us  ideális P(opt) 0.0408 valid 0.192 utószűrt 0.2126
+  26 pen_r3_lam0.5gmax_seed1047   CZ  338  hossz  16.1 us  ideális P(opt) 0.0087 valid 0.098 utószűrt 0.0890
+  27 pen_r3_lam0.5gmax_seed1048   CZ  338  hossz  16.1 us  ideális P(opt) 0.0054 valid 0.043 utószűrt 0.1239
+  28 cp_seq_r3_seed1048           CZ  393  hossz  16.0 us  ideális P(opt) 0.1334 valid 1.000 utószűrt 0.1334
+  29 pen_r3_lamgmax+1_seed1048    CZ  338  hossz  16.1 us  ideális P(opt) 0.0078 valid 0.216 utószűrt 0.0361
+  30 pen_r6_lam0.5gmax_seed1048   CZ  682  hossz  27.5 us  ideális P(opt) 0.0246 valid 0.093 utószűrt 0.2638
+  31 pen_r6_lam0.5gmax_seed1050   CZ  682  hossz  27.5 us  ideális P(opt) 0.0630 valid 0.368 utószűrt 0.1712
+  32 pen_r3_lam0.5gmax_seed1050   CZ  338  hossz  16.1 us  ideális P(opt) 0.0180 valid 0.167 utószűrt 0.1079
+  33 cp_seq_r3_seed1050           CZ  393  hossz  16.0 us  ideális P(opt) 0.1368 valid 1.000 utószűrt 0.1368
+  34 pen_r3_lamgmax+1_seed1050    CZ  338  hossz  16.1 us  ideális P(opt) 0.0148 valid 0.330 utószűrt 0.0448
+  35 cp_seq_r3_seed1013           CZ  393  hossz  16.0 us  ideális P(opt) 0.1835 valid 1.000 utószűrt 0.1835
+  36 pen_r3_seed1013              CZ  338  hossz  16.1 us  ideális P(opt) 0.0129 valid 0.539 utószűrt 0.0238
+  37 cp_seq_r3_seed1051           CZ  393  hossz  16.0 us  ideális P(opt) 0.1188 valid 1.000 utószűrt 0.1188
+  38 pen_r3_lam0.5gmax_seed1051   CZ  338  hossz  16.1 us  ideális P(opt) 0.0079 valid 0.093 utószűrt 0.0849
+  39 pen_r6_lam0.5gmax_seed1051   CZ  682  hossz  27.5 us  ideális P(opt) 0.0310 valid 0.150 utószűrt 0.2068
+  40 pen_r3_lamgmax+1_seed1051    CZ  338  hossz  16.1 us  ideális P(opt) 0.0103 valid 0.256 utószűrt 0.0403
+  41 pen_r3_lam0.5gmax_seed1057   CZ  338  hossz  16.1 us  ideális P(opt) 0.0091 valid 0.067 utószűrt 0.1352
+  42 pen_r6_lam0.5gmax_seed1057   CZ  682  hossz  27.4 us  ideális P(opt) 0.0729 valid 0.211 utószűrt 0.3447
+  43 pen_r3_lamgmax+1_seed1057    CZ  338  hossz  16.1 us  ideális P(opt) 0.0110 valid 0.265 utószűrt 0.0414
+  44 cp_seq_r3_seed1057           CZ  393  hossz  16.0 us  ideális P(opt) 0.1750 valid 1.000 utószűrt 0.1750
+  45 pen_r6_lam0.5gmax_seed1060   CZ  682  hossz  27.5 us  ideális P(opt) 0.0525 valid 0.155 utószűrt 0.3383
+  46 pen_r3_lamgmax+1_seed1060    CZ  338  hossz  16.1 us  ideális P(opt) 0.0117 valid 0.225 utószűrt 0.0518
+  47 cp_seq_r3_seed1060           CZ  393  hossz  16.0 us  ideális P(opt) 0.1783 valid 1.000 utószűrt 0.1783
+  48 pen_r3_lam0.5gmax_seed1060   CZ  338  hossz  16.1 us  ideális P(opt) 0.0094 valid 0.069 utószűrt 0.1364
+  49 pen_r3_lamgmax+1_seed1061    CZ  338  hossz  16.1 us  ideális P(opt) 0.0087 valid 0.256 utószűrt 0.0340
+  50 cp_seq_r3_seed1061           CZ  393  hossz  16.0 us  ideális P(opt) 0.1054 valid 1.000 utószűrt 0.1054
+  51 pen_r3_lam0.5gmax_seed1061   CZ  338  hossz  16.1 us  ideális P(opt) 0.0053 valid 0.075 utószűrt 0.0701
+  52 pen_r6_lam0.5gmax_seed1061   CZ  682  hossz  27.5 us  ideális P(opt) 0.0304 valid 0.162 utószűrt 0.1880
+  53 pen_r3_lamgmax+1_seed1062    CZ  338  hossz  16.1 us  ideális P(opt) 0.0091 valid 0.305 utószűrt 0.0298
+  54 pen_r6_lam0.5gmax_seed1062   CZ  682  hossz  27.5 us  ideális P(opt) 0.0529 valid 0.247 utószűrt 0.2144
+  55 pen_r3_lam0.5gmax_seed1062   CZ  338  hossz  16.1 us  ideális P(opt) 0.0076 valid 0.089 utószűrt 0.0855
+  56 cp_seq_r3_seed1062           CZ  393  hossz  16.0 us  ideális P(opt) 0.1073 valid 1.000 utószűrt 0.1073
+  57 cp_seq_r3_seed1063           CZ  393  hossz  16.0 us  ideális P(opt) 0.1265 valid 1.000 utószűrt 0.1265
+  58 pen_r3_lamgmax+1_seed1063    CZ  338  hossz  16.1 us  ideális P(opt) 0.0111 valid 0.316 utószűrt 0.0352
+  59 pen_r6_lam0.5gmax_seed1063   CZ  682  hossz  27.5 us  ideális P(opt) 0.0593 valid 0.287 utószűrt 0.2066
+  60 pen_r3_lam0.5gmax_seed1063   CZ  338  hossz  16.1 us  ideális P(opt) 0.0106 valid 0.110 utószűrt 0.0961
+  61 pen_r3_lam0.5gmax_seed1064   CZ  338  hossz  16.1 us  ideális P(opt) 0.0101 valid 0.078 utószűrt 0.1304
+  62 cp_seq_r3_seed1064           CZ  393  hossz  16.0 us  ideális P(opt) 0.1720 valid 1.000 utószűrt 0.1720
+  63 pen_r3_lamgmax+1_seed1064    CZ  338  hossz  16.1 us  ideális P(opt) 0.0120 valid 0.252 utószűrt 0.0477
+  64 pen_r6_lam0.5gmax_seed1064   CZ  682  hossz  27.5 us  ideális P(opt) 0.0626 valid 0.185 utószűrt 0.3388
+  65 spam12_onehot0               CZ    0  hossz   2.3 us  ideális P(opt) nan valid nan utószűrt nan
+  66 spam12_onehot1               CZ    0  hossz   2.3 us  ideális P(opt) nan valid nan utószűrt nan
+  67 spam12_onehot2               CZ    0  hossz   2.3 us  ideális P(opt) nan valid nan utószűrt nan
+run_ibm_hw6.py --budget-s 200: exit 0 -> dry_run.txt [83s]
+
+ÖSSZESEN: 1 job, 137216 minta, modellidő 36.7 s, becsült ELSZÁMOLT idő 47 s; a legrosszabb eset (minden job az időkorlátig fut): 115 s.
+A becslés szabálya: elszámolt ~ max(1.047 x modell + 3.95 s, 1.29 x modell), modell = minták x (áramkörhossz + 250 us). EGYETLEN mért jobból kalibrálva (első futás: modell 16,27 s -> elszámolt 21 s); tájékoztató érték.
+Napi keret (--budget-s): 200 s -> BELEFÉR.
+
+Semmit nem küldtem be. Valódi gépre fordítás beküldés nélkül: --real-dryrun; tényleges beküldés: --submit (megerősítést kér: 'igen')
+run_ibm_hw6.py --selftest: exit 1 -> selftest_on_hw2_package.txt [478s]
+selftest 4 OK: elszámolási szabály: 16,27 s modell -> 21,0 s (az első futás mért jobja); kis jobnál a fix tag dominál
+selftest 5 OK: W + várakozás: ugyanaz a W-áramkör + késleltetés a mérés előtt, a hossza 16 dt-n belül egyezik a KM r=3 / r=4 áramkörökével; a SPAM-áramkörök az elrendezés szerinti fizikai qubiteken mérnek
+selftest 6 OK: régióválasztás (12-es gyűrű és 15 qubites régió): a rögzített marad (a legrosszabb helyezésű is), hibás élnél a legjobb használható jelöltre vált, --ring auto a legjobbat adja; a 12-es gyűrű pontszáma == a v3-é
+selftest 7 OK: a --submit megerősítése: csak az 'igen' válasz küld; üres / EOF / más válasz megszakít; --yes kihagyja; napi keret vagy időkorlát fölött nem küld; karonként és összesen kiírja a becsült elszámolt időt
+selftest 8 OK: karonkénti Sampler-beállítások (DD ki / XpXm / XY4, twirling be / ki) beállítva és visszaolvasva; a submission.json karnévvel rögzíti a jobokat; --fetch ellenőrzések: áramkör- és mintaszám, mentett sorrend, DD, DD-sorozat, twirling, kar (hibás esetben megáll)
+selftest 9 OK: karok összevetése: különbség, binomiális SE, A/A különbség, 'kimutatható' jelölés

@@ -1,0 +1,14 @@
+[02:09:22] d3A T2_3 r=1: lam=0.5gmax dg=0.680 db=0.610 selP=0.0206 int=True edge=False [6s]
+[02:09:34] d3A T2_3 r=2: lam=0.75gmax dg=0.760 db=0.590 selP=0.0340 int=True edge=False [11s]
+[02:09:51] d3A T2_3 r=3: lam=0.75gmax dg=0.800 db=0.570 selP=0.0574 int=True edge=False [17s]
+[02:10:12] d3A T2_3 r=4: lam=0.75gmax dg=0.840 db=0.560 selP=0.0866 int=True edge=False [22s]
+[02:10:37] d3A T2_3 r=5: lam=0.75gmax dg=0.880 db=0.530 selP=0.1143 int=True edge=False [25s]
+[02:11:07] d3A T2_3 r=6: lam=0.75gmax dg=0.880 db=0.500 selP=0.1344 int=True edge=False [30s]
+[02:11:08] d3A T2_3 eval kesz
+[02:11:31] d3A T2_4 r=1: lam=0.5gmax dg=0.620 db=0.580 selP=0.0038 int=True edge=False [23s]
+[02:12:11] d3A T2_4 r=2: lam=1.25gmax dg=1.420 db=0.550 selP=0.0077 int=True edge=False [40s]
+[02:13:17] d3A T2_4 r=3: lam=0.75gmax dg=0.840 db=0.570 selP=0.0123 int=True edge=False [66s]
+[02:14:50] d3A T2_4 r=4: lam=0.75gmax dg=0.880 db=0.570 selP=0.0206 int=True edge=False [93s]
+[02:16:13] d3A T2_4 r=5: lam=0.75gmax dg=0.920 db=0.530 selP=0.0293 int=True edge=False [83s]
+[02:18:00] d3A T2_4 r=6: lam=0.75gmax dg=0.940 db=0.490 selP=0.0374 int=True edge=False [107s]
+[02:18:00] d3A T2_4 eval kesz

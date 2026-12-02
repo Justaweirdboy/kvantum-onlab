@@ -1,0 +1,37 @@
+m=2 p= 4 N=     81 rand  1.466 | LS  43.7 (evals    23, locmin    4.9) | r4: Q  18.0 H  42.5 r8: Q  27.9 H  46.2 r12: Q  36.6 H  51.0 r24: Q  56.4 H  64.7 |     0s
+m=2 p= 5 N=    243 rand  0.566 | LS  37.9 (evals    33, locmin    8.2) | r4: Q  11.4 H  36.9 r8: Q  20.2 H  39.7 r12: Q  28.0 H  43.5 r24: Q  46.6 H  55.6 |     0s
+m=2 p= 6 N=    729 rand  0.206 | LS  37.1 (evals    46, locmin   12.4) | r4: Q   7.1 H  36.9 r8: Q  19.7 H  39.9 r12: Q  28.9 H  45.2 r24: Q  50.0 H  60.6 |     0s
+m=2 p= 7 N=   2187 rand  0.069 | LS  27.2 (evals    60, locmin   20.6) | r4: Q   3.0 H  27.3 r8: Q   9.7 H  30.0 r12: Q  15.8 H  33.7 r24: Q  32.0 H  44.1 |     0s
+m=2 p= 8 N=   6561 rand  0.022 | LS  20.5 (evals    77, locmin   35.0) | r4: Q   1.5 H  20.8 r8: Q   6.6 H  23.5 r12: Q  12.2 H  26.2 r24: Q  24.9 H  36.0 |     1s
+m=2 p= 9 N=  19683 rand  0.007 | LS  16.3 (evals    94, locmin   54.8) | r4: Q   0.6 H  17.3 r8: Q   3.1 H  19.8 r12: Q   7.2 H  21.1 r24: Q  17.8 H  29.5 |     2s
+m=2 p=10 N=  59049 rand  0.003 | LS  12.5 (evals   108, locmin  114.6) | r4: Q   0.3 H  13.9 r8: Q   1.9 H  15.8 r12: Q   4.9 H  17.3 r24: Q  12.9 H  24.7 |     6s
+m=2 p=11 N= 177147 rand  0.001 | LS  11.0 (evals   133, locmin  192.1) | r4: Q   0.1 H  11.4 r8: Q   1.0 H  13.0 r12: Q   2.8 H  14.6 r24: Q   8.9 H  21.6 |    22s
+m=2 p=12 N= 531441 rand  0.000 | LS  14.5 (evals   162, locmin  202.6) | r4: Q   0.1 H  14.2 r8: Q   0.7 H  15.7 r12: Q   2.0 H  16.4 r24: Q   7.3 H  22.1 |    86s
+m=3 p= 4 N=    256 rand  1.221 | LS  46.7 (evals    35, locmin    8.2) | r4: Q  15.4 H  47.5 r8: Q  25.7 H  49.2 r12: Q  32.1 H  52.1 r24: Q  47.1 H  57.7 |    86s
+m=3 p= 5 N=   1024 rand  0.244 | LS  27.0 (evals    52, locmin   16.8) | r4: Q   5.2 H  26.8 r8: Q  10.2 H  28.3 r12: Q  14.6 H  31.2 r24: Q  28.6 H  40.5 |    86s
+m=3 p= 6 N=   4096 rand  0.044 | LS   8.6 (evals    60, locmin   73.1) | r4: Q   2.0 H   7.9 r8: Q   4.2 H   9.9 r12: Q   6.3 H  12.1 r24: Q  14.1 H  17.8 |    87s
+m=3 p= 7 N=  16384 rand  0.018 | LS   9.8 (evals    83, locmin  140.6) | r4: Q   1.0 H   9.4 r8: Q   2.7 H  10.2 r12: Q   4.5 H  11.2 r24: Q  11.1 H  16.4 |    88s
+m=3 p= 8 N=  65536 rand  0.003 | LS   6.4 (evals   106, locmin  344.6) | r4: Q   0.2 H   6.0 r8: Q   1.0 H   6.4 r12: Q   2.0 H   7.1 r24: Q   6.1 H  10.9 |    95s
+m=3 p= 9 N= 262144 rand  0.001 | LS   5.0 (evals   140, locmin  477.4) | r4: Q   0.1 H   5.0 r8: Q   0.3 H   5.5 r12: Q   0.7 H   6.3 r24: Q   2.6 H   9.1 |   123s
+
+exponents: slope of mean log2 P(opt) vs p (bits per added pair; more negative = decays faster)
+  m=2 p_rand  geo-mean slope -1.532  arith-mean slope -1.523
+  m=2 ls      geo-mean slope -0.277  arith-mean slope -0.260
+  m=2 q4      geo-mean slope -1.093  arith-mean slope -1.074
+  m=2 q8      geo-mean slope -0.741  arith-mean slope -0.709
+  m=2 q12     geo-mean slope -0.581  arith-mean slope -0.553
+  m=2 q24     geo-mean slope -0.424  arith-mean slope -0.396
+  m=2 h4      geo-mean slope -0.264  arith-mean slope -0.248
+  m=2 h8      geo-mean slope -0.254  arith-mean slope -0.239
+  m=2 h12     geo-mean slope -0.258  arith-mean slope -0.245
+  m=2 h24     geo-mean slope -0.238  arith-mean slope -0.225
+  m=3 p_rand  geo-mean slope -2.105  arith-mean slope -2.113
+  m=3 ls      geo-mean slope -0.672  arith-mean slope -0.634
+  m=3 q4      geo-mean slope -1.622  arith-mean slope -1.563
+  m=3 q8      geo-mean slope -1.252  arith-mean slope -1.212
+  m=3 q12     geo-mean slope -1.104  arith-mean slope -1.051
+  m=3 q24     geo-mean slope -0.878  arith-mean slope -0.801
+  m=3 h4      geo-mean slope -0.683  arith-mean slope -0.642
+  m=3 h8      geo-mean slope -0.670  arith-mean slope -0.634
+  m=3 h12     geo-mean slope -0.666  arith-mean slope -0.620
+  m=3 h24     geo-mean slope -0.609  arith-mean slope -0.546

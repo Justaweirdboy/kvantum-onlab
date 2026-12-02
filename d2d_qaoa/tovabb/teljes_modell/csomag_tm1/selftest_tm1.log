@@ -1,0 +1,156 @@
+{
+ "prediction_hash": "bf6fd21888bbe679ff98f0933f6e3eba7e6f3991adbbb1e5aa0c2703ff88e9e7",
+ "n_instances": 86,
+ "shots": 624,
+ "km_plus_0.5pt": {
+  "want": "a KM jobb",
+  "fraction": 1.0,
+  "verdicts": [
+   "a KM jobb",
+   "a KM jobb",
+   "a KM jobb",
+   "a KM jobb",
+   "a KM jobb",
+   "a KM jobb",
+   "a KM jobb",
+   "a KM jobb",
+   "a KM jobb",
+   "a KM jobb"
+  ],
+  "means": [
+   0.003875968992248062,
+   0.0037641621943947526,
+   0.002962880143112701,
+   0.003875968992248062,
+   0.003670989862850328,
+   0.004453637447823494,
+   0.0033542039355992847,
+   0.004528175313059034,
+   0.0029256112104949312,
+   0.003447376267143709
+  ]
+ },
+ "pen_plus_0.5pt": {
+  "want": "a büntetőtagos jobb",
+  "fraction": 1.0,
+  "verdicts": [
+   "a büntetőtagos jobb",
+   "a büntetőtagos jobb",
+   "a büntetőtagos jobb",
+   "a büntetőtagos jobb",
+   "a büntetőtagos jobb",
+   "a büntetőtagos jobb",
+   "a büntetőtagos jobb",
+   "a büntetőtagos jobb",
+   "a büntetőtagos jobb",
+   "a büntetőtagos jobb"
+  ],
+  "means": [
+   -0.007696034585569469,
+   -0.0074537865235539645,
+   -0.005664877757901013,
+   -0.007099731663685153,
+   -0.005664877757901013,
+   -0.00762149672033393,
+   -0.006056201550387597,
+   -0.008124627310673822,
+   -0.00648479427549195,
+   -0.006410256410256411
+  ]
+ },
+ "sign_sentence": {
+  "delta0": [
+   {
+    "mean_pt": -0.007453786523553961,
+    "ci_pt": [
+     -0.18240585788755992,
+     0.16749828484045198
+    ],
+    "sentence": "„a sáv előjelét ez a futás nem tudja eldönteni”"
+   },
+   {
+    "mean_pt": 0.03167859272510434,
+    "ci_pt": [
+     -0.14070738302931152,
+     0.20406456847952018
+    ],
+    "sentence": "„a sáv előjelét ez a futás nem tudja eldönteni”"
+   },
+   {
+    "mean_pt": 0.03354203935599285,
+    "ci_pt": [
+     -0.17662328587462997,
+     0.24370736458661565
+    ],
+    "sentence": "„a sáv előjelét ez a futás nem tudja eldönteni”"
+   }
+  ],
+  "fraction_covering_band_at_true_delta0": 0.5,
+  "delta_plus_0_5pt": [
+   {
+    "mean_pt": 0.4677251043530114,
+    "ci_pt": [
+     0.25828142023181183,
+     0.6771687884742109
+    ],
+    "sentence": null,
+    "contains_024": false,
+    "contains_035": true
+   },
+   {
+    "mean_pt": 0.4341830649970185,
+    "ci_pt": [
+     0.25245871388687063,
+     0.6159074161071664
+    ],
+    "sentence": null,
+    "contains_024": false,
+    "contains_035": true
+   },
+   {
+    "mean_pt": 0.49567680381633866,
+    "ci_pt": [
+     0.2960511922464556,
+     0.6953024153862217
+    ],
+    "sentence": null,
+    "contains_024": false,
+    "contains_035": true
+   },
+   {
+    "mean_pt": 0.37082587954680973,
+    "ci_pt": [
+     0.15789359783540016,
+     0.5837581612582193
+    ],
+    "sentence": null,
+    "contains_024": true,
+    "contains_035": true
+   },
+   {
+    "mean_pt": 0.4789057841383422,
+    "ci_pt": [
+     0.2999052498583419,
+     0.6579063184183426
+    ],
+    "sentence": null,
+    "contains_024": false,
+    "contains_035": true
+   }
+  ]
+ },
+ "null": {
+  "want": "nincs kimutatható különbség",
+  "fraction": 1.0,
+  "n_seeds": 40,
+  "false_positive_rate": 0.0
+ },
+ "partial_pub_16_short": {
+  "verdict": "nincs adat",
+  "reason": "1 pub(s) with a shot total different from the manifest's: c_r4__i5000: 608 instead of 624"
+ },
+ "refusals": {
+  "wrong job tag (wrong predictions hash)": "job tags ['d2d_tm1', 'psha_a_00000000000000000000000000000000', 'psha_b_00000000000000000000000000000000'] differ from the expected ['d2d_tm1', 'psha_a_bf6fd218",
+  "wrong job tag (tag name)": "job tags ['d2d_other', 'psha_a_bf6fd21888bbe679ff98f
+from_predictions: nincs kimutatható különbség mean -0.028 pt vs predicted -0.171 pt (z=1.64)
+SELFTEST tm1 OK

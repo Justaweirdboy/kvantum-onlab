@@ -1,0 +1,82 @@
+{
+ "backend": "ionq:forte-1",
+ "sim_backend": "ibm:qiskit",
+ "route": "cx",
+ "shots": {
+  "cp_seq_r3_seed1013": 300
+ },
+ "configuration_data": {},
+ "created_local": "2026-11-20T18:03:16",
+ "circuits": {
+  "cp_seq_r3_seed1013": {
+   "route": "csak CX-kapuk",
+   "n2": 160,
+   "nonstd_ops": [],
+   "identity_readout": true,
+   "uploaded_sha256": "1e061c436f76d92f88993f64f06182844cc1a38b0d5e4e6197b3f92249bf7e98",
+   "seed": 0,
+   "quote": [
+    {
+     "plan": "Public Plan",
+     "price": 15,
+     "priorities": [
+      [
+       "Standard Queue",
+       0
+      ],
+      [
+       "Priority Queue",
+       2
+      ]
+     ]
+    },
+    {
+     "plan": "Private Plan",
+     "price": 30,
+     "priorities": [
+      [
+       "Standard Queue",
+       0
+      ],
+      [
+       "Priority Queue",
+       2
+      ]
+     ]
+    }
+   ],
+   "selection": {
+    "execution_plan_id": "072f7eb6-574b-4bae-aafa-d3399c4abe7a",
+    "queue_priority_id": "0f7b91a3-d1bf-46fb-af9c-55b77fa72bed",
+    "plan": "Public Plan",
+    "priority": "Standard Queue",
+    "total_credits": 15
+   },
+   "shots_echo": 300,
+   "processed_data": true,
+   "processed_url_present": true,
+   "processed_error": null,
+   "prepare_message": null,
+   "sim": {
+    "verdict": "PASS",
+    "job_id": "4796b106-edb6-4f18-8552-8c5e3291fe5b",
+    "format": "bináris 12 bit; darabszám",
+    "ideal_p_opt": 0.18352619619417598,
+    "four_sigma": 0.024482183849050133,
+    "metrics": {
+     "shots": 4000.0,
+     "n_feasible": 4000.0,
+     "feasible_raw": 1.0,
+     "feasible_se": 0.0,
+     "n_opt": 719.0,
+     "p_opt_raw": 0.17975,
+     "p_opt_raw_se": 0.00607124240786019,
+     "p_opt_post": 0.17975,
+     "p_opt_post_se": 0.00607124240786019,
+     "rel_excess_post": 1.0518611111111111,
+     "shots_per_feasible": 1.0
+    }
+   }
+  }
+ }
+}

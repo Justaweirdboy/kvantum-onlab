@@ -1,0 +1,6 @@
+p=4 eps=0.2 KESZ 2s
+p=4 eps=0.4 KESZ 2s
+p=6 eps=0.2 KESZ 3s
+p=6 eps=0.4 KESZ 3s
+p=8 eps=0.2 KESZ 4s
+p=8 eps=0.4 KESZ 4s

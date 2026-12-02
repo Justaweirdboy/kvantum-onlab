@@ -1,0 +1,22 @@
+hash check OK: predictions_tm4 bfebf61ac49cb3c6...
+saved: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\csomag_tm4\eredmeny_tm4.json
+Jobok: A: teljes, B: teljes, C: teljes, D: teljes, E: teljes, F: teljes
+A kiértékelésben használt jobok: ['A', 'B', 'C', 'D', 'E', 'F']; kizárt: []
+  Z̄_T25 (elsődleges): +0,101 (SE 0.033, df 306.2), 95% [+0,036; +0,166], p = 0.002423 - szignifikánsan > 0
+  S1 Z̄_T44: -0,191 (SE 0.044, df 141.0), 95% [-0,277; -0,104], p = 2.489e-05 - szignifikánsan < 0
+  S2 D = Z̄_T44 - Z̄_T25: -0,292 (SE 0.055, df 302.7), 95% [-0,400; -0,184], p = 1.996e-07 - szignifikánsan < 0
+  S3 Q = Z̄_T25 - Z̄_T44/2: +0,196 (SE 0.040, df 446.9), 95% [+0,119; +0,274], p = 1.022e-06 - szignifikánsan > 0
+  érzékenység (reziduális SE): Z̄_T25 +0,101 SE 0.036 p 0.00486; S1 -0,191 SE 0.045 p 3.27e-05; S2 -0,292 SE 0.057 p 5.24e-07; S3 +0,196 SE 0.042 p 3.9e-06
+ÍTÉLET (elsődleges, terv 3.): 2 felhasználóval a KM a jóslatához képest kevesebbet veszít, mint a büntetőtagos
+Olvasat (terv 10.): egyik nevesített hipotézis sem illik
+  érzékenység-olvasat: egyik nevesített hipotézis sem illik
+  φ = -0.530, bootstrap 95% [-1.1612396679788684; -0.17915990533534643]; nevesített: K=0.0 (kívül), F=0.5 (kívül), J=1.0 (kívül), np_descriptive=0.625 (kívül)
+  S2' = ln ρ_T44 - ln ρ_T25 = -0.397, 95% [-0.5402374620906968; -0.25312267088948526]
+  T2_5|km: nyers P(opt) 0.0069, érvényes 0.619, utószűrt 0.0111, R = 0.742 [0.686; 0.797], korreláció a jóslattal 0.623
+  T2_5|pen: nyers P(opt) 0.0052, érvényes 0.505, utószűrt 0.0103, R = 0.641 [0.584; 0.701], korreláció a jóslattal 0.528
+  T2_5|rho: ρ = 1.158 [1.054; 1.275], nyers Δ = +0.0017 (jósolt +0.0011)
+  T4_4|km: nyers P(opt) 0.0091, érvényes 0.582, utószűrt 0.0156, R = 0.669 [0.593; 0.745], korreláció a jóslattal 0.683
+  T4_4|pen: nyers P(opt) 0.0127, érvényes 0.585, utószűrt 0.0215, R = 0.860 [0.761; 0.958], korreláció a jóslattal 0.766
+  T4_4|rho: ρ = 0.778 [0.701; 0.870], nyers Δ = -0.0036 (jósolt -0.0011)
+  T2_5 jobonkénti Z̄_j: A +0.232, B +0.231, C +0.098, D +0.109, E +0.020, F -0.083; Cochran-Q {'Q': 10.41331866760497, 'df': 5, 'p': 0.06433611211553975}
+  T4_4 jobonkénti Z̄_j: A -0.211, B -0.185, C -0.228, D -0.042, E -0.077, F -0.401; Cochran-Q {'Q': 7.354346675076252, 'df': 5, 'p': 0.1955924781856062}

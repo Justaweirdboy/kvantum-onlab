@@ -1,0 +1,19 @@
+# ρ = R_KM / R_pen utólagos bontása: érvényes arány × érvényes altéren belüli rész
+
+**Utólagos, előre nem rögzített, leíró elemzés; próba nem tartozik hozzá.**
+
+Módszer: R = átlag P_gép(opt) / átlag P_M1(opt) karonként (a csomagok befagyasztott M1-jóslataival és a saját `circuit_metrics`-ükkel, nyers counts-ból). R_v = átlag v_gép / átlag v_M1 (v = érvényes arány, a csomag saját definíciójával), R_c = R / R_v. ln ρ = T_v + T_c, ahol T_v = ln(R_v,KM / R_v,pen), T_c = ln(R_c,KM / R_c,pen). 95% CI: job-rétegzett bootstrap (példány-párok újramintázása jobon belül, 2000, seed 12345); a számláló és a nevező közösen újramintázott. Minden publikált R visszajött (kerekítésen belül). Kód: `bontas.py`, számok: `bontas_eredmeny.json`.
+
+| futás / modell | n | R_KM | R_pen | ρ [CI] | R_v KM / pen | R_c KM / pen | T_v | T_c | ln ρ | T_v/T_c |
+|---|---|---|---|---|---|---|---|---|---|---|
+| tm1 (14.) T(4,4) | 86 | 0,681 | 0,933 | 0,731 [0,62; 0,87] | 0,856 / 0,869 | 0,797 / 1,073 | −0,016 [−0,030; −0,002] | −0,298 [−0,47; −0,12] | −0,314 | 0,05 |
+| tm3 (16.) T(4,4) | 136 | 0,897 | 1,094 | 0,820 [0,72; 0,94] | 0,884 / 0,865 | 1,015 / 1,266 | +0,022 [0,013; 0,032] | −0,221 [−0,35; −0,08] | −0,199 | −0,10 |
+| tm4 (18.) T(4,4) | 180 | 0,669 | 0,860 | 0,778 [0,70; 0,88] | 0,836 / 0,845 | 0,800 / 1,018 | −0,010 [−0,018; −0,002] | −0,241 [−0,35; −0,12] | −0,251 | 0,04 |
+| m3 (19.) T(2,3), m=3 | 390 | 0,808 | 0,919 | 0,880 [0,82; 0,94] | 0,990 / 1,043 | 0,817 / 0,881 | −0,052 [−0,056; −0,048] | −0,076 [−0,14; −0,01] | −0,128 | 0,68 |
+| tm4 (18.) T(2,5) | 336 | 0,742 | 0,641 | 1,158 [1,05; 1,29] | 0,869 / 0,743 | 0,854 / 0,862 | +0,156 [0,145; 0,167] | −0,010 [−0,11; 0,09] | +0,146 | −15 |
+| tm3 (16.) L(6) | 136 | 1,009 | 0,942 | 1,070 [0,96; 1,19] | 0,904 / 0,902 | 1,116 / 1,045 | +0,002 | +0,066 [−0,04; 0,18] | +0,068 | 0,03 |
+| tm3b (17.) L(6) | 171 | 0,912 | 0,974 | 0,936 [0,86; 1,02] | 0,879 / 0,867 | 1,038 / 1,124 | +0,014 [0,004; 0,024] | −0,080 [−0,17; 0,00] | −0,066 | −0,18 |
+
+A T_v/T_c arány ott értelmes, ahol ln ρ CI-ja kizárja a 0-t (a L(6) sorokban nem). A T_v szűk CI-ja a példányok közti kis szórásból jön, nem pontos mérésből. Kihagyott futás nincs: mind az öt csomagnál megvolt a tárolt M1-jóslat (példányonkénti érvényes arány a `predictions_*.json`-ban), újraszimulálni nem kellett.
+
+**Értelmezés.** A három T(4,4)-es futásban (tm1, tm3, tm4) a kontraszt nem a karok eltérő érvényes arányából jön: a két kar érvényes aránya a gépen az M1-hez képest szinte azonos (R_v 0,84–0,88 mindkét karon; |T_v| ≤ 0,022, azaz ln ρ-nak legfeljebb kb. 11%-a, tm3-ban ellenkező előjellel). A kontraszt szinte egésze az érvényes altéren belüli tagból (T_c) jön: a KM P(opt | érvényes) értéke a gépen az M1-jóslat kb. 0,80–1,0-szorosa, a büntetőtagosé 1,02–1,27-szerese. Ebben a leíró értelemben a „KM-többletveszteség” elnevezés a T(4,4)-en találó: az érvényes megoldások között a KM az M1-jóslatához képest rosszabbul teljesít, mint a büntetőtagos (a tm3-ban a KM R_c-je 1,015, tehát ott önmagában nem veszített az M1-hez képest, csak a büntetőtagos teljesített jobban), és nem a tiltott kódba szivárgással. Ennek két korlátja van. (1) Ez a nyers P(opt)-tól az érvényes alterébe vetített mennyiség, a veszteség okát (zaj, forgatási szögek, λ-tagok) nem azonosítja; a büntetőtagos kar R_c-je 1-nél nagyobb, tehát a „többletveszteség” részben a büntetőtagos kar M1-nél jobb teljesítménye. (2) Az m3 T(2,3)-on a kép más: ott a büntetőtagos kar érvényes aránya az M1 fölött volt (R_v 1,043), és ez a kontraszt kb. 40%-át adja (T_v/ln ρ ≈ 0,41 [0,27; 0,89]), a többi az érvényes altéren belüli tag. A T(2,5)-ön az ellenkező előjelű kontraszt (ρ > 1) szinte teljesen a büntetőtagos kar rossz érvényes arányából jön (R_v 0,743), az érvényes altéren belül a két kar nem különbözik. Az elnevezés tehát egy modellre (T(4,4)) és az ottani futásokra áll meg, nem általában. Kvantumelőnyről szó sincs; ezek leíró, utólagos számok, próba nélkül.

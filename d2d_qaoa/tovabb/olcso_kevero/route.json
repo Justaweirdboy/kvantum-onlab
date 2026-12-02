@@ -1,0 +1,67 @@
+{
+ "seed": 1010,
+ "n_seeds": 200,
+ "arms": {
+  "c_r4": {
+   "pinned": {
+    "min": 807,
+    "p10": 862.9,
+    "median": 904.0,
+    "min_seeds0_9": 840
+   },
+   "free": {
+    "min": 810,
+    "p10": 829.9,
+    "median": 859.5,
+    "min_seeds0_9": 816
+   },
+   "free_alltoall": 404
+  },
+  "alt1": {
+   "pinned": {
+    "min": 775,
+    "p10": 830.9,
+    "median": 872.0,
+    "min_seeds0_9": 809
+   },
+   "free": {
+    "min": 778,
+    "p10": 797.9,
+    "median": 827.5,
+    "min_seeds0_9": 784
+   },
+   "free_alltoall": 372
+  },
+  "star2": {
+   "pinned": {
+    "min": 791,
+    "p10": 846.9,
+    "median": 888.0,
+    "min_seeds0_9": 825
+   },
+   "free": {
+    "min": 794,
+    "p10": 813.9,
+    "median": 843.5,
+    "min_seeds0_9": 800
+   },
+   "free_alltoall": 388
+  },
+  "d_r4": {
+   "pinned": {
+    "min": 806,
+    "p10": 861.0,
+    "median": 892.0,
+    "min_seeds0_9": 854
+   },
+   "free": {
+    "min": 801,
+    "p10": 843.0,
+    "median": 874.0,
+    "min_seeds0_9": 831
+   },
+   "free_alltoall": 384
+  }
+ },
+ "swap_network_bound_note": "linearis swap-halozat 12 qubiten: 66 ZZ+SWAP blokk * 3 CZ = 198 CZ/reteg (+ kevero), r=4: 792 + kevero"
+}

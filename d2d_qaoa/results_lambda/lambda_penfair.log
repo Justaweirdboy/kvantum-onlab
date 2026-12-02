@@ -1,0 +1,29 @@
+r= 3 pen    nyers: λ=1gmax -> nyers 1.65%, utószűrt 4.63%, érvényes 35.6% | utószűrt: λ=0.5gmax -> nyers 0.98%, utószűrt 11.59%, érvényes 8.7%  [37s]
+r= 3 cp_seq nyers: λ=None -> nyers 16.07%, utószűrt 16.07%, érvényes 100.0% | utószűrt: λ=None -> nyers 16.07%, utószűrt 16.07%, érvényes 100.0%  [38s]
+r= 4 pen    nyers: λ=0.75gmax -> nyers 3.34%, utószűrt 8.27%, érvényes 40.8% | utószűrt: λ=0.5gmax -> nyers 3.11%, utószűrt 15.01%, érvényes 21.4%  [93s]
+r= 4 cp_seq nyers: λ=None -> nyers 18.54%, utószűrt 18.54%, érvényes 100.0% | utószűrt: λ=None -> nyers 18.54%, utószűrt 18.54%, érvényes 100.0%  [93s]
+r= 6 pen    nyers: λ=0.5gmax -> nyers 8.36%, utószűrt 18.43%, érvényes 46.8% | utószűrt: λ=0.5gmax -> nyers 5.37%, utószűrt 25.55%, érvényes 21.4%  [165s]
+r= 6 cp_seq nyers: λ=None -> nyers 23.97%, utószűrt 23.97%, érvényes 100.0% | utószűrt: λ=None -> nyers 23.97%, utószűrt 23.97%, érvényes 100.0%  [166s]
+r= 8 pen    nyers: λ=0.5gmax -> nyers 11.34%, utószűrt 21.23%, érvényes 54.5% | utószűrt: λ=0.5gmax -> nyers 9.90%, utószűrt 28.96%, érvényes 34.1%  [257s]
+r= 8 cp_seq nyers: λ=None -> nyers 28.43%, utószűrt 28.43%, érvényes 100.0% | utószűrt: λ=None -> nyers 28.43%, utószűrt 28.43%, érvényes 100.0%  [258s]
+r=12 pen    nyers: λ=0.5gmax -> nyers 16.03%, utószűrt 29.06%, érvényes 56.3% | utószűrt: λ=0.5gmax -> nyers 12.36%, utószűrt 31.86%, érvényes 38.7%  [371s]
+r=12 cp_seq nyers: λ=None -> nyers 37.40%, utószűrt 37.40%, érvényes 100.0% | utószűrt: λ=None -> nyers 37.40%, utószűrt 37.40%, érvényes 100.0%  [373s]
+# A büntetőtagosnak kedvező szabály a bővített λ-rácson (12 qubit, 30 tesztpéldány, ideális szimuláció)
+
+A (Δγ, Δβ, λ) hármast a 10 kiválasztó példány átlagos P(opt)-ja választja (`nyers`), illetve az átlagos P(opt | érvényes) (`utószűrt`); a KM-et ugyanezzel a szabállyal. λ-rács: γmax+1, 1,5 / 2 / 3 / 1,0 / 0,75 / 0,5 · γmax. Előzmény: `review_v3/r5_penfair.py` (ugyanez a régi, négyelemű rácson).
+
+| r | szabály | büntetőtagos: λ | nyers P(opt) | utószűrt | érvényes | KM nyers (= utószűrt) | KM/pen nyers | KM/pen utószűrt |
+|---|---|---|---|---|---|---|---|---|
+| 3 | nyers | 1gmax | 1,6% | 4,6% | 35,6% | 16,1% | 9,7× | 3,5× |
+| 3 | utószűrt | 0,5gmax | 1,0% | 11,6% | 8,7% | 16,1% | 16,4× | 1,4× |
+| 4 | nyers | 0,75gmax | 3,3% | 8,3% | 40,8% | 18,5% | 5,6× | 2,2× |
+| 4 | utószűrt | 0,5gmax | 3,1% | 15,0% | 21,4% | 18,5% | 6,0× | 1,2× |
+| 6 | nyers | 0,5gmax | 8,4% | 18,4% | 46,8% | 24,0% | 2,9× | 1,3× |
+| 6 | utószűrt | 0,5gmax | 5,4% | 25,5% | 21,4% | 24,0% | 4,5× | 0,9× |
+| 8 | nyers | 0,5gmax | 11,3% | 21,2% | 54,5% | 28,4% | 2,5× | 1,3× |
+| 8 | utószűrt | 0,5gmax | 9,9% | 29,0% | 34,1% | 28,4% | 2,9× | 1,0× |
+| 12 | nyers | 0,5gmax | 16,0% | 29,1% | 56,3% | 37,4% | 2,3× | 1,3× |
+| 12 | utószűrt | 0,5gmax | 12,4% | 31,9% | 38,7% | 37,4% | 3,0× | 1,2× |
+
+Futásidő: 373 s (folytatott futásnál csak az új rész).
+exit=0

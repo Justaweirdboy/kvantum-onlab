@@ -1,0 +1,31 @@
+m=2 ramp r= 1: dg=1.820 db=0.3150 E/E_W=0.6265 interior=True range dg<=4.0 sel P(opt)=8.8% [0s]
+m=2 ramp r= 2: dg=1.790 db=0.2650 E/E_W=0.5800 interior=True range dg<=4.0 sel P(opt)=11.6% [0s]
+m=2 ramp r= 3: dg=2.050 db=0.2450 E/E_W=0.5247 interior=True range dg<=4.0 sel P(opt)=16.0% [0s]
+m=2 ramp r= 4: dg=2.140 db=0.2200 E/E_W=0.4996 interior=True range dg<=4.0 sel P(opt)=19.2% [0s]
+m=2 ramp r= 6: dg=2.330 db=0.1950 E/E_W=0.4679 interior=True range dg<=4.0 sel P(opt)=25.4% [1s]
+m=2 ramp r= 8: dg=2.420 db=0.1850 E/E_W=0.4474 interior=True range dg<=4.0 sel P(opt)=31.1% [1s]
+m=2 ramp r=12: dg=2.370 db=0.1750 E/E_W=0.4223 interior=True range dg<=4.0 sel P(opt)=40.6% [1s]
+m=2 ramp r=16: dg=2.280 db=0.1700 E/E_W=0.4075 interior=True range dg<=4.0 sel P(opt)=48.2% [1s]
+m=2 ramp r=24: dg=2.280 db=0.1500 E/E_W=0.3918 interior=True range dg<=4.0 sel P(opt)=58.7% [2s]
+m=2 ramp r=32: dg=2.300 db=0.1350 E/E_W=0.3834 interior=True range dg<=4.0 sel P(opt)=65.4% [3s]
+m=2 ramp r=48: dg=2.330 db=0.1350 E/E_W=0.3729 interior=True range dg<=4.0 sel P(opt)=77.5% [4s]
+m=2 ramp r=64: dg=2.230 db=0.1250 E/E_W=0.3680 interior=True range dg<=4.0 sel P(opt)=83.8% [6s]
+m=2 p= 4 N=     81 n=30 filt=16 | unif 1.6872 LS  43.6 LSnr  52.9 SA 100.0 | r1  10.5 r2  13.4 r3  18.0 r4  21.1 r6  26.9 r8  32.2 r12  40.8 r16  48.4 r24  59.2 r32  66.7 r48  77.8 r64  83.9 | 30 new, 5s
+m=2 p= 5 N=    243 n=30 filt=23 | unif 0.7270 LS  36.7 LSnr  42.0 SA 100.0 | r1   4.7 r2   6.3 r3   9.7 r4  12.6 r6  18.9 r8  24.7 r12  32.4 r16  38.3 r24  48.8 r32  56.3 r48  68.6 r64  75.2 | 30 new, 5s
+m=2 p= 6 N=    729 n=30 filt=26 | unif 0.1875 LS  27.8 LSnr  32.8 SA 100.0 | r1   1.4 r2   2.2 r3   3.9 r4   5.7 r6  10.2 r8  14.8 r12  22.4 r16  28.8 r24  40.4 r32  49.7 r48  63.8 r64  71.2 | 30 new, 5s
+m=2 p= 7 N=   2187 n=30 filt=29 | unif 0.0747 LS  23.5 LSnr  27.1 SA  98.3 | r1   0.5 r2   0.9 r3   1.9 r4   3.0 r6   5.8 r8   9.0 r12  15.4 r16  20.8 r24  31.6 r32  41.3 r48  57.0 r64  66.0 | 30 new, 5s
+m=2 p= 8 N=   6561 n=30 filt=29 | unif 0.0218 LS  21.2 LSnr  23.2 SA  92.5 | r1   0.2 r2   0.3 r3   0.7 r4   1.3 r6   3.1 r8   5.8 r12  11.1 r16  14.7 r24  23.2 r32  32.1 r48  45.4 r64  54.4 | 30 new, 6s
+m=2 p= 9 N=  19683 n=30 filt=30 | unif 0.0095 LS  21.3 LSnr  23.8 SA  86.3 | r1   0.1 r2   0.2 r3   0.4 r4   0.7 r6   1.9 r8   3.8 r12   8.4 r16  11.8 r24  20.0 r32  28.8 r48  42.1 r64  50.7 | 30 new, 7s
+m=2 p=10 N=  59049 n=30 filt=30 | unif 0.0024 LS  15.3 LSnr  17.5 SA  78.5 | r1   0.0 r2   0.1 r3   0.1 r4   0.3 r6   0.9 r8   2.1 r12   5.0 r16   7.0 r24  12.6 r32  19.7 r48  30.8 r64  38.4 | 30 new, 12s
+m=2 p=11 N= 177147 n=30 filt=30 | unif 0.0012 LS  17.2 LSnr  19.6 SA  76.8 | r1   0.0 r2   0.0 r3   0.1 r4   0.2 r6   0.6 r8   1.5 r12   3.7 r16   5.5 r24  11.0 r32  18.1 r48  30.0 r64  38.6 | 30 new, 39s
+m=2 p=12 N= 531441 n=30 filt=30 | unif 0.0004 LS  13.0 LSnr  14.7 SA  66.0 | r1   0.0 r2   0.0 r3   0.0 r4   0.1 r6   0.3 r8   0.8 r12   2.0 r16   3.1 r24   6.1 r32  10.5 r48  18.2 r64  24.6 | 30 new, 107s
+m=2 transfer p=6 r=4: own dg=2.230 db=0.2000 (p=4: 2.140, 0.2200) E/E_W 0.6821 -> 0.6800 | test P(opt) 5.70 -> 5.65% interior=True [0s]
+m=2 transfer p=6 r=12: own dg=2.470 db=0.1550 (p=4: 2.370, 0.1750) E/E_W 0.6061 -> 0.6045 | test P(opt) 22.40 -> 22.18% interior=True [1s]
+m=2 transfer p=6 r=32: own dg=2.510 db=0.1150 (p=4: 2.300, 0.1350) E/E_W 0.5792 -> 0.5775 | test P(opt) 49.73 -> 50.11% interior=True [3s]
+m=2 transfer p=9 r=4: own dg=2.820 db=0.1900 (p=4: 2.140, 0.2200) E/E_W 0.7971 -> 0.7872 | test P(opt) 0.69 -> 0.97% interior=True [6s]
+m=2 transfer p=9 r=12: own dg=2.970 db=0.1650 (p=4: 2.370, 0.1750) E/E_W 0.6981 -> 0.6937 | test P(opt) 8.40 -> 11.03% interior=True [16s]
+m=2 transfer p=9 r=32: own dg=3.020 db=0.1100 (p=4: 2.300, 0.1350) E/E_W 0.6681 -> 0.6656 | test P(opt) 28.81 -> 34.43% interior=True [43s]
+m=2 transfer p=12 r=4: own dg=3.530 db=0.1800 (p=4: 2.140, 0.2200) E/E_W 0.8104 -> 0.7952 | test P(opt) 0.07 -> 0.18% interior=True [222s]
+m=2 transfer p=12 r=12: own dg=3.370 db=0.1550 (p=4: 2.370, 0.1750) E/E_W 0.7297 -> 0.7170 | test P(opt) 2.01 -> 3.75% interior=True [583s]
+m=2 transfer p=12 r=32: own dg=3.810 db=0.1050 (p=4: 2.300, 0.1350) E/E_W 0.6980 -> 0.6929 | test P(opt) 10.49 -> 19.89% interior=True [1254s]
+m=2 done in 2340s -> C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_scale\scale_m2.json

@@ -1,0 +1,3 @@
+[05:02:17] c: r=5 added (best r=4 was max)
+[05:02:17] d: lam 0.25gmax added for all r (best 0.5gmax at lower edge)
+[05:02:17] T4_4 chosen c r=4 (0.0128); d 0.25gmax r=4 (0.0160); ext: ['c: r=5 added (best r=4 was max)', 'd: lam 0.25gmax added for all r (best 0.5gmax at lower edge)']

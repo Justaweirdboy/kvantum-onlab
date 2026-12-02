@@ -1,0 +1,2 @@
+scale p=10 n=30 done 7s
+wrote raw/scale_p10.json

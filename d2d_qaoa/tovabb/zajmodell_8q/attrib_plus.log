@@ -1,0 +1,38 @@
+[    28s] 1/280
+[   170s] 31/280
+[   308s] 61/280
+[   463s] 91/280
+[   606s] 121/280
+[   757s] 151/280
+[   953s] 181/280
+[  1174s] 211/280
+[  1358s] 241/280
+[  1559s] 271/280
+8q2|c8_r3 ideális 14.01 -> M1 6.18 (hw 5.72); érvényes M1 71.9 hw 66.2
+    kiolvasás nélkül         nyers +0.57 pont (×1.09), érvényes +2.2 pont
+    CZ-hiba nélkül           nyers +3.10 pont (×1.50), érvényes +13.6 pont
+    1q-hiba nélkül           nyers +0.42 pont (×1.07), érvényes +1.7 pont
+    T1/T2 nélkül             nyers +1.00 pont (×1.16), érvényes +3.2 pont
+    ZZ nélkül                nyers +0.13 pont (×1.02), érvényes +-0.2 pont
+    SX-túlforgatás nélkül    nyers +0.33 pont (×1.05), érvényes +1.5 pont
+8q2|a12_r3 ideális 14.01 -> M1 3.74 (hw 3.47); érvényes M1 32.7 hw 31.8
+    kiolvasás nélkül         nyers +0.62 pont (×1.17), érvényes +4.5 pont
+    CZ-hiba nélkül           nyers +3.25 pont (×1.87), érvényes +21.0 pont
+    1q-hiba nélkül           nyers +0.48 pont (×1.13), érvényes +3.1 pont
+    T1/T2 nélkül             nyers +1.52 pont (×1.41), érvényes +9.5 pont
+    ZZ nélkül                nyers +-0.10 pont (×0.97), érvényes +0.0 pont
+    SX-túlforgatás nélkül    nyers +0.21 pont (×1.06), érvényes +1.6 pont
+8q3|c8_r3 ideális 14.76 -> M1 6.85 (hw 6.69); érvényes M1 72.1 hw 67.8
+    kiolvasás nélkül         nyers +0.53 pont (×1.08), érvényes +2.0 pont
+    CZ-hiba nélkül           nyers +3.50 pont (×1.51), érvényes +13.8 pont
+    1q-hiba nélkül           nyers +0.48 pont (×1.07), érvényes +1.7 pont
+    T1/T2 nélkül             nyers +1.13 pont (×1.17), érvényes +3.3 pont
+    ZZ nélkül                nyers +-0.00 pont (×1.00), érvényes +-0.2 pont
+    SX-túlforgatás nélkül    nyers +0.20 pont (×1.03), érvényes +1.5 pont
+8q3|b8_r6_gmaxp1 ideális 13.97 -> M1 5.45 (hw 5.23); érvényes M1 69.7 hw 69.1
+    kiolvasás nélkül         nyers +0.45 pont (×1.08), érvényes +1.0 pont
+    CZ-hiba nélkül           nyers +3.93 pont (×1.72), érvényes +14.0 pont
+    1q-hiba nélkül           nyers +0.41 pont (×1.08), érvényes +1.6 pont
+    T1/T2 nélkül             nyers +1.26 pont (×1.23), érvényes +3.6 pont
+    ZZ nélkül                nyers +-0.04 pont (×0.99), érvényes +-0.1 pont
+    SX-túlforgatás nélkül    nyers +0.02 pont (×1.00), érvényes +0.0 pont

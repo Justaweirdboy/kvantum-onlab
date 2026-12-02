@@ -1,0 +1,30 @@
+qiskit_runtime_service.__init__:WARNING:2026-12-02 02:32:14,034: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+02:32:18 {'A': 'RUNNING', 'B': 'QUEUED', 'C': 'QUEUED', 'D': 'QUEUED', 'E': 'QUEUED', 'F': 'QUEUED'}
+02:33:51 {'A': 'DONE', 'B': 'RUNNING', 'C': 'RUNNING', 'D': 'RUNNING', 'E': 'RUNNING', 'F': 'RUNNING'}
+02:35:25 {'A': 'DONE', 'B': 'DONE', 'C': 'DONE', 'D': 'DONE', 'E': 'DONE', 'F': 'RUNNING'}
+02:36:59 {'A': 'DONE', 'B': 'DONE', 'C': 'DONE', 'D': 'DONE', 'E': 'DONE', 'F': 'DONE'}
+--- fetch A dc7n99kqtr3c73bcsoo0 exit 0
+job: A | problémák: nincs
+mentve: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\csomag_tm4\runs\fetch_A_dc7n99kqtr3c73bcsoo0\counts_tm4.json 
+kiértékelés: python eval_tm4.py --counts A=C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\csomag_tm4\runs\fetch_A_dc7n99kqtr3c73bcsoo0\counts_tm4.json
+--- fetch B dc7n9dvm9nnc73d7lk90 exit 0
+job: B | problémák: nincs
+mentve: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\csomag_tm4\runs\fetch_B_dc7n9dvm9nnc73d7lk90\counts_tm4.json 
+kiértékelés: python eval_tm4.py --counts B=C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\csomag_tm4\runs\fetch_B_dc7n9dvm9nnc73d7lk90\counts_tm4.json
+--- fetch C dc7n9idpv6mc73bsor7g exit 0
+job: C | problémák: nincs
+mentve: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\csomag_tm4\runs\fetch_C_dc7n9idpv6mc73bsor7g\counts_tm4.json 
+kiértékelés: python eval_tm4.py --counts C=C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\csomag_tm4\runs\fetch_C_dc7n9idpv6mc73bsor7g\counts_tm4.json
+--- fetch D dc7n9m9h8vic73c7q1rg exit 0
+job: D | problémák: nincs
+mentve: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\csomag_tm4\runs\fetch_D_dc7n9m9h8vic73c7q1rg\counts_tm4.json 
+kiértékelés: python eval_tm4.py --counts D=C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\csomag_tm4\runs\fetch_D_dc7n9m9h8vic73c7q1rg\counts_tm4.json
+--- fetch E dc7n9qfm9nnc73d7lkt0 exit 0
+job: E | problémák: nincs
+mentve: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\csomag_tm4\runs\fetch_E_dc7n9qfm9nnc73d7lkt0\counts_tm4.json 
+kiértékelés: python eval_tm4.py --counts E=C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\csomag_tm4\runs\fetch_E_dc7n9qfm9nnc73d7lkt0\counts_tm4.json
+--- fetch F dc7n9ucqtr3c73bcsq2g exit 0
+job: F | problémák: nincs
+mentve: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\csomag_tm4\runs\fetch_F_dc7n9ucqtr3c73bcsq2g\counts_tm4.json 
+kiértékelés: python eval_tm4.py --counts F=C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\csomag_tm4\runs\fetch_F_dc7n9ucqtr3c73bcsq2g\counts_tm4.json
+kesz 02:38:04

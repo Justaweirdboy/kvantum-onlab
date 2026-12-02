@@ -1,0 +1,31 @@
+# Környezet
+.venv/
+__pycache__/
+*.pyc
+
+# Nagy, újraelőállítható fájlok (lásd KIHAGYOTT_FAJLOK.md)
+*.qpy
+*.npz
+*.zip
+
+# Futás közbeni zárak
+*.lock
+
+# Hitelesítő adatok és helyi beállítások – soha ne kerüljenek be
+.env
+*.env
+qiskit-ibm.json
+accounts.json
+*kulcs*
+*token*
+*secret*
+*credential*
+
+# Privát jegyzetek
+*privat*
+*beszelgetes*
+
+# Szerkesztői és helyi Claude-beállítások
+.claude/
+.vscode/
+.idea/

@@ -1,0 +1,440 @@
+{
+ "backend": "ibm_kingston",
+ "experiment": "kodolas_8q",
+ "instances": [
+  1013,
+  1016,
+  1019
+ ],
+ "arms": [
+  {
+   "arm": "c8_r3",
+   "fam": "c8",
+   "r": 3,
+   "shots": 15360,
+   "role": "jelölt (D1)",
+   "label": "8 qubit, bináris kód (00 = elutasítás), kényszermegőrző 3 szintű keverő, r = 3"
+  },
+  {
+   "arm": "a12_r3",
+   "fam": "a12",
+   "r": 3,
+   "shots": 1536,
+   "role": "horgony (D2)",
+   "label": "12 qubit one-hot KM r = 3, a Q1 twirl_none ISA-áramköre változatlanul"
+  },
+  {
+   "arm": "d8_r4",
+   "fam": "d8",
+   "r": 4,
+   "shots": 1536,
+   "role": "leíró (8 qubites büntetőtagos)",
+   "label": "8 qubit domain-wall + büntetőtag (λ = 0,75 γmax), X-keverő, r = 4; a kiválasztó adatos mélységszabály legjobb büntetőtagos 8 qubites változata"
+  }
+ ],
+ "circuits": [
+  {
+   "name": "c8_r3__i1013",
+   "arm": "c8_r3",
+   "fam": "c8",
+   "r": 3,
+   "instance": 1013,
+   "decoder": "bin8",
+   "opt_assignment": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "opt_clbit_index": 165,
+   "qpy_file": "qpy/c8_r3__i1013.qpy",
+   "qpy_sha256": "d435c01a4246d1316925efd5c239d1674bdd454968b41dcf91c6b8287b243cc2",
+   "n_cz": 282,
+   "n_1q_pulses": 626,
+   "n_clbits": 8,
+   "measured_physical_qubits": [
+    53,
+    74,
+    54,
+    75,
+    58,
+    71,
+    55,
+    59
+   ],
+   "duration_us": 13.404,
+   "source": "isa8/c8_r3_i1013.qpy (level 3, gyűrű [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58]), ALAP-ütemezés a 8. futás kalibrációjával, explicit 16 dt-s delay-ek (a Q1 build_q1.render módszere)"
+  },
+  {
+   "name": "c8_r3__i1016",
+   "arm": "c8_r3",
+   "fam": "c8",
+   "r": 3,
+   "instance": 1016,
+   "decoder": "bin8",
+   "opt_assignment": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "opt_clbit_index": 150,
+   "qpy_file": "qpy/c8_r3__i1016.qpy",
+   "qpy_sha256": "9c092ff6d8985cdddfb702c3afb9187727875705b1506eff5c45e85f5207dcd8",
+   "n_cz": 282,
+   "n_1q_pulses": 625,
+   "n_clbits": 8,
+   "measured_physical_qubits": [
+    53,
+    74,
+    54,
+    75,
+    58,
+    71,
+    55,
+    59
+   ],
+   "duration_us": 13.404,
+   "source": "isa8/c8_r3_i1016.qpy (level 3, gyűrű [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58]), ALAP-ütemezés a 8. futás kalibrációjával, explicit 16 dt-s delay-ek (a Q1 build_q1.render módszere)"
+  },
+  {
+   "name": "c8_r3__i1019",
+   "arm": "c8_r3",
+   "fam": "c8",
+   "r": 3,
+   "instance": 1019,
+   "decoder": "bin8",
+   "opt_assignment": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "opt_clbit_index": 90,
+   "qpy_file": "qpy/c8_r3__i1019.qpy",
+   "qpy_sha256": "0313ab883494a41f7f9c30a06b990a280c12bbf7ee0b90bf84248fd361c1aca6",
+   "n_cz": 282,
+   "n_1q_pulses": 625,
+   "n_clbits": 8,
+   "measured_physical_qubits": [
+    53,
+    74,
+    54,
+    75,
+    58,
+    71,
+    55,
+    59
+   ],
+   "duration_us": 13.404,
+   "source": "isa8/c8_r3_i1019.qpy (level 3, gyűrű [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58]), ALAP-ütemezés a 8. futás kalibrációjával, explicit 16 dt-s delay-ek (a Q1 build_q1.render módszere)"
+  },
+  {
+   "name": "a12_r3__i1013",
+   "arm": "a12_r3",
+   "fam": "a12",
+   "r": 3,
+   "instance": 1013,
+   "decoder": "onehot12",
+   "opt_assignment": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "opt_clbit_index": 1161,
+   "qpy_file": "qpy/a12_r3__i1013.qpy",
+   "qpy_sha256": "3a086d405f5098fc6812eb6cef7e43a38d73b79579b4a90f78407ed91759a4d3",
+   "n_cz": 393,
+   "n_1q_pulses": 885,
+   "n_clbits": 12,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "duration_us": 15.992000000000003,
+   "source": "hullam2/aer_ablacio/q1/qpy/twirl_none__i1013__f0.qpy (változatlan; a 8. futás twirl|none kara)"
+  },
+  {
+   "name": "a12_r3__i1016",
+   "arm": "a12_r3",
+   "fam": "a12",
+   "r": 3,
+   "instance": 1016,
+   "decoder": "onehot12",
+   "opt_assignment": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "opt_clbit_index": 1098,
+   "qpy_file": "qpy/a12_r3__i1016.qpy",
+   "qpy_sha256": "6fe473033d0ba3c4b4b221a3a68f1ce39b2bf838092242670a13fae3f4bfe3c2",
+   "n_cz": 393,
+   "n_1q_pulses": 885,
+   "n_clbits": 12,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "duration_us": 15.992000000000003,
+   "source": "hullam2/aer_ablacio/q1/qpy/twirl_none__i1016__f0.qpy (változatlan; a 8. futás twirl|none kara)"
+  },
+  {
+   "name": "a12_r3__i1019",
+   "arm": "a12_r3",
+   "fam": "a12",
+   "r": 3,
+   "instance": 1019,
+   "decoder": "onehot12",
+   "opt_assignment": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "opt_clbit_index": 594,
+   "qpy_file": "qpy/a12_r3__i1019.qpy",
+   "qpy_sha256": "4f5b533b36d8e39ee3a1d31f123f13d13646df4050df0ec985449cc44dae0c74",
+   "n_cz": 393,
+   "n_1q_pulses": 886,
+   "n_clbits": 12,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "duration_us": 15.992000000000003,
+   "source": "hullam2/aer_ablacio/q1/qpy/twirl_none__i1019__f0.qpy (változatlan; a 8. futás twirl|none kara)"
+  },
+  {
+   "name": "d8_r4__i1013",
+   "arm": "d8_r4",
+   "fam": "d8",
+   "r": 4,
+   "instance": 1013,
+   "decoder": "dw8",
+   "opt_assignment": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "opt_clbit_index": 80,
+   "qpy_file": "qpy/d8_r4__i1013.qpy",
+   "qpy_sha256": "e10e668408ecfe99bda58806b673b872e1dfffd08eabe5779054a6cf769029e1",
+   "n_cz": 401,
+   "n_1q_pulses": 862,
+   "n_clbits": 8,
+   "measured_physical_qubits": [
+    73,
+    74,
+    75,
+    59,
+    55,
+    52,
+    54,
+    53
+   ],
+   "duration_us": 22.324,
+   "source": "isa8/d8_r4_i1013.qpy (level 3, gyűrű [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58]), ALAP-ütemezés a 8. futás kalibrációjával, explicit 16 dt-s delay-ek (a Q1 build_q1.render módszere)"
+  },
+  {
+   "name": "d8_r4__i1016",
+   "arm": "d8_r4",
+   "fam": "d8",
+   "r": 4,
+   "instance": 1016,
+   "decoder": "dw8",
+   "opt_assignment": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "opt_clbit_index": 65,
+   "qpy_file": "qpy/d8_r4__i1016.qpy",
+   "qpy_sha256": "8a9af01000743629b1d19104f3efb042271fb24adb7513a386261e7aa492cebf",
+   "n_cz": 401,
+   "n_1q_pulses": 870,
+   "n_clbits": 8,
+   "measured_physical_qubits": [
+    73,
+    74,
+    75,
+    59,
+    55,
+    52,
+    54,
+    53
+   ],
+   "duration_us": 22.356,
+   "source": "isa8/d8_r4_i1016.qpy (level 3, gyűrű [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58]), ALAP-ütemezés a 8. futás kalibrációjával, explicit 16 dt-s delay-ek (a Q1 build_q1.render módszere)"
+  },
+  {
+   "name": "d8_r4__i1019",
+   "arm": "d8_r4",
+   "fam": "d8",
+   "r": 4,
+   "instance": 1019,
+   "decoder": "dw8",
+   "opt_assignment": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "opt_clbit_index": 5,
+   "qpy_file": "qpy/d8_r4__i1019.qpy",
+   "qpy_sha256": "0a7752c7e7092689bad24d7fe53040e83f1e04ccf3b913859317fff6952f71a3",
+   "n_cz": 401,
+   "n_1q_pulses": 866,
+   "n_clbits": 8,
+   "measured_physical_qubits": [
+    73,
+    74,
+    75,
+    59,
+    55,
+    52,
+    54,
+    53
+   ],
+   "duration_us": 22.384,
+   "source": "isa8/d8_r4_i1019.qpy (level 3, gyűrű [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58]), ALAP-ütemezés a 8. futás kalibrációjával, explicit 16 dt-s delay-ek (a Q1 build_q1.render módszere)"
+  }
+ ],
+ "spam": [
+  {
+   "arm": "spam",
+   "name": "spam12_zeros",
+   "qpy_file": "qpy/spam12_zeros.qpy",
+   "qpy_sha256": "71826655d5bdfb8fbb39f05b33c1c680aca78a89bf21131007e2e52993f9b49c",
+   "shots": 512,
+   "source": "hullam2/aer_ablacio/q1/qpy (változatlan)"
+  },
+  {
+   "arm": "spam",
+   "name": "spam12_ones",
+   "qpy_file": "qpy/spam12_ones.qpy",
+   "qpy_sha256": "a25659efdf48bc9baafba04256c58f0148d6bb55a36bdeaf1e561f7f8b241796",
+   "shots": 512,
+   "source": "hullam2/aer_ablacio/q1/qpy (változatlan)"
+  }
+ ],
+ "pubs": [
+  {
+   "circuit": "spam12_zeros",
+   "role": "spam",
+   "shots": 512
+  },
+  {
+   "circuit": "spam12_ones",
+   "role": "spam",
+   "shots": 512
+  },
+  {
+   "circuit": "c8_r3__i1013",
+   "role": "arm",
+   "shots": 15360
+  },
+  {
+   "circuit": "a12_r3__i1013",
+   "role": "arm",
+   "shots": 1536
+  },
+  {
+   "circuit": "d8_r4__i1013",
+   "role": "arm",
+   "shots": 1536
+  },
+  {
+   "circuit": "c8_r3__i1016",
+   "role": "arm",
+   "shots": 15360
+  },
+  {
+   "circuit": "a12_r3__i1016",
+   "role": "arm",
+   "shots": 1536
+  },
+  {
+   "circuit": "d8_r4__i1016",
+   "role": "arm",
+   "shots": 1536
+  },
+  {
+   "circuit": "c8_r3__i1019",
+   "role": "arm",
+   "shots": 15360
+  },
+  {
+   "circuit": "a12_r3__i1019",
+   "role": "arm",
+   "shots": 1536
+  },
+  {
+   "circuit": "d8_r4__i1019",
+   "role": "arm",
+   "shots": 1536
+  }
+ ],
+ "total_shots": 56320,
+ "ring12": [
+  51,
+  52,
+  53,
+  54,
+  55,
+  59,
+  75,
+  74,
+  73,
+  72,
+  71,
+  58
+ ],
+ "runtime_options": {
+  "twirling_enable_gates": false,
+  "twirling_enable_measure": false,
+  "dynamical_decoupling_enable": false
+ },
+ "decoders": {
+  "onehot12": "4 x 3 bit (3k, 3k+1, 3k+2 = ch0, ch1, elutasítás), érvényes: minden regiszterben pontosan egy 1-es",
+  "bin8": "4 x 2 bit (2k = ch0, 2k+1 = ch1), 00 = elutasítás, 11 tiltott"
+ },
+ "clbit_convention": "a counts kulcs jobbról j. karaktere = j. klasszikus bit = j. logikai qubit",
+ "version": "v2",
+ "v1_manifest_sha256": "d039e24d38a6cafaa75a028b8f056d5dadccbde52bc39a6851aeaad461b13718",
+ "v2_change": "csak a c8_r3 lövésszáma (4096 -> 15360 / példány); az áramkörök, a qpy-k és a dekódolás változatlan"
+}

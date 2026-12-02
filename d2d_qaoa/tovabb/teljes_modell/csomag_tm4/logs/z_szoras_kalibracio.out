@@ -1,0 +1,12 @@
+tm3 T4_4 nyers: Zbar=-0.197 SE=0.0726 t=-2.71 p=0.0076 SD_within=0.847 SD_shot=0.549 sigma_extra=0.645
+tm3 T4_4 rezid: Zbar=-0.197 SE=0.0671 t=-2.94 p=0.0039 SD_within=0.782 SD_shot=0.549 sigma_extra=0.557
+   nullszim (lognorm extra 0.0): I. faju hiba nyers 0.004, rezid 0.054
+   nullszim (lognorm extra 0.3): I. faju hiba nyers 0.015, rezid 0.057
+tm3 L6 nyers: Zbar=+0.066 SE=0.0515 t=+1.29 p=0.2001 SD_within=0.601 SD_shot=0.481 sigma_extra=0.360
+tm3 L6 rezid: Zbar=+0.066 SE=0.0566 t=+1.17 p=0.2429 SD_within=0.660 SD_shot=0.481 sigma_extra=0.452
+   nullszim (lognorm extra 0.0): I. faju hiba nyers 0.025, rezid 0.049
+   nullszim (lognorm extra 0.3): I. faju hiba nyers 0.032, rezid 0.048
+tm3b L6 nyers: Zbar=-0.062 SE=0.0402 t=-1.55 p=0.1239 SD_within=0.526 SD_shot=0.471 sigma_extra=0.235
+tm3b L6 rezid: Zbar=-0.062 SE=0.0424 t=-1.47 p=0.1440 SD_within=0.554 SD_shot=0.471 sigma_extra=0.293
+   nullszim (lognorm extra 0.0): I. faju hiba nyers 0.030, rezid 0.052
+   nullszim (lognorm extra 0.3): I. faju hiba nyers 0.045, rezid 0.067

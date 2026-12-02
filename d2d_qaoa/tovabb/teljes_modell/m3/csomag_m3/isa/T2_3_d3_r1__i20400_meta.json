@@ -1,0 +1,49 @@
+{
+ "name": "T2_3_d3_r1__i20400",
+ "n_cz": 442,
+ "cz_all_seeds": [
+  443,
+  443,
+  447,
+  442,
+  442,
+  452,
+  452,
+  444,
+  452,
+  442
+ ],
+ "best_tseed": 3,
+ "n_1q_pulses": 840,
+ "n_clbits": 10,
+ "duration_us": 23.92,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  74,
+  75,
+  59,
+  71,
+  58,
+  51,
+  52,
+  53,
+  54,
+  55
+ ],
+ "layout": [
+  1,
+  0,
+  3,
+  4,
+  2,
+  5,
+  7,
+  8,
+  9,
+  6
+ ],
+ "ideal_dev": 1.0312931064682118e-15,
+ "build_key": "64d07b536d7336c4ad41254d3218010e180c7730be0a7ebbf63ec4f86ac8f88e",
+ "qpy_sha256": "c8ea29562f07f716eeb3531be090ee62aea5550284e024be47463802b14e049b",
+ "t_sha256": "0224cb78b86ea745070a3277f78f63bfe8d8ab052e2c730bb9aefb1e1c521018"
+}

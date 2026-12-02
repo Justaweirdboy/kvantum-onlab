@@ -1,0 +1,7 @@
+[17:37:40] (d) T2_5 r=1: lam=0.5gmax dg=0.960 db=0.820 selP=0.0065 int=True edge=False [35s]
+[17:38:25] (d) T2_5 r=2: lam=0.5gmax dg=1.280 db=0.660 selP=0.0109 int=True edge=False [45s]
+[17:39:39] (d) T2_5 r=3: lam=0.5gmax dg=1.300 db=0.660 selP=0.0182 int=True edge=False [74s]
+[17:41:26] (d) T2_5 r=4: lam=0.5gmax dg=1.320 db=0.630 selP=0.0274 int=True edge=False [107s]
+[17:43:14] (d) T2_5 r=5: lam=0.5gmax dg=1.320 db=0.600 selP=0.0379 int=True edge=False [109s]
+[17:44:55] (d) T2_5 r=6: lam=0.75gmax dg=1.360 db=0.630 selP=0.0492 int=True edge=False [100s]
+[17:44:55] (d) T2_5 done [470s]

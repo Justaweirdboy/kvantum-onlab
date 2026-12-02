@@ -1,0 +1,95 @@
+T2_3: n=2 p=3 m=3 seed_start 20000; tried 2, kept 2 (rej greedy-optimal 0, rej p_rand 0, both 0), seeds 20000..20001 [0s]
+scanned 33 files; used (n, p, m, seed) keys: 2619; overlap with the new instances: 0; raw seed numbers also used under another (n, p, m) (info): 0 []
+  kodolas_8q/csomag2/circuits_manifest_8q2.json: 87
+  kodolas_8q/csomag2/instances_8q2.json: 100
+  kodolas_8q/csomag3/circuits_manifest_8q3.json: 87
+  kodolas_8q/csomag3/instances_8q3.json: 86
+  kodolas_8q/csomag4/circuits_manifest_8q4.json: 44
+  kodolas_8q/csomag4/instances_8q4.json: 43
+  kodolas_8q/csomag/circuits_manifest.json: 3
+  kodolas_8q/csomag/circuits_manifest_v1.json: 3
+  teljes_modell/cikkhu/instances.json: 240
+  teljes_modell/cikkhu/lam16/instances.json: 240
+  teljes_modell/cikkhu_d2/instances.json: 240
+  teljes_modell/cikkhu_oh_L4/instances.json: 240
+  teljes_modell/cikkhu_oh_L5/instances.json: 240
+  teljes_modell/cikkhu_oh_T23/instances.json: 240
+  teljes_modell/cikkhu_szuretlen/instances.json: 240
+  teljes_modell/cikkhu_szuretlen_b/instances.json: 240
+  teljes_modell/csomag_tm1/circuits_manifest_tm1.json: 86
+  teljes_modell/csomag_tm1/instances_tm1.json: 172
+  teljes_modell/csomag_tm2/instances.json: 86
+  teljes_modell/csomag_tm2b/circuits_manifest_tm2b.json: 172
+  teljes_modell/csomag_tm2b/instances.json: 172
+  teljes_modell/csomag_tm3/circuits_manifest_tm3.json: 272
+  teljes_modell/csomag_tm3/instances.json: 272
+  teljes_modell/csomag_tm3b/circuits_manifest_tm3b.json: 171
+  teljes_modell/csomag_tm3b/instances.json: 171
+  teljes_modell/csomag_tm4/circuits_manifest_tm4.json: 516
+  teljes_modell/csomag_tm4/hangolas/instances.json: 40
+  teljes_modell/csomag_tm4/instances.json: 516
+  teljes_modell/csomag_tm4/logs/circuits_manifest_tm4_448_nogo_0204.json: 516
+  teljes_modell/instances.json: 240
+  teljes_modell/m3/instances_m3.json: 280
+  teljes_modell/quick/instances.json: 8
+  teljes_modell/runs_ohL/instances.json: 240
+jobs: {'A': 2}
+instances_m3gep.json written
+[     2s] built 1/4 T2_3_c3_r1__i20000 CZ 461 25.32 us
+[     2s] built 2/4 T2_3_d3_r1__i20000 CZ 465 26.06 us
+[     2s] built 3/4 T2_3_c3_r1__i20001 CZ 455 25.89 us
+[     3s] built 4/4 T2_3_d3_r1__i20001 CZ 466 26.69 us
+compile done [3s]
+A c3 n 2 CZ 455 461 us 25.32 25.89 delays not16 0
+B d3 n 2 CZ 465 466 us 26.06 26.69 delays not16 0
+shots/arm/inst 480; job A: 7 pubs, 3456 shots, model 0.924 s, billed 4.917 s; total billed 4.9 s
+5 circuits in this part, 5 to do
+[    23s] 1 c8_r3__i1013 M1 raw 9.36% valid 77.8%
+[    64s] 2 T2_3_c3_r1__i20000 M1 raw 1.17% valid 87.6%
+[   114s] 3 T2_3_d3_r1__i20000 M1 raw 0.70% valid 72.6%
+[   155s] 4 T2_3_c3_r1__i20001 M1 raw 0.85% valid 87.2%
+[   204s] 5 T2_3_d3_r1__i20001 M1 raw 0.70% valid 77.1%
+predict done 204s
+no part files; pred_raw_m3.json already complete and consistent with the manifest
+lövés/kar-példány 480, jobok ['A'], N = 2, M̄(M1) {'A': 0.010099260149074203, 'B': 0.007007488195738025}
+  σ_extra,Z = 0.645 (elsődleges): job-blokkolt SE 0.6948 df 1.0 erő(-0,20) 0.052 erő(-0,10) 0.051; erő a jósolt Z̄/2-nél (+0.0000): 0.050; [pooled m3_gate-forma: SE 0.6948 df 1 erő 0.052/0.051]
+  érzékenység sigma_extra_0.34: job-blokkolt SE 0.5766 df 1.0 erő(-0,20) 0.053 erő(-0,10) 0.051; erő a jósolt Z̄/2-nél (+0.0000): 0.050; [pooled m3_gate-forma: SE 0.5766 df 1 erő 0.053/0.051]
+  érzékenység sigma_extra_0.0: job-blokkolt SE 0.5241 df 1.0 erő(-0,20) 0.054 erő(-0,10) 0.051; erő a jósolt Z̄/2-nél (+0.0000): 0.050; [pooled m3_gate-forma: SE 0.5241 df 1 erő 0.054/0.051]
+padló: M1-átlag {'A': 0.010099260149074203, 'B': 0.007007488195738025} (>= 0.0 és >= 0.0 x {'A': 0.001953125, 'B': 0.001953125}) -> teljesül
+KAPU: erő(-0,20) = 0.052 (>= 0.0), erő(-0,10) = 0.051 (>= 0.0) -> 1. feltétel teljesül; Claude-használat 0.0 % (< 45.0 kell) -> teljesül; QPU: becsült 4.9 s <= 150.0 -> teljesül; review: nem ez a program dönti el (a freeze --review-ok jelzőjével rögzítendő)
+gépi feltételek: GO
+predictions_m3.json a80196c9c461efb98928ab6f77550f2b805d222e63f5cae7c6a0744cbacfc2b3
+{
+ "arms": {
+  "A": {
+   "arm": "c3",
+   "n": 2,
+   "mean_raw": 0.010099260149074203,
+   "mean_valid": 0.8741370740807443,
+   "mean_post": 0.011549182593663027,
+   "mean_ideal": 0.029398074601786728,
+   "mean_leak11": 0.12586292591925574,
+   "mean_leak11_ideal": -1.4277468096679513e-13
+  },
+  "B": {
+   "arm": "d3",
+   "n": 2,
+   "mean_raw": 0.007007488195738025,
+   "mean_valid": 0.7485210638409957,
+   "mean_post": 0.009370001443355917,
+   "mean_ideal": 0.017554494574411227,
+   "mean_leak11": 0.2514789361590043,
+   "mean_leak11_ideal": 0.17992684386719932
+  }
+ },
+ "Mbar_M1": {
+  "A": 0.010099260149074203,
+  "B": 0.007007488195738025
+ },
+ "anchor": {
+  "M1_p_opt_raw": 0.09356306489529524,
+  "M1_valid": 0.7784151330244072,
+  "ideal": 0.18352619619419233
+ }
+}
+SMOKE OK [208s] -> C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\tovabb\teljes_modell\m3\csomag_m3\_scratch\smoke

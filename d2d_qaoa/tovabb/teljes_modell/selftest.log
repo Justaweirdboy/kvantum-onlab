@@ -1,0 +1,29 @@
+PASS  V1 L(4) = v3 (4,2): seeds, beta, gamma, exact  max dev 0.000e+00 (tol 0)  sel seeds True, test seeds True, filter counts True [0s]
+PASS  V1 L(5) = v3 (5,2): seeds, beta, gamma, exact  max dev 0.000e+00 (tol 0)  sel seeds True, test seeds True, filter counts True [0s]
+PASS  V1 L(6) = v3 (6,2): seeds, beta, gamma, exact  max dev 0.000e+00 (tol 0)  sel seeds True, test seeds True, filter counts True [0s]
+PASS  V2 KMSim == CP3 (n=0, r=3)                     max dev 0.000e+00 (tol 1e-10)
+PASS  V2 PenSim one-hot == Pen3 (lam=gmax+1)         max dev 0.000e+00 (tol 1e-10)
+PASS  V2 PenSim one-hot == Pen3 (lam=0.5gmax)        max dev 0.000e+00 (tol 1e-10)
+PASS  V2 PenSim binary == Pen8 (n=0,p=4, 0.75gmax)   max dev 2.429e-17 (tol 1e-10)
+PASS  V5 n=0 QUBO == D.build_qubo / E.qubo8          max dev 0.000e+00 (tol 1e-12)
+PASS  V5 n=0 all_costs_full == V.all_costs           max dev 0.000e+00 (tol 0)
+PASS  V5 n=0 greedy == D.greedy_assign               max dev 0.000e+00 (tol 0)
+PASS  V5 one-hot QUBO diag on feasible == all_costs_full max dev 0.000e+00 (tol 1e-09)
+PASS  V5 binary QUBO diag on feasible == all_costs_full max dev 0.000e+00 (tol 1e-09)
+PASS  V5 one-hot penalised diag == QUBO route        max dev 1.137e-13 (tol 1e-09)
+PASS  V5 binary penalised diag == QUBO route         max dev 2.842e-14 (tol 1e-09)
+PASS  V5 one-hot penalty = 0 on feasible             max dev 0.000e+00 (tol 1e-12)
+PASS  V5 binary penalty = 0 on feasible              max dev 0.000e+00 (tol 1e-12)
+PASS  V5 one-hot penalty > 0 on infeasible (min)     max dev 0.000e+00 (tol 0)  min 20.9
+PASS  V5 binary penalty > 0 on infeasible (min)      max dev 0.000e+00 (tol 0)  min 28.6
+PASS  V4 (a) circuit == KMSim (T2_3, r=2)            max dev 2.637e-16 (tol 1e-08)
+PASS  V4 (b) circuit == PenSim one-hot (lam1=lam2=gmax) max dev 4.337e-17 (tol 1e-08)
+PASS  V4 (c) circuit == KMSim (binary embedding)     max dev 1.665e-16 (tol 1e-08)
+PASS  V4 (c) weight on invalid states                max dev 1.443e-15 (tol 1e-08)
+PASS  V4 (a) == (c) on valid states                  max dev 1.318e-16 (tol 1e-08)
+PASS  V4 (d) circuit == PenSim binary (lam=gmax)     max dev 1.076e-16 (tol 1e-08)
+[01:28:11] instances L4: tried 65, kept 40 (rej greedy-opt 19, p_rand 14) [0s]
+PASS  V3 KM L4 r=3 ramp == results_v3 cp_seq|4,2|3   max dev 0.000e+00 (tol 1e-09)  mine (2.010,0.235) ref (2.010,0.235) [1s]
+PASS  V3 KM L4 r=3 test mean == ramps8 a12_c8|3      max dev 0.000e+00 (tol 1e-06)  mine 0.1453 ref 0.1453
+PASS  V3 (d) L4 r=3 lam=0.75gmax test mean == ramps8 max dev 1.388e-17 (tol 1e-06)  mine 0.0684 ref 0.0684
+[01:28:11] selftest: 27 PASS, 0 FAIL [1s]

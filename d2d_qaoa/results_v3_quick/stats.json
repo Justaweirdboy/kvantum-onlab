@@ -1,0 +1,17 @@
+{
+ "note": "paired over TEST instances, metric P(opt) (exact). Wilcoxon signed-rank, two-sided. bonferroni_p = min(1, p * n_tests) over all tests in this file; sig_bonferroni: p < 0.05 / n_tests. family 'classical_ls': B is the exact P(opt) of one restart of uniform-random-start 1-opt local search",
+ "summary": {
+  "n_tests": 0,
+  "alpha": 0.05,
+  "bonferroni_threshold": null,
+  "n_sig_uncorrected": 0,
+  "n_sig_bonferroni": 0,
+  "without_classical_ls": {
+   "n_tests": 0,
+   "bonferroni_threshold": null,
+   "n_sig_uncorrected": 0,
+   "n_sig_bonferroni": 0
+  }
+ },
+ "tests": []
+}

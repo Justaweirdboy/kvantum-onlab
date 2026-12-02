@@ -1,0 +1,26 @@
+T2_5: n=2 p=5 seed_start 9000; tried 338, kept 336 (rej greedy-optimal 2, rej p_rand 0, both 0), seeds 9000..9337 [0s]
+T4_4: n=4 p=4 seed_start 10000; tried 180, kept 180 (rej greedy-optimal 0, rej p_rand 0, both 0), seeds 10000..10179 [0s]
+scanned files:
+  ../kodolas_8q/csomag2/circuits_manifest_8q2.json: 87 (size, seed) pairs {'L4': 87}
+  ../kodolas_8q/csomag2/instances_8q2.json: 100 (size, seed) pairs {'L4': 100}
+  ../kodolas_8q/csomag3/circuits_manifest_8q3.json: 87 (size, seed) pairs {'L4': 87}
+  ../kodolas_8q/csomag3/instances_8q3.json: 86 (size, seed) pairs {'L4': 86}
+  ../kodolas_8q/csomag4/circuits_manifest_8q4.json: 44 (size, seed) pairs {'L4': 44}
+  ../kodolas_8q/csomag4/instances_8q4.json: 43 (size, seed) pairs {'L4': 43}
+  ../kodolas_8q/csomag/circuits_manifest.json: 3 (size, seed) pairs {'L4': 3}
+  ../kodolas_8q/csomag/circuits_manifest_v1.json: 3 (size, seed) pairs {'L4': 3}
+  csomag_tm1/circuits_manifest_tm1.json: 86 (size, seed) pairs {'T4_4': 86}
+  csomag_tm1/instances_tm1.json: 86 (size, seed) pairs {'T4_4': 86}
+  csomag_tm2/instances.json: 86 (size, seed) pairs {'L4': 43, 'T2_3': 43}
+  csomag_tm2b/circuits_manifest_tm2b.json: 172 (size, seed) pairs {'L4': 86, 'T2_3': 86}
+  csomag_tm2b/instances.json: 172 (size, seed) pairs {'L4': 86, 'T2_3': 86}
+  csomag_tm3/circuits_manifest_tm3.json: 272 (size, seed) pairs {'T4_4': 136, 'L6': 136}
+  csomag_tm3/instances.json: 272 (size, seed) pairs {'T4_4': 136, 'L6': 136}
+  csomag_tm3b/circuits_manifest_tm3b.json: 171 (size, seed) pairs {'L6': 171}
+  csomag_tm3b/instances.json: 171 (size, seed) pairs {'L6': 171}
+  csomag_tm4/hangolas/instances.json: 40 (size, seed) pairs {'T2_5': 40}
+  instances.json: 240 (size, seed) pairs {'T2_4': 40, 'L5': 40, 'T4_4': 40, 'L4': 40, 'T2_3': 40, 'L6': 40}
+used (size, seed) pairs in total: 1196; same-model overlap with the new instances: 0; raw seed numbers also used by another size (info): 0 []
+T2_5: 336 instances; per job {'A': 56, 'B': 56, 'C': 56, 'D': 56, 'E': 56, 'F': 56}
+T4_4: 180 instances; per job {'A': 30, 'B': 30, 'C': 30, 'D': 30, 'E': 30, 'F': 30}
+instances.json written

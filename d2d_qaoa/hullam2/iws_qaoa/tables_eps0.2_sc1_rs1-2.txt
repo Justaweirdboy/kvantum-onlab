@@ -1,0 +1,127 @@
+## eps=0.2, skálázott keverő=1; M(p)=p=4: 10, T=8
+
+### Klasszikus és sima KM referenciák (példányok átlaga; TTS99 költségegységben)
+
+| p | qubit | N=3^p | #opt átl. | egyenletes érvényes P(opt) % | 1-opt P(opt)/újraind. % | 1-opt kiért./újraind. | 1-opt TTS | SA legjobb TTS (lépésszám) | kimerítő | KM r=1 P(opt)/minta % | KM r=2 P(opt)/minta % |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | 12 | 81 | 1.00 | 1.235 | 36.5 | 23.6 | 239.5 | 459.4 (100) | 81 | 8.1 | 10.8 |
+
+### r = 1: iterációnkénti P(opt) %, első (t=0) -> utolsó iteráció; [zárójelben: csak a melegindítás != optimum részhalmaz]
+
+| melegindítás | p=4 |
+|---|---|
+| (0) cikk: egyenletes P0 (nincs klasszikus indítás) | 8.1->55.6 |
+| (i) 1-opt lokális minimum | 28.7->50.4 [1.3->35.4] |
+| (ii) SA (3000 lépés) | - |
+| (ii') SA (200 lépés) | - |
+| (iii) véletlen érvényes | 4.9->46.9 [4.0->46.6] |
+| (iv) legrosszabb 1-opt minimum | 1.5->37.4 [1.5->37.4] |
+| (v) pontos optimum (orákulum) | - |
+| sima KM (r=1) | 8.1 |
+
+melegindítás = optimum aránya: ls1opt: 36; sa3000: ; sa200: ; rand: 1; worst: 0; opt: 
+
+### r = 1: TTS99 (w=1: 1 lövés = 1 egység, +1 kiértékelés, +1 frissítés; T* = az optimális iterációszám)
+
+| módszer | p=4 |
+|---|---|
+| IWS (0) cikk: egyenletes P0 (nincs klasszikus indítás) | 160.7 (T*=2; nem-triv: 160.7) |
+| IWS (i) 1-opt lokális minimum | 421.7 (T*=1; nem-triv: 830.0) |
+| IWS (ii) SA (3000 lépés) | - |
+| IWS (ii') SA (200 lépés) | - |
+| IWS (iii) véletlen érvényes | 383.6 (T*=2; nem-triv: 390.3) |
+| IWS (iv) legrosszabb 1-opt minimum | 658.4 (T*=3; nem-triv: 658.4) |
+| sima KM r=1 | 109.0 |
+| 1-opt újraindítások | 239.5 |
+| SA (legjobb lépésszám) | 459.4 |
+| kimerítő (3^p) | 81.0 |
+
+### r = 1: TTS99 (w=100: 1 lövés = 100 egység, +1 kiértékelés, +1 frissítés; T* = az optimális iterációszám)
+
+| módszer | p=4 |
+|---|---|
+| IWS (0) cikk: egyenletes P0 (nincs klasszikus indítás) | 5 463 (T*=2; nem-triv: 5 463) |
+| IWS (i) 1-opt lokális minimum | 8 314 (T*=1; nem-triv: 24 024) |
+| IWS (ii) SA (3000 lépés) | - |
+| IWS (ii') SA (200 lépés) | - |
+| IWS (iii) véletlen érvényes | 12 835 (T*=2; nem-triv: 13 059) |
+| IWS (iv) legrosszabb 1-opt minimum | 22 147 (T*=3; nem-triv: 22 147) |
+| sima KM r=1 | 5 503 |
+| 1-opt újraindítások | 239.5 |
+| SA (legjobb lépésszám) | 459.4 |
+| kimerítő (3^p) | 81.0 |
+
+### r = 1: klasszikus folytatás a melegindításból (megállás / 1-opt-csiszolás), TTS99 kiértékelésben
+
+| melegindítás | p=4 |
+|---|---|
+| (i) 1-opt lokális minimum | stop: 234.2 (P=36%); csiszolás: 326.3 (P=36%) |
+| (ii) SA (3000 lépés) | - |
+| (ii') SA (200 lépés) | - |
+| (iii) véletlen érvényes | stop: 366.1 (P=1%); csiszolás: 229.0 (P=40%) |
+| (iv) legrosszabb 1-opt minimum | stop: inf (P=0%); csiszolás: inf (P=0%) |
+
+### r = 1: P(opt) az utolsó iterációban a melegindítás és az optimum Hamming-távolsága szerint (p=n/t0)
+- ls1opt, p=4: d=0: n=29, 76.8->76.8 %; d=2: n=35, 1.9->43.1 %; d=3: n=2, 0.3->69.8 %; d=4: n=14, 0.0->11.2 %
+- rand, p=4: d=0: n=1, 74.9->74.9 %; d=1: n=11, 17.7->74.9 %; d=2: n=21, 4.3->58.9 %; d=3: n=30, 0.9->46.4 %; d=4: n=17, 0.1->13.4 %
+- worst, p=4: d=2: n=60, 1.9->43.5 %; d=4: n=20, 0.0->19.3 %
+
+### r = 2: iterációnkénti P(opt) %, első (t=0) -> utolsó iteráció; [zárójelben: csak a melegindítás != optimum részhalmaz]
+
+| melegindítás | p=4 |
+|---|---|
+| (0) cikk: egyenletes P0 (nincs klasszikus indítás) | 10.8->70.6 |
+| (i) 1-opt lokális minimum | 31.2->53.1 [1.0->35.4] |
+| (ii) SA (3000 lépés) | - |
+| (ii') SA (200 lépés) | - |
+| (iii) véletlen érvényes | 6.3->59.9 [5.3->59.7] |
+| (iv) legrosszabb 1-opt minimum | 1.3->44.6 [1.3->44.6] |
+| (v) pontos optimum (orákulum) | - |
+| sima KM (r=2) | 10.8 |
+
+melegindítás = optimum aránya: ls1opt: 36; sa3000: ; sa200: ; rand: 1; worst: 0; opt: 
+
+### r = 2: TTS99 (w=1: 1 lövés = 1 egység, +1 kiértékelés, +1 frissítés; T* = az optimális iterációszám)
+
+| módszer | p=4 |
+|---|---|
+| IWS (0) cikk: egyenletes P0 (nincs klasszikus indítás) | 116.8 (T*=2; nem-triv: 116.8) |
+| IWS (i) 1-opt lokális minimum | 447.5 (T*=1; nem-triv: 995.6) |
+| IWS (ii) SA (3000 lépés) | - |
+| IWS (ii') SA (200 lépés) | - |
+| IWS (iii) véletlen érvényes | 301.5 (T*=2; nem-triv: 305.6) |
+| IWS (iv) legrosszabb 1-opt minimum | 679.2 (T*=2; nem-triv: 679.2) |
+| sima KM r=2 | 80.7 |
+| 1-opt újraindítások | 239.5 |
+| SA (legjobb lépésszám) | 459.4 |
+| kimerítő (3^p) | 81.0 |
+
+### r = 2: TTS99 (w=100: 1 lövés = 100 egység, +1 kiértékelés, +1 frissítés; T* = az optimális iterációszám)
+
+| módszer | p=4 |
+|---|---|
+| IWS (0) cikk: egyenletes P0 (nincs klasszikus indítás) | 3 972 (T*=2; nem-triv: 3 972) |
+| IWS (i) 1-opt lokális minimum | 8 823 (T*=1; nem-triv: 28 986) |
+| IWS (ii) SA (3000 lépés) | - |
+| IWS (ii') SA (200 lépés) | - |
+| IWS (iii) véletlen érvényes | 10 086 (T*=2; nem-triv: 10 224) |
+| IWS (iv) legrosszabb 1-opt minimum | 22 726 (T*=2; nem-triv: 22 726) |
+| sima KM r=2 | 4 073 |
+| 1-opt újraindítások | 239.5 |
+| SA (legjobb lépésszám) | 459.4 |
+| kimerítő (3^p) | 81.0 |
+
+### r = 2: klasszikus folytatás a melegindításból (megállás / 1-opt-csiszolás), TTS99 kiértékelésben
+
+| melegindítás | p=4 |
+|---|---|
+| (i) 1-opt lokális minimum | stop: 234.2 (P=36%); csiszolás: 326.3 (P=36%) |
+| (ii) SA (3000 lépés) | - |
+| (ii') SA (200 lépés) | - |
+| (iii) véletlen érvényes | stop: 366.1 (P=1%); csiszolás: 229.0 (P=40%) |
+| (iv) legrosszabb 1-opt minimum | stop: inf (P=0%); csiszolás: inf (P=0%) |
+
+### r = 2: P(opt) az utolsó iterációban a melegindítás és az optimum Hamming-távolsága szerint (p=n/t0)
+- ls1opt, p=4: d=0: n=29, 84.3->84.3 %; d=2: n=35, 1.4->49.2 %; d=3: n=2, 0.3->0.9 %; d=4: n=14, 0.0->5.9 %
+- rand, p=4: d=0: n=1, 82.4->82.4 %; d=1: n=11, 22.0->82.8 %; d=2: n=21, 6.0->74.8 %; d=3: n=30, 1.5->58.3 %; d=4: n=17, 0.3->28.4 %
+- worst, p=4: d=2: n=60, 1.8->51.5 %; d=4: n=20, 0.0->23.7 %

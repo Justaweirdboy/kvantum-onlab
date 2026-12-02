@@ -1,0 +1,85 @@
+{
+ "created_utc": "2026-11-20T15:00:36Z",
+ "shots": 499,
+ "backend": "ionq:forte-1 (Open Quantum)",
+ "compile": {
+  "coupling": "all-to-all (12)",
+  "basis": [
+   "rz",
+   "rx",
+   "x",
+   "cx"
+  ],
+  "optimization_level": 3,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "circuits": {
+  "w_only_r0_seed1013": {
+   "qasm_file": "w_only_r0_seed1013.qasm",
+   "qasm_sha256": "91042ec246fcba04c5ad3fe6081020340d9314c2db0a35fa38e2b68b6739b8b6",
+   "cx": 16,
+   "one_qubit": 104,
+   "depth": 19,
+   "ideal_p_opt": 0.012345679012345678,
+   "inst": "12q_1013",
+   "verified": {
+    "ideal_valid": 1.0,
+    "ideal_p_opt": 0.012345679012345704
+   },
+   "kingston_run3_notwirl": {
+    "valid": 0.7822265625,
+    "p_opt_raw": 0.01220703125,
+    "p_opt_post": 0.015605493133583021,
+    "cz": 40,
+    "shots": 2048.0
+   },
+   "prediction": {
+    "valid": 0.8831335498396192,
+    "valid_sampling_se": 0.014381621189234728,
+    "p_opt_raw_upper": 0.010902883331353324,
+    "p_opt_raw_range": [
+     0.007632018331947326,
+     0.00872230666508266
+    ]
+   }
+  },
+  "cp_seq_r3_seed1013": {
+   "qasm_file": "cp_seq_r3_seed1013.qasm",
+   "qasm_sha256": "4f475e7fca6644b43cc31ccdbe8acbace00338f568a545d998501ef2e3cceee6",
+   "cx": 160,
+   "one_qubit": 466,
+   "depth": 124,
+   "ideal_p_opt": 0.18352619619417598,
+   "inst": "12q_1013",
+   "verified": {
+    "ideal_valid": 1.0,
+    "ideal_p_opt": 0.18352619619417593
+   },
+   "kingston_run3_notwirl": {
+    "valid": 0.38671875,
+    "p_opt_raw": 0.0615234375,
+    "p_opt_post": 0.1590909090909091,
+    "cz": 393,
+    "shots": 2048.0
+   },
+   "prediction": {
+    "valid": 0.4958737477480631,
+    "valid_sampling_se": 0.02238231185227325,
+    "p_opt_raw_upper": 0.09100582271675235,
+    "p_opt_raw_range": [
+     0.06370407590172664,
+     0.07280465817340188
+    ]
+   }
+  }
+ }
+}

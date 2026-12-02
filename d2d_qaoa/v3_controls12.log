@@ -1,0 +1,4 @@
+[    2.0s] controls (4,2) done
+  (4,2) cp_seq   P(opt)%: init 1.235 gamma0 1.681 wrong-sign r1:0.061 r2:0.012 r3:0.027 r4:0.015 r5:0.013 r6:0.013 r8:0.011 r12:0.006
+  (4,2) cp_exact P(opt)%: init 1.235 gamma0 1.235 wrong-sign r1:0.059 r2:0.014 r3:0.021 r4:0.013 r5:0.009 r6:0.008 r8:0.006 r12:0.004
+  (4,2) pen      P(opt)%: init 0.024 gamma0 0.024 wrong-sign r1:0.001 r2:0.000 r3:0.000 r4:0.000 r5:0.000 r6:0.000 r8:0.000 r12:0.000

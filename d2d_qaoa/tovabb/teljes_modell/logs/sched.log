@@ -1,0 +1,30 @@
+[02:09:53] start: tm_noisy2.py --cost
+[02:10:12] end(0): tm_noisy2.py --cost
+[02:10:15] start: tm_noisy2.py --smoke
+[02:10:59] end(0): tm_noisy2.py --smoke
+[02:11:28] start: tm_noisy.py --model T2_3 --test
+[02:56:25] end(0): tm_noisy.py --model T2_3 --test
+[02:56:27] start: tm_noisy.py --model L4 --select
+[03:16:43] end(0): tm_noisy.py --model L4 --select
+[03:16:45] start: tm_noisy.py --model L4 --test
+[03:43:27] end(0): tm_noisy.py --model L4 --test
+[03:46:35] start: tm_noisy2.py --model T4_4 --prefill c:-:1,2,3,4;d:0.5gmax,0.75gmax:6 --part A
+[03:48:08] start: tm_noisy2.py --model T4_4 --prefill d:0.5gmax,0.75gmax:1,2,4;d:gmax+1:6 --part B
+[03:48:28] start: tm_noisy2.py --model T4_4 --prefill d:gmax+1,1.5gmax:1,2,4;d:1.5gmax:6 --part C
+[04:37:07] end(0): tm_noisy2.py --model T4_4 --prefill d:0.5gmax,0.75gmax:1,2,4;d:gmax+1:6 --part B
+[04:37:35] end(0): tm_noisy2.py --model T4_4 --prefill d:gmax+1,1.5gmax:1,2,4;d:1.5gmax:6 --part C
+[04:43:47] end(0): tm_noisy2.py --model T4_4 --prefill c:-:1,2,3,4;d:0.5gmax,0.75gmax:6 --part A
+[04:45:12] start: tm_noisy2.py --model T4_4 --prefill c:-:5;d:0.25gmax:1 --part D
+[04:45:32] start: tm_noisy2.py --model T4_4 --prefill d:0.25gmax:6 --part E
+[04:45:52] start: tm_noisy2.py --model T4_4 --prefill d:0.25gmax:2,4 --part F
+[05:00:43] end(0): tm_noisy2.py --model T4_4 --prefill d:0.25gmax:6 --part E
+[05:01:25] end(0): tm_noisy2.py --model T4_4 --prefill d:0.25gmax:2,4 --part F
+[05:02:12] end(0): tm_noisy2.py --model T4_4 --prefill c:-:5;d:0.25gmax:1 --part D
+[05:02:15] start: tm_noisy2.py --model T4_4 --select
+[05:02:17] end(0): tm_noisy2.py --model T4_4 --select
+[05:02:35] start: tm_noisy2.py --model T4_4 --role test --prefill c:-:4 --part Tc
+[05:02:55] start: tm_noisy2.py --model T4_4 --role test --prefill d:0.25gmax:4 --part Td
+[05:32:29] end(0): tm_noisy2.py --model T4_4 --role test --prefill d:0.25gmax:4 --part Td
+[05:36:41] end(0): tm_noisy2.py --model T4_4 --role test --prefill c:-:4 --part Tc
+[05:36:45] start: tm_noisy2.py --model T4_4 --test
+[05:36:47] end(0): tm_noisy2.py --model T4_4 --test

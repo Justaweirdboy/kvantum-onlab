@@ -1,0 +1,3 @@
+T4_4_c_r4__i7000: CZ 840 (tm3 840, expected 840); ideal P(opt) 0.133971767469 vs tm3 0.133971767469 (|diff| 0.00e+00); duration 34.176 us (tm3 34.176); ideal dev 2.3e-14 -> OK [2s]
+T4_4_d_0.25gmax_r4__i7000: CZ 854 (tm3 854, expected 854); ideal P(opt) 0.111956140198 vs tm3 0.111956140198 (|diff| 0.00e+00); duration 31.872 us (tm3 31.872); ideal dev 1.6e-14 -> OK [1s]
+REGRESS OK

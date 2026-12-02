@@ -1,0 +1,24 @@
+[    22s] b8 r=6 1013 M1:central CZ=444 valid=0.723 raw=0.0789 post=0.1092 ideal=0.1814
+[    79s] b8 r=6 1013 FK CZ=444 valid=0.694 raw=0.0810 post=0.1166
+[    91s] b8 r=3 1013 M1:central CZ=204 valid=0.602 raw=0.0548 post=0.0911 ideal=0.0791
+[   120s] b8 r=3 1013 FK CZ=204 valid=0.558 raw=0.0515 post=0.0924
+[   143s] b8 r=6 1016 M1:central CZ=444 valid=0.744 raw=0.0619 post=0.0833 ideal=0.1294
+[   193s] b8 r=6 1016 FK CZ=444 valid=0.719 raw=0.0557 post=0.0774
+[   205s] b8 r=3 1016 M1:central CZ=204 valid=0.781 raw=0.0361 post=0.0462 ideal=0.0661
+[   234s] b8 r=3 1016 FK CZ=204 valid=0.754 raw=0.0431 post=0.0572
+[   255s] b8 r=6 1019 M1:central CZ=444 valid=0.734 raw=0.0740 post=0.1009 ideal=0.1538
+[   299s] b8 r=6 1019 FK CZ=444 valid=0.700 raw=0.0650 post=0.0929
+[   308s] b8 r=3 1019 M1:central CZ=204 valid=0.691 raw=0.0500 post=0.0723 ideal=0.0777
+[   335s] b8 r=3 1019 FK CZ=204 valid=0.657 raw=0.0532 post=0.0810
+[    16s] d8 r=4 1013 M1:central CZ=401 valid=0.798 raw=0.0789 post=0.0989 ideal=0.1535
+[    38s] d8 r=4 1013 FK CZ=401 valid=0.793 raw=0.0704 post=0.0887
+[    49s] d8 r=3 1013 M1:central CZ=299 valid=0.817 raw=0.0682 post=0.0835 ideal=0.1101
+[    59s] d8 r=3 1013 FK CZ=299 valid=0.821 raw=0.0652 post=0.0795
+[    73s] d8 r=4 1016 M1:central CZ=401 valid=0.729 raw=0.0473 post=0.0649 ideal=0.0956
+[    85s] d8 r=4 1016 FK CZ=401 valid=0.726 raw=0.0441 post=0.0608
+[    93s] d8 r=3 1016 M1:central CZ=299 valid=0.754 raw=0.0378 post=0.0501 ideal=0.0584
+[   106s] d8 r=3 1016 FK CZ=299 valid=0.756 raw=0.0377 post=0.0499
+[   119s] d8 r=4 1019 M1:central CZ=401 valid=0.783 raw=0.0712 post=0.0909 ideal=0.1125
+[   132s] d8 r=4 1019 FK CZ=401 valid=0.782 raw=0.0551 post=0.0705
+[   141s] d8 r=3 1019 M1:central CZ=299 valid=0.802 raw=0.0384 post=0.0479 ideal=0.0570
+[   153s] d8 r=3 1019 FK CZ=299 valid=0.809 raw=0.0367 post=0.0454

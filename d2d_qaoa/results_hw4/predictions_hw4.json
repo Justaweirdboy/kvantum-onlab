@@ -1,0 +1,981 @@
+{
+ "created_utc": "2026-11-20T12:48:27Z",
+ "created_local": "2026-11-20 13:48:27 +0100",
+ "written_before_run4": true,
+ "sha256": {
+  "predict_hw4_py": "7e6a93c9c4775182eec1b30c6fe529c91a7b431497f524ab3c7ece40e9d5cf42",
+  "d2d_noise_m3_py": "25bb86231c3b7970cdfb72e64730f7872f58b3c9857896675cf623c98b6ce7ec",
+  "fit_m3_json": "ad197cd1fc09059b20a4b375a776504a67f5af55eb5055420cd6c428b51d5500",
+  "package_meta_json": "a0887cf3af9f9199d4d502c0b06bbaea5cb4c6b7154d5849bf45bea6a83d6006",
+  "run_ibm_hw4_py": "42e9374f62cb85831e93690b18729677ef3570d81b4714069883f93f176d8a8d",
+  "coverage_hw4_json": "433c1d24ddec64acc63443f118fa213c78a5cbb71fd4d33c7719f061cc5db10d"
+ },
+ "model": {
+  "variant": "M3Cm+s",
+  "params": {
+   "ef_on": 0.003690189095151609,
+   "ef_off": 0.0019282817292069954,
+   "ez_on": 0.0012461233542539656,
+   "ez_off": 0.000773880415712854,
+   "G_idle": 0.007148395056755829,
+   "Gg_on": 0.00017590286962462732,
+   "Gg_off": 0.0036056787962120158,
+   "pi_bad": 0.15203016311366238,
+   "rho_bad": 0.7756861630975869,
+   "kc": 2.137927098113209,
+   "sigma": 0.0,
+   "Gup": 0.0
+  },
+  "param_ci_shots": {
+   "ef_on": {
+    "value": 0.003690189095151609,
+    "lo": 0.0036095187593168233,
+    "hi": 0.0038015737993370487,
+    "sd": 4.907765724447118e-05
+   },
+   "ef_off": {
+    "value": 0.0019282817292069954,
+    "lo": 0.0018744266298149788,
+    "hi": 0.0019961926197124198,
+    "sd": 3.042104370334116e-05
+   },
+   "ez_on": {
+    "value": 0.0012461233542539656,
+    "lo": 0.0009488789172513368,
+    "hi": 0.001557195514372408,
+    "sd": 0.0001667499069886226
+   },
+   "ez_off": {
+    "value": 0.000773880415712854,
+    "lo": 0.0005342980222749315,
+    "hi": 0.0010095645891791262,
+    "sd": 0.00013377482386371433
+   },
+   "G_idle": {
+    "value": 0.007148395056755829,
+    "lo": 0.0069206258999800156,
+    "hi": 0.0075195415197551185,
+    "sd": 0.00014677158770966855
+   },
+   "Gg_on": {
+    "value": 0.00017590286962462732,
+    "lo": 5.0639490442304784e-05,
+    "hi": 0.0002743774736982735,
+    "sd": 5.8308609452555945e-05
+   },
+   "Gg_off": {
+    "value": 0.0036056787962120158,
+    "lo": 0.003486530849500786,
+    "hi": 0.003741751399818399,
+    "sd": 6.547507201986877e-05
+   },
+   "pi_bad": {
+    "value": 0.15203016311366238,
+    "lo": 0.1466149692709954,
+    "hi": 0.15741636809045684,
+    "sd": 0.0028864859251185823
+   },
+   "rho_bad": {
+    "value": 0.7756861630975869,
+    "lo": 0.7674810920037242,
+    "hi": 0.7834268831165486,
+    "sd": 0.0038424157353965185
+   },
+   "kc": {
+    "value": 2.137927098113209,
+    "lo": 2.0380797335702643,
+    "hi": 2.2511000527503753,
+    "sd": 0.05284523446590328
+   }
+  },
+  "doc": "Noise model M3 for the constraint-preserving (XY-mixer) QAOA hardware runs: a per-register Hamming-weight Markov\nchain with gate-driven bit flips, time-driven amplitude damping and MEASURED readout confusion. LOCAL ONLY: no network,\nno account, nothing is submitted or fetched.\n\nMODEL (one register = m+1 = 3 qubits, state = Hamming weight w in 0..3; a circuit has N CZ gates on n qubits, p = n/3\nregisters, gate time tau = duration - measurement length)\n\n  start      w = 1 (the W state); SPAM product states are predicted from the readout matrices alone.\n  (F) flips  every CZ flips each of its two qubits with probability eps_f (X/Y-type Pauli error). Uniform approximation:\n             a register sees lam_f = eps_f * 2 N (m+1) / n flip events (Poisson), each one moving\n             w -> w-1 with probability w/(m+1) and w -> w+1 with probability (m+1-w)/(m+1).\n  (D) decay  every excited qubit decays at rate Gamma: w -> w-1 at rate w * Gamma over tau. (Optional heating Gamma_up.)\n             Flips and decay are spread uniformly over the circuit in K discrete steps:\n             T = [ I + X + X^2/2 ]^K,  X = (lam_f (F - I) + Gamma tau G) / K,  true weight distribution t = T[:, 1].\n  (R) readout per-qubit confusion (p01, p10) from the SPAM |0..0>, |1..1> circuits of the same job (not fitted), uniform\n             occupancy inside a weight sector:  measured distribution = R_k t,  R_k[w_meas, w_true].\n  valid      = prod_k P_k(measured weight = 1); the joint weight pattern is the product of the register distributions.\n  (C) M3c    one extra number sigma: the GATE-error rates (lam_f, lam_z) of a shot are multiplied by a common log-normal\n             factor g (mean 1, log-sd sigma), the same for all registers; pattern = E_g[prod_k ...]. sigma = 0 is the\n             independent-register model M3. Added because the data show positively correlated registers (see fit_m3.md).\n  P(opt | valid): a register is CLEAN if it had no flip, no decay, no in-subspace error (rate lam_z = eps_z * 2 N (m+1)/n)\n             and all three of its bits were read correctly:  A_k = exp(-g (lam_f + lam_z) - Gamma tau) * c_k,\n             c_k = mean over the 3 one-hot positions of prod(1 - readout error). Among the shots where register k is\n             measured one-hot (probability V_k) the fraction q_k = 1 - A_k / V_k is DIRTY (flip out and back, decay +\n             flip, in-subspace error, or a readout error that lands in the valid subspace: 0->1 on an empty register,\n             1->0 on a doubly excited one, a 1->0 + 0->1 pair). A dirty register is replaced by a uniformly random\n             one-hot value (M2's local scrambling), independently per register:\n             P(opt | valid) = E_g[ prod_k V_k * sum_S c_S prod_{k in S} q_k prod_{k not in S} (1 - q_k) ] / E_g[ prod_k V_k ],\n             c_S = ideal P(opt) after the registers in S are replaced by uniform ones.\n  twirling   separate (eps_f, eps_z) for twirling on / off; Gamma shared (hypothesis H_tw), tested against Gamma free.\n\nFREE PARAMETERS (M3c): eps_f_on, eps_f_off, eps_z_on, eps_z_off, Gamma, sigma = 6.  M3: sigma = 0 -> 5.\n\nUsage:\n    python d2d_noise_m3.py --selftest\n    python d2d_noise_m3.py --fit [--n-boot 200]     # -> results_m3/fit_m3.json, fit_m3.md\n"
+ },
+ "job": {
+  "arm": "J5_m3test",
+  "shots": 2048,
+  "options": {
+   "dd": false,
+   "twirling": false
+  },
+  "n_circuits": 47,
+  "billed_est_s": 34.158366474240005,
+  "model_s": 26.479353856000003
+ },
+ "inputs_for_listed_numbers": {
+  "cz_duration_meas_qubits": "FakeKingston transpile stored in the package",
+  "readout": "SPAM rates of J4_notwirl12 (run 3)",
+  "note": "the verdict (--evaluate) recomputes every prediction with run 4's own CZ counts, durations and SPAM rates"
+ },
+ "rule": {
+  "anchors": [
+   [
+    "cp_seq",
+    3
+   ],
+   [
+    "w_only",
+    0
+   ],
+   [
+    "w_idle_16us",
+    0
+   ]
+  ],
+  "held_out": [
+   [
+    "cp_seq_stretch2",
+    3
+   ],
+   [
+    "cp_seq_stretch3",
+    3
+   ],
+   [
+    "w_idle_8us",
+    0
+   ],
+   [
+    "w_idle_32us",
+    0
+   ],
+   [
+    "w_idle_48us",
+    0
+   ],
+   [
+    "cp_seq",
+    6
+   ],
+   [
+    "cp_seq",
+    8
+   ]
+  ],
+  "quantities": [
+   "valid",
+   "w0",
+   "post"
+  ],
+  "n_pairs": 18,
+  "max_outside": 3,
+  "falsified_if": "more than 3 of the 18 held-out (group, quantity) pairs outside their 95% interval",
+  "S": {
+   "refit": [
+    "ef_off",
+    "kc",
+    "ez_off",
+    "Gg_off",
+    "G_idle"
+   ],
+   "frozen": [
+    "pi_bad",
+    "rho_bad",
+    "twirl-on parameters"
+   ],
+   "n_boot": 100,
+   "meaning": "S fails -> the model form is wrong"
+  },
+  "D": {
+   "params": "results_m3/fit_m3.json, frozen",
+   "meaning": "D fails while S passes -> the parameters drifted, the form survived",
+   "note": "day-to-day drift is NOT in the D intervals"
+  },
+  "interval": "95%: parameter bootstrap + multinomial / binomial shot noise of the new measurement at 2048 shots",
+  "false_alarm_simulation": {
+   "n_sets": 100,
+   "n_boot_S": 100,
+   "n_pairs": 18,
+   "shots": 2048,
+   "created_utc": "2026-11-20T12:42:54Z",
+   "S": {
+    "n_outside_distribution": {
+     "0": 25,
+     "1": 30,
+     "2": 28,
+     "3": 11,
+     "4": 3,
+     "5": 3
+    },
+    "false_alarm_rate_by_threshold": {
+     "0": 0.75,
+     "1": 0.45,
+     "2": 0.17,
+     "3": 0.06,
+     "4": 0.03,
+     "5": 0.0,
+     "6": 0.0
+    },
+    "per_pair_miss_rate": {
+     "cp_seq_stretch2|3|post": 0.1,
+     "cp_seq_stretch2|3|valid": 0.03,
+     "cp_seq_stretch2|3|w0": 0.07,
+     "cp_seq_stretch3|3|post": 0.08,
+     "cp_seq_stretch3|3|valid": 0.06,
+     "cp_seq_stretch3|3|w0": 0.1,
+     "cp_seq|6|post": 0.11,
+     "cp_seq|6|valid": 0.1,
+     "cp_seq|6|w0": 0.08,
+     "cp_seq|8|post": 0.13,
+     "cp_seq|8|valid": 0.06,
+     "cp_seq|8|w0": 0.11,
+     "w_idle_32us|0|valid": 0.05,
+     "w_idle_32us|0|w0": 0.06,
+     "w_idle_48us|0|valid": 0.07,
+     "w_idle_48us|0|w0": 0.04,
+     "w_idle_8us|0|valid": 0.11,
+     "w_idle_8us|0|w0": 0.1
+    }
+   },
+   "D": {
+    "n_outside_distribution": {
+     "0": 66,
+     "1": 26,
+     "2": 7,
+     "3": 1
+    },
+    "false_alarm_rate_by_threshold": {
+     "0": 0.34,
+     "1": 0.08,
+     "2": 0.01,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0
+    },
+    "per_pair_miss_rate": {
+     "cp_seq_stretch2|3|post": 0.02,
+     "cp_seq_stretch2|3|valid": 0.04,
+     "cp_seq_stretch2|3|w0": 0.02,
+     "cp_seq_stretch3|3|post": 0.03,
+     "cp_seq_stretch3|3|valid": 0.02,
+     "cp_seq|6|post": 0.02,
+     "cp_seq|6|valid": 0.04,
+     "cp_seq|6|w0": 0.04,
+     "cp_seq|8|post": 0.03,
+     "cp_seq|8|valid": 0.01,
+     "cp_seq|8|w0": 0.05,
+     "w_idle_32us|0|valid": 0.01,
+     "w_idle_8us|0|valid": 0.06,
+     "w_idle_8us|0|w0": 0.04
+    }
+   }
+  }
+ },
+ "rehearsal_on_run3": {
+  "run": "results_hw3 J4_notwirl12",
+  "anchors": [
+   [
+    "cp_seq",
+    3
+   ],
+   [
+    "w_only",
+    0
+   ],
+   [
+    "w_delay_r3",
+    0
+   ]
+  ],
+  "held_out": [
+   [
+    "cp_seq",
+    1
+   ],
+   [
+    "cp_seq",
+    2
+   ],
+   [
+    "cp_seq",
+    4
+   ],
+   [
+    "cp_seq",
+    6
+   ],
+   [
+    "w_delay_r4",
+    0
+   ]
+  ],
+  "n_pairs": 14,
+  "n_outside": 6,
+  "outside": [
+   [
+    "cp_seq",
+    1,
+    "valid"
+   ],
+   [
+    "cp_seq",
+    4,
+    "valid"
+   ],
+   [
+    "cp_seq",
+    6,
+    "valid"
+   ],
+   [
+    "cp_seq",
+    6,
+    "w0"
+   ],
+   [
+    "cp_seq",
+    6,
+    "post"
+   ],
+   [
+    "w_delay_r4",
+    0,
+    "valid"
+   ]
+  ],
+  "refit": {
+   "ef_off": 0.002419023276306719,
+   "kc": 1.2239656471240545,
+   "ez_off": 0.0012996352367841413,
+   "Gg_off": 0.00464963675507229,
+   "G_idle": 0.006959917725811669
+  },
+  "rows": [
+   {
+    "config": "cp_seq",
+    "r": 1,
+    "n": 5,
+    "cz": 147.0,
+    "tau_us": 5.924799999999998,
+    "idle_us": 0.0,
+    "q": {
+     "valid": {
+      "pred": 0.5596302044104445,
+      "lo": 0.54866455078125,
+      "hi": 0.570048828125,
+      "measured": 0.59189453125,
+      "inside": false
+     },
+     "w0": {
+      "pred": 0.07100198368277254,
+      "lo": 0.067791748046875,
+      "hi": 0.074073486328125,
+      "measured": 0.0696044921875,
+      "inside": true
+     },
+     "post": {
+      "pred": 0.07899657044702299,
+      "lo": 0.07255253644557245,
+      "hi": 0.08632798236274582,
+      "measured": 0.0734559320419041,
+      "inside": true
+     }
+    }
+   },
+   {
+    "config": "cp_seq",
+    "r": 2,
+    "n": 5,
+    "cz": 269.0,
+    "tau_us": 9.70880000000001,
+    "idle_us": 0.0,
+    "q": {
+     "valid": {
+      "pred": 0.4460513394810556,
+      "lo": 0.43516357421875,
+      "hi": 0.460087890625,
+      "measured": 0.45458984375,
+      "inside": true
+     },
+     "w0": {
+      "pred": 0.0935407854961464,
+      "lo": 0.08936462402343749,
+      "hi": 0.097327880859375,
+      "measured": 0.094677734375,
+      "inside": true
+     },
+     "post": {
+      "pred": 0.10090528797746312,
+      "lo": 0.09165494002275887,
+      "hi": 0.1101575637834354,
+      "measured": 0.10144801851437077,
+      "inside": true
+     }
+    }
+   },
+   {
+    "config": "cp_seq",
+    "r": 4,
+    "n": 5,
+    "cz": 522.0,
+    "tau_us": 18.789600000000018,
+    "idle_us": 0.0,
+    "q": {
+     "valid": {
+      "pred": 0.29025501765519696,
+      "lo": 0.2773974609375,
+      "hi": 0.30426025390625,
+      "measured": 0.27255859375,
+      "inside": false
+     },
+     "w0": {
+      "pred": 0.13320894720228926,
+      "lo": 0.127659912109375,
+      "hi": 0.1373663330078125,
+      "measured": 0.1285888671875,
+      "inside": true
+     },
+     "post": {
+      "pred": 0.1394385491630712,
+      "lo": 0.12108407274863157,
+      "hi": 0.15960342270297032,
+      "measured": 0.1534249922839705,
+      "inside": true
+     }
+    }
+   },
+   {
+    "config": "cp_seq",
+    "r": 6,
+    "n": 5,
+    "cz": 807.0,
+    "tau_us": 27.095199999999927,
+    "idle_us": 0.0,
+    "q": {
+     "valid": {
+      "pred": 0.19688016334838868,
+      "lo": 0.1848388671875,
+      "hi": 0.20650146484375,
+      "measured": 0.18349609375,
+      "inside": false
+     },
+     "w0": {
+      "pred": 0.16434126817294276,
+      "lo": 0.1595733642578125,
+      "hi": 0.1693560791015625,
+      "measured": 0.1542236328125,
+      "inside": false
+     },
+     "post": {
+      "pred": 0.14009721227975938,
+      "lo": 0.11320391489127979,
+      "hi": 0.16235702406853905,
+      "measured": 0.16242473896838866,
+      "inside": false
+     }
+    }
+   },
+   {
+    "config": "w_delay_r4",
+    "r": 0,
+    "n": 1,
+    "cz": 40.0,
+    "tau_us": 18.800000000000004,
+    "idle_us": 17.472000000000005,
+    "q": {
+     "valid": {
+      "pred": 0.4710170623476363,
+      "lo": 0.44261474609375,
+      "hi": 0.4990478515625,
+      "measured": 0.50341796875,
+      "inside": false
+     },
+     "w0": {
+      "pred": 0.13807344228062682,
+      "lo": 0.1262725830078125,
+      "hi": 0.150299072265625,
+      "measured": 0.1353759765625,
+      "inside": true
+     }
+    }
+   }
+  ]
+ },
+ "rows": [
+  {
+   "config": "w_only",
+   "r": 0,
+   "role": "anchor (S: fitted; D: reported)",
+   "n_circuits": 5,
+   "cz": 40.0,
+   "gate_time_us": 1.4280000000000006,
+   "idle_us": 0.0,
+   "duration_us": 3.608000000000001,
+   "ideal_p_opt": 0.012345679012345678,
+   "pred": {
+    "valid": {
+     "pred": 0.761778228731028,
+     "lo": 0.75205078125,
+     "hi": 0.7702197265625
+    },
+    "w0": {
+     "pred": 0.031132793425644012,
+     "lo": 0.0296038818359375,
+     "hi": 0.032843017578125
+    },
+    "post": {
+     "pred": 0.01234567901234568,
+     "lo": 0.010146184237171424,
+     "hi": 0.014554326088531223
+    }
+   },
+   "alternatives": {
+    "idle_as_gate": {
+     "valid": 0.761778228731028,
+     "w0": 0.031132793425644012,
+     "post": 0.01234567901234568
+    },
+    "no_idle_decay": {
+     "valid": 0.761778228731028,
+     "w0": 0.031132793425644012,
+     "post": 0.01234567901234568
+    }
+   }
+  },
+  {
+   "config": "cp_seq",
+   "r": 3,
+   "role": "anchor (S: fitted; D: reported)",
+   "n_circuits": 5,
+   "cz": 393.0,
+   "gate_time_us": 13.773600000000048,
+   "idle_us": 0.0,
+   "duration_us": 15.953600000000046,
+   "ideal_p_opt": 0.16089163719313013,
+   "pred": {
+    "valid": {
+     "pred": 0.3452250869356054,
+     "lo": 0.33582763671875,
+     "hi": 0.35635498046874997
+    },
+    "w0": {
+     "pred": 0.10661911538944442,
+     "lo": 0.102705078125,
+     "hi": 0.1096942138671875
+    },
+    "post": {
+     "pred": 0.1351683548706013,
+     "lo": 0.12172931804956098,
+     "hi": 0.14736073765139265
+    }
+   },
+   "alternatives": {
+    "idle_as_gate": {
+     "valid": 0.3452250869356054,
+     "w0": 0.10661911538944442,
+     "post": 0.1351683548706013
+    },
+    "no_idle_decay": {
+     "valid": 0.3452250869356054,
+     "w0": 0.10661911538944442,
+     "post": 0.1351683548706013
+    }
+   }
+  },
+  {
+   "config": "w_idle_16us",
+   "r": 0,
+   "role": "anchor (S: fitted; D: reported)",
+   "n_circuits": 3,
+   "cz": 40.0,
+   "gate_time_us": 17.428000000000008,
+   "idle_us": 16.000000000000007,
+   "duration_us": 19.608000000000008,
+   "ideal_p_opt": null,
+   "pred": {
+    "valid": {
+     "pred": 0.49535098397276167,
+     "lo": 0.48062337239583336,
+     "hi": 0.5101033528645834
+    },
+    "w0": {
+     "pred": 0.13015436452376997,
+     "lo": 0.124267578125,
+     "hi": 0.13644104003906252
+    }
+   },
+   "alternatives": {
+    "idle_as_gate": {
+     "valid": 0.6129758044111656,
+     "w0": 0.08246148215954457,
+     "post": null
+    },
+    "no_idle_decay": {
+     "valid": 0.761778228731028,
+     "w0": 0.031132793425644022,
+     "post": null
+    }
+   }
+  },
+  {
+   "config": "cp_seq_stretch2",
+   "r": 3,
+   "role": "held-out (counted)",
+   "n_circuits": 5,
+   "cz": 393.0,
+   "gate_time_us": 27.405599999999946,
+   "idle_us": 13.6319999999999,
+   "duration_us": 29.58559999999995,
+   "ideal_p_opt": 0.16089163719313013,
+   "pred": {
+    "valid": {
+     "pred": 0.2563107928609649,
+     "lo": 0.24794921875,
+     "hi": 0.2669921875
+    },
+    "w0": {
+     "pred": 0.16884995126490887,
+     "lo": 0.16554931640625,
+     "hi": 0.1740240478515625
+    },
+    "post": {
+     "pred": 0.12788945940494917,
+     "lo": 0.1154047284909272,
+     "hi": 0.14114774638155725
+    }
+   },
+   "alternatives": {
+    "idle_as_gate": {
+     "valid": 0.29701341567614187,
+     "w0": 0.13865560198383176,
+     "post": 0.13145909606147382
+    },
+    "no_idle_decay": {
+     "valid": 0.3452250869356054,
+     "w0": 0.10661911538944442,
+     "post": 0.1351683548706013
+    }
+   }
+  },
+  {
+   "config": "w_idle_8us",
+   "r": 0,
+   "role": "held-out (counted)",
+   "n_circuits": 3,
+   "cz": 40.0,
+   "gate_time_us": 9.428000000000003,
+   "idle_us": 8.000000000000002,
+   "duration_us": 11.608,
+   "ideal_p_opt": null,
+   "pred": {
+    "valid": {
+     "pred": 0.6141387665542118,
+     "lo": 0.6009114583333334,
+     "hi": 0.6277669270833334
+    },
+    "w0": {
+     "pred": 0.08202572658389903,
+     "lo": 0.078729248046875,
+     "hi": 0.08606160481770833
+    }
+   },
+   "alternatives": {
+    "idle_as_gate": {
+     "valid": 0.683298130008224,
+     "w0": 0.057158497989426384,
+     "post": null
+    },
+    "no_idle_decay": {
+     "valid": 0.761778228731028,
+     "w0": 0.031132793425644022,
+     "post": null
+    }
+   }
+  },
+  {
+   "config": "cp_seq",
+   "r": 6,
+   "role": "held-out (counted)",
+   "n_circuits": 5,
+   "cz": 807.0,
+   "gate_time_us": 27.169599999999924,
+   "idle_us": 0.0,
+   "duration_us": 29.349599999999928,
+   "ideal_p_opt": 0.24817332904495318,
+   "pred": {
+    "valid": {
+     "pred": 0.17896658059852855,
+     "lo": 0.1691357421875,
+     "hi": 0.18574462890625
+    },
+    "w0": {
+     "pred": 0.15386784846302118,
+     "lo": 0.1500238037109375,
+     "hi": 0.157869873046875
+    },
+    "post": {
+     "pred": 0.15357827666052,
+     "lo": 0.13683358808466312,
+     "hi": 0.16821401958304663
+    }
+   },
+   "alternatives": {
+    "idle_as_gate": {
+     "valid": 0.17896658059852855,
+     "w0": 0.15386784846302118,
+     "post": 0.15357827666052
+    },
+    "no_idle_decay": {
+     "valid": 0.17896658059852855,
+     "w0": 0.15386784846302118,
+     "post": 0.15357827666052
+    }
+   }
+  },
+  {
+   "config": "w_idle_32us",
+   "r": 0,
+   "role": "held-out (counted)",
+   "n_circuits": 3,
+   "cz": 40.0,
+   "gate_time_us": 33.428,
+   "idle_us": 31.999999999999996,
+   "duration_us": 35.608000000000004,
+   "ideal_p_opt": null,
+   "pred": {
+    "valid": {
+     "pred": 0.3227646218533098,
+     "lo": 0.30400390624999996,
+     "hi": 0.3377278645833333
+    },
+    "w0": {
+     "pred": 0.21870658432489676,
+     "lo": 0.21027730305989584,
+     "hi": 0.22894490559895833
+    }
+   },
+   "alternatives": {
+    "idle_as_gate": {
+     "valid": 0.49348104753762784,
+     "w0": 0.13097832451562874,
+     "post": null
+    },
+    "no_idle_decay": {
+     "valid": 0.761778228731028,
+     "w0": 0.031132793425644022,
+     "post": null
+    }
+   }
+  },
+  {
+   "config": "cp_seq_stretch3",
+   "r": 3,
+   "role": "held-out (counted)",
+   "n_circuits": 5,
+   "cz": 393.0,
+   "gate_time_us": 41.03760000000007,
+   "idle_us": 27.26400000000002,
+   "duration_us": 43.217600000000076,
+   "ideal_p_opt": 0.16089163719313013,
+   "pred": {
+    "valid": {
+     "pred": 0.1907101096499586,
+     "lo": 0.18056396484375,
+     "hi": 0.19756103515625
+    },
+    "w0": {
+     "pred": 0.22610286401547178,
+     "lo": 0.22077453613281248,
+     "hi": 0.23291748046875
+    },
+    "post": {
+     "pred": 0.12086248367944712,
+     "lo": 0.10720560110549536,
+     "hi": 0.13713548801968967
+    }
+   },
+   "alternatives": {
+    "idle_as_gate": {
+     "valid": 0.2556414151072249,
+     "w0": 0.16937538042646413,
+     "post": 0.12782661274557874
+    },
+    "no_idle_decay": {
+     "valid": 0.3452250869356054,
+     "w0": 0.10661911538944442,
+     "post": 0.1351683548706013
+    }
+   }
+  },
+  {
+   "config": "w_idle_48us",
+   "r": 0,
+   "role": "held-out (counted)",
+   "n_circuits": 3,
+   "cz": 40.0,
+   "gate_time_us": 49.428,
+   "idle_us": 48.0,
+   "duration_us": 51.608,
+   "ideal_p_opt": null,
+   "pred": {
+    "valid": {
+     "pred": 0.2107958895499306,
+     "lo": 0.19725748697916667,
+     "hi": 0.22298990885416667
+    },
+    "w0": {
+     "pred": 0.2978887544051745,
+     "lo": 0.2888153076171875,
+     "hi": 0.30969645182291666
+    }
+   },
+   "alternatives": {
+    "idle_as_gate": {
+     "valid": 0.39748774440006307,
+     "w0": 0.17683610791004045,
+     "post": null
+    },
+    "no_idle_decay": {
+     "valid": 0.761778228731028,
+     "w0": 0.031132793425644,
+     "post": null
+    }
+   }
+  },
+  {
+   "config": "cp_seq",
+   "r": 8,
+   "role": "held-out (counted)",
+   "n_circuits": 5,
+   "cz": 1089.0,
+   "gate_time_us": 38.61520000000011,
+   "idle_us": 0.0,
+   "duration_us": 40.795200000000115,
+   "ideal_p_opt": 0.29292659215976596,
+   "pred": {
+    "valid": {
+     "pred": 0.12450260496898972,
+     "lo": 0.11913818359375,
+     "hi": 0.1313525390625
+    },
+    "w0": {
+     "pred": 0.18059480364527136,
+     "lo": 0.176341552734375,
+     "hi": 0.18435241699218752
+    },
+    "post": {
+     "pred": 0.13898496794019688,
+     "lo": 0.11632437492039312,
+     "hi": 0.16670713527669478
+    }
+   },
+   "alternatives": {
+    "idle_as_gate": {
+     "valid": 0.12450260496898972,
+     "w0": 0.18059480364527136,
+     "post": 0.13898496794019688
+    },
+    "no_idle_decay": {
+     "valid": 0.12450260496898972,
+     "w0": 0.18059480364527136,
+     "post": 0.13898496794019688
+    }
+   }
+  },
+  {
+   "config": "spam_onehot0",
+   "r": 0,
+   "role": "check (not counted)",
+   "n_circuits": 1,
+   "cz": 0.0,
+   "gate_time_us": 0.0,
+   "idle_us": 0.0,
+   "duration_us": 2.3120000000000003,
+   "ideal_p_opt": null,
+   "pred": {
+    "valid": {
+     "pred": 0.870061537668912,
+     "lo": 0.85643310546875,
+     "hi": 0.8837890625
+    },
+    "w0": {
+     "pred": 0.013151173654478043,
+     "lo": 0.010858154296875,
+     "hi": 0.0155029296875
+    }
+   },
+   "alternatives": {
+    "idle_as_gate": {
+     "valid": 0.870061537668912,
+     "w0": 0.013151173654478043,
+     "post": null
+    },
+    "no_idle_decay": {
+     "valid": 0.870061537668912,
+     "w0": 0.013151173654478043,
+     "post": null
+    }
+   }
+  },
+  {
+   "config": "spam_onehot1",
+   "r": 0,
+   "role": "check (not counted)",
+   "n_circuits": 1,
+   "cz": 0.0,
+   "gate_time_us": 0.0,
+   "idle_us": 0.0,
+   "duration_us": 2.3120000000000003,
+   "ideal_p_opt": null,
+   "pred": {
+    "valid": {
+     "pred": 0.8629658773809007,
+     "lo": 0.8486083984375,
+     "hi": 0.8759765625
+    },
+    "w0": {
+     "pred": 0.02461372152902186,
+     "lo": 0.0213592529296875,
+     "hi": 0.027969360351562503
+    }
+   },
+   "alternatives": {
+    "idle_as_gate": {
+     "valid": 0.8629658773809007,
+     "w0": 0.02461372152902186,
+     "post": null
+    },
+    "no_idle_decay": {
+     "valid": 0.8629658773809007,
+     "w0": 0.02461372152902186,
+     "post": null
+    }
+   }
+  },
+  {
+   "config": "spam_onehot2",
+   "r": 0,
+   "role": "check (not counted)",
+   "n_circuits": 1,
+   "cz": 0.0,
+   "gate_time_us": 0.0,
+   "idle_us": 0.0,
+   "duration_us": 2.3120000000000003,
+   "ideal_p_opt": null,
+   "pred": {
+    "valid": {
+     "pred": 0.8833446236906551,
+     "lo": 0.8701171875,
+     "hi": 0.89599609375
+    },
+    "w0": {
+     "pred": 0.01075750877498649,
+     "lo": 0.0084228515625,
+     "hi": 0.01318359375
+    }
+   },
+   "alternatives": {
+    "idle_as_gate": {
+     "valid": 0.8833446236906551,
+     "w0": 0.01075750877498649,
+     "post": null
+    },
+    "no_idle_decay": {
+     "valid": 0.8833446236906551,
+     "w0": 0.01075750877498649,
+     "post": null
+    }
+   }
+  }
+ ]
+}

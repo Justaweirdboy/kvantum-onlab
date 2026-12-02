@@ -1,0 +1,46 @@
+{
+ "alt1": {
+  "dg": 1.8,
+  "db": 0.32,
+  "e_rel": 0.7063511240898841,
+  "coarse_dg": 1.8,
+  "coarse_db": 0.325,
+  "coarse_e_rel": 0.7063723973893736,
+  "dg_range": [
+   0.05,
+   4.0
+  ],
+  "db_range": [
+   0.025,
+   1.0
+  ],
+  "dg_step": 0.05,
+  "db_step": 0.025,
+  "interior": true,
+  "n_grid": 3321,
+  "search": "full grid + 5x local refinement",
+  "time_s": 8.123509883880615
+ },
+ "star2": {
+  "dg": 2.86,
+  "db": 0.34,
+  "e_rel": 0.6245662871515753,
+  "coarse_dg": 2.85,
+  "coarse_db": 0.35,
+  "coarse_e_rel": 0.6247119674183317,
+  "dg_range": [
+   0.05,
+   4.0
+  ],
+  "db_range": [
+   0.025,
+   1.0
+  ],
+  "dg_step": 0.05,
+  "db_step": 0.025,
+  "interior": true,
+  "n_grid": 3321,
+  "search": "full grid + 5x local refinement",
+  "time_s": 9.08323621749878
+ }
+}

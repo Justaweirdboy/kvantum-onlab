@@ -1,0 +1,7 @@
+[    44s] J3_q15     q15_cp_seq_r2_seed1022           valid 0.2690 raw 0.0068 [43.5s]
+[   106s] J3_q15     q15_cp_seq_r3_seed1022           valid 0.1641 raw 0.0083 [62.2s]
+[   174s] J3_q15     q15_wrong_cp_seq_r3_seed1022     valid 0.1699 raw 0.0005 [67.9s]
+[   189s] J3_q15     q15_w_only_r0_seed1022           valid 0.7915 raw 0.0034 [15.3s]
+[   192s] J3_q15     spam15_zeros                     valid 0.0000 raw None [2.6s]
+[   201s] J3_q15     spam15_ones                      valid 0.0000 raw None [9.4s]
+aer exit 0

@@ -1,0 +1,96 @@
+{
+ "prediction_hash": "b77c26c3f1bb303c7d39a8302fe47b0c10800a4f824e243a1a42802e82dfbe63",
+ "shots": 352,
+ "from_predictions": {
+  "verdict": "a felhasználók hozzáadása csökkenti a KM előnyét",
+  "I": 0.01849894291754757,
+  "p": 4.10686217802288e-05,
+  "predicted_I": 0.019811370872345108,
+  "z_vs_pred": -0.29964264538199276
+ },
+ "L_km_plus_2pt": {
+  "want": "a felhasználók hozzáadása csökkenti a KM előnyét",
+  "n_ok": 10,
+  "n": 10,
+  "verdicts": [
+   "a felhasználók hozzáadása csökkenti a KM előnyét",
+   "a felhasználók hozzáadása csökkenti a KM előnyét",
+   "a felhasználók hozzáadása csökkenti a KM előnyét",
+   "a felhasználók hozzáadása csökkenti a KM előnyét",
+   "a felhasználók hozzáadása csökkenti a KM előnyét",
+   "a felhasználók hozzáadása csökkenti a KM előnyét",
+   "a felhasználók hozzáadása csökkenti a KM előnyét",
+   "a felhasználók hozzáadása csökkenti a KM előnyét",
+   "a felhasználók hozzáadása csökkenti a KM előnyét",
+   "a felhasználók hozzáadása csökkenti a KM előnyét"
+  ],
+  "I": [
+   0.021967494714587737,
+   0.016384778012684988,
+   0.02193446088794926,
+   0.02176929175475687,
+   0.016748150105708244,
+   0.023090644820295984,
+   0.017673097251585623,
+   0.02464323467230444,
+   0.01876321353065539,
+   0.01846590909090909
+  ]
+ },
+ "T_km_plus_2pt": {
+  "want": "a felhasználók hozzáadása növeli a KM előnyét",
+  "n_ok": 10,
+  "n": 10,
+  "verdicts": [
+   "a felhasználók hozzáadása növeli a KM előnyét",
+   "a felhasználók hozzáadása növeli a KM előnyét",
+   "a felhasználók hozzáadása növeli a KM előnyét",
+   "a felhasználók hozzáadása növeli a KM előnyét",
+   "a felhasználók hozzáadása növeli a KM előnyét",
+   "a felhasználók hozzáadása növeli a KM előnyét",
+   "a felhasználók hozzáadása növeli a KM előnyét",
+   "a felhasználók hozzáadása növeli a KM előnyét",
+   "a felhasználók hozzáadása növeli a KM előnyét",
+   "a felhasználók hozzáadása növeli a KM előnyét"
+  ],
+  "I": [
+   -0.019522991543340383,
+   -0.02058007399577167,
+   -0.019622093023255814,
+   -0.019820295983086676,
+   -0.018829281183932345,
+   -0.018531976744186045,
+   -0.018531976744186048,
+   -0.016285676532769553,
+   -0.018135570824524314,
+   -0.019093551797040167
+  ]
+ },
+ "null": {
+  "n_seeds": 40,
+  "false_positive_rate": 0.0,
+  "nominal": 0.05,
+  "I_mean": 0.0002411469344608879
+ },
+ "one_job": {
+  "missing_B": {
+   "branch": "egy job, leíró, nincs ítélet",
+   "I_j": 0.000792811839323468,
+   "ci95": [
+    -0.012518584275394156,
+    0.014104207954041091
+   ]
+  },
+  "B_one_pub_16_short": {
+   "branch": "egy job, leíró, nincs ítélet",
+   "reasons": [
+    "1 pub(s) with a shot total different from the manifest's: T2_3_c_r4__i6001: 336 instead of 352"
+   ]
+  },
+  "missing_A": "egy job, leíró, nincs ítélet",
+  "none": "nincs adat",
+  "A_short_B_missing": "nincs adat"
+ }
+}
+refusals: ['wrong job tag (wrong predictions hash)', 'wrong job tag (tag name)', "job A's file as job B (tag d2d_tm2b_A)", 'wrong pub count (one missing)', 'wrong pub count (duplicate)', 'unknown pub', 'pub of the other job', 'non-empty problems', 'missing problems key', 'wrong backend', 'wrong predictions hash']
+SELFTEST tm2b OK

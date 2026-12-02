@@ -1,0 +1,527 @@
+{
+ "backend": "ibm_kingston",
+ "experiment": "m3gep",
+ "tag": "d2d_m3_smoke",
+ "config": {
+  "experiment": "m3gep",
+  "tag": "d2d_m3_smoke",
+  "backend": "ibm_kingston",
+  "account": "uj",
+  "model": "T2_3",
+  "arm_a": "c3",
+  "arm_b": "d3",
+  "r": 1,
+  "r_note": "K1 (terv_m3_gep.md 1.): depth_m3.json K1 r = 1; valid only if gate_m3.json pick = K1",
+  "seed_start": 20000,
+  "jobs": [
+   "A"
+  ],
+  "n_per_job": 2,
+  "shots_per_arm_instance": 480,
+  "shots_multiple": 16,
+  "spam_shots": 512,
+  "anchor_shots": 512,
+  "spam_dur_s": 3e-06,
+  "anchor": "kodolas_8q/csomag/qpy/c8_r3__i1013.qpy",
+  "rep_delay_s": 0.00025,
+  "budget_job_s": 28.5,
+  "max_exec_s": 30,
+  "qpu_total_cap_s": 150,
+  "max_pubs": 175,
+  "billing_formula": "max(1.047*m + 3.95, 1.29*m), m = sum shots*(duration + rep_delay)",
+  "alpha": 0.05,
+  "sigma_extra_Z": 0.645,
+  "sigma_extra_Z_sens": [
+   0.34,
+   0.0
+  ],
+  "gate": {
+   "Z_alt_main": -0.2,
+   "power_main_min": 0.0,
+   "Z_alt_half": -0.1,
+   "power_half_min": 0.0,
+   "claude_usage_max_pct": 45
+  },
+  "floor": {
+   "p_min": 0.0,
+   "rand_mult": 0.0
+  },
+  "smoke": true
+ },
+ "model": "T2_3",
+ "r": 1,
+ "arms": {
+  "A": "c3",
+  "B": "d3"
+ },
+ "shots_per_arm_instance": 480,
+ "calibration": {
+  "name": "q1",
+  "source": "noisy8.cal('q1') + fit_M1.json params (as m3_noisy.one)"
+ },
+ "jobs": {
+  "A": {
+   "pubs": [
+    {
+     "circuit": "spam12_zeros",
+     "role": "spam",
+     "shots": 512
+    },
+    {
+     "circuit": "spam12_ones",
+     "role": "spam",
+     "shots": 512
+    },
+    {
+     "circuit": "c8_r3__i1013",
+     "role": "anchor",
+     "shots": 512
+    },
+    {
+     "circuit": "T2_3_c3_r1__i20000",
+     "role": "arm",
+     "shots": 480,
+     "arm_role": "A",
+     "seed": 20000
+    },
+    {
+     "circuit": "T2_3_d3_r1__i20000",
+     "role": "arm",
+     "shots": 480,
+     "arm_role": "B",
+     "seed": 20000
+    },
+    {
+     "circuit": "T2_3_d3_r1__i20001",
+     "role": "arm",
+     "shots": 480,
+     "arm_role": "B",
+     "seed": 20001
+    },
+    {
+     "circuit": "T2_3_c3_r1__i20001",
+     "role": "arm",
+     "shots": 480,
+     "arm_role": "A",
+     "seed": 20001
+    }
+   ],
+   "n_pubs": 7,
+   "total_shots": 3456,
+   "model_time_s": 0.923837568,
+   "billed_estimate_s": 4.917257933696,
+   "instances": [
+    20000,
+    20001
+   ],
+   "arm_order": {
+    "20000": [
+     "A",
+     "B"
+    ],
+    "20001": [
+     "B",
+     "A"
+    ]
+   },
+   "tag": "d2d_m3_smoke_A",
+   "cz_by_role": {
+    "A": 916,
+    "B": 931
+   },
+   "duration_us_by_role": {
+    "A": 51.212,
+    "B": 52.752
+   }
+  }
+ },
+ "circuits": [
+  {
+   "name": "c8_r3__i1013",
+   "model": "anchor",
+   "role": "anchor",
+   "arm": "anchor_c8_1013",
+   "job": "all",
+   "decoder": "bin8",
+   "n_users": 0,
+   "n_pairs": 4,
+   "nq": 8,
+   "opt_clbit_indices": [
+    165
+   ],
+   "opt_assignment": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "qpy_file": "qpy/c8_r3__i1013.qpy",
+   "qpy_sha256": "d435c01a4246d1316925efd5c239d1674bdd454968b41dcf91c6b8287b243cc2",
+   "n_cz": 282,
+   "duration_us": 13.404,
+   "n_clbits": 8,
+   "measured_physical_qubits": [
+    53,
+    74,
+    54,
+    75,
+    58,
+    71,
+    55,
+    59
+   ],
+   "source": "kodolas_8q/csomag/qpy/c8_r3__i1013.qpy (byte-identical)"
+  },
+  {
+   "name": "T2_3_c3_r1__i20000",
+   "model": "T2_3",
+   "role": "A",
+   "arm": "c3",
+   "r": 1,
+   "instance": 20000,
+   "seed": 20000,
+   "job": "A",
+   "decoder": "bin3",
+   "n_users": 2,
+   "n_pairs": 3,
+   "nq": 10,
+   "opt_clbit_indices": [
+    352,
+    378
+   ],
+   "n_opt": 2,
+   "rand_p_opt": 0.001953125,
+   "qpy_file": "qpy/T2_3_c3_r1__i20000.qpy",
+   "qpy_sha256": "c0c274491e80f4875221cc2f21674de027109e6b32787c9a5c6c426213c21ead",
+   "n_cz": 461,
+   "cz_all_seeds": [
+    480,
+    480,
+    479,
+    471,
+    471,
+    465,
+    494,
+    470,
+    461,
+    483
+   ],
+   "n_1q_pulses": 880,
+   "n_clbits": 10,
+   "measured_physical_qubits": [
+    55,
+    54,
+    53,
+    52,
+    59,
+    75,
+    74,
+    73,
+    72,
+    71
+   ],
+   "duration_us": 25.324,
+   "n_delay_not16": 0,
+   "layout": [
+    1,
+    0,
+    3,
+    4,
+    2,
+    5,
+    7,
+    8,
+    9,
+    6
+   ],
+   "source": "isa/ (level 3, 10 seeds, pinned layout from m3/noisy/layouts.json, min CZ) + ALAP 16 dt (pkg8.render8, q1 gate times)"
+  },
+  {
+   "name": "T2_3_d3_r1__i20000",
+   "model": "T2_3",
+   "role": "B",
+   "arm": "d3",
+   "r": 1,
+   "instance": 20000,
+   "seed": 20000,
+   "job": "A",
+   "decoder": "bin3",
+   "n_users": 2,
+   "n_pairs": 3,
+   "nq": 10,
+   "opt_clbit_indices": [
+    352,
+    378
+   ],
+   "n_opt": 2,
+   "rand_p_opt": 0.001953125,
+   "qpy_file": "qpy/T2_3_d3_r1__i20000.qpy",
+   "qpy_sha256": "2b49dcec93d5abf02da5bd29e0e4bdbcdc6553a37ee49b8366966af66deff30b",
+   "n_cz": 465,
+   "cz_all_seeds": [
+    475,
+    475,
+    471,
+    482,
+    482,
+    483,
+    480,
+    465,
+    471,
+    473
+   ],
+   "n_1q_pulses": 876,
+   "n_clbits": 10,
+   "measured_physical_qubits": [
+    73,
+    74,
+    75,
+    58,
+    51,
+    52,
+    53,
+    54,
+    55,
+    59
+   ],
+   "duration_us": 26.060000000000002,
+   "n_delay_not16": 0,
+   "layout": [
+    1,
+    0,
+    3,
+    4,
+    2,
+    5,
+    7,
+    8,
+    9,
+    6
+   ],
+   "source": "isa/ (level 3, 10 seeds, pinned layout from m3/noisy/layouts.json, min CZ) + ALAP 16 dt (pkg8.render8, q1 gate times)"
+  },
+  {
+   "name": "T2_3_c3_r1__i20001",
+   "model": "T2_3",
+   "role": "A",
+   "arm": "c3",
+   "r": 1,
+   "instance": 20001,
+   "seed": 20001,
+   "job": "A",
+   "decoder": "bin3",
+   "n_users": 2,
+   "n_pairs": 3,
+   "nq": 10,
+   "opt_clbit_indices": [
+    986,
+    997
+   ],
+   "n_opt": 2,
+   "rand_p_opt": 0.001953125,
+   "qpy_file": "qpy/T2_3_c3_r1__i20001.qpy",
+   "qpy_sha256": "9c3177e637ace60d7f5d93c3028584f1f3053c5df8114c5e589d0011c8278aef",
+   "n_cz": 455,
+   "cz_all_seeds": [
+    486,
+    459,
+    469,
+    471,
+    475,
+    467,
+    463,
+    455,
+    463,
+    473
+   ],
+   "n_1q_pulses": 876,
+   "n_clbits": 10,
+   "measured_physical_qubits": [
+    55,
+    54,
+    53,
+    52,
+    59,
+    75,
+    74,
+    73,
+    72,
+    71
+   ],
+   "duration_us": 25.888,
+   "n_delay_not16": 0,
+   "layout": [
+    1,
+    0,
+    3,
+    4,
+    2,
+    5,
+    7,
+    8,
+    9,
+    6
+   ],
+   "source": "isa/ (level 3, 10 seeds, pinned layout from m3/noisy/layouts.json, min CZ) + ALAP 16 dt (pkg8.render8, q1 gate times)"
+  },
+  {
+   "name": "T2_3_d3_r1__i20001",
+   "model": "T2_3",
+   "role": "B",
+   "arm": "d3",
+   "r": 1,
+   "instance": 20001,
+   "seed": 20001,
+   "job": "A",
+   "decoder": "bin3",
+   "n_users": 2,
+   "n_pairs": 3,
+   "nq": 10,
+   "opt_clbit_indices": [
+    986,
+    997
+   ],
+   "n_opt": 2,
+   "rand_p_opt": 0.001953125,
+   "qpy_file": "qpy/T2_3_d3_r1__i20001.qpy",
+   "qpy_sha256": "6c74484c16ea2025f14b9a6153a11764f0848d2a81fe47cedc7f349849a40645",
+   "n_cz": 466,
+   "cz_all_seeds": [
+    481,
+    470,
+    487,
+    475,
+    483,
+    477,
+    477,
+    466,
+    483,
+    477
+   ],
+   "n_1q_pulses": 879,
+   "n_clbits": 10,
+   "measured_physical_qubits": [
+    74,
+    75,
+    59,
+    71,
+    58,
+    51,
+    52,
+    53,
+    54,
+    55
+   ],
+   "duration_us": 26.692,
+   "n_delay_not16": 0,
+   "layout": [
+    1,
+    0,
+    3,
+    4,
+    2,
+    5,
+    7,
+    8,
+    9,
+    6
+   ],
+   "source": "isa/ (level 3, 10 seeds, pinned layout from m3/noisy/layouts.json, min CZ) + ALAP 16 dt (pkg8.render8, q1 gate times)"
+  }
+ ],
+ "spam": [
+  {
+   "arm": "spam",
+   "name": "spam12_zeros",
+   "qpy_file": "qpy/spam12_zeros.qpy",
+   "qpy_sha256": "71826655d5bdfb8fbb39f05b33c1c680aca78a89bf21131007e2e52993f9b49c",
+   "shots": 512,
+   "duration_us": 3.0,
+   "measured_physical_qubits": [
+    52,
+    53,
+    55,
+    71,
+    72,
+    74,
+    58,
+    73,
+    75,
+    51,
+    54,
+    59
+   ],
+   "source": "kodolas_8q/csomag/qpy (byte-identical)"
+  },
+  {
+   "arm": "spam",
+   "name": "spam12_ones",
+   "qpy_file": "qpy/spam12_ones.qpy",
+   "qpy_sha256": "a25659efdf48bc9baafba04256c58f0148d6bb55a36bdeaf1e561f7f8b241796",
+   "shots": 512,
+   "duration_us": 3.0,
+   "measured_physical_qubits": [
+    52,
+    53,
+    55,
+    71,
+    72,
+    74,
+    58,
+    73,
+    75,
+    51,
+    54,
+    59
+   ],
+   "source": "kodolas_8q/csomag/qpy (byte-identical)"
+  }
+ ],
+ "budget_job_s": 28.5,
+ "max_exec_s": 30,
+ "qpu_total_cap_s": 150,
+ "billed_total_estimate_s": 4.917257933696,
+ "min_max_exec_sum_s": 7,
+ "ring12": [
+  51,
+  52,
+  53,
+  54,
+  55,
+  59,
+  75,
+  74,
+  73,
+  72,
+  71,
+  58
+ ],
+ "runtime_options": {
+  "twirling_enable_gates": false,
+  "twirling_enable_measure": false,
+  "dynamical_decoupling_enable": false
+ },
+ "decoders": {
+  "bin3": "clbit j = logical qubit j (counts key character j from the right); user i = clbits (2i, 2i+1), '11' forbidden; pair k = clbits (2n+2k, 2n+2k+1), all codes valid (= m3_core.Bin3Base.feas, asserted per instance); optimal = any optimal assignment (m3_core.bin3_index)",
+  "o3": "clbit 3k+j = pair k channel j; register weight <= 1 valid (= m3_o3.O3Base.feas, asserted); optimal via m3_o3.o3_index",
+  "bin8": "anchor only: pair k = clbits (2k, 2k+1), k<4; '11' forbidden"
+ },
+ "order_rule": "pubs: spam0, spam1, anchor, then the job's instances in seed order; arms (A,B) for even within-job index, (B,A) for odd",
+ "clbit_convention": "counts key character j from the right = clbit j = logical qubit j",
+ "terv_m3_sha256": "7a60124b4cdb32a6d63e1a0d2df648f659fe36dfab3746cbb9cdf1f72c1cb7c4",
+ "terv_m3_kieg_sha256": "8f809fce55a694fe8142282f6c5a5295848e7f1be7315c0d80945debd177a7e9",
+ "terv_m3_gep_sha256": "6e7e6c167e96b96b047b172fb06965180904d808682475f055f189128fbb91fe",
+ "m3gep_config_sha256": "f4fd16a405898bef4a24016c4929081a8785163cca51ced126bf4ee6213bd801",
+ "external_hashes": {
+  "terv_m3.md": "7a60124b4cdb32a6d63e1a0d2df648f659fe36dfab3746cbb9cdf1f72c1cb7c4",
+  "terv_m3_kieg.md": "8f809fce55a694fe8142282f6c5a5295848e7f1be7315c0d80945debd177a7e9",
+  "m3_core.py": "685cb39ade518eb7df1072b684a48cadc54b4dc82747f5cafb9b45cb9aad8305",
+  "m3_o3.py": "ef5608c9210218a0baec98c76bbaff1d4f05e5e2581add4cc3d14de2ddb0662d",
+  "m3_noisy.py": "7fb20f1b042a022e7eccc7a28364b689f6e3d1e6613a58decaa699b6685f4de2",
+  "m3_gate.py": "c8096751cc0060de0936223215b52681635ff3291a68ffd0cf446d22409a125c",
+  "noisy/layouts.json": "9d5680bde573944c29b5d098c9255eeeef1232c54cefbc1092ba001387a7d02a",
+  "sel_c3_T2_3.json": "4cb2eda47c974d6e6a93c168331a181899c6a441b1732a6d21d0dd54fb219190",
+  "sel_d3_T2_3.json": "39f2fa3bc0538afddfa16eb329305e892391d4a7c79ed6787d450e4853f97dc3"
+ },
+ "anchor_sha256": "d435c01a4246d1316925efd5c239d1674bdd454968b41dcf91c6b8287b243cc2"
+}

@@ -1,0 +1,53 @@
+{
+ "name": "T2_5_d_0.5gmax_r3__i9195",
+ "n_cz": 593,
+ "cz_all_seeds": [
+  619,
+  609,
+  649,
+  593,
+  631,
+  636,
+  601,
+  620,
+  608,
+  593
+ ],
+ "best_tseed": 9,
+ "n_1q_pulses": 1196,
+ "n_clbits": 12,
+ "duration_us": 25.952,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  73,
+  74,
+  72,
+  75,
+  71,
+  59,
+  58,
+  55,
+  51,
+  54,
+  52,
+  53
+ ],
+ "layout": [
+  2,
+  0,
+  1,
+  4,
+  3,
+  6,
+  5,
+  8,
+  7,
+  9,
+  10,
+  11
+ ],
+ "ideal_dev": 7.341349750333848e-15,
+ "build_key": "b71e90b056c72c26a6632d2a62de3b55079cb952b122760c6136d230345d9a80",
+ "qpy_sha256": "e33407e4351b74fcae4aaa540e880540816fbddf7f157df3a1bc81b3ec5f8740",
+ "t12_sha256": "33cb93cd1685cd78c981a403cc8c8f3d3b8d064fa43163b78e547be188b620de"
+}

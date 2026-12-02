@@ -1,0 +1,2 @@
+# A fájlok bájtra pontosan maradjanak (a hashes_*.sha256 ellenőrzés miatt): nincs sorvég-konverzió
+* -text

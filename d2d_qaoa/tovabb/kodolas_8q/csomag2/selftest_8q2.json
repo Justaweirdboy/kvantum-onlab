@@ -1,0 +1,79 @@
+{
+ "t_crit_df85_scipy": 1.662978499701904,
+ "ideal": {
+  "c8_mean": 0.14297480620155037,
+  "c8_ideal": 0.1442275785866346,
+  "z": -0.8873283268815894,
+  "a12_mean": 0.14224806201550386,
+  "a12_ideal": 0.14422757858664195,
+  "valid_c8": 1.0,
+  "valid_a12": 1.0,
+  "D1": "TELJESÜL",
+  "D2": "NEM DÖNTHETŐ"
+ },
+ "m1_sampled": {
+  "c8_mean": 0.07517764857881137,
+  "c8_pred": 0.07409957596812593,
+  "D1": "TELJESÜL",
+  "lo": 0.07256805218038198,
+  "D2": "TELJESÜL",
+  "d2_mean": 0.030684754521963824,
+  "bands": {
+   "anchor_c8_1013|p_opt_raw": "1/1",
+   "anchor_c8_1013|valid": "1/1",
+   "c8_r3|p_opt_raw": "85/86",
+   "c8_r3|valid": "86/86",
+   "a12_r3|p_opt_raw": "86/86",
+   "a12_r3|valid": "86/86"
+  }
+ },
+ "branches": {
+  "D1 TELJESÜL, D2 TELJESÜL": {
+   "got": [
+    "TELJESÜL",
+    "TELJESÜL"
+   ],
+   "D1": [
+    0.09027777777777778,
+    0.08852412860348582,
+    0.09203142695206973
+   ],
+   "text": null,
+   "text2": null
+  },
+  "D1 MEGBUKIK, D2 MEGBUKIK": {
+   "got": [
+    "MEGBUKIK",
+    "MEGBUKIK"
+   ],
+   "D1": [
+    0.029861111111111113,
+    0.027982201281512593,
+    0.031740020940709636
+   ],
+   "text": null,
+   "text2": null
+  },
+  "D1 NEM DÖNTHETŐ, D2 NEM DÖNTHETŐ": {
+   "got": [
+    "NEM DÖNTHETŐ",
+    "NEM DÖNTHETŐ"
+   ],
+   "D1": [
+    0.0625,
+    0.05698853116651101,
+    0.06801146883348899
+   ],
+   "text": "A c8 nyers P(opt)-jának példányátlaga 6,25%, az egyoldali 95%-os t-határok [5,70%; 6,80%] tartalmazzák a 6,25%-ot. Az eredmény sem azt nem igazolja, hogy a példány-populáció átlaga az alapvonal fölött van, sem azt, hogy alatta. Ugyanezen D1 alatt nincs ismétlés és nincs összevonás más futásokkal. Egy esetleges új mérés új, előre rögzített terv.",
+   "text2": "A c8 − a12 nyers P(opt)-különbség példányátlaga 0,00 pont, az egyoldali 95%-os t-határok [0,00 pont; 0,00 pont] tartalmazzák a 0-t. Az eredmény sem azt nem igazolja, hogy a 8 qubites kar a populáción jobb, sem azt, hogy rosszabb. Ugyanezen D2 alatt nincs ismétlés és nincs összevonás más futásokkal. Egy esetleges új mérés új, előre rögzített terv."
+  }
+ },
+ "stops": {
+  "problems nem üres": "a lekérés problémát jelzett: ['x']; nem értékelek ki.",
+  "duplikált pub": "azonos nevű pub kétszer a countsban: a12_r3__i1070; nem értékelek ki.",
+  "hiányzó pub": "hiányzó pub a countsban: a12_r3__i1078; nem értékelek ki (részleges job = nincs adat).",
+  "lövésszám-eltérés": "a(z) c8_r3__i1072 lövésszáma 721, a manifest szerint 720; nem értékelek ki.",
+  "N eltér": "a példányszám 85, a rögzített N = 86; nem értékelek ki.",
+  "rossz predictions-hash": "a predictions_8q2.json SHA-256-ja (4c14c19f26a005ec216e58448db68da2c25740a9da7829965e92f78ea5447014) nem egyezik a predictions_8q2.sha256-ta"
+ }
+}

@@ -1,0 +1,22 @@
+
+=== job dbus7qff8rhs73bmt1rg (DD be): átlag a példányokon ===
+konfiguráció            r  n  érvényes  P(opt) nyers  P(opt|érv.)  rel. többlet  ideális P(opt)
+cp_seq                  3  5    0.2384        0.0249       0.1045        0.8608          0.1609
+cp_seq                  4  5    0.1593        0.0173       0.1087        0.8831          0.1945
+gamma0_cp_seq           1  5    0.5678        0.0112       0.0199        1.9330          0.0170
+pen                     6  5    0.1344        0.0040       0.0298        1.5674          0.0477
+w_only                  0  5    0.7060        0.0092       0.0130        2.1476          0.0123
+wrong_cp_seq            3  5    0.2531        0.0003       0.0012        3.5800          0.0007
+Kontrollok: w_only = csak W-állapot (egyenletes az érvényeseken); gamma0_* = költségréteg nélkül; wrong_* = a rámpa fordított keverő-előjellel (zajban azonos áramkör, ideálisan a LEGROSSZABB felé visz).
+nyers adatok: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_v3\hw\runs\submit_20261118_162738\result_dbus7qff8rhs73bmt1rg.json
+
+=== job dbus7qlarooc73fki3fg (DD ki): átlag a példányokon ===
+konfiguráció            r  n  érvényes  P(opt) nyers  P(opt|érv.)  rel. többlet  ideális P(opt)
+cp_seq                  3  5    0.2641        0.0293       0.1107        0.7861          0.1609
+cp_seq                  4  5    0.1929        0.0226       0.1172        0.7746          0.1945
+gamma0_cp_seq           1  5    0.6153        0.0126       0.0204        1.9226          0.0170
+pen                     6  5    0.1569        0.0054       0.0346        1.5054          0.0477
+w_only                  0  5    0.7178        0.0100       0.0139        2.1343          0.0123
+wrong_cp_seq            3  5    0.2675        0.0000       0.0000        3.6594          0.0007
+Kontrollok: w_only = csak W-állapot (egyenletes az érvényeseken); gamma0_* = költségréteg nélkül; wrong_* = a rámpa fordított keverő-előjellel (zajban azonos áramkör, ideálisan a LEGROSSZABB felé visz).
+nyers adatok: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_v3\hw\runs\submit_20261118_162738\result_dbus7qlarooc73fki3fg.json

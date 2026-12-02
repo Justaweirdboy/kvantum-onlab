@@ -1,0 +1,28 @@
+(a) ring vs complete XY mixer, P(opt) %, mean over 12 unfiltered instances
+  m=3 r=4 selected (E/E_W, dg, db): ring (np.float64(0.271), 2.2, 0.28)  complete (np.float64(0.253), 2.4, 0.22)
+    p=4: ring 16.23  complete 18.03  complete>ring on 9/12  Wilcoxon p=0.092
+    p=5: ring  4.70  complete  5.79  complete>ring on 9/12  Wilcoxon p=0.016
+    p=6: ring  2.07  complete  2.27  complete>ring on 8/12  Wilcoxon p=0.042
+    p=7: ring  0.98  complete  1.21  complete>ring on 12/12  Wilcoxon p=0.000
+  m=3 r=8 selected (E/E_W, dg, db): ring (np.float64(0.209), 2.4, 0.24)  complete (np.float64(0.205), 2.4, 0.16)
+    p=4: ring 26.47  complete 27.35  complete>ring on 10/12  Wilcoxon p=0.110
+    p=5: ring 10.27  complete 10.91  complete>ring on 6/12  Wilcoxon p=0.677
+    p=6: ring  5.44  complete  5.29  complete>ring on 5/12  Wilcoxon p=1.000
+    p=7: ring  2.96  complete  3.45  complete>ring on 10/12  Wilcoxon p=0.034
+  m=4 r=4 selected (E/E_W, dg, db): ring (np.float64(0.162), 3.2, 0.3)  complete (np.float64(0.109), 3.2, 0.16)
+    p=4: ring 57.37  complete 67.74  complete>ring on 12/12  Wilcoxon p=0.000
+    p=5: ring 10.23  complete 12.53  complete>ring on 10/12  Wilcoxon p=0.012
+    p=6: ring  1.71  complete  1.94  complete>ring on 8/12  Wilcoxon p=0.301
+  m=4 r=8 selected (E/E_W, dg, db): ring (np.float64(0.07), 3.0, 0.26)  complete (np.float64(0.053), 3.0, 0.16)
+    p=4: ring 77.39  complete 82.46  complete>ring on 11/12  Wilcoxon p=0.001
+    p=5: ring 17.99  complete 19.30  complete>ring on 10/12  Wilcoxon p=0.129
+    p=6: ring  4.52  complete  4.08  complete>ring on 4/12  Wilcoxon p=0.339
+
+(b) binary (Gray) + X mixer == one-hot ring-XY for 4 options
+   max |U_binary[gray,gray] - U_ring(beta/2)| = 7.790467384403306e-16
+
+(c) CZ counts, p = 4, m = 3, ONE QAOA layer + state preparation
+   binary cost Hamiltonian: Z-terms by weight {1: 8, 2: 28, 3: 24, 4: 6}
+   one-hot ring-XY, 16 qubits: CZ all-to-all 92, heavy-hex (FakeKingston, best / median of 6 seeds) 226 / 233
+   binary + X mixer, 8 qubits: CZ all-to-all 110, heavy-hex (FakeKingston, best / median of 6 seeds) 226 / 239
+time 15s

@@ -1,0 +1,65 @@
+[    0.4s] select cp_seq   (5,2) r= 1: dg=1.880 db=0.290 lam=None E/E_W=0.6939 sel P(opt)=0.0466 interior=True range dg<= 4.00 [0.4s]
+[    1.2s] select cp_seq   (5,2) r= 2: dg=1.910 db=0.250 lam=None E/E_W=0.6472 sel P(opt)=0.0662 interior=True range dg<= 4.00 [0.7s]
+[    2.3s] select cp_seq   (5,2) r= 3: dg=2.180 db=0.235 lam=None E/E_W=0.5992 sel P(opt)=0.0984 interior=True range dg<= 4.00 [1.1s]
+[    3.8s] select cp_seq   (5,2) r= 4: dg=2.290 db=0.215 lam=None E/E_W=0.5767 sel P(opt)=0.1241 interior=True range dg<= 4.00 [1.5s]
+[    5.6s] select cp_seq   (5,2) r= 5: dg=2.430 db=0.205 lam=None E/E_W=0.5618 sel P(opt)=0.1503 interior=True range dg<= 4.00 [1.8s]
+[    7.9s] select cp_seq   (5,2) r= 6: dg=2.490 db=0.195 lam=None E/E_W=0.5493 sel P(opt)=0.1736 interior=True range dg<= 4.00 [2.3s]
+[   10.8s] select cp_seq   (5,2) r= 8: dg=2.490 db=0.180 lam=None E/E_W=0.5320 sel P(opt)=0.2130 interior=True range dg<= 4.00 [2.9s]
+[   15.3s] select cp_seq   (5,2) r=12: dg=2.540 db=0.165 lam=None E/E_W=0.5120 sel P(opt)=0.2941 interior=True range dg<= 4.00 [4.5s]
+[   15.7s] select cp_exact (5,2) r= 1: dg=2.010 db=0.280 lam=None E/E_W=0.7022 sel P(opt)=0.0447 interior=True range dg<= 4.00 [0.4s]
+[   16.4s] select cp_exact (5,2) r= 2: dg=1.910 db=0.265 lam=None E/E_W=0.6645 sel P(opt)=0.0601 interior=True range dg<= 4.00 [0.7s]
+[   17.5s] select cp_exact (5,2) r= 3: dg=2.090 db=0.275 lam=None E/E_W=0.6028 sel P(opt)=0.0950 interior=True range dg<= 4.00 [1.0s]
+[   19.0s] select cp_exact (5,2) r= 4: dg=2.190 db=0.250 lam=None E/E_W=0.5770 sel P(opt)=0.1232 interior=True range dg<= 4.00 [1.5s]
+[   20.8s] select cp_exact (5,2) r= 5: dg=2.220 db=0.235 lam=None E/E_W=0.5611 sel P(opt)=0.1480 interior=True range dg<= 4.00 [1.8s]
+[   23.0s] select cp_exact (5,2) r= 6: dg=2.320 db=0.225 lam=None E/E_W=0.5485 sel P(opt)=0.1760 interior=True range dg<= 4.00 [2.2s]
+[   25.9s] select cp_exact (5,2) r= 8: dg=2.360 db=0.205 lam=None E/E_W=0.5313 sel P(opt)=0.2217 interior=True range dg<= 4.00 [2.9s]
+[   30.2s] select cp_exact (5,2) r=12: dg=2.420 db=0.180 lam=None E/E_W=0.5126 sel P(opt)=0.3021 interior=True range dg<= 4.00 [4.3s]
+[   50.2s] select pen      (5,2) r= 1: dg=0.710 db=0.790 lam=2gmax E/E_W=2.6715 sel P(opt)=0.0014 interior=True range dg<= 4.00 [20.0s]
+[   88.4s] select pen      (5,2) r= 2: dg=1.150 db=0.550 lam=3gmax E/E_W=1.9576 sel P(opt)=0.0035 interior=True range dg<= 4.00 [38.1s]
+[  149.1s] select pen      (5,2) r= 3: dg=1.620 db=0.530 lam=3gmax E/E_W=1.7582 sel P(opt)=0.0050 interior=True range dg<= 4.00 [60.7s]
+[  225.1s] select pen      (5,2) r= 4: dg=2.410 db=0.575 lam=gmax+1 E/E_W=1.2264 sel P(opt)=0.0089 interior=True range dg<= 4.00 [76.0s]
+[  307.2s] select pen      (5,2) r= 5: dg=1.340 db=0.770 lam=gmax+1 E/E_W=1.0392 sel P(opt)=0.0130 interior=True range dg<= 4.00 [82.1s]
+[  400.5s] select pen      (5,2) r= 6: dg=1.480 db=0.655 lam=gmax+1 E/E_W=0.8963 sel P(opt)=0.0226 interior=True range dg<= 4.00 [93.3s]
+[  525.1s] select pen      (5,2) r= 8: dg=1.380 db=0.550 lam=gmax+1 E/E_W=0.7613 sel P(opt)=0.0338 interior=True range dg<= 4.00 [124.6s]
+[  712.8s] select pen      (5,2) r=12: dg=1.490 db=0.500 lam=gmax+1 E/E_W=0.7171 sel P(opt)=0.0605 interior=True range dg<= 4.00 [187.6s]
+[  714.0s] select cp_seq   (6,2) r= 1: dg=1.850 db=0.250 lam=None E/E_W=0.7730 sel P(opt)=0.0187 interior=True range dg<= 4.00 [1.2s]
+[  716.3s] select cp_seq   (6,2) r= 2: dg=1.990 db=0.220 lam=None E/E_W=0.7227 sel P(opt)=0.0300 interior=True range dg<= 4.00 [2.3s]
+[  719.8s] select cp_seq   (6,2) r= 3: dg=2.130 db=0.225 lam=None E/E_W=0.6723 sel P(opt)=0.0547 interior=True range dg<= 4.00 [3.4s]
+[  724.3s] select cp_seq   (6,2) r= 4: dg=2.230 db=0.215 lam=None E/E_W=0.6420 sel P(opt)=0.0859 interior=True range dg<= 4.00 [4.5s]
+[  730.0s] select cp_seq   (6,2) r= 5: dg=2.310 db=0.205 lam=None E/E_W=0.6190 sel P(opt)=0.1228 interior=True range dg<= 4.00 [5.7s]
+[  736.7s] select cp_seq   (6,2) r= 6: dg=2.350 db=0.205 lam=None E/E_W=0.6021 sel P(opt)=0.1666 interior=True range dg<= 4.00 [6.7s]
+[  745.6s] select cp_seq   (6,2) r= 8: dg=2.420 db=0.190 lam=None E/E_W=0.5789 sel P(opt)=0.2381 interior=True range dg<= 4.00 [8.9s]
+[  759.1s] select cp_seq   (6,2) r=12: dg=2.450 db=0.170 lam=None E/E_W=0.5552 sel P(opt)=0.3407 interior=True range dg<= 4.00 [13.5s]
+[  760.3s] select cp_exact (6,2) r= 1: dg=1.940 db=0.245 lam=None E/E_W=0.7787 sel P(opt)=0.0193 interior=True range dg<= 4.00 [1.2s]
+[  762.7s] select cp_exact (6,2) r= 2: dg=1.980 db=0.230 lam=None E/E_W=0.7315 sel P(opt)=0.0305 interior=True range dg<= 4.00 [2.3s]
+[  766.1s] select cp_exact (6,2) r= 3: dg=2.050 db=0.260 lam=None E/E_W=0.6702 sel P(opt)=0.0602 interior=True range dg<= 4.00 [3.4s]
+[  770.5s] select cp_exact (6,2) r= 4: dg=2.110 db=0.245 lam=None E/E_W=0.6372 sel P(opt)=0.0921 interior=True range dg<= 4.00 [4.4s]
+[  776.0s] select cp_exact (6,2) r= 5: dg=2.170 db=0.230 lam=None E/E_W=0.6145 sel P(opt)=0.1282 interior=True range dg<= 4.00 [5.5s]
+[  782.5s] select cp_exact (6,2) r= 6: dg=2.220 db=0.220 lam=None E/E_W=0.5982 sel P(opt)=0.1667 interior=True range dg<= 4.00 [6.5s]
+[  791.3s] select cp_exact (6,2) r= 8: dg=2.300 db=0.205 lam=None E/E_W=0.5759 sel P(opt)=0.2401 interior=True range dg<= 4.00 [8.7s]
+[  804.4s] select cp_exact (6,2) r=12: dg=2.360 db=0.175 lam=None E/E_W=0.5533 sel P(opt)=0.3484 interior=True range dg<= 4.00 [13.1s]
+[  828.3s] select pen      (6,2) r= 1: dg=0.760 db=0.823 lam=1.5gmax E/E_W=2.0627 sel P(opt)=0.0004 interior=True range dg<= 1.06 [23.9s]
+[  865.6s] select pen      (6,2) r= 2: dg=1.135 db=0.550 lam=3gmax E/E_W=1.8954 sel P(opt)=0.0011 interior=True range dg<= 1.46 [37.3s]
+[  919.9s] select pen      (6,2) r= 3: dg=1.620 db=0.530 lam=3gmax E/E_W=1.7425 sel P(opt)=0.0017 interior=True range dg<= 1.92 [54.3s]
+[  995.4s] select pen      (6,2) r= 4: dg=2.370 db=0.583 lam=gmax+1 E/E_W=1.2312 sel P(opt)=0.0031 interior=True range dg<= 2.72 [75.4s]
+[ 1100.5s] select pen      (6,2) r= 6: dg=1.465 db=0.657 lam=gmax+1 E/E_W=0.9282 sel P(opt)=0.0090 interior=True range dg<= 1.74 [105.1s]
+[ 1240.8s] select pen      (6,2) r= 8: dg=1.355 db=0.550 lam=gmax+1 E/E_W=0.8137 sel P(opt)=0.0142 interior=True range dg<= 1.68 [140.3s]
+resuming fixed_ramp.json: 720 rows
+[    0.3s] evaluated (4,2) test instances
+[    5.3s] evaluated (5,2) test instances
+[   40.5s] evaluated (6,2) test instances
+  (4,2) cp_seq   sel12 mean P(opt)% r1:8.0 r2:10.6 r3:14.5 r4:17.4 r5:19.7 r6:22.0 r8:26.3 r12:33.9
+  (4,2) cp_exact sel12 mean P(opt)% r1:7.5 r2:9.3 r3:14.2 r4:17.2 r5:20.1 r6:22.9 r8:27.7 r12:35.2
+  (4,2) pen      sel12 mean P(opt)% r1:0.4 r2:0.8 r3:1.2 r4:2.1 r5:2.9 r6:4.4 r8:6.1 r12:10.5
+  (5,2) cp_seq   sel12 mean P(opt)% r1:3.6 r2:4.9 r3:7.3 r4:9.6 r5:11.9 r6:14.5 r8:19.3 r12:26.7
+  (5,2) cp_seq   own   mean P(opt)% r1:3.6 r2:5.0 r3:7.6 r4:10.1 r5:12.9 r6:15.5 r8:20.1 r12:28.2
+  (5,2) cp_exact sel12 mean P(opt)% r1:3.4 r2:4.5 r3:7.3 r4:9.3 r5:11.7 r6:14.3 r8:19.1 r12:26.7
+  (5,2) cp_exact own   mean P(opt)% r1:3.5 r2:4.6 r3:7.6 r4:10.2 r5:12.7 r6:15.6 r8:20.3 r12:28.6
+  (5,2) pen      sel12 mean P(opt)% r1:0.1 r2:0.3 r3:0.4 r4:0.7 r5:1.0 r6:1.7 r8:2.5 r12:4.5
+  (5,2) pen      own   mean P(opt)% r1:0.1 r2:0.3 r3:0.4 r4:0.7 r5:1.0 r6:1.7 r8:2.5 r12:4.6
+  (6,2) cp_seq   sel12 mean P(opt)% r1:1.4 r2:2.1 r3:3.7 r4:5.6 r5:7.7 r6:10.2 r8:15.3 r12:22.9
+  (6,2) cp_seq   own   mean P(opt)% r1:1.4 r2:2.2 r3:3.8 r4:5.8 r5:8.2 r6:11.0 r8:16.1 r12:24.2
+  (6,2) cp_exact sel12 mean P(opt)% r1:1.5 r2:2.1 r3:4.0 r4:5.5 r5:7.6 r6:10.0 r8:14.8 r12:22.3
+  (6,2) cp_exact own   mean P(opt)% r1:1.4 r2:2.2 r3:4.0 r4:6.0 r5:8.3 r6:10.8 r8:15.9 r12:24.3
+  (6,2) pen      sel12 mean P(opt)% r1:0.0 r2:0.1 r3:0.1 r4:0.2 r5:0.3 r6:0.6 r8:1.0 r12:1.9
+  (6,2) pen      own   mean P(opt)% r1:0.0 r2:0.1 r3:0.2 r4:0.2 r6:0.6 r8:1.0

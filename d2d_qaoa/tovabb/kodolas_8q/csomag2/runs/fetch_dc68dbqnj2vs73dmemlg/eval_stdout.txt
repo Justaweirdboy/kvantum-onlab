@@ -1,0 +1,8 @@
+hash-ellenőrzés OK: predictions_8q2 4c14c19f26a005ec…
+D1: a c8_r3 nyers P(opt)-jának példányátlaga > 6,25% (egyoldali 95%-os t-próba, df = N − 1)
+    átlag 6.06, szórás 1.75, N = 86, t = 1.6630; egyoldali 95%-os határok [5.75; 6.37] -> NEM DÖNTHETŐ
+    A c8 nyers P(opt)-jának példányátlaga 6,06%, az egyoldali 95%-os t-határok [5,75%; 6,37%] tartalmazzák a 6,25%-ot. Az eredmény sem azt nem igazolja, hogy a példány-populáció átlaga az alapvonal fölött van, sem azt, hogy alatta. Ugyanezen D1 alatt nincs ismétlés és nincs összevonás más futásokkal. Egy esetleges új mérés új, előre rögzített terv.
+D2: c8_r3 − a12_r3, példányonként párosítva, átlag > 0 (egyoldali 95%-os t-próba, df = N − 1)
+    átlag 1.99, szórás 1.48, N = 86, t = 1.6630; egyoldali 95%-os határok [1.73; 2.26] -> TELJESÜL
+leíró: {"c8_r3": {"mean_raw": 0.060594315245478036, "mean_valid": 0.6718507751937984, "mean_post": 0.09027469834854888, "n_above_baseline": 40}, "a12_r3": {"mean_raw": 0.04066537467700258, "mean_valid": 0.3226905684754522, "mean_post": 0.12584316859685293, "n_above_baseline": 4}, "band_inside_counts": {"anchor_c8_1013|p_opt_raw": "1/1", "anchor_c8_1013|valid": "1/1", "c8_r3|p_opt_raw": "55/86", "c8_r3|valid": "46/86", "a12_r3|p_opt_raw": "74/86", "a12_r3|valid": "85/86"}, "anchor_c8_1013": {"raw": 0.1025390625, "valid": 0.71484375, "run10_raw": 0.101171875, "diff": 0.0013671875000000056, "se": 0.007131220559486512}}
+mentve: runs/fetch_dc68dbqnj2vs73dmemlg/eredmeny_8q2.json

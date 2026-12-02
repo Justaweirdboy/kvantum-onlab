@@ -1,0 +1,144 @@
+{
+ "created_utc": "2026-11-19T15:29:22Z",
+ "created_local": "2026-11-19 16:29:22 +0100",
+ "written_before_run3": true,
+ "source_run": "results_hw2/hw/runs/submit_20261119_161757",
+ "script_sha256": "2384c578a1e25b0df34ebd6fe1b50edfd50f7f23b4da45f261a917fa68250799",
+ "delta_per_cz": 0.0009041748624060959,
+ "delta_check": {
+  "w_only": 0.0008890398280268705,
+  "gamma0_r1": 0.0013855327611409143
+ },
+ "rule": {
+  "P1": "valid_off(k) = valid_on_1618(k) * exp(delta*N_k) * D(N_k), D from the run-3 twirled reference (KM r=3, W-only)",
+  "P2": "post_off(k) = post_on_1618(k)",
+  "counted": [
+   [
+    "cp_seq",
+    1
+   ],
+   [
+    "cp_seq",
+    2
+   ],
+   [
+    "cp_seq",
+    3
+   ],
+   [
+    "cp_seq",
+    4
+   ],
+   [
+    "cp_seq",
+    6
+   ]
+  ],
+  "falsified_if_outside_more_than": 1,
+  "interval": "95%, parametric binomial bootstrap of all inputs and of the new measurement",
+  "n_boot": 4000,
+  "seed": 20261119
+ },
+ "rows": [
+  {
+   "config": "cp_seq",
+   "r": 1,
+   "cz": 147.0,
+   "on_valid": 0.48583984375,
+   "on_post": 0.07590226728298968,
+   "pred_valid_nodrift": 0.554902673194557,
+   "pred_post": 0.07590226728298968,
+   "counted": true
+  },
+  {
+   "config": "cp_seq",
+   "r": 2,
+   "cz": 269.0,
+   "on_valid": 0.36103515625,
+   "on_post": 0.09513744660510413,
+   "pred_valid_nodrift": 0.46044728572207705,
+   "pred_post": 0.09513744660510413,
+   "counted": true
+  },
+  {
+   "config": "cp_seq",
+   "r": 3,
+   "cz": 393.0,
+   "on_valid": 0.266015625,
+   "on_post": 0.1151391644182778,
+   "pred_valid_nodrift": 0.3795156249999999,
+   "pred_post": 0.1151391644182778,
+   "counted": true
+  },
+  {
+   "config": "cp_seq",
+   "r": 4,
+   "cz": 522.0,
+   "on_valid": 0.17685546875,
+   "on_post": 0.11802540101409495,
+   "pred_valid_nodrift": 0.28352834951230105,
+   "pred_post": 0.11802540101409495,
+   "counted": true
+  },
+  {
+   "config": "cp_seq",
+   "r": 6,
+   "cz": 807.0,
+   "on_valid": 0.102734375,
+   "on_post": 0.12755985942991016,
+   "pred_valid_nodrift": 0.21311158198933663,
+   "pred_post": 0.12755985942991016,
+   "counted": true
+  },
+  {
+   "config": "gamma0_cp_seq",
+   "r": 1,
+   "cz": 76.0,
+   "on_valid": 0.65400390625,
+   "on_post": 0.018054776102371297,
+   "pred_valid_nodrift": 0.7005253922293821,
+   "pred_post": 0.018054776102371297,
+   "counted": false
+  },
+  {
+   "config": "pen",
+   "r": 3,
+   "cz": 338.0,
+   "on_valid": 0.19453125,
+   "on_post": 0.016844408702543105,
+   "pred_valid_nodrift": 0.2640672807561927,
+   "pred_post": 0.016844408702543105,
+   "counted": false
+  },
+  {
+   "config": "pen",
+   "r": 6,
+   "cz": 682.0,
+   "on_valid": 0.15166015625,
+   "on_post": 0.03338086593604526,
+   "pred_valid_nodrift": 0.28098167668986956,
+   "pred_post": 0.03338086593604526,
+   "counted": false
+  },
+  {
+   "config": "w_only",
+   "r": 0,
+   "cz": 40.0,
+   "on_valid": 0.73740234375,
+   "on_post": 0.010855633907095598,
+   "pred_valid_nodrift": 0.7645601175361111,
+   "pred_post": 0.010855633907095598,
+   "counted": false
+  },
+  {
+   "config": "wrong_cp_seq",
+   "r": 3,
+   "cz": 393.0,
+   "on_valid": 0.26279296875,
+   "on_post": 0.0007421252456826967,
+   "pred_valid_nodrift": 0.37491796875,
+   "pred_post": 0.0007421252456826967,
+   "counted": false
+  }
+ ]
+}

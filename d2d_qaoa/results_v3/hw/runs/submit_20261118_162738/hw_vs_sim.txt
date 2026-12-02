@@ -1,0 +1,36 @@
+dd0: job dbus7qlarooc73fki3fg on ibm_kingston, created 2026-11-18 16:27:38.474675+01:00, billed usage 21 s, qubits [51, 52, 53, 54, 55, 58, 59, 71, 72, 73, 74, 75]
+dd1: job dbus7qff8rhs73bmt1rg on ibm_kingston, created 2026-11-18 16:27:37.132206+01:00, billed usage 0 s, qubits [51, 52, 53, 54, 55, 58, 59, 71, 72, 73, 74, 75]
+instances: [1013, 1016, 1019, 1020, 1021]
+
+values in %, mean over the instances; each cell DD on / DD off
+config         r | HW feasible   | SIM feasible  | HW P(opt) raw | SIM raw       | HW post       | SIM post     
+cp_seq        3 |  23.84/26.41  |  33.89/35.80  |   2.49/2.93   |   4.38/4.48   |  10.45/11.07  |  12.91/12.51 
+cp_seq        4 |  15.93/19.29  |  25.70/26.88  |   1.73/2.26   |   3.63/4.06   |  10.87/11.72  |  14.08/15.15 
+pen           6 |  13.44/15.69  |  23.64/25.49  |   0.40/0.54   |   1.05/1.15   |   2.98/3.46   |   4.43/4.47  
+w_only        0 |  70.60/71.78  |  72.16/72.85  |   0.92/1.00   |   0.85/0.95   |   1.30/1.39   |   1.18/1.30  
+gamma0_cp_seq 1 |  56.78/61.53  |  66.04/66.90  |   1.12/1.26   |   1.07/1.09   |   1.99/2.04   |   1.62/1.63  
+wrong_cp_seq  3 |  25.31/26.75  |  33.87/35.41  |   0.03/0.00   |   0.03/0.02   |   0.12/0.00   |   0.10/0.07  
+
+hardware, paired wins over instances x 2 jobs (not independent: same instances in both jobs)
+  cp_seq r=3 > pen r=6: raw 10/10, post-selected 10/10
+  cp_seq r=3 > w_only r=0: raw 10/10, post-selected 10/10
+  cp_seq r=3 > gamma0_cp_seq r=1: raw 9/10, post-selected 10/10
+  cp_seq r=3 > wrong_cp_seq r=3: raw 10/10, post-selected 10/10
+  cp_seq r=4 > pen r=6: raw 10/10, post-selected 10/10
+  cp_seq r=4 > w_only r=0: raw 10/10, post-selected 10/10
+  cp_seq r=4 > gamma0_cp_seq r=1: raw 9/10, post-selected 10/10
+  cp_seq r=4 > wrong_cp_seq r=3: raw 10/10, post-selected 10/10
+  pen r=6 > w_only r=0: raw 0/10, post-selected 10/10
+  pen r=6 > gamma0_cp_seq r=1: raw 0/10, post-selected 9/10
+  pen r=6 > wrong_cp_seq r=3: raw 10/10, post-selected 10/10
+  cp_seq r=3 > cp_seq r=4: raw 10/10, post-selected 4/10
+
+DD on better than DD off, cp_seq r=3: feasible 0/5, post-selected 3/5
+DD on better than DD off, cp_seq r=4: feasible 0/5, post-selected 2/5
+DD on better than DD off, pen r=6: feasible 0/5, post-selected 1/5
+cp_seq r=3, hardware below simulation on feasible_raw: 10/10
+cp_seq r=3, hardware below simulation on p_opt_raw: 10/10
+cp_seq r=3, hardware below simulation on p_opt_post: 9/10
+cp_seq r=3 raw P(opt) per instance (DD on, DD off), %: [(2.98, 3.56), (1.66, 2.69), (2.05, 2.73), (2.83, 3.03), (2.93, 2.64)]
+
+note (added 2026-11-18): the DD-on job showed usage 0 s because it was fetched before IBM finalised its usage; queried afterwards with job.usage(): both jobs 21 s, instance total 42 s.

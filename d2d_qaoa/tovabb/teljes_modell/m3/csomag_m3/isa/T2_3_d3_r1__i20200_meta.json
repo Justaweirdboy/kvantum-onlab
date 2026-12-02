@@ -1,0 +1,49 @@
+{
+ "name": "T2_3_d3_r1__i20200",
+ "n_cz": 444,
+ "cz_all_seeds": [
+  454,
+  459,
+  452,
+  452,
+  463,
+  451,
+  444,
+  452,
+  459,
+  454
+ ],
+ "best_tseed": 6,
+ "n_1q_pulses": 835,
+ "n_clbits": 10,
+ "duration_us": 24.516000000000002,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  74,
+  75,
+  59,
+  71,
+  58,
+  51,
+  52,
+  53,
+  54,
+  55
+ ],
+ "layout": [
+  1,
+  0,
+  3,
+  4,
+  2,
+  5,
+  7,
+  8,
+  9,
+  6
+ ],
+ "ideal_dev": 1.1848161340921592e-15,
+ "build_key": "e539c3afba3f8be72eaeda244fc9a16c6dc670e890dbc0d105aa372231ad992c",
+ "qpy_sha256": "90c5ba1fb6fe97361bf0932e9ec0af2183752e55ccd668b5b6ebcf93f080238f",
+ "t_sha256": "c92abed6b3dc92c4317fc1753440b45f73fa735e4e333eeda3d275fdcecff06c"
+}

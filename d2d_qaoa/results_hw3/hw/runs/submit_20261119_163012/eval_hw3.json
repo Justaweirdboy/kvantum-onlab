@@ -1,0 +1,269 @@
+{
+ "run": "submit_20261119_163012",
+ "integrity": {
+  "predictions_sha256": "983941e401efe9f2ee18d5ca90ee2d6408d3c9d467ca8b92e2915df41fff3ccc",
+  "recorded_in_md": true,
+  "script_sha256_now": "2384c578a1e25b0df34ebd6fe1b50edfd50f7f23b4da45f261a917fa68250799",
+  "script_unchanged": true
+ },
+ "drift": {
+  "r3": 1.0205580029368577,
+  "w": 1.0299298106211099
+ },
+ "P1": {
+  "outside_depths": [
+   1,
+   6
+  ],
+  "falsified": true
+ },
+ "P2": {
+  "outside_depths": [
+   4,
+   6
+  ],
+  "falsified": true
+ },
+ "rows": [
+  {
+   "config": "cp_seq",
+   "r": 1,
+   "cz": 147.0,
+   "measured_valid": 0.59189453125,
+   "pred_valid": 0.5699294435614441,
+   "valid_inside": false,
+   "valid_diff_ci": [
+    -0.04210936190007987,
+    -0.0021379953381827667
+   ],
+   "measured_post": 0.0734559320419041,
+   "pred_post": 0.07590226728298968,
+   "post_inside": true,
+   "post_diff_ci": [
+    -0.007713286516660969,
+    0.012358447121835163
+   ],
+   "on_1618_valid": 0.48583984375,
+   "on_1618_post": 0.07590226728298968,
+   "raw_off": 0.04345703125,
+   "raw_on_1618": 0.03681640625,
+   "counted": true
+  },
+  {
+   "config": "cp_seq",
+   "r": 2,
+   "cz": 269.0,
+   "measured_valid": 0.45458984375,
+   "pred_valid": 0.47142449911665124,
+   "valid_inside": true,
+   "valid_diff_ci": [
+    -0.008837763682861606,
+    0.04221453991866299
+   ],
+   "measured_post": 0.10144801851437077,
+   "pred_post": 0.09513744660510413,
+   "post_inside": true,
+   "post_diff_ci": [
+    -0.01931331530033499,
+    0.006419622179577586
+   ],
+   "on_1618_valid": 0.36103515625,
+   "on_1618_post": 0.09513744660510413,
+   "raw_off": 0.04609375,
+   "raw_on_1618": 0.0341796875,
+   "counted": true
+  },
+  {
+   "config": "cp_seq",
+   "r": 3,
+   "cz": 393.0,
+   "measured_valid": 0.37880859375,
+   "pred_valid": 0.38731770833333334,
+   "valid_inside": true,
+   "valid_diff_ci": [
+    -0.013944800166635088,
+    0.031951771169386016
+   ],
+   "measured_post": 0.12743410178024503,
+   "pred_post": 0.1151391644182778,
+   "post_inside": true,
+   "post_diff_ci": [
+    -0.028058314427750638,
+    0.0037118438943675924
+   ],
+   "on_1618_valid": 0.266015625,
+   "on_1618_post": 0.1151391644182778,
+   "raw_off": 0.04833984375,
+   "raw_on_1618": 0.0306640625,
+   "counted": true
+  },
+  {
+   "config": "cp_seq",
+   "r": 4,
+   "cz": 522.0,
+   "measured_valid": 0.27255859375,
+   "pred_valid": 0.28839213529487817,
+   "valid_inside": true,
+   "valid_diff_ci": [
+    -0.011210822023038977,
+    0.04539791248485763
+   ],
+   "measured_post": 0.1534249922839705,
+   "pred_post": 0.11802540101409495,
+   "post_inside": false,
+   "post_diff_ci": [
+    -0.05519535618547175,
+    -0.01500555524320947
+   ],
+   "on_1618_valid": 0.17685546875,
+   "on_1618_post": 0.11802540101409495,
+   "raw_off": 0.04169921875,
+   "raw_on_1618": 0.02080078125,
+   "counted": true
+  },
+  {
+   "config": "cp_seq",
+   "r": 6,
+   "cz": 807.0,
+   "measured_valid": 0.18349609375,
+   "pred_valid": 0.2151735012821677,
+   "valid_inside": false,
+   "valid_diff_ci": [
+    0.0010294158129791901,
+    0.06584877129948453
+   ],
+   "measured_post": 0.16242473896838866,
+   "pred_post": 0.12755985942991016,
+   "post_inside": false,
+   "post_diff_ci": [
+    -0.0603690248875396,
+    -0.00869182088490329
+   ],
+   "on_1618_valid": 0.102734375,
+   "on_1618_post": 0.12755985942991016,
+   "raw_off": 0.0296875,
+   "raw_on_1618": 0.01298828125,
+   "counted": true
+  },
+  {
+   "config": "gamma0_cp_seq",
+   "r": 1,
+   "cz": 76.0,
+   "measured_valid": 0.7232421875,
+   "pred_valid": 0.7208196954323766,
+   "valid_inside": true,
+   "valid_diff_ci": [
+    -0.02040195231248663,
+    0.015301582380113345
+   ],
+   "measured_post": 0.017292798322494748,
+   "pred_post": 0.018054776102371297,
+   "post_inside": true,
+   "post_diff_ci": [
+    -0.003550443994769321,
+    0.005017470546173172
+   ],
+   "on_1618_valid": 0.65400390625,
+   "on_1618_post": 0.018054776102371297,
+   "raw_off": 0.0125,
+   "raw_on_1618": 0.01181640625,
+   "counted": false
+  },
+  {
+   "config": "pen",
+   "r": 3,
+   "cz": 338.0,
+   "measured_valid": 0.31376953125,
+   "pred_valid": 0.2698800806407024,
+   "valid_inside": false,
+   "valid_diff_ci": [
+    -0.06325230451051875,
+    -0.023663397544058627
+   ],
+   "measured_post": 0.017500086506902605,
+   "pred_post": 0.016844408702543105,
+   "post_inside": true,
+   "post_diff_ci": [
+    -0.007937150731172522,
+    0.006554126546935232
+   ],
+   "on_1618_valid": 0.19453125,
+   "on_1618_post": 0.016844408702543105,
+   "raw_off": 0.00546875,
+   "raw_on_1618": 0.0033203125,
+   "counted": false
+  },
+  {
+   "config": "pen",
+   "r": 6,
+   "cz": 682.0,
+   "measured_valid": 0.24765625,
+   "pred_valid": 0.28462006805342294,
+   "valid_inside": false,
+   "valid_diff_ci": [
+    0.0031181796509930295,
+    0.07350223281253276
+   ],
+   "measured_post": 0.0437820137864524,
+   "pred_post": 0.03338086593604526,
+   "post_inside": true,
+   "post_diff_ci": [
+    -0.022360473418473137,
+    0.0016560715750311027
+   ],
+   "on_1618_valid": 0.15166015625,
+   "on_1618_post": 0.03338086593604526,
+   "raw_off": 0.0109375,
+   "raw_on_1618": 0.005078125,
+   "counted": false
+  },
+  {
+   "config": "w_only",
+   "r": 0,
+   "cz": 40.0,
+   "measured_valid": 0.77939453125,
+   "pred_valid": 0.7874432570624204,
+   "valid_inside": true,
+   "valid_diff_ci": [
+    -0.00469870234717126,
+    0.02018338488251904
+   ],
+   "measured_post": 0.013892692285540992,
+   "pred_post": 0.010855633907095598,
+   "post_inside": true,
+   "post_diff_ci": [
+    -0.006530577298551235,
+    0.00032828002092017707
+   ],
+   "on_1618_valid": 0.73740234375,
+   "on_1618_post": 0.010855633907095598,
+   "raw_off": 0.01083984375,
+   "raw_on_1618": 0.0080078125,
+   "counted": false
+  },
+  {
+   "config": "wrong_cp_seq",
+   "r": 3,
+   "cz": 393.0,
+   "measured_valid": 0.39775390625,
+   "pred_valid": 0.3826255334526432,
+   "valid_inside": true,
+   "valid_diff_ci": [
+    -0.042193051952950235,
+    0.014303091427779326
+   ],
+   "measured_post": 0.001214852854631009,
+   "pred_post": 0.0007421252456826967,
+   "post_inside": true,
+   "post_diff_ci": [
+    -0.001950686063048321,
+    0.0010627896729539
+   ],
+   "on_1618_valid": 0.26279296875,
+   "on_1618_post": 0.0007421252456826967,
+   "raw_off": 0.00048828125,
+   "raw_on_1618": 0.0001953125,
+   "counted": false
+  }
+ ]
+}

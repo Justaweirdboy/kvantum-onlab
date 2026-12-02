@@ -1,0 +1,7 @@
+[02:20:53] (b) T2_3 r=1: f1=4.0 f2=1.5 dg=1.180 db=0.790 selP=0.0110 int=True edge=True [77s]
+[02:23:28] (b) T2_3 r=2: f1=4.0 f2=2.0 dg=1.300 db=0.610 selP=0.0160 int=True edge=True [155s]
+[02:25:46] (b) T2_3 r=3: f1=1.5 f2=1.0 dg=1.980 db=0.615 selP=0.0262 int=True edge=False [137s]
+[02:28:19] (b) T2_3 r=4: f1=1.0 f2=0.75 dg=2.660 db=0.620 selP=0.0606 int=True edge=False [154s]
+[02:31:11] (b) T2_3 r=5: f1=1.0 f2=0.75 dg=2.930 db=0.695 selP=0.1053 int=True edge=False [171s]
+[02:35:01] (b) T2_3 r=6: f1=1.5 f2=0.75 dg=1.670 db=0.620 selP=0.1072 int=True edge=False [230s]
+[02:35:01] (b) T2_3 done [926s]

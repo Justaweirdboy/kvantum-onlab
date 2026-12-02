@@ -1,0 +1,49 @@
+{
+ "name": "T2_3_c3_r1__i20270",
+ "n_cz": 453,
+ "cz_all_seeds": [
+  480,
+  466,
+  480,
+  480,
+  453,
+  470,
+  460,
+  466,
+  456,
+  466
+ ],
+ "best_tseed": 4,
+ "n_1q_pulses": 864,
+ "n_clbits": 10,
+ "duration_us": 25.252000000000002,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  55,
+  54,
+  53,
+  52,
+  59,
+  75,
+  74,
+  73,
+  72,
+  71
+ ],
+ "layout": [
+  1,
+  0,
+  3,
+  4,
+  2,
+  5,
+  7,
+  8,
+  9,
+  6
+ ],
+ "ideal_dev": 1.9845236565174673e-15,
+ "build_key": "1b5f600c4dddfaa4a492bc26c2c96d69c1bdec6f900c4a425f69866a047fe131",
+ "qpy_sha256": "7fe91602b227b8f86bd8335a9b210e326d88d1fa0b8ef4650f5bd7a851fa7727",
+ "t_sha256": "e8692f008c81d511b38c097714641cb61b6667a83f6fdb0c389b1ec64446cd59"
+}

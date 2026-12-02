@@ -1,0 +1,53 @@
+{
+ "name": "T2_5_c_r3__i9180",
+ "n_cz": 644,
+ "cz_all_seeds": [
+  685,
+  653,
+  644,
+  682,
+  656,
+  670,
+  686,
+  648,
+  644,
+  699
+ ],
+ "best_tseed": 8,
+ "n_1q_pulses": 1359,
+ "n_clbits": 12,
+ "duration_us": 25.696,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  54,
+  53,
+  52,
+  51,
+  59,
+  55,
+  75,
+  74,
+  71,
+  58,
+  73,
+  72
+ ],
+ "layout": [
+  9,
+  6,
+  8,
+  7,
+  10,
+  11,
+  0,
+  1,
+  3,
+  2,
+  4,
+  5
+ ],
+ "ideal_dev": 7.029099524658022e-15,
+ "build_key": "e0ea7e106afe87d2ae643fe1b8822a0ff34fb48fababe8614ede283b1e5656ab",
+ "qpy_sha256": "e60ba62385ef91298648ee1dcda75cf805969172e3e7bf362d6eef9d57bfad2f",
+ "t12_sha256": "d77f287bc3b392021deea80af42f4640317752a2b81cd01878fcae52d0452cb3"
+}

@@ -1,0 +1,19 @@
+[03:57:12] L6: tried 182, kept 171, seeds 8000..8181
+scanned files:
+  ../kodolas_8q/csomag2/circuits_manifest_8q2.json: 87 (size, seed) pairs {'L4': 87}
+  ../kodolas_8q/csomag2/instances_8q2.json: 100 (size, seed) pairs {'L4': 100}
+  ../kodolas_8q/csomag3/circuits_manifest_8q3.json: 87 (size, seed) pairs {'L4': 87}
+  ../kodolas_8q/csomag3/instances_8q3.json: 86 (size, seed) pairs {'L4': 86}
+  ../kodolas_8q/csomag4/circuits_manifest_8q4.json: 44 (size, seed) pairs {'L4': 44}
+  ../kodolas_8q/csomag4/instances_8q4.json: 43 (size, seed) pairs {'L4': 43}
+  ../kodolas_8q/csomag/circuits_manifest.json: 3 (size, seed) pairs {'L4': 3}
+  ../kodolas_8q/csomag/circuits_manifest_v1.json: 3 (size, seed) pairs {'L4': 3}
+  csomag_tm1/circuits_manifest_tm1.json: 86 (size, seed) pairs {'T4_4': 86}
+  csomag_tm1/instances_tm1.json: 86 (size, seed) pairs {'T4_4': 86}
+  csomag_tm2/instances.json: 86 (size, seed) pairs {'T2_3': 43, 'L4': 43}
+  csomag_tm2b/circuits_manifest_tm2b.json: 172 (size, seed) pairs {'T2_3': 86, 'L4': 86}
+  csomag_tm2b/instances.json: 172 (size, seed) pairs {'T2_3': 86, 'L4': 86}
+  csomag_tm3/instances.json: 272 (size, seed) pairs {'L6': 136, 'T4_4': 136}
+  instances.json: 240 (size, seed) pairs {'L4': 40, 'T2_4': 40, 'T2_3': 40, 'T4_4': 40, 'L5': 40, 'L6': 40}
+used (size, seed) pairs in total: 985; same-size overlap with tm3b instances: 0; raw seed numbers also used by another size (info): 0 []
+raw seed numbers shared between the two tm3b models (info; different (n, p) -> different instances): 0

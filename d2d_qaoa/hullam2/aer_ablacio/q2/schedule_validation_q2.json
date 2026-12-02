@@ -1,0 +1,17 @@
+{
+ "problems": {
+  "unsupported": 0,
+  "delay_gran": 0,
+  "delay_min": 0,
+  "dur_mismatch": 0
+ },
+ "worst_abs_duration_diff_us": 0.09999999999999432,
+ "checked": 63,
+ "timing": {
+  "granularity": 1,
+  "min_length": 2,
+  "acquire_alignment": 1,
+  "pulse_alignment": 1
+ },
+ "examples": []
+}

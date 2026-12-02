@@ -1,0 +1,15 @@
+hash check OK: predictions_m3 abf38a57626c2f21...
+saved: runs/eval_ABCDE/eredmeny_m3gep.json
+Jobok: A: teljes, B: teljes, C: teljes, D: teljes, E: teljes
+A kiértékelésben használt jobok: ['A', 'B', 'C', 'D', 'E']; kizárt: []
+  Z̄ (elsődleges; T2_3, A = c3, B = d3, r = 1): -0,111 (SE 0.033, df 376.4), 95% [-0,176; -0,045], p = 0.0009954 - szignifikánsan < 0
+ÍTÉLET (elsődleges): Z̄ szignifikánsan < 0
+Olvasat (előre rögzített szabály): van M1-en felüli KM-többletveszteség az m = 3-as áramkörön
+  másodlagos próba: nyers Δ = P_A - P_B = +0.0026, jósolt (M1) Δ = +0.0045, eltérés -0.0019 (SE 0.0004, z = -4.98, p = 9.96e-07)
+  R_A = 0.808 [0.753; 0.865], R_B = 0.919 [0.843; 0.997], ρ = R_A/R_B = 0.880 [0.817; 0.947]
+  A (c3): nyers P(opt) 0.0114 (M1 0.0141), érvényes 0.870 (M1 0.879), utószűrt 0.0131, korreláció a jóslattal 0.730
+  B (d3): nyers P(opt) 0.0088 (M1 0.0096), érvényes 0.786 (M1 0.754), utószűrt 0.0112, korreláció a jóslattal 0.723
+  felhasználói 11-szivárgás (A): gép 0.1303, M1 0.1212, gép/M1 = 1.075
+  horgony P(opt) jobonként (gép / M1): A 0.1172/0.0936, B 0.1230/0.0936, C 0.1523/0.0936, D 0.1191/0.0936, E 0.1328/0.0936
+  SPAM bitflip (átlag, 0 / 1): A 0.0076/0.0168, B 0.0063/0.0186, C 0.0075/0.0210, D 0.0098/0.0161, E 0.0086/0.0192
+  jobonkénti Z̄_j: A -0.060, B -0.107, C -0.140, D -0.076, E -0.170; Cochran-Q {'Q': 1.5278609844126865, 'df': 4, 'p': 0.821695049383975}

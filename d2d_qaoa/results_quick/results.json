@@ -1,0 +1,303 @@
+{
+ "config": {
+  "quick": true,
+  "sizes": [
+   [
+    3,
+    2
+   ]
+  ],
+  "seeds": [
+   0,
+   1
+  ],
+  "rs": [
+   1,
+   2
+  ],
+  "restarts": 2,
+  "maxiter": 150,
+  "shots": 4096,
+  "gamma": 15.0,
+  "lam": 16.0,
+  "wall_clock_s": 6.482675552368164
+ },
+ "instances": [
+  {
+   "opt": 2.0,
+   "worst": 45.0,
+   "mean": 17.444444444444443,
+   "n_opt": 2,
+   "n_feas": 27,
+   "p": 3,
+   "m": 2,
+   "seed": 0,
+   "greedy": 2.0,
+   "p_uniform_opt": 0.07407407407407407
+  },
+  {
+   "opt": 2.0,
+   "worst": 45.0,
+   "mean": 17.22222222222222,
+   "n_opt": 4,
+   "n_feas": 27,
+   "p": 3,
+   "m": 2,
+   "seed": 1,
+   "greedy": 2.0,
+   "p_uniform_opt": 0.14814814814814814
+  }
+ ],
+ "runs": [
+  {
+   "feasible_ratio": 0.263427734375,
+   "optimal_ratio": 0.005126953125,
+   "quality": 0.1953635992005814,
+   "best_found_is_optimal": true,
+   "best_feasible_cost": 2.0,
+   "train_time": 0.25056028366088867,
+   "nfev": 75,
+   "train_obj": 36.17220956701786,
+   "params": [
+    2.570201963841096,
+    1.0232738429215085
+   ],
+   "p": 3,
+   "m": 2,
+   "seed": 0,
+   "r": 1,
+   "variant": "penalty",
+   "qubits": 9
+  },
+  {
+   "feasible_ratio": 0.462890625,
+   "optimal_ratio": 0.040771484375,
+   "quality": 0.35178960755813954,
+   "best_found_is_optimal": true,
+   "best_feasible_cost": 2.0,
+   "train_time": 0.5992612838745117,
+   "nfev": 176,
+   "train_obj": 25.3267601564522,
+   "params": [
+    0.31878398693342247,
+    2.623840080144863,
+    4.225055357131854,
+    1.3321187598458186
+   ],
+   "p": 3,
+   "m": 2,
+   "seed": 0,
+   "r": 2,
+   "variant": "penalty",
+   "qubits": 9
+  },
+  {
+   "feasible_ratio": 1.0,
+   "optimal_ratio": 0.338623046875,
+   "quality": 0.9405659520348837,
+   "best_found_is_optimal": true,
+   "best_feasible_cost": 2.0,
+   "train_time": 0.5276970863342285,
+   "nfev": 160,
+   "train_obj": 4.567799040431053,
+   "params": [
+    0.7111669109699662,
+    2.930535985793828
+   ],
+   "p": 3,
+   "m": 2,
+   "seed": 0,
+   "r": 1,
+   "variant": "cp",
+   "qubits": 9
+  },
+  {
+   "feasible_ratio": 1.0,
+   "optimal_ratio": 0.2421875,
+   "quality": 0.8132721656976745,
+   "best_found_is_optimal": true,
+   "best_feasible_cost": 2.0,
+   "train_time": 1.1006958484649658,
+   "nfev": 300,
+   "train_obj": 10.13129492935682,
+   "params": [
+    0.2738322118140005,
+    3.726721764706809,
+    1.4650289574958457,
+    2.935696736007162
+   ],
+   "p": 3,
+   "m": 2,
+   "seed": 0,
+   "r": 2,
+   "variant": "cp",
+   "qubits": 9
+  },
+  {
+   "feasible_ratio": 0.248779296875,
+   "optimal_ratio": 0.01904296875,
+   "quality": 0.18671080123546513,
+   "best_found_is_optimal": true,
+   "best_feasible_cost": 2.0,
+   "train_time": 0.329007625579834,
+   "nfev": 90,
+   "train_obj": 35.96502352970395,
+   "params": [
+    2.5716638022670995,
+    1.0228406694354302
+   ],
+   "p": 3,
+   "m": 2,
+   "seed": 1,
+   "r": 1,
+   "variant": "penalty",
+   "qubits": 9
+  },
+  {
+   "feasible_ratio": 0.422119140625,
+   "optimal_ratio": 0.101806640625,
+   "quality": 0.30011696039244184,
+   "best_found_is_optimal": true,
+   "best_feasible_cost": 2.0,
+   "train_time": 0.8922405242919922,
+   "nfev": 229,
+   "train_obj": 29.38714141788072,
+   "params": [
+    0.44443749489794043,
+    4.114006724196646,
+    1.139948513920441,
+    1.4680052326783448
+   ],
+   "p": 3,
+   "m": 2,
+   "seed": 1,
+   "r": 2,
+   "variant": "penalty",
+   "qubits": 9
+  },
+  {
+   "feasible_ratio": 1.0,
+   "optimal_ratio": 0.643310546875,
+   "quality": 0.9496502543604651,
+   "best_found_is_optimal": true,
+   "best_feasible_cost": 2.0,
+   "train_time": 0.7114088535308838,
+   "nfev": 179,
+   "train_obj": 4.159280813699856,
+   "params": [
+    0.6975960445615248,
+    -0.21187665456516236
+   ],
+   "p": 3,
+   "m": 2,
+   "seed": 1,
+   "r": 1,
+   "variant": "cp",
+   "qubits": 9
+  },
+  {
+   "feasible_ratio": 1.0,
+   "optimal_ratio": 0.4287109375,
+   "quality": 0.8917264716569767,
+   "best_found_is_optimal": true,
+   "best_feasible_cost": 2.0,
+   "train_time": 1.0673468112945557,
+   "nfev": 300,
+   "train_obj": 6.814897251444251,
+   "params": [
+    1.9698575369854947,
+    2.058831563446651,
+    1.36300244392334,
+    2.9487881040916104
+   ],
+   "p": 3,
+   "m": 2,
+   "seed": 1,
+   "r": 2,
+   "variant": "cp",
+   "qubits": 9
+  }
+ ],
+ "resources": [
+  {
+   "qubits": 9,
+   "depth": 146,
+   "cz": 63,
+   "p": 3,
+   "m": 2,
+   "seed": 0,
+   "r": 1,
+   "variant": "penalty"
+  },
+  {
+   "qubits": 9,
+   "depth": 276,
+   "cz": 117,
+   "p": 3,
+   "m": 2,
+   "seed": 0,
+   "r": 2,
+   "variant": "penalty"
+  },
+  {
+   "qubits": 9,
+   "depth": 186,
+   "cz": 99,
+   "p": 3,
+   "m": 2,
+   "seed": 0,
+   "r": 1,
+   "variant": "cp"
+  },
+  {
+   "qubits": 9,
+   "depth": 335,
+   "cz": 192,
+   "p": 3,
+   "m": 2,
+   "seed": 0,
+   "r": 2,
+   "variant": "cp"
+  },
+  {
+   "qubits": 9,
+   "depth": 146,
+   "cz": 63,
+   "p": 3,
+   "m": 2,
+   "seed": 1,
+   "r": 1,
+   "variant": "penalty"
+  },
+  {
+   "qubits": 9,
+   "depth": 276,
+   "cz": 117,
+   "p": 3,
+   "m": 2,
+   "seed": 1,
+   "r": 2,
+   "variant": "penalty"
+  },
+  {
+   "qubits": 9,
+   "depth": 186,
+   "cz": 99,
+   "p": 3,
+   "m": 2,
+   "seed": 1,
+   "r": 1,
+   "variant": "cp"
+  },
+  {
+   "qubits": 9,
+   "depth": 335,
+   "cz": 192,
+   "p": 3,
+   "m": 2,
+   "seed": 1,
+   "r": 2,
+   "variant": "cp"
+  }
+ ]
+}

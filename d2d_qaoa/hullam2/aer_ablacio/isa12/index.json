@@ -1,0 +1,152 @@
+{
+ "km3_marked_seed1013": {
+  "seed": 1013,
+  "cz": 432,
+  "best_seed": 27,
+  "kind": "km3_marked",
+  "layout": [
+   1,
+   2,
+   4,
+   10,
+   9,
+   7,
+   11,
+   8,
+   6,
+   0,
+   3,
+   5
+  ]
+ },
+ "path_seed1013": {
+  "seed": 1013,
+  "cz": 349,
+  "best_seed": 2,
+  "kind": "path_01_12",
+  "layout": [
+   6,
+   5,
+   3,
+   8,
+   7,
+   4,
+   11,
+   10,
+   2,
+   9,
+   0,
+   1
+  ],
+  "ramp": [
+   1.55,
+   0.365
+  ]
+ },
+ "km3_marked_seed1016": {
+  "seed": 1016,
+  "cz": 432,
+  "best_seed": 27,
+  "kind": "km3_marked",
+  "layout": [
+   1,
+   2,
+   4,
+   10,
+   9,
+   7,
+   11,
+   8,
+   6,
+   0,
+   3,
+   5
+  ]
+ },
+ "path_seed1016": {
+  "seed": 1016,
+  "cz": 349,
+  "best_seed": 2,
+  "kind": "path_01_12",
+  "layout": [
+   6,
+   5,
+   3,
+   8,
+   7,
+   4,
+   11,
+   10,
+   2,
+   9,
+   0,
+   1
+  ],
+  "ramp": [
+   1.55,
+   0.365
+  ]
+ },
+ "km3_marked_seed1019": {
+  "seed": 1019,
+  "cz": 432,
+  "best_seed": 27,
+  "kind": "km3_marked",
+  "layout": [
+   1,
+   2,
+   4,
+   10,
+   9,
+   7,
+   11,
+   8,
+   6,
+   0,
+   3,
+   5
+  ]
+ },
+ "path_seed1019": {
+  "seed": 1019,
+  "cz": 349,
+  "best_seed": 2,
+  "kind": "path_01_12",
+  "layout": [
+   6,
+   5,
+   3,
+   8,
+   7,
+   4,
+   11,
+   10,
+   2,
+   9,
+   0,
+   1
+  ],
+  "ramp": [
+   1.55,
+   0.365
+  ]
+ },
+ "km3_gauge_seed1013_f0": {
+  "seed": 1013,
+  "cz": 432,
+  "kind": "km3_gauge",
+  "frame": 0
+ },
+ "km3_gauge_seed1013_f1": {
+  "seed": 1013,
+  "cz": 432,
+  "kind": "km3_gauge",
+  "frame": 1
+ },
+ "km3_gauge_seed1013_f2": {
+  "seed": 1013,
+  "cz": 432,
+  "kind": "km3_gauge",
+  "frame": 2
+ }
+}

@@ -1,0 +1,2717 @@
+{
+ "backend": "ibm_kingston",
+ "calibration_for_prediction": "7. fut\u00e1s (results_hw6) calibration_at_job_time",
+ "circuits": [
+  {
+   "arm": "none",
+   "duration_us": 15.892000000000047,
+   "frame": 0,
+   "instance": 1013,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 885,
+   "n_cz": 393,
+   "name": "none__i1013",
+   "qpy_file": "qpy/none__i1013.qpy",
+   "qpy_sha256": "5d17b4b217083dc49db310309be4c14c0f39e5a01ac0ae88abd97926bab890a6",
+   "seed": null
+  },
+  {
+   "arm": "merged",
+   "duration_us": 15.892000000000047,
+   "frame": 0,
+   "instance": 1013,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 926,
+   "n_cz": 393,
+   "name": "merged__i1013__f0",
+   "qpy_file": "qpy/merged__i1013__f0.qpy",
+   "qpy_sha256": "1e8f5c0c1cb77d204f98f7c16c5c4ef441c3e0db8e4c2b9931bc983c48c164b7",
+   "seed": 920000
+  },
+  {
+   "arm": "merged",
+   "duration_us": 15.892000000000047,
+   "frame": 1,
+   "instance": 1013,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 913,
+   "n_cz": 393,
+   "name": "merged__i1013__f1",
+   "qpy_file": "qpy/merged__i1013__f1.qpy",
+   "qpy_sha256": "3eb0289c3fccc1139761b5c73b42b43ab5a60faa22027143e4273cb634bce884",
+   "seed": 920001
+  },
+  {
+   "arm": "merged",
+   "duration_us": 15.928000000000049,
+   "frame": 2,
+   "instance": 1013,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 929,
+   "n_cz": 393,
+   "name": "merged__i1013__f2",
+   "qpy_file": "qpy/merged__i1013__f2.qpy",
+   "qpy_sha256": "5546edfad7af208eba691d0bad687e11afea41e6d87fcb17777cff4716594856",
+   "seed": 920002
+  },
+  {
+   "arm": "merged",
+   "duration_us": 15.832000000000043,
+   "frame": 3,
+   "instance": 1013,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 931,
+   "n_cz": 393,
+   "name": "merged__i1013__f3",
+   "qpy_file": "qpy/merged__i1013__f3.qpy",
+   "qpy_sha256": "1db52d63bfb9d68b37ddb8bec21e8a4e8572fae4e9b09a945d7810501d91a31e",
+   "seed": 920003
+  },
+  {
+   "arm": "explicit",
+   "duration_us": 20.65600000000004,
+   "frame": 0,
+   "instance": 1013,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 1641,
+   "n_cz": 393,
+   "name": "explicit__i1013__f0",
+   "qpy_file": "qpy/explicit__i1013__f0.qpy",
+   "qpy_sha256": "609e4c5122ecbf7947f3346e786f9c7ce8b443e778b7ba8cf978d16a0b328a76",
+   "seed": 930000
+  },
+  {
+   "arm": "explicit_delay",
+   "delay_info": {
+    "delays": 530,
+    "segments": 795,
+    "shortfall": 0
+   },
+   "duration_us": 20.640000000000008,
+   "frame": 0,
+   "instance": 1013,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 926,
+   "n_cz": 393,
+   "name": "explicit_delay__i1013__f0",
+   "qpy_file": "qpy/explicit_delay__i1013__f0.qpy",
+   "qpy_sha256": "66c762f786d86702e33aa3125425d49f28e7e47618eb20e9ac4cf6920f3c2035",
+   "seed": 930000
+  },
+  {
+   "arm": "explicit",
+   "duration_us": 20.920000000000048,
+   "frame": 1,
+   "instance": 1013,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 1713,
+   "n_cz": 393,
+   "name": "explicit__i1013__f1",
+   "qpy_file": "qpy/explicit__i1013__f1.qpy",
+   "qpy_sha256": "b7fabe35e068cb3503545cb125ac61ffc32871d775b605d132f065efab3f6891",
+   "seed": 930001
+  },
+  {
+   "arm": "explicit_delay",
+   "delay_info": {
+    "delays": 571,
+    "segments": 791,
+    "shortfall": 0
+   },
+   "duration_us": 20.916000000000018,
+   "frame": 1,
+   "instance": 1013,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 925,
+   "n_cz": 393,
+   "name": "explicit_delay__i1013__f1",
+   "qpy_file": "qpy/explicit_delay__i1013__f1.qpy",
+   "qpy_sha256": "3b7c3a588b8b447e9921bb62cfaf940047fadd4166aacf69b363b6acd3951664",
+   "seed": 930001
+  },
+  {
+   "arm": "explicit",
+   "duration_us": 20.852000000000036,
+   "frame": 2,
+   "instance": 1013,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 1629,
+   "n_cz": 393,
+   "name": "explicit__i1013__f2",
+   "qpy_file": "qpy/explicit__i1013__f2.qpy",
+   "qpy_sha256": "96b66da038d3e6df3f74316c999cad62e7278e57cc60833c21722251afce68b0",
+   "seed": 930002
+  },
+  {
+   "arm": "explicit_delay",
+   "delay_info": {
+    "delays": 525,
+    "segments": 792,
+    "shortfall": 0
+   },
+   "duration_us": 20.844000000000012,
+   "frame": 2,
+   "instance": 1013,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 926,
+   "n_cz": 393,
+   "name": "explicit_delay__i1013__f2",
+   "qpy_file": "qpy/explicit_delay__i1013__f2.qpy",
+   "qpy_sha256": "36fa0bac7f739f567ca5f02bc378d803d62f800bd6a5f4aa1e28f697256327dd",
+   "seed": 930002
+  },
+  {
+   "arm": "explicit",
+   "duration_us": 21.108000000000015,
+   "frame": 3,
+   "instance": 1013,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 1661,
+   "n_cz": 393,
+   "name": "explicit__i1013__f3",
+   "qpy_file": "qpy/explicit__i1013__f3.qpy",
+   "qpy_sha256": "afc42611454184a86456ef2aab68361efde00d26d702b4c7447527b31c3f4913",
+   "seed": 930003
+  },
+  {
+   "arm": "explicit_delay",
+   "delay_info": {
+    "delays": 543,
+    "segments": 793,
+    "shortfall": 0
+   },
+   "duration_us": 21.104000000000013,
+   "frame": 3,
+   "instance": 1013,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 928,
+   "n_cz": 393,
+   "name": "explicit_delay__i1013__f3",
+   "qpy_file": "qpy/explicit_delay__i1013__f3.qpy",
+   "qpy_sha256": "a7614e9e61cf920ba4701596cfbb684b8dbfb07e7e01f8da9569bbf2406571eb",
+   "seed": 930003
+  },
+  {
+   "arm": "leak_nomask",
+   "duration_us": 15.896000000000045,
+   "frame": 0,
+   "instance": 1013,
+   "mask_local_qubits": [
+    2,
+    6,
+    8,
+    9,
+    11
+   ],
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 936,
+   "n_cz": 393,
+   "name": "leak_nomask__i1013__f0",
+   "qpy_file": "qpy/leak_nomask__i1013__f0.qpy",
+   "qpy_sha256": "87da2315ee6043fff43042c22ece37ff5179876f3099223c115402f0833e0797",
+   "seed": 940000
+  },
+  {
+   "arm": "leak_mask",
+   "duration_us": 15.896000000000045,
+   "frame": 0,
+   "instance": 1013,
+   "mask_local_qubits": [
+    2,
+    6,
+    8,
+    9,
+    11
+   ],
+   "meas_flip_clbit_mask": 3124,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 941,
+   "n_cz": 393,
+   "name": "leak_mask__i1013__f0",
+   "qpy_file": "qpy/leak_mask__i1013__f0.qpy",
+   "qpy_sha256": "4dd5f09b356d0b590ef8f443591bdc956e8a57a57aae3035bbd88bc5d89f8819",
+   "seed": 940000
+  },
+  {
+   "arm": "leak_nomask",
+   "duration_us": 15.888000000000039,
+   "frame": 1,
+   "instance": 1013,
+   "mask_local_qubits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11
+   ],
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 922,
+   "n_cz": 393,
+   "name": "leak_nomask__i1013__f1",
+   "qpy_file": "qpy/leak_nomask__i1013__f1.qpy",
+   "qpy_sha256": "47e2d3dd99da488f223a86d88f34670ff554919b5d56e3b97f46c9016f6e6a6d",
+   "seed": 940001
+  },
+  {
+   "arm": "leak_mask",
+   "duration_us": 15.892000000000047,
+   "frame": 1,
+   "instance": 1013,
+   "mask_local_qubits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11
+   ],
+   "meas_flip_clbit_mask": 1887,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 931,
+   "n_cz": 393,
+   "name": "leak_mask__i1013__f1",
+   "qpy_file": "qpy/leak_mask__i1013__f1.qpy",
+   "qpy_sha256": "0ccef43b36ff51197b50cb4b20d6b2af52245340c983cc42357990d42f2d0a6e",
+   "seed": 940001
+  },
+  {
+   "arm": "leak_nomask",
+   "duration_us": 15.924000000000037,
+   "frame": 2,
+   "instance": 1013,
+   "mask_local_qubits": [
+    1,
+    3,
+    5,
+    6
+   ],
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 922,
+   "n_cz": 393,
+   "name": "leak_nomask__i1013__f2",
+   "qpy_file": "qpy/leak_nomask__i1013__f2.qpy",
+   "qpy_sha256": "52d837a1eb7274a53754efba62fc9186e676d6da3312b29e644d9341626ffa70",
+   "seed": 940002
+  },
+  {
+   "arm": "leak_mask",
+   "duration_us": 15.928000000000049,
+   "frame": 2,
+   "instance": 1013,
+   "mask_local_qubits": [
+    1,
+    3,
+    5,
+    6
+   ],
+   "meas_flip_clbit_mask": 2433,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 926,
+   "n_cz": 393,
+   "name": "leak_mask__i1013__f2",
+   "qpy_file": "qpy/leak_mask__i1013__f2.qpy",
+   "qpy_sha256": "a504a587b1195cd715bcfaf81fa9fc7fc3254a122afc0a9c52e58d209ac485d0",
+   "seed": 940002
+  },
+  {
+   "arm": "leak_nomask",
+   "duration_us": 15.892000000000033,
+   "frame": 3,
+   "instance": 1013,
+   "mask_local_qubits": [
+    0,
+    3,
+    4,
+    7,
+    9,
+    10
+   ],
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 929,
+   "n_cz": 393,
+   "name": "leak_nomask__i1013__f3",
+   "qpy_file": "qpy/leak_nomask__i1013__f3.qpy",
+   "qpy_sha256": "7822e7f6a5bdbcc38941279910f99111c80c0c3175935d24874f1341efc4a7c4",
+   "seed": 940003
+  },
+  {
+   "arm": "leak_mask",
+   "duration_us": 15.896000000000045,
+   "frame": 3,
+   "instance": 1013,
+   "mask_local_qubits": [
+    0,
+    3,
+    4,
+    7,
+    9,
+    10
+   ],
+   "meas_flip_clbit_mask": 746,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 935,
+   "n_cz": 393,
+   "name": "leak_mask__i1013__f3",
+   "qpy_file": "qpy/leak_mask__i1013__f3.qpy",
+   "qpy_sha256": "e41573e1a31b33aae868b30c81006f12a20e8e7129eac3f626cf9d74aea18eae",
+   "seed": 940003
+  },
+  {
+   "arm": "none",
+   "duration_us": 15.892000000000047,
+   "frame": 0,
+   "instance": 1016,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 885,
+   "n_cz": 393,
+   "name": "none__i1016",
+   "qpy_file": "qpy/none__i1016.qpy",
+   "qpy_sha256": "9f05c038efb77aeb1e7692bab3bfabf1b8eb02b94d37158523c23dba9e7d10ec",
+   "seed": null
+  },
+  {
+   "arm": "merged",
+   "duration_us": 15.928000000000045,
+   "frame": 0,
+   "instance": 1016,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 931,
+   "n_cz": 393,
+   "name": "merged__i1016__f0",
+   "qpy_file": "qpy/merged__i1016__f0.qpy",
+   "qpy_sha256": "cbc220c4b986e0cc772d2b0859bff11b5827621a68170b45d1a6001d6d46addb",
+   "seed": 920100
+  },
+  {
+   "arm": "merged",
+   "duration_us": 15.860000000000047,
+   "frame": 1,
+   "instance": 1016,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 920,
+   "n_cz": 393,
+   "name": "merged__i1016__f1",
+   "qpy_file": "qpy/merged__i1016__f1.qpy",
+   "qpy_sha256": "1ff8a583f40de424a9ea9a5f9ecf89ee316cf7d1226382e0db3bd0df81ffe8af",
+   "seed": 920101
+  },
+  {
+   "arm": "merged",
+   "duration_us": 15.860000000000047,
+   "frame": 2,
+   "instance": 1016,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 926,
+   "n_cz": 393,
+   "name": "merged__i1016__f2",
+   "qpy_file": "qpy/merged__i1016__f2.qpy",
+   "qpy_sha256": "590e47668c7f2dcf63ee773de9ea7c5c3b7a85ba5640298973c63f6aaca833ac",
+   "seed": 920102
+  },
+  {
+   "arm": "merged",
+   "duration_us": 15.896000000000045,
+   "frame": 3,
+   "instance": 1016,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 927,
+   "n_cz": 393,
+   "name": "merged__i1016__f3",
+   "qpy_file": "qpy/merged__i1016__f3.qpy",
+   "qpy_sha256": "a991c7063f7258cf05a2f3ce3357370f0689d6871f79aac8a9a2cb0fd144c1c2",
+   "seed": 920103
+  },
+  {
+   "arm": "explicit",
+   "duration_us": 21.368000000000055,
+   "frame": 0,
+   "instance": 1016,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 1699,
+   "n_cz": 393,
+   "name": "explicit__i1016__f0",
+   "qpy_file": "qpy/explicit__i1016__f0.qpy",
+   "qpy_sha256": "6ca6025aeac3df2ce9ee4f6d0fbe2112da6f87b967a27814b392f42c8f94ccbb",
+   "seed": 930100
+  },
+  {
+   "arm": "explicit_delay",
+   "delay_info": {
+    "delays": 571,
+    "segments": 787,
+    "shortfall": 0
+   },
+   "duration_us": 21.36000000000001,
+   "frame": 0,
+   "instance": 1016,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 920,
+   "n_cz": 393,
+   "name": "explicit_delay__i1016__f0",
+   "qpy_file": "qpy/explicit_delay__i1016__f0.qpy",
+   "qpy_sha256": "3cf94e5b905a54f5b1aed271f6328aed3702f643b78fa0a3c37b8bdb5ee41fe5",
+   "seed": 930100
+  },
+  {
+   "arm": "explicit",
+   "duration_us": 21.07200000000003,
+   "frame": 1,
+   "instance": 1016,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 1707,
+   "n_cz": 393,
+   "name": "explicit__i1016__f1",
+   "qpy_file": "qpy/explicit__i1016__f1.qpy",
+   "qpy_sha256": "f16dd816679b01310c5e15b8a4d24f71f8f5e24e5ae27697311888b54af5c814",
+   "seed": 930101
+  },
+  {
+   "arm": "explicit_delay",
+   "delay_info": {
+    "delays": 563,
+    "segments": 794,
+    "shortfall": 0
+   },
+   "duration_us": 21.072000000000017,
+   "frame": 1,
+   "instance": 1016,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 925,
+   "n_cz": 393,
+   "name": "explicit_delay__i1016__f1",
+   "qpy_file": "qpy/explicit_delay__i1016__f1.qpy",
+   "qpy_sha256": "bb5d92f03e4a74f437c212b921a7802690d4bc1e0a61dba08ee872f71e9e4c23",
+   "seed": 930101
+  },
+  {
+   "arm": "explicit",
+   "duration_us": 20.788000000000014,
+   "frame": 2,
+   "instance": 1016,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 1659,
+   "n_cz": 393,
+   "name": "explicit__i1016__f2",
+   "qpy_file": "qpy/explicit__i1016__f2.qpy",
+   "qpy_sha256": "3ab0dda4d610f812a5d6920e3c6bf955b0d7cac096579259d40c9ef0d9f4fe32",
+   "seed": 930102
+  },
+  {
+   "arm": "explicit_delay",
+   "delay_info": {
+    "delays": 540,
+    "segments": 794,
+    "shortfall": 0
+   },
+   "duration_us": 20.784000000000024,
+   "frame": 2,
+   "instance": 1016,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 924,
+   "n_cz": 393,
+   "name": "explicit_delay__i1016__f2",
+   "qpy_file": "qpy/explicit_delay__i1016__f2.qpy",
+   "qpy_sha256": "e47518d2270af4855331db099b35125228d2faf4e19a41981ac058e19cac8cae",
+   "seed": 930102
+  },
+  {
+   "arm": "explicit",
+   "duration_us": 20.984000000000044,
+   "frame": 3,
+   "instance": 1016,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 1659,
+   "n_cz": 393,
+   "name": "explicit__i1016__f3",
+   "qpy_file": "qpy/explicit__i1016__f3.qpy",
+   "qpy_sha256": "4449c71b576a59673920b5288d4fce73fda543a7ff450cedc583b2eee4c8e6a6",
+   "seed": 930103
+  },
+  {
+   "arm": "explicit_delay",
+   "delay_info": {
+    "delays": 548,
+    "segments": 789,
+    "shortfall": 0
+   },
+   "duration_us": 20.980000000000018,
+   "frame": 3,
+   "instance": 1016,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 925,
+   "n_cz": 393,
+   "name": "explicit_delay__i1016__f3",
+   "qpy_file": "qpy/explicit_delay__i1016__f3.qpy",
+   "qpy_sha256": "0d33dd3ff8cc91a468c8944ce4351d80c943e79d4be201b35fac747abe749182",
+   "seed": 930103
+  },
+  {
+   "arm": "leak_nomask",
+   "duration_us": 15.896000000000042,
+   "frame": 0,
+   "instance": 1016,
+   "mask_local_qubits": [
+    4,
+    5
+   ],
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 919,
+   "n_cz": 393,
+   "name": "leak_nomask__i1016__f0",
+   "qpy_file": "qpy/leak_nomask__i1016__f0.qpy",
+   "qpy_sha256": "4f0808dce764f045e12b32b3e2e36020be2fb59d21e988a56a503320b8722051",
+   "seed": 940100
+  },
+  {
+   "arm": "leak_mask",
+   "duration_us": 15.896000000000042,
+   "frame": 0,
+   "instance": 1016,
+   "mask_local_qubits": [
+    4,
+    5
+   ],
+   "meas_flip_clbit_mask": 320,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 921,
+   "n_cz": 393,
+   "name": "leak_mask__i1016__f0",
+   "qpy_file": "qpy/leak_mask__i1016__f0.qpy",
+   "qpy_sha256": "9648abbb06a08e19e0698db055601be8f4fff4fde5ccf4e338fa5bb4b042f2f4",
+   "seed": 940100
+  },
+  {
+   "arm": "leak_nomask",
+   "duration_us": 15.888000000000039,
+   "frame": 1,
+   "instance": 1016,
+   "mask_local_qubits": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11
+   ],
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 916,
+   "n_cz": 393,
+   "name": "leak_nomask__i1016__f1",
+   "qpy_file": "qpy/leak_nomask__i1016__f1.qpy",
+   "qpy_sha256": "fde1f59ef286a36307aa9e752cee8792b40f8ba2ff45b61261f5e7521a8c7964",
+   "seed": 940101
+  },
+  {
+   "arm": "leak_mask",
+   "duration_us": 15.892000000000047,
+   "frame": 1,
+   "instance": 1016,
+   "mask_local_qubits": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11
+   ],
+   "meas_flip_clbit_mask": 3323,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 925,
+   "n_cz": 393,
+   "name": "leak_mask__i1016__f1",
+   "qpy_file": "qpy/leak_mask__i1016__f1.qpy",
+   "qpy_sha256": "a0075e082e4dce9d3f7e4b32b52ed19386aa2dca24e200bfe658af6868e28d0a",
+   "seed": 940101
+  },
+  {
+   "arm": "leak_nomask",
+   "duration_us": 15.916000000000022,
+   "frame": 2,
+   "instance": 1016,
+   "mask_local_qubits": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    11
+   ],
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 930,
+   "n_cz": 393,
+   "name": "leak_nomask__i1016__f2",
+   "qpy_file": "qpy/leak_nomask__i1016__f2.qpy",
+   "qpy_sha256": "57d9747842461d5e290292f30940e6021ddfca4b90c762844cdb2cad63d0ba34",
+   "seed": 940102
+  },
+  {
+   "arm": "leak_mask",
+   "duration_us": 15.924000000000046,
+   "frame": 2,
+   "instance": 1016,
+   "mask_local_qubits": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    11
+   ],
+   "meas_flip_clbit_mask": 1942,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 937,
+   "n_cz": 393,
+   "name": "leak_mask__i1016__f2",
+   "qpy_file": "qpy/leak_mask__i1016__f2.qpy",
+   "qpy_sha256": "64b5114abb65f7ac17f9d9efa4341e7a38a0eaf2464ac34ccbc2a17957b589c9",
+   "seed": 940102
+  },
+  {
+   "arm": "leak_nomask",
+   "duration_us": 15.864000000000043,
+   "frame": 3,
+   "instance": 1016,
+   "mask_local_qubits": [
+    1,
+    2,
+    6,
+    7,
+    9,
+    10
+   ],
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 926,
+   "n_cz": 393,
+   "name": "leak_nomask__i1016__f3",
+   "qpy_file": "qpy/leak_nomask__i1016__f3.qpy",
+   "qpy_sha256": "44230564f15a5f59f34ae6d41e1717cffb813a2f9809d93050f3b06d24a4f5bc",
+   "seed": 940103
+  },
+  {
+   "arm": "leak_mask",
+   "duration_us": 15.864000000000043,
+   "frame": 3,
+   "instance": 1016,
+   "mask_local_qubits": [
+    1,
+    2,
+    6,
+    7,
+    9,
+    10
+   ],
+   "meas_flip_clbit_mask": 2605,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 932,
+   "n_cz": 393,
+   "name": "leak_mask__i1016__f3",
+   "qpy_file": "qpy/leak_mask__i1016__f3.qpy",
+   "qpy_sha256": "dde2c6a0c412e14017c7e9cb76f283c5a0c7edc11070ee171a6fca846e8f1fbe",
+   "seed": 940103
+  },
+  {
+   "arm": "none",
+   "duration_us": 15.892000000000047,
+   "frame": 0,
+   "instance": 1019,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 886,
+   "n_cz": 393,
+   "name": "none__i1019",
+   "qpy_file": "qpy/none__i1019.qpy",
+   "qpy_sha256": "25a22b900131ca7117d2f3485a9009f6c79e9183ff8ff2a76a5c936eb61ccf0a",
+   "seed": null
+  },
+  {
+   "arm": "merged",
+   "duration_us": 15.924000000000046,
+   "frame": 0,
+   "instance": 1019,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 922,
+   "n_cz": 393,
+   "name": "merged__i1019__f0",
+   "qpy_file": "qpy/merged__i1019__f0.qpy",
+   "qpy_sha256": "7cb52bb04af3c7f02970eecc749f7dc774295163b51a3f932b207b99fc3723c0",
+   "seed": 920200
+  },
+  {
+   "arm": "merged",
+   "duration_us": 15.828000000000046,
+   "frame": 1,
+   "instance": 1019,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 928,
+   "n_cz": 393,
+   "name": "merged__i1019__f1",
+   "qpy_file": "qpy/merged__i1019__f1.qpy",
+   "qpy_sha256": "374c53454142c5c389a1420a8253200b516a28c97b2c6c6391f9fec9ceb6b196",
+   "seed": 920201
+  },
+  {
+   "arm": "merged",
+   "duration_us": 15.928000000000049,
+   "frame": 2,
+   "instance": 1019,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 924,
+   "n_cz": 393,
+   "name": "merged__i1019__f2",
+   "qpy_file": "qpy/merged__i1019__f2.qpy",
+   "qpy_sha256": "c034f453183987c824fea3dc42c34c1e88edb158a2142172c25ed6f7905654a6",
+   "seed": 920202
+  },
+  {
+   "arm": "merged",
+   "duration_us": 15.860000000000044,
+   "frame": 3,
+   "instance": 1019,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 920,
+   "n_cz": 393,
+   "name": "merged__i1019__f3",
+   "qpy_file": "qpy/merged__i1019__f3.qpy",
+   "qpy_sha256": "b4ac5c99f26be1fff9f02eeec8a85f3b9f7c4a8e473f20c10b4c716da9345fba",
+   "seed": 920203
+  },
+  {
+   "arm": "explicit",
+   "duration_us": 21.140000000000022,
+   "frame": 0,
+   "instance": 1019,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 1698,
+   "n_cz": 393,
+   "name": "explicit__i1019__f0",
+   "qpy_file": "qpy/explicit__i1019__f0.qpy",
+   "qpy_sha256": "b35fabe1a1e7171190657d2862a0151af70cc342c64b7d92b750e8b408ac66a0",
+   "seed": 930200
+  },
+  {
+   "arm": "explicit_delay",
+   "delay_info": {
+    "delays": 561,
+    "segments": 792,
+    "shortfall": 0
+   },
+   "duration_us": 21.14000000000001,
+   "frame": 0,
+   "instance": 1019,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 925,
+   "n_cz": 393,
+   "name": "explicit_delay__i1019__f0",
+   "qpy_file": "qpy/explicit_delay__i1019__f0.qpy",
+   "qpy_sha256": "6d42bcfa5a0c4025d471c4fca02025f6bfcd47da296605e92e28184fbaaeae4e",
+   "seed": 930200
+  },
+  {
+   "arm": "explicit",
+   "duration_us": 20.468000000000043,
+   "frame": 1,
+   "instance": 1019,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 1620,
+   "n_cz": 393,
+   "name": "explicit__i1019__f1",
+   "qpy_file": "qpy/explicit__i1019__f1.qpy",
+   "qpy_sha256": "51463ab8601f9f7c6a9b46ba8ad64eac90c391b404174b7475ba1c333e1da805",
+   "seed": 930201
+  },
+  {
+   "arm": "explicit_delay",
+   "delay_info": {
+    "delays": 527,
+    "segments": 787,
+    "shortfall": 0
+   },
+   "duration_us": 20.468000000000007,
+   "frame": 1,
+   "instance": 1019,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 920,
+   "n_cz": 393,
+   "name": "explicit_delay__i1019__f1",
+   "qpy_file": "qpy/explicit_delay__i1019__f1.qpy",
+   "qpy_sha256": "28cb35726362ab13bfdbc77befe15bba0c6276b2d4c401cb9a4a2e8d86be62ec",
+   "seed": 930201
+  },
+  {
+   "arm": "explicit",
+   "duration_us": 20.948000000000018,
+   "frame": 2,
+   "instance": 1019,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 1684,
+   "n_cz": 393,
+   "name": "explicit__i1019__f2",
+   "qpy_file": "qpy/explicit__i1019__f2.qpy",
+   "qpy_sha256": "c13548e9ca2038d062e82b324d91b51620fc47577f2345522fbbbe3c13cf2d10",
+   "seed": 930202
+  },
+  {
+   "arm": "explicit_delay",
+   "delay_info": {
+    "delays": 554,
+    "segments": 790,
+    "shortfall": 0
+   },
+   "duration_us": 20.944000000000013,
+   "frame": 2,
+   "instance": 1019,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 929,
+   "n_cz": 393,
+   "name": "explicit_delay__i1019__f2",
+   "qpy_file": "qpy/explicit_delay__i1019__f2.qpy",
+   "qpy_sha256": "3f107df0b5da14090c4a55703c7f7f36a8845dcb3acfe033ef14f150ac8b84d9",
+   "seed": 930202
+  },
+  {
+   "arm": "explicit",
+   "duration_us": 20.912000000000052,
+   "frame": 3,
+   "instance": 1019,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 1698,
+   "n_cz": 393,
+   "name": "explicit__i1019__f3",
+   "qpy_file": "qpy/explicit__i1019__f3.qpy",
+   "qpy_sha256": "9fc01e9fe556bc8ae5f94ea7f5feadc89ad612066f6f4874f0f4234054690ea8",
+   "seed": 930203
+  },
+  {
+   "arm": "explicit_delay",
+   "delay_info": {
+    "delays": 560,
+    "segments": 795,
+    "shortfall": 0
+   },
+   "duration_us": 20.908000000000015,
+   "frame": 3,
+   "instance": 1019,
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 928,
+   "n_cz": 393,
+   "name": "explicit_delay__i1019__f3",
+   "qpy_file": "qpy/explicit_delay__i1019__f3.qpy",
+   "qpy_sha256": "4e2156f4f3f25b55f468cbdf141b2a7480ed0d38a42857bd8c3bbf86dd4cf250",
+   "seed": 930203
+  },
+  {
+   "arm": "leak_nomask",
+   "duration_us": 15.956000000000035,
+   "frame": 0,
+   "instance": 1019,
+   "mask_local_qubits": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    11
+   ],
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 925,
+   "n_cz": 393,
+   "name": "leak_nomask__i1019__f0",
+   "qpy_file": "qpy/leak_nomask__i1019__f0.qpy",
+   "qpy_sha256": "0db4233fbd935ea2732e7c59bacbd2583c375e4f7692ab5075d1a6e454a4fb7b",
+   "seed": 940200
+  },
+  {
+   "arm": "leak_mask",
+   "duration_us": 15.960000000000047,
+   "frame": 0,
+   "instance": 1019,
+   "mask_local_qubits": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    11
+   ],
+   "meas_flip_clbit_mask": 3801,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 933,
+   "n_cz": 393,
+   "name": "leak_mask__i1019__f0",
+   "qpy_file": "qpy/leak_mask__i1019__f0.qpy",
+   "qpy_sha256": "f4a4df7dcbc78939e6202ecd31434698193389a8e68b8be331d10fc626e0bb5c",
+   "seed": 940200
+  },
+  {
+   "arm": "leak_nomask",
+   "duration_us": 15.892000000000044,
+   "frame": 1,
+   "instance": 1019,
+   "mask_local_qubits": [
+    1,
+    2,
+    5,
+    9
+   ],
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 925,
+   "n_cz": 393,
+   "name": "leak_nomask__i1019__f1",
+   "qpy_file": "qpy/leak_nomask__i1019__f1.qpy",
+   "qpy_sha256": "67632f3c411589e0a3e08e7a2823873362727c4cc3842cab503380ddd56beed8",
+   "seed": 940201
+  },
+  {
+   "arm": "leak_mask",
+   "duration_us": 15.892000000000047,
+   "frame": 1,
+   "instance": 1019,
+   "mask_local_qubits": [
+    1,
+    2,
+    5,
+    9
+   ],
+   "meas_flip_clbit_mask": 293,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 929,
+   "n_cz": 393,
+   "name": "leak_mask__i1019__f1",
+   "qpy_file": "qpy/leak_mask__i1019__f1.qpy",
+   "qpy_sha256": "f45e83faadd1132eaa77ea598455ffd9c65128598d4bfafd7da02ee93c20100f",
+   "seed": 940201
+  },
+  {
+   "arm": "leak_nomask",
+   "duration_us": 15.888000000000035,
+   "frame": 2,
+   "instance": 1019,
+   "mask_local_qubits": [
+    0,
+    5,
+    7,
+    8,
+    10
+   ],
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 919,
+   "n_cz": 393,
+   "name": "leak_nomask__i1019__f2",
+   "qpy_file": "qpy/leak_nomask__i1019__f2.qpy",
+   "qpy_sha256": "457d26878a5e6fa191836923725f0866723ef49e327aa0bd3fe1f16fe6e75d98",
+   "seed": 940202
+  },
+  {
+   "arm": "leak_mask",
+   "duration_us": 15.892000000000047,
+   "frame": 2,
+   "instance": 1019,
+   "mask_local_qubits": [
+    0,
+    5,
+    7,
+    8,
+    10
+   ],
+   "meas_flip_clbit_mask": 1802,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 924,
+   "n_cz": 393,
+   "name": "leak_mask__i1019__f2",
+   "qpy_file": "qpy/leak_mask__i1019__f2.qpy",
+   "qpy_sha256": "57a494bccc2db0e0548993b9b29cb3f31a21af76bda675e407aab2035d1f2439",
+   "seed": 940202
+  },
+  {
+   "arm": "leak_nomask",
+   "duration_us": 15.892000000000033,
+   "frame": 3,
+   "instance": 1019,
+   "mask_local_qubits": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    9,
+    11
+   ],
+   "meas_flip_clbit_mask": 0,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 912,
+   "n_cz": 393,
+   "name": "leak_nomask__i1019__f3",
+   "qpy_file": "qpy/leak_nomask__i1019__f3.qpy",
+   "qpy_sha256": "198fe58ed6976cbec53d1ad4cfc9df1f45f77be19eac0efe3f60d247b7366dcc",
+   "seed": 940203
+  },
+  {
+   "arm": "leak_mask",
+   "duration_us": 15.896000000000045,
+   "frame": 3,
+   "instance": 1019,
+   "mask_local_qubits": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    9,
+    11
+   ],
+   "meas_flip_clbit_mask": 2294,
+   "measured_physical_qubits": [
+    52,
+    51,
+    53,
+    71,
+    58,
+    72,
+    55,
+    54,
+    59,
+    74,
+    73,
+    75
+   ],
+   "n_1q_pulses": 919,
+   "n_cz": 393,
+   "name": "leak_mask__i1019__f3",
+   "qpy_file": "qpy/leak_mask__i1019__f3.qpy",
+   "qpy_sha256": "7ae1c35333db3e1b5949fadc9fec98cd42e0c46b073d9db2234f6a28d4ea2086",
+   "seed": 940203
+  }
+ ],
+ "instances": [
+  1013,
+  1016,
+  1019
+ ],
+ "jobs": {
+  "A": {
+   "n_pubs": 88,
+   "pubs": [
+    {
+     "arm": "spam",
+     "circuit": "spam12_zeros",
+     "shots": 1024
+    },
+    {
+     "arm": "spam",
+     "circuit": "spam12_ones",
+     "shots": 1024
+    },
+    {
+     "arm": "merged",
+     "circuit": "merged__i1016__f0",
+     "round": 0,
+     "shots": 768
+    },
+    {
+     "arm": "leak_nomask",
+     "circuit": "leak_nomask__i1016__f0",
+     "round": 0,
+     "shots": 512
+    },
+    {
+     "arm": "explicit",
+     "circuit": "explicit__i1016__f0",
+     "round": 0,
+     "shots": 768
+    },
+    {
+     "arm": "explicit",
+     "circuit": "explicit__i1019__f0",
+     "round": 0,
+     "shots": 768
+    },
+    {
+     "arm": "explicit_delay",
+     "circuit": "explicit_delay__i1013__f0",
+     "round": 0,
+     "shots": 1024
+    },
+    {
+     "arm": "merged",
+     "circuit": "merged__i1013__f0",
+     "round": 0,
+     "shots": 768
+    },
+    {
+     "arm": "leak_mask",
+     "circuit": "leak_mask__i1013__f0",
+     "round": 0,
+     "shots": 512
+    },
+    {
+     "arm": "none_aa",
+     "circuit": "none__i1019",
+     "round": 0,
+     "shots": 384
+    },
+    {
+     "arm": "none_aa",
+     "circuit": "none__i1013",
+     "round": 0,
+     "shots": 384
+    },
+    {
+     "arm": "explicit_delay",
+     "circuit": "explicit_delay__i1019__f0",
+     "round": 0,
+     "shots": 1024
+    },
+    {
+     "arm": "explicit_delay",
+     "circuit": "explicit_delay__i1016__f0",
+     "round": 0,
+     "shots": 1024
+    },
+    {
+     "arm": "none",
+     "circuit": "none__i1013",
+     "round": 0,
+     "shots": 384
+    },
+    {
+     "arm": "leak_nomask",
+     "circuit": "leak_nomask__i1013__f0",
+     "round": 0,
+     "shots": 512
+    },
+    {
+     "arm": "explicit",
+     "circuit": "explicit__i1013__f0",
+     "round": 0,
+     "shots": 768
+    },
+    {
+     "arm": "none",
+     "circuit": "none__i1019",
+     "round": 0,
+     "shots": 384
+    },
+    {
+     "arm": "leak_nomask",
+     "circuit": "leak_nomask__i1019__f0",
+     "round": 0,
+     "shots": 512
+    },
+    {
+     "arm": "none_aa",
+     "circuit": "none__i1016",
+     "round": 0,
+     "shots": 384
+    },
+    {
+     "arm": "merged",
+     "circuit": "merged__i1019__f0",
+     "round": 0,
+     "shots": 768
+    },
+    {
+     "arm": "none",
+     "circuit": "none__i1016",
+     "round": 0,
+     "shots": 384
+    },
+    {
+     "arm": "leak_mask",
+     "circuit": "leak_mask__i1016__f0",
+     "round": 0,
+     "shots": 512
+    },
+    {
+     "arm": "leak_mask",
+     "circuit": "leak_mask__i1019__f0",
+     "round": 0,
+     "shots": 512
+    },
+    {
+     "arm": "leak_nomask",
+     "circuit": "leak_nomask__i1013__f1",
+     "round": 1,
+     "shots": 512
+    },
+    {
+     "arm": "explicit_delay",
+     "circuit": "explicit_delay__i1019__f1",
+     "round": 1,
+     "shots": 1024
+    },
+    {
+     "arm": "merged",
+     "circuit": "merged__i1013__f1",
+     "round": 1,
+     "shots": 768
+    },
+    {
+     "arm": "explicit_delay",
+     "circuit": "explicit_delay__i1013__f1",
+     "round": 1,
+     "shots": 1024
+    },
+    {
+     "arm": "none_aa",
+     "circuit": "none__i1016",
+     "round": 1,
+     "shots": 384
+    },
+    {
+     "arm": "explicit",
+     "circuit": "explicit__i1013__f1",
+     "round": 1,
+     "shots": 768
+    },
+    {
+     "arm": "explicit",
+     "circuit": "explicit__i1019__f1",
+     "round": 1,
+     "shots": 768
+    },
+    {
+     "arm": "leak_mask",
+     "circuit": "leak_mask__i1016__f1",
+     "round": 1,
+     "shots": 512
+    },
+    {
+     "arm": "explicit",
+     "circuit": "explicit__i1016__f1",
+     "round": 1,
+     "shots": 768
+    },
+    {
+     "arm": "merged",
+     "circuit": "merged__i1016__f1",
+     "round": 1,
+     "shots": 768
+    },
+    {
+     "arm": "none",
+     "circuit": "none__i1016",
+     "round": 1,
+     "shots": 384
+    },
+    {
+     "arm": "none_aa",
+     "circuit": "none__i1019",
+     "round": 1,
+     "shots": 384
+    },
+    {
+     "arm": "leak_mask",
+     "circuit": "leak_mask__i1013__f1",
+     "round": 1,
+     "shots": 512
+    },
+    {
+     "arm": "leak_mask",
+     "circuit": "leak_mask__i1019__f1",
+     "round": 1,
+     "shots": 512
+    },
+    {
+     "arm": "none",
+     "circuit": "none__i1019",
+     "round": 1,
+     "shots": 384
+    },
+    {
+     "arm": "leak_nomask",
+     "circuit": "leak_nomask__i1016__f1",
+     "round": 1,
+     "shots": 512
+    },
+    {
+     "arm": "none_aa",
+     "circuit": "none__i1013",
+     "round": 1,
+     "shots": 384
+    },
+    {
+     "arm": "explicit_delay",
+     "circuit": "explicit_delay__i1016__f1",
+     "round": 1,
+     "shots": 1024
+    },
+    {
+     "arm": "none",
+     "circuit": "none__i1013",
+     "round": 1,
+     "shots": 384
+    },
+    {
+     "arm": "leak_nomask",
+     "circuit": "leak_nomask__i1019__f1",
+     "round": 1,
+     "shots": 512
+    },
+    {
+     "arm": "merged",
+     "circuit": "merged__i1019__f1",
+     "round": 1,
+     "shots": 768
+    },
+    {
+     "arm": "leak_nomask",
+     "circuit": "leak_nomask__i1019__f2",
+     "round": 2,
+     "shots": 512
+    },
+    {
+     "arm": "none",
+     "circuit": "none__i1013",
+     "round": 2,
+     "shots": 384
+    },
+    {
+     "arm": "explicit_delay",
+     "circuit": "explicit_delay__i1013__f2",
+     "round": 2,
+     "shots": 1024
+    },
+    {
+     "arm": "leak_mask",
+     "circuit": "leak_mask__i1013__f2",
+     "round": 2,
+     "shots": 512
+    },
+    {
+     "arm": "leak_mask",
+     "circuit": "leak_mask__i1019__f2",
+     "round": 2,
+     "shots": 512
+    },
+    {
+     "arm": "none",
+     "circuit": "none__i1019",
+     "round": 2,
+     "shots": 384
+    },
+    {
+     "arm": "explicit",
+     "circuit": "explicit__i1019__f2",
+     "round": 2,
+     "shots": 768
+    },
+    {
+     "arm": "explicit_delay",
+     "circuit": "explicit_delay__i1016__f2",
+     "round": 2,
+     "shots": 1024
+    },
+    {
+     "arm": "explicit",
+     "circuit": "explicit__i1013__f2",
+     "round": 2,
+     "shots": 768
+    },
+    {
+     "arm": "leak_nomask",
+     "circuit": "leak_nomask__i1013__f2",
+     "round": 2,
+     "shots": 512
+    },
+    {
+     "arm": "none_aa",
+     "circuit": "none__i1016",
+     "round": 2,
+     "shots": 384
+    },
+    {
+     "arm": "none_aa",
+     "circuit": "none__i1013",
+     "round": 2,
+     "shots": 384
+    },
+    {
+     "arm": "merged",
+     "circuit": "merged__i1016__f2",
+     "round": 2,
+     "shots": 768
+    },
+    {
+     "arm": "explicit_delay",
+     "circuit": "explicit_delay__i1019__f2",
+     "round": 2,
+     "shots": 1024
+    },
+    {
+     "arm": "merged",
+     "circuit": "merged__i1019__f2",
+     "round": 2,
+     "shots": 768
+    },
+    {
+     "arm": "merged",
+     "circuit": "merged__i1013__f2",
+     "round": 2,
+     "shots": 768
+    },
+    {
+     "arm": "none",
+     "circuit": "none__i1016",
+     "round": 2,
+     "shots": 384
+    },
+    {
+     "arm": "explicit",
+     "circuit": "explicit__i1016__f2",
+     "round": 2,
+     "shots": 768
+    },
+    {
+     "arm": "leak_mask",
+     "circuit": "leak_mask__i1016__f2",
+     "round": 2,
+     "shots": 512
+    },
+    {
+     "arm": "leak_nomask",
+     "circuit": "leak_nomask__i1016__f2",
+     "round": 2,
+     "shots": 512
+    },
+    {
+     "arm": "none_aa",
+     "circuit": "none__i1019",
+     "round": 2,
+     "shots": 384
+    },
+    {
+     "arm": "none_aa",
+     "circuit": "none__i1013",
+     "round": 3,
+     "shots": 384
+    },
+    {
+     "arm": "explicit",
+     "circuit": "explicit__i1013__f3",
+     "round": 3,
+     "shots": 768
+    },
+    {
+     "arm": "leak_mask",
+     "circuit": "leak_mask__i1016__f3",
+     "round": 3,
+     "shots": 512
+    },
+    {
+     "arm": "explicit",
+     "circuit": "explicit__i1016__f3",
+     "round": 3,
+     "shots": 768
+    },
+    {
+     "arm": "none",
+     "circuit": "none__i1016",
+     "round": 3,
+     "shots": 384
+    },
+    {
+     "arm": "explicit_delay",
+     "circuit": "explicit_delay__i1016__f3",
+     "round": 3,
+     "shots": 1024
+    },
+    {
+     "arm": "leak_nomask",
+     "circuit": "leak_nomask__i1013__f3",
+     "round": 3,
+     "shots": 512
+    },
+    {
+     "arm": "none",
+     "circuit": "none__i1013",
+     "round": 3,
+     "shots": 384
+    },
+    {
+     "arm": "leak_mask",
+     "circuit": "leak_mask__i1013__f3",
+     "round": 3,
+     "shots": 512
+    },
+    {
+     "arm": "leak_nomask",
+     "circuit": "leak_nomask__i1019__f3",
+     "round": 3,
+     "shots": 512
+    },
+    {
+     "arm": "explicit_delay",
+     "circuit": "explicit_delay__i1019__f3",
+     "round": 3,
+     "shots": 1024
+    },
+    {
+     "arm": "leak_mask",
+     "circuit": "leak_mask__i1019__f3",
+     "round": 3,
+     "shots": 512
+    },
+    {
+     "arm": "none_aa",
+     "circuit": "none__i1016",
+     "round": 3,
+     "shots": 384
+    },
+    {
+     "arm": "merged",
+     "circuit": "merged__i1019__f3",
+     "round": 3,
+     "shots": 768
+    },
+    {
+     "arm": "merged",
+     "circuit": "merged__i1016__f3",
+     "round": 3,
+     "shots": 768
+    },
+    {
+     "arm": "explicit_delay",
+     "circuit": "explicit_delay__i1013__f3",
+     "round": 3,
+     "shots": 1024
+    },
+    {
+     "arm": "merged",
+     "circuit": "merged__i1013__f3",
+     "round": 3,
+     "shots": 768
+    },
+    {
+     "arm": "leak_nomask",
+     "circuit": "leak_nomask__i1016__f3",
+     "round": 3,
+     "shots": 512
+    },
+    {
+     "arm": "none",
+     "circuit": "none__i1019",
+     "round": 3,
+     "shots": 384
+    },
+    {
+     "arm": "none_aa",
+     "circuit": "none__i1019",
+     "round": 3,
+     "shots": 384
+    },
+    {
+     "arm": "explicit",
+     "circuit": "explicit__i1019__f3",
+     "round": 3,
+     "shots": 768
+    },
+    {
+     "arm": "spam",
+     "circuit": "spam12_zeros",
+     "shots": 1024
+    },
+    {
+     "arm": "spam",
+     "circuit": "spam12_ones",
+     "shots": 1024
+    }
+   ],
+   "runtime_options": {
+    "dynamical_decoupling_enable": false,
+    "twirling_enable_gates": false,
+    "twirling_enable_measure": false
+   },
+   "tag": "d2d_q2a",
+   "total_shots": 56320
+  },
+  "B": {
+   "n_pubs": 12,
+   "pubs": [
+    {
+     "arm": "runtime_twirl",
+     "circuit": "none__i1013",
+     "round": 0,
+     "shots": 384
+    },
+    {
+     "arm": "runtime_twirl",
+     "circuit": "none__i1016",
+     "round": 0,
+     "shots": 384
+    },
+    {
+     "arm": "runtime_twirl",
+     "circuit": "none__i1019",
+     "round": 0,
+     "shots": 384
+    },
+    {
+     "arm": "runtime_twirl",
+     "circuit": "none__i1013",
+     "round": 1,
+     "shots": 384
+    },
+    {
+     "arm": "runtime_twirl",
+     "circuit": "none__i1016",
+     "round": 1,
+     "shots": 384
+    },
+    {
+     "arm": "runtime_twirl",
+     "circuit": "none__i1019",
+     "round": 1,
+     "shots": 384
+    },
+    {
+     "arm": "runtime_twirl",
+     "circuit": "none__i1013",
+     "round": 2,
+     "shots": 384
+    },
+    {
+     "arm": "runtime_twirl",
+     "circuit": "none__i1016",
+     "round": 2,
+     "shots": 384
+    },
+    {
+     "arm": "runtime_twirl",
+     "circuit": "none__i1019",
+     "round": 2,
+     "shots": 384
+    },
+    {
+     "arm": "runtime_twirl",
+     "circuit": "none__i1013",
+     "round": 3,
+     "shots": 384
+    },
+    {
+     "arm": "runtime_twirl",
+     "circuit": "none__i1016",
+     "round": 3,
+     "shots": 384
+    },
+    {
+     "arm": "runtime_twirl",
+     "circuit": "none__i1019",
+     "round": 3,
+     "shots": 384
+    }
+   ],
+   "runtime_options": {
+    "dynamical_decoupling_enable": false,
+    "num_randomizations": "auto",
+    "shots_per_randomization": "auto",
+    "twirling_enable_gates": true,
+    "twirling_enable_measure": false
+   },
+   "tag": "d2d_q2b",
+   "total_shots": 4608
+  },
+  "C": {
+   "n_pubs": 12,
+   "pubs": [
+    {
+     "arm": "none_C",
+     "circuit": "none__i1013",
+     "round": 0,
+     "shots": 384
+    },
+    {
+     "arm": "none_C",
+     "circuit": "none__i1016",
+     "round": 0,
+     "shots": 384
+    },
+    {
+     "arm": "none_C",
+     "circuit": "none__i1019",
+     "round": 0,
+     "shots": 384
+    },
+    {
+     "arm": "none_C",
+     "circuit": "none__i1013",
+     "round": 1,
+     "shots": 384
+    },
+    {
+     "arm": "none_C",
+     "circuit": "none__i1016",
+     "round": 1,
+     "shots": 384
+    },
+    {
+     "arm": "none_C",
+     "circuit": "none__i1019",
+     "round": 1,
+     "shots": 384
+    },
+    {
+     "arm": "none_C",
+     "circuit": "none__i1013",
+     "round": 2,
+     "shots": 384
+    },
+    {
+     "arm": "none_C",
+     "circuit": "none__i1016",
+     "round": 2,
+     "shots": 384
+    },
+    {
+     "arm": "none_C",
+     "circuit": "none__i1019",
+     "round": 2,
+     "shots": 384
+    },
+    {
+     "arm": "none_C",
+     "circuit": "none__i1013",
+     "round": 3,
+     "shots": 384
+    },
+    {
+     "arm": "none_C",
+     "circuit": "none__i1016",
+     "round": 3,
+     "shots": 384
+    },
+    {
+     "arm": "none_C",
+     "circuit": "none__i1019",
+     "round": 3,
+     "shots": 384
+    }
+   ],
+   "runtime_options": {
+    "dynamical_decoupling_enable": false,
+    "twirling_enable_gates": false,
+    "twirling_enable_measure": false
+   },
+   "tag": "d2d_q2c",
+   "total_shots": 4608
+  }
+ },
+ "layout_logical_to_physical": [
+  52,
+  53,
+  55,
+  71,
+  72,
+  74,
+  58,
+  73,
+  75,
+  51,
+  54,
+  59
+ ],
+ "plan_sha256_file": "terv_q2.sha256",
+ "reshot": "terv_q2_v2.md 5. pont (l\u00f6v\u00e9ssz\u00e1m a megl\u00e9v\u0151 qpy-ken)",
+ "ring12": [
+  51,
+  52,
+  53,
+  54,
+  55,
+  59,
+  75,
+  74,
+  73,
+  72,
+  71,
+  58
+ ],
+ "spam": [
+  {
+   "arm": "spam",
+   "name": "spam12_zeros",
+   "qpy_file": "qpy/spam12_zeros.qpy",
+   "qpy_sha256": "71826655d5bdfb8fbb39f05b33c1c680aca78a89bf21131007e2e52993f9b49c"
+  },
+  {
+   "arm": "spam",
+   "name": "spam12_ones",
+   "qpy_file": "qpy/spam12_ones.qpy",
+   "qpy_sha256": "a25659efdf48bc9baafba04256c58f0148d6bb55a36bdeaf1e561f7f8b241796"
+  }
+ ],
+ "total_shots": 65536
+}

@@ -1,0 +1,24 @@
+cal-only (T1,T2,CZ,G1,RO) [13s]
+   sim ('w_only_r0', {'w0': 0.03, 'w2': 0.028, 'w3': 0.001, 'valid': 0.79, 'p_opt_post': 0.012})
+   sim ('gamma0_cp_seq_r1', {'w0': 0.032, 'w2': 0.042, 'w3': 0.005, 'valid': 0.719, 'p_opt_post': 0.018})
+   sim ('cp_seq_r1', {'w0': 0.057, 'w2': 0.074, 'w3': 0.004, 'valid': 0.583, 'p_opt_post': 0.089})
+   sim ('cp_seq_r3', {'w0': 0.102, 'w2': 0.149, 'w3': 0.013, 'valid': 0.32, 'p_opt_post': 0.136})
++ZZ30 [24s]
+   sim ('w_only_r0', {'w0': 0.03, 'w2': 0.028, 'w3': 0.001, 'valid': 0.789, 'p_opt_post': 0.012})
+   sim ('gamma0_cp_seq_r1', {'w0': 0.032, 'w2': 0.042, 'w3': 0.005, 'valid': 0.717, 'p_opt_post': 0.017})
+   sim ('cp_seq_r1', {'w0': 0.061, 'w2': 0.081, 'w3': 0.005, 'valid': 0.553, 'p_opt_post': 0.093})
+   sim ('cp_seq_r3', {'w0': 0.106, 'w2': 0.155, 'w3': 0.014, 'valid': 0.301, 'p_opt_post': 0.11})
++SX1% [16s]
+   sim ('w_only_r0', {'w0': 0.03, 'w2': 0.029, 'w3': 0.001, 'valid': 0.787, 'p_opt_post': 0.012})
+   sim ('gamma0_cp_seq_r1', {'w0': 0.034, 'w2': 0.043, 'w3': 0.006, 'valid': 0.71, 'p_opt_post': 0.018})
+   sim ('cp_seq_r1', {'w0': 0.058, 'w2': 0.076, 'w3': 0.005, 'valid': 0.573, 'p_opt_post': 0.088})
+   sim ('cp_seq_r3', {'w0': 0.108, 'w2': 0.157, 'w3': 0.014, 'valid': 0.297, 'p_opt_post': 0.137})
+all(ZZ30,SX1%) [26s]
+   sim ('w_only_r0', {'w0': 0.03, 'w2': 0.029, 'w3': 0.001, 'valid': 0.787, 'p_opt_post': 0.012})
+   sim ('gamma0_cp_seq_r1', {'w0': 0.033, 'w2': 0.044, 'w3': 0.006, 'valid': 0.709, 'p_opt_post': 0.018})
+   sim ('cp_seq_r1', {'w0': 0.062, 'w2': 0.081, 'w3': 0.005, 'valid': 0.551, 'p_opt_post': 0.093})
+   sim ('cp_seq_r3', {'w0': 0.112, 'w2': 0.16, 'w3': 0.014, 'valid': 0.285, 'p_opt_post': 0.11})
+meas w_only_r0 {'w0': 0.033, 'w2': 0.031, 'w3': 0.003, 'valid': 0.782, 'p_opt_post': 0.016}
+meas gamma0_cp_seq_r1 {'w0': 0.033, 'w2': 0.045, 'w3': 0.008, 'valid': 0.718, 'p_opt_post': 0.024}
+meas cp_seq_r1 {'w0': 0.066, 'w2': 0.066, 'w3': 0.008, 'valid': 0.607, 'p_opt_post': 0.089}
+meas cp_seq_r3 {'w0': 0.113, 'w2': 0.117, 'w3': 0.018, 'valid': 0.387, 'p_opt_post': 0.159}

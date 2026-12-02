@@ -1,0 +1,93 @@
+
+Gép: FakeKingston (helyi szimulátor)
+régió ring12: [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58] (pontszám -2.673, helyezés 1/16 - csak tájékoztatás; a rögzített régió)
+  elrendezés (i. logikai qubit -> fizikai qubit): [52, 53, 55, 71, 72, 74, 58, 73, 75, 51, 54, 59]
+
+áramkör                            régió    CZ (min/med/max 10 magon)  mélység  hossz [us]  csomagbeli CZ
+spam12_zeros                       ring12                       0/0/0        1         2.3              0
+spam12_ones                        ring12                       0/0/0        2         2.3              0
+w_only_r0_seed1013                 ring12                    40/40/40       42         3.6             40
+w_only_r0_seed1016                 ring12                    40/40/40       42         3.6             40
+w_only_r0_seed1019                 ring12                    40/40/40       42         3.6             40
+w_only_r0_seed1020                 ring12                    40/40/40       42         3.6             40
+w_only_r0_seed1021                 ring12                    40/40/40       42         3.6             40
+cp_seq_r3_seed1013                 ring12                 393/408/422      406        16.0            393
+cp_seq_r3_seed1016                 ring12                 393/408/422      411        16.0            393
+cp_seq_r3_seed1019                 ring12                 393/408/422      408        16.0            393
+cp_seq_r3_seed1020                 ring12                 393/408/422      403        15.9            393
+cp_seq_r3_seed1021                 ring12                 393/408/422      406        16.0            393
+cp_seq_r6_seed1013                 ring12                 807/821/845      812        29.4            807
+cp_seq_r6_seed1016                 ring12                 807/821/845      812        29.4            807
+cp_seq_r6_seed1019                 ring12                 807/821/845      815        29.4            807
+cp_seq_r6_seed1020                 ring12                 807/821/845      813        29.3            807
+cp_seq_r6_seed1021                 ring12                 807/821/845      813        29.3            807
+cp_seq_r8_seed1013                 ring12              1089/1112/1129     1083        40.8           1089
+cp_seq_r8_seed1016                 ring12              1089/1112/1129     1086        40.8           1089
+cp_seq_r8_seed1019                 ring12              1089/1112/1129     1083        40.8           1089
+cp_seq_r8_seed1020                 ring12              1089/1112/1129     1083        40.8           1089
+cp_seq_r8_seed1021                 ring12              1089/1112/1129     1086        40.8           1089
+spam12_onehot0                     ring12                       0/0/0        2         2.3              0
+spam12_onehot1                     ring12                       0/0/0        2         2.3              0
+spam12_onehot2                     ring12                       0/0/0        2         2.3              0
+widle12_16us_rep1                  ring12                          40       43        19.6             40
+widle12_16us_rep2                  ring12                          40       43        19.6             40
+widle12_16us_rep3                  ring12                          40       43        19.6             40
+cp_seq_stretch2_r3_seed1013        ring12                         393      409        29.6            393
+cp_seq_stretch2_r3_seed1016        ring12                         393      414        29.6            393
+cp_seq_stretch2_r3_seed1019        ring12                         393      411        29.6            393
+cp_seq_stretch2_r3_seed1020        ring12                         393      406        29.6            393
+cp_seq_stretch2_r3_seed1021        ring12                         393      409        29.6            393
+widle12_8us_rep1                   ring12                          40       43        11.6             40
+widle12_8us_rep2                   ring12                          40       43        11.6             40
+widle12_8us_rep3                   ring12                          40       43        11.6             40
+widle12_32us_rep1                  ring12                          40       43        35.6             40
+widle12_32us_rep2                  ring12                          40       43        35.6             40
+widle12_32us_rep3                  ring12                          40       43        35.6             40
+cp_seq_stretch3_r3_seed1013        ring12                         393      409        43.2            393
+cp_seq_stretch3_r3_seed1016        ring12                         393      414        43.2            393
+cp_seq_stretch3_r3_seed1019        ring12                         393      411        43.2            393
+cp_seq_stretch3_r3_seed1020        ring12                         393      406        43.2            393
+cp_seq_stretch3_r3_seed1021        ring12                         393      409        43.2            393
+widle12_48us_rep1                  ring12                          40       43        51.6             40
+widle12_48us_rep2                  ring12                          40       43        51.6             40
+widle12_48us_rep3                  ring12                          40       43        51.6             40
+
+kar          régió   beállítás                     áramkör  minta  modell [s]  ELSZÁMOLT becslés [s]  időkorlát [s]
+J5_m3test    ring12  DD ki, twirling ki                 47   2048        26.5                   34.2             89
+
+ÖSSZESEN: 1 job, 96256 minta, modellidő 26.5 s, becsült ELSZÁMOLT idő 34 s; a legrosszabb eset (minden job az időkorlátig fut): 89 s.
+A becslés szabálya: elszámolt ~ max(1.047 x modell + 3.95 s, 1.29 x modell), modell = minták x (áramkörhossz + 250 us). EGYETLEN mért jobból kalibrálva (első futás: modell 16,27 s -> elszámolt 21 s); tájékoztató érték.
+
+HELYI SZIMULÁCIÓ: a DD és a twirling beállítását a helyi mód figyelmen kívül hagyja (a karok csak a kódút próbái).
+[helyi szimuláció] J5_m3test: 47 áramkör x 2048 minta, 1046 s
+
+=== kar J5_m3test (job local-J5_m3test; DD ki, twirling ki): átlag a példányokon, % (zárójelben a binomiális mintavételi SE) ===
+konfiguráció            r  n    CZ       érvényes   P(opt) nyers    P(opt|érv.) érv. RO-korr. P(opt|érv.) RO  ideális         súly 0/1/2/3 %
+cp_seq                  3  5   393   37.42 (0.48)    5.04 (0.22)   13.52 (0.55)         51.86          13.71    16.09      9.5/76.7/12.8/1.0
+cp_seq                  6  5   807   20.08 (0.40)    3.50 (0.18)   17.36 (0.83)         25.91          18.81    24.82     12.8/65.4/19.7/2.1
+cp_seq                  8  5  1089   14.14 (0.34)    2.34 (0.15)   16.63 (0.98)         17.37          18.05    29.29     13.7/60.1/22.9/3.3
+cp_seq_stretch2         3  5   393   35.87 (0.47)    5.06 (0.22)   14.10 (0.57)         49.39          14.40    16.09      9.8/76.1/13.1/1.0
+cp_seq_stretch3         3  5   393   36.60 (0.48)    5.19 (0.22)   14.21 (0.57)         50.42          14.49    16.09      9.7/76.5/12.8/1.0
+w_only                  0  5    40   61.55 (0.48)    0.60 (0.08)    0.97 (0.12)         90.63           1.02     1.23       5.3/88.5/6.0/0.1
+spam_onehot0            0  1     0   69.58 (1.02)     n/a (   n/a)     n/a (   n/a)         99.83            n/a      n/a       3.3/91.1/5.6/0.0
+spam_onehot1            0  1     0   57.52 (1.09)     n/a (   n/a)     n/a (   n/a)         93.30            n/a      n/a       8.8/87.0/4.1/0.0
+spam_onehot2            0  1     0   67.53 (1.03)     n/a (   n/a)     n/a (   n/a)         94.74            n/a      n/a       2.4/90.4/7.0/0.1
+spam_ones               0  1     0    0.00 (0.00)     n/a (   n/a)     n/a (   n/a)          0.00            n/a      n/a      0.0/0.4/13.0/86.6
+spam_zeros              0  1     0    0.00 (0.00)     n/a (   n/a)     n/a (   n/a)         -0.01            n/a      n/a       92.3/7.5/0.2/0.0
+w_idle_16us             0  3    40   61.44 (0.62)     n/a (   n/a)     n/a (   n/a)         90.41            n/a      n/a       5.2/88.5/6.2/0.2
+w_idle_32us             0  3    40   61.25 (0.62)     n/a (   n/a)     n/a (   n/a)         90.26            n/a      n/a       5.4/88.3/6.1/0.2
+w_idle_48us             0  3    40   60.60 (0.62)     n/a (   n/a)     n/a (   n/a)         88.99            n/a      n/a       5.2/88.2/6.4/0.2
+w_idle_8us              0  3    40   62.43 (0.62)     n/a (   n/a)     n/a (   n/a)         91.92            n/a      n/a       4.9/88.8/6.0/0.2
+nyers adatok: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw4\hw\runs\local_20261120_133025\result_J5_m3test__local-J5_m3test.json
+
+=== SPAM-áramkörök: érvényes arány, % (onehot*: szorzatállapot, regiszterenként egy 1-es) ===
+kar          áramkör                 mért érvényes     SE  tenzormodell jóslata
+J5_m3test    spam12_zeros                     0.00   0.00                  0.00
+J5_m3test    spam12_ones                      0.00   0.00                  0.00
+J5_m3test    spam12_onehot0                  69.58   1.02                 69.77
+J5_m3test    spam12_onehot1                  57.52   1.09                 61.35
+J5_m3test    spam12_onehot2                  67.53   1.03                 70.92
+  J5_m3test: átlagos P(1|0) = 2.61%, P(0|1) = 4.61%
+  (a |0...0> és |1...1> soha nem érvényes; az onehot-sorok jóslata a |0...0>, |1...1> áramkörből becsült, qubitenként független kiolvasási modellből jön - eltérés = állapotfüggő kiolvasási hiba / áthallás)
+
+futás mappája: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw4\hw\runs\local_20261120_133025

@@ -1,0 +1,570 @@
+{
+ "arm_means_M1": {
+  "explicit": {
+   "p_opt_post": 0.09325553551881556,
+   "p_opt_raw": 0.01816701690289825,
+   "valid": 0.1948089923223143,
+   "w0": 0.14036319251590937,
+   "w2": 0.19081123829983918
+  },
+  "explicit_delay": {
+   "p_opt_post": 0.10645994385662838,
+   "p_opt_raw": 0.032498278064215576,
+   "valid": 0.3052629645191399,
+   "w0": 0.1005237250282099,
+   "w2": 0.15642231186709749
+  },
+  "leak_mask": {
+   "p_opt_post": 0.11346786261167872,
+   "p_opt_raw": 0.03972856705486012,
+   "valid": 0.3501177930435355,
+   "w0": 0.077277094657089,
+   "w2": 0.15503282263938709
+  },
+  "leak_nomask": {
+   "p_opt_post": 0.11335728820507494,
+   "p_opt_raw": 0.040145676222557596,
+   "valid": 0.354151699094371,
+   "w0": 0.08220845711061392,
+   "w2": 0.1486190851219704
+  },
+  "merged": {
+   "p_opt_post": 0.11428443998152311,
+   "p_opt_raw": 0.04146077336152252,
+   "valid": 0.36278581203377874,
+   "w0": 0.0848074195765137,
+   "w2": 0.14170814087988878
+  },
+  "none": {
+   "p_opt_post": 0.11278242215030382,
+   "p_opt_raw": 0.04250300563952708,
+   "valid": 0.3768584219878149,
+   "w0": 0.10385950672390314,
+   "w2": 0.11774474718125684
+  }
+ },
+ "arm_means_M1b": {
+  "explicit": {
+   "p_opt_post": 0.15475079636464897,
+   "p_opt_raw": 0.03518433279727943,
+   "valid": 0.22736123899726102,
+   "w0": 0.13201168022961762,
+   "w2": 0.17690770211703766
+  },
+  "explicit_delay": {
+   "p_opt_post": 0.15167214273630553,
+   "p_opt_raw": 0.05549690357410368,
+   "valid": 0.3659004387548583,
+   "w0": 0.08785701081749578,
+   "w2": 0.13728572197666494
+  },
+  "merged": {
+   "p_opt_post": 0.16555032923345395,
+   "p_opt_raw": 0.0690682872023692,
+   "valid": 0.4172041669876188,
+   "w0": 0.07590836230823605,
+   "w2": 0.12482058944080428
+  },
+  "none": {
+   "p_opt_post": 0.15001828497843514,
+   "p_opt_raw": 0.06364723690487352,
+   "valid": 0.4242631950766715,
+   "w0": 0.08872151588830743,
+   "w2": 0.1100278665139798
+  }
+ },
+ "band_definitions": {
+  "a": "1,96·SD (lövészaj + keretszórás a tervezett lövésszámmal, példányonként párosítva)",
+  "b": "sqrt((a)^2+envelope^2); envelope = legnagyobb abszolút eltérés {ZZ 6/12 kHz, T1 ±25%, SX 0×/2×} (1013, 0. keret); a runtime_twirl kontrasztoknál az összevont- és explicit-szerű jóslat eltérése"
+ },
+ "contrasts": {
+  "explicit - explicit_delay": {
+   "p_opt_post": {
+    "envelope": 0.03222393568035503,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.013204408337812825,
+    "pred_M1b": 0.0030786536283434474
+   },
+   "p_opt_raw": {
+    "envelope": 0.014075442980945908,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.014331261161317327,
+    "pred_M1b": -0.020312570776824253
+   },
+   "valid": {
+    "envelope": 0.08745816294285008,
+    "envelope_source": "sx_0x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.11045397219682562,
+    "pred_M1b": -0.13853919975759726
+   },
+   "w0": {
+    "envelope": 0.044216853023396355,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": 0.03983946748769947,
+    "pred_M1b": 0.044154669412121844
+   },
+   "w2": {
+    "envelope": 0.05042745390573064,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": 0.03438892643274172,
+    "pred_M1b": 0.039621980140372715
+   }
+  },
+  "explicit - none": {
+   "p_opt_post": {
+    "envelope": 0.035812519421453054,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.019526886631488254,
+    "pred_M1b": 0.0047325113862138335
+   },
+   "p_opt_raw": {
+    "envelope": 0.010519726463011164,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.024335988736628827,
+    "pred_M1b": -0.02846290410759409
+   },
+   "valid": {
+    "envelope": 0.07586055921244478,
+    "envelope_source": "sx_0x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.18204942966550056,
+    "pred_M1b": -0.19690195607941047
+   },
+   "w0": {
+    "envelope": 0.037751760735170864,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": 0.036503685792006246,
+    "pred_M1b": 0.043290164341310194
+   },
+   "w2": {
+    "envelope": 0.041152739872666336,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": 0.07306649111858236,
+    "pred_M1b": 0.06687983560305785
+   }
+  },
+  "explicit_delay - merged": {
+   "p_opt_post": {
+    "envelope": 0.004642076892978991,
+    "envelope_source": "t1_x0.75 (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.007824496124894748,
+    "pred_M1b": -0.01387818649714842
+   },
+   "p_opt_raw": {
+    "envelope": 0.0018321648297914273,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.008962495297306942,
+    "pred_M1b": -0.013571383628265515
+   },
+   "valid": {
+    "envelope": 0.0035066618811794847,
+    "envelope_source": "zz12 (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.05752284751463882,
+    "pred_M1b": -0.051303728232760526
+   },
+   "w0": {
+    "envelope": 0.003181654596134398,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": 0.015716305451696194,
+    "pred_M1b": 0.011948648509259724
+   },
+   "w2": {
+    "envelope": 0.0022471145366902423,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": 0.014714170987208702,
+    "pred_M1b": 0.012465132535860665
+   }
+  },
+  "explicit_delay - none": {
+   "p_opt_post": {
+    "envelope": 0.0035885837410980226,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.006322478293675428,
+    "pred_M1b": 0.0016538577578703861
+   },
+   "p_opt_raw": {
+    "envelope": 0.003555716517934744,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.010004727575311498,
+    "pred_M1b": -0.008150333330769838
+   },
+   "valid": {
+    "envelope": 0.030872679725901297,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.07159545746867496,
+    "pred_M1b": -0.0583627563218132
+   },
+   "w0": {
+    "envelope": 0.006465092288225491,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.0033357816956932212,
+    "pred_M1b": -0.0008645050708116497
+   },
+   "w2": {
+    "envelope": 0.009274714033064305,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": 0.038677564685840646,
+    "pred_M1b": 0.027257855462685138
+   }
+  },
+  "leak_mask - leak_nomask": {
+   "p_opt_post": {
+    "envelope": 0.0,
+    "envelope_source": "nincs változat-szimuláció",
+    "pred": 0.00011057440660378522,
+    "pred_M1b": NaN
+   },
+   "p_opt_raw": {
+    "envelope": 0.0,
+    "envelope_source": "nincs változat-szimuláció",
+    "pred": -0.00041710916769747394,
+    "pred_M1b": NaN
+   },
+   "valid": {
+    "envelope": 0.0,
+    "envelope_source": "nincs változat-szimuláció",
+    "pred": -0.004033906050835552,
+    "pred_M1b": NaN
+   },
+   "w0": {
+    "envelope": 0.0,
+    "envelope_source": "nincs változat-szimuláció",
+    "pred": -0.004931362453524925,
+    "pred_M1b": NaN
+   },
+   "w2": {
+    "envelope": 0.0,
+    "envelope_source": "nincs változat-szimuláció",
+    "pred": 0.006413737517416714,
+    "pred_M1b": NaN
+   }
+  },
+  "leak_nomask - merged": {
+   "p_opt_post": {
+    "envelope": 0.0,
+    "envelope_source": "nincs változat-szimuláció",
+    "pred": -0.0009271517764481938,
+    "pred_M1b": NaN
+   },
+   "p_opt_raw": {
+    "envelope": 0.0,
+    "envelope_source": "nincs változat-szimuláció",
+    "pred": -0.0013150971389649217,
+    "pred_M1b": NaN
+   },
+   "valid": {
+    "envelope": 0.0,
+    "envelope_source": "nincs változat-szimuláció",
+    "pred": -0.00863411293940769,
+    "pred_M1b": NaN
+   },
+   "w0": {
+    "envelope": 0.0,
+    "envelope_source": "nincs változat-szimuláció",
+    "pred": -0.0025989624658997873,
+    "pred_M1b": NaN
+   },
+   "w2": {
+    "envelope": 0.0,
+    "envelope_source": "nincs változat-szimuláció",
+    "pred": 0.006910944242081607,
+    "pred_M1b": NaN
+   }
+  },
+  "merged - none": {
+   "p_opt_post": {
+    "envelope": 0.0050872494704641835,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": 0.0015020178312193193,
+    "pred_M1b": 0.015532044255018806
+   },
+   "p_opt_raw": {
+    "envelope": 0.0017235516881433169,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.0010422322780045564,
+    "pred_M1b": 0.005421050297495678
+   },
+   "valid": {
+    "envelope": 0.027805043302578103,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.014072609954036142,
+    "pred_M1b": -0.007059028089052677
+   },
+   "w0": {
+    "envelope": 0.009646746884359889,
+    "envelope_source": "sx_2x (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": -0.019052087147389415,
+    "pred_M1b": -0.012813153580071374
+   },
+   "w2": {
+    "envelope": 0.007083996566977169,
+    "envelope_source": "t1_x0.75 (változatok: sx_0x,sx_2x,t1_x0.75,t1_x1.25,zz12,zz6)",
+    "pred": 0.023963393698631943,
+    "pred_M1b": 0.014792722926824473
+   }
+  },
+  "none_C - none": {
+   "p_opt_post": {
+    "envelope": 0.0,
+    "envelope_source": null,
+    "pred": 0.0,
+    "pred_M1b": 0.0
+   },
+   "p_opt_raw": {
+    "envelope": 0.0,
+    "envelope_source": null,
+    "pred": 0.0,
+    "pred_M1b": 0.0
+   },
+   "valid": {
+    "envelope": 0.0,
+    "envelope_source": null,
+    "pred": 0.0,
+    "pred_M1b": 0.0
+   },
+   "w0": {
+    "envelope": 0.0,
+    "envelope_source": null,
+    "pred": 0.0,
+    "pred_M1b": 0.0
+   },
+   "w2": {
+    "envelope": 0.0,
+    "envelope_source": null,
+    "pred": 0.0,
+    "pred_M1b": 0.0
+   }
+  },
+  "none_aa - none": {
+   "p_opt_post": {
+    "envelope": 0.0,
+    "envelope_source": null,
+    "pred": 0.0,
+    "pred_M1b": 0.0
+   },
+   "p_opt_raw": {
+    "envelope": 0.0,
+    "envelope_source": null,
+    "pred": 0.0,
+    "pred_M1b": 0.0
+   },
+   "valid": {
+    "envelope": 0.0,
+    "envelope_source": null,
+    "pred": 0.0,
+    "pred_M1b": 0.0
+   },
+   "w0": {
+    "envelope": 0.0,
+    "envelope_source": null,
+    "pred": 0.0,
+    "pred_M1b": 0.0
+   },
+   "w2": {
+    "envelope": 0.0,
+    "envelope_source": null,
+    "pred": 0.0,
+    "pred_M1b": 0.0
+   }
+  },
+  "runtime_twirl - none": {
+   "p_opt_post": {
+    "envelope": 0.021028904462707575,
+    "envelope_source": "runtime_impl(merged vs explicit)",
+    "pred": 0.0015020178312193193,
+    "pred_M1b": NaN,
+    "pred_explicit_like": -0.019526886631488254,
+    "pred_merged_like": 0.0015020178312193193
+   },
+   "p_opt_raw": {
+    "envelope": 0.02329375645862427,
+    "envelope_source": "runtime_impl(merged vs explicit)",
+    "pred": -0.0010422322780045564,
+    "pred_M1b": NaN,
+    "pred_explicit_like": -0.024335988736628827,
+    "pred_merged_like": -0.0010422322780045564
+   },
+   "valid": {
+    "envelope": 0.16797681971146441,
+    "envelope_source": "runtime_impl(merged vs explicit)",
+    "pred": -0.014072609954036142,
+    "pred_M1b": NaN,
+    "pred_explicit_like": -0.18204942966550056,
+    "pred_merged_like": -0.014072609954036142
+   },
+   "w0": {
+    "envelope": 0.05555577293939566,
+    "envelope_source": "runtime_impl(merged vs explicit)",
+    "pred": -0.019052087147389415,
+    "pred_M1b": NaN,
+    "pred_explicit_like": 0.036503685792006246,
+    "pred_merged_like": -0.019052087147389415
+   },
+   "w2": {
+    "envelope": 0.04910309741995042,
+    "envelope_source": "runtime_impl(merged vs explicit)",
+    "pred": 0.023963393698631943,
+    "pred_M1b": NaN,
+    "pred_explicit_like": 0.07306649111858236,
+    "pred_merged_like": 0.023963393698631943
+   }
+  },
+  "runtime_twirl - none_C": {
+   "p_opt_post": {
+    "envelope": 0.021028904462707575,
+    "envelope_source": "runtime_impl(merged vs explicit)",
+    "pred": 0.0015020178312193193,
+    "pred_M1b": NaN,
+    "pred_explicit_like": -0.019526886631488254,
+    "pred_merged_like": 0.0015020178312193193
+   },
+   "p_opt_raw": {
+    "envelope": 0.02329375645862427,
+    "envelope_source": "runtime_impl(merged vs explicit)",
+    "pred": -0.0010422322780045564,
+    "pred_M1b": NaN,
+    "pred_explicit_like": -0.024335988736628827,
+    "pred_merged_like": -0.0010422322780045564
+   },
+   "valid": {
+    "envelope": 0.16797681971146441,
+    "envelope_source": "runtime_impl(merged vs explicit)",
+    "pred": -0.014072609954036142,
+    "pred_M1b": NaN,
+    "pred_explicit_like": -0.18204942966550056,
+    "pred_merged_like": -0.014072609954036142
+   },
+   "w0": {
+    "envelope": 0.05555577293939566,
+    "envelope_source": "runtime_impl(merged vs explicit)",
+    "pred": -0.019052087147389415,
+    "pred_M1b": NaN,
+    "pred_explicit_like": 0.036503685792006246,
+    "pred_merged_like": -0.019052087147389415
+   },
+   "w2": {
+    "envelope": 0.04910309741995042,
+    "envelope_source": "runtime_impl(merged vs explicit)",
+    "pred": 0.023963393698631943,
+    "pred_M1b": NaN,
+    "pred_explicit_like": 0.07306649111858236,
+    "pred_merged_like": 0.023963393698631943
+   }
+  }
+ },
+ "frame_sd": {
+  "explicit": {
+   "p_opt_post": 0.012766645140733944,
+   "p_opt_raw": 0.0036716326327630683,
+   "valid": 0.014724114589679434,
+   "w0": 0.003460247763987649,
+   "w2": 0.007962694640510814
+  },
+  "explicit_delay": {
+   "p_opt_post": 0.012766645140733944,
+   "p_opt_raw": 0.0036716326327630683,
+   "valid": 0.014724114589679434,
+   "w0": 0.003460247763987649,
+   "w2": 0.007962694640510814
+  },
+  "leak_mask": {
+   "p_opt_post": 0.0070625928173574555,
+   "p_opt_raw": 0.00285944602104167,
+   "valid": 0.0047644882479083925,
+   "w0": 0.002383794785553253,
+   "w2": 0.004031622557254148
+  },
+  "leak_nomask": {
+   "p_opt_post": 0.0070625928173574555,
+   "p_opt_raw": 0.00285944602104167,
+   "valid": 0.0047644882479083925,
+   "w0": 0.002383794785553253,
+   "w2": 0.004031622557254148
+  },
+  "merged": {
+   "p_opt_post": 0.0070625928173574555,
+   "p_opt_raw": 0.00285944602104167,
+   "valid": 0.0047644882479083925,
+   "w0": 0.002383794785553253,
+   "w2": 0.004031622557254148
+  }
+ },
+ "hashes": {
+  "fit_M1_json": "0ab234986dce871e4b7ef624800e80558f87db0a02fa556290a6ece96c89b5e7",
+  "hashes_q1_sha256": "e3bf6188a43fce72e4179eeb2d6f54132c2cab91d53656980e41f0fbd91e5fd4",
+  "manifest": "1575dd5a87cccf6a13036c9c41eccc4de4360a68ec018f7fc5ce2c021555f4e7",
+  "model_scripts": {
+   "ablib.py": "1a4668dc1cd9ab6a136878057fdc16926d048d1fae570fe25af790f988b979fb",
+   "core.py": "55b7b8128ebeff634917c120679eff9587d29bf5411d4fb52f4249d34a7cd8d4",
+   "harness.py": "726545abcc89eb63e4ea208305e6c8984b2b1d5d05419943c03ff06bc351f715",
+   "variants.py": "d76a3d4ffaf6c7e6e414afc2c7d05acd63af4eb38673aff98951e9a4e455cd6c"
+  },
+  "predictions_q1_json": "94462efeab5916c06f8ee83c1f06d7c7428c914366f72a20bf926c08238514ba",
+  "q1_scripts": {
+   "eval_q1.py": "310ce49ff24b26c7302c77a0901c8025c5905d044915ffcf94a31783dd74dafc",
+   "pre_stats.json": "0c84d1f88a44cefcbe01146dbc28f0fcb22b76bb460ee80a93c50a41e3d6fbc9",
+   "q1_common.py": "d14d41c9573b22245b47bd43ec7e92ce335012404f55e4cb81f5dbb0e80801e1"
+  },
+  "schedule_validation_json": "9cb9657c9efb8ca9745982f29cafc35dd2c723986458e1acccc7010e64f8a5b1",
+  "scripts": {
+   "build_q2.py": "cdc9452c2ceaac654885a9031bcf20003815f681545a2701bd79ba990081d252",
+   "contrasts_q2.py": "96cc1b74a434b22a5d9d2433e70f48336683076773c327ec2e8dba3e9fbe14ed",
+   "eval_q2.py": "7ac56a4f9fa2eabe40e46ad0340916b371289901e5f77b4deeb6c2faa5476bcb",
+   "make_plan_q2.py": "d7a75a9cb7d32808f27a8d457cc6893b9581cc3de039117117818afefcc42850",
+   "make_plan_q2_v2.py": "356c6b99be8cc7236396f1bb48e14517ac60cad2be1942046316e7f21980e980",
+   "q2_common.py": "02bb9897e5a361887adaad824fc368bf0c5a676fee399a2f164ddfd5a617a309",
+   "q2_model.py": "933fe82963c52374ff5eafbaa9bc93bac663f97ebf02fe9d5e6b8d9363b50528",
+   "reshot_q2.py": "a8b990f64505874823f11f64d296d8edae5a645fd774e5289f061927c0e2c44d",
+   "run_ibm_q2.py": "389bdc759c1ab637c11cf710c7b1eea168cbe7e2d0b045c1455f4b8d666d021c",
+   "selftest_q2.py": "883ee2bda339ab4f984ad9011e902f2ca2b054364f4ff309286d7dc5bdee1410",
+   "sim_q2.py": "f75f1643078f3a92ee2cd6f1d4fda21c21476cbcb57f7b2af6653de930850d55",
+   "validate_schedule_q2.py": "e08158b269d41b5a4821dfb875a3295d4cd32fc1dd2bf2b6e3f203d710c76d63"
+  },
+  "terv_q2_md": "1493bf99b42e257611e77907785bcc97c2ce996bd90a88692accd7e350c4a139",
+  "terv_q2_v2_md": "02559b6ad2042232d583521288a7e64672f4c3145e06b8f98a91adba6da69502",
+  "timing_check_json": "90b9423828e626e202ce42c6f1e39386d7c1aa421031d5a4bb307ccd7c5545e5"
+ },
+ "instance_prediction_labels": {
+  "1013": "szimulált (0. keret)",
+  "1016": "1013-másolat (valid/w0/w2); p_opt nincs értékelve",
+  "1019": "1013-másolat (valid/w0/w2); p_opt nincs értékelve"
+ },
+ "instances": [
+  1013,
+  1016,
+  1019
+ ],
+ "leak_pair_check": {
+  "note": "kiolvasás előtti eloszlások, 1013, 0. keret; a különbség a záró x impulzus hibája/ideje",
+  "tv_distance_analytic_vs_simulated": 0.0037310131961145743
+ },
+ "leakage_null_pred": {
+  "E_mean": 2.045296458956051e-07,
+  "E_se": 0.003548640427536155,
+  "detection_2se_pt": 0.709728085507231
+ },
+ "m1_descriptive_H1": {
+  "explicit_delay_minus_merged_pt": -5.752284751463882,
+  "explicit_minus_explicit_delay_pt": -11.045397219682563,
+  "note": "csak leíró; a döntések modellfüggetlenek (terv_q2_v2.md)"
+ },
+ "metrics": [
+  "valid",
+  "w0",
+  "w2",
+  "p_opt_post",
+  "p_opt_raw"
+ ],
+ "q1_hardware_reference": {
+  "explicit_pt": -10.1,
+  "merged_pt": -2.9,
+  "note": "Q1 hardveres referencia (Q1_EREDMENY.md): összevont −2,9, explicit −10,1 pont érvényes arány (twirl nélkülihez képest, jobon belül); a 3. futás Runtime-twirl: −11,25",
+  "run3_runtime_pt": -11.25
+ },
+ "shot_c": {
+  "valid": 0.48500878787091467,
+  "w0": 0.15490743074307708,
+  "w2": 0.1757127888001143
+ },
+ "status": "Beküldés nem történt. Ha a terv változik, új fájlnév és új hash kell. SZŰKÍTÉS: a jóslat az 1013-as példány 0. keretének szimulációjából származik (karonként 1 áramkör), a többi példány/keret a kiolvasás előtti eloszlásból, a saját permutációval és maszkkal; a keretszórás a Q1-ből; a gépterhelés miatt nincs keretenkénti szimuláció.",
+ "title": "Q2: kontrasztjóslatok (M1; leíró: M1b), előre rögzítve"
+}

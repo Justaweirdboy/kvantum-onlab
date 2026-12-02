@@ -1,0 +1,10 @@
+(4, 2): uniform random start + 1-opt local search reaches the optimum with probability 35.8% per start (min 21.0, max 59.3) | ideal CP ramp r=4 17.4%, r=12 33.9% | local search > ramp r=12 on 50% of instances
+(5, 2): uniform random start + 1-opt local search reaches the optimum with probability 33.7% per start (min 14.4, max 69.5) | ideal CP ramp r=4 9.6%, r=12 26.7% | local search > ramp r=12 on 70% of instances
+(6, 2): uniform random start + 1-opt local search reaches the optimum with probability 32.9% per start (min 13.4, max 66.5) | ideal CP ramp r=4 5.6%, r=12 22.9% | local search > ramp r=12 on 90% of instances
+noisy sim, 10 instances, DD on, pinned ring:
+  RAW P(opt): cp_seq r=3 4.45% vs pen r=6 1.04%: CP better on 100%, p=0.0020
+  RAW P(opt) of cp_seq r=3 vs the classical no-refusal-random / best-shared-marginal baseline 6.25%: CP above on 0% of instances (max 5.59%)
+  post-selected: pen r=6 vs w_only: pen better on 100%, p=0.0020; pen r=6 vs gamma0: 100%, p=0.0020; pen post 4.24% vs 6.25% baseline: above on 0%
+  post-selected cp_seq r=3 13.12% vs 6.25%: above on 100%
+  ring alt_best_disjoint: RAW P(opt) 2.57%  feasible 22.5%
+  ring alt_median: RAW P(opt) 2.19%  feasible 21.7%

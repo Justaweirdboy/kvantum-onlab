@@ -1,0 +1,229 @@
+{
+ "a|cp_seq|3": {
+  "cz_only": {
+   "total_2q": 396,
+   "by_gate": {
+    "cz": 396
+   },
+   "depth_2q": 135,
+   "n_sx_x": 888
+  },
+  "cz+rzz": {
+   "total_2q": 366,
+   "by_gate": {
+    "cz": 222,
+    "rzz": 144
+   },
+   "depth_2q": 129,
+   "n_sx_x": 708
+  }
+ },
+ "a|cp_seq|4": {
+  "cz_only": {
+   "total_2q": 533,
+   "by_gate": {
+    "cz": 533
+   },
+   "depth_2q": 160,
+   "n_sx_x": 1177
+  },
+  "cz+rzz": {
+   "total_2q": 494,
+   "by_gate": {
+    "cz": 308,
+    "rzz": 186
+   },
+   "depth_2q": 152,
+   "n_sx_x": 973
+  }
+ },
+ "a|pen|6": {
+  "cz_only": {
+   "total_2q": 682,
+   "by_gate": {
+    "cz": 682
+   },
+   "depth_2q": 239,
+   "n_sx_x": 1430
+  },
+  "cz+rzz": {
+   "total_2q": 611,
+   "by_gate": {
+    "cz": 312,
+    "rzz": 299
+   },
+   "depth_2q": 214,
+   "n_sx_x": 1193
+  }
+ },
+ "b|(4, 2)|cp_seq|2": {
+  "cz_min": 228,
+  "cz_all": [
+   266,
+   228,
+   249,
+   255
+  ],
+  "duration_us": 14.08000000000003
+ },
+ "b|(4, 2)|cp_seq|3": {
+  "cz_min": 357,
+  "cz_all": [
+   362,
+   368,
+   357,
+   364
+  ],
+  "duration_us": 22.064000000000004
+ },
+ "b|(4, 2)|pen|6": {
+  "cz_min": 733,
+  "cz_all": [
+   737,
+   743,
+   742,
+   733
+  ],
+  "duration_us": 39.62800000000008
+ },
+ "b|(5, 2)|cp_seq|2": {
+  "cz_min": 397,
+  "cz_all": [
+   416,
+   421,
+   397,
+   430
+  ],
+  "duration_us": 20.94000000000002
+ },
+ "b|(5, 2)|cp_seq|3": {
+  "cz_min": 597,
+  "cz_all": [
+   610,
+   597,
+   626,
+   623
+  ],
+  "duration_us": 25.131999999999977
+ },
+ "b|(5, 2)|pen|6": {
+  "cz_min": 1143,
+  "cz_all": [
+   1143,
+   1146,
+   1187,
+   1158
+  ],
+  "duration_us": 49.70800000000034
+ },
+ "b|(6, 2)|cp_seq|2": {
+  "cz_min": 586,
+  "cz_all": [
+   617,
+   586,
+   622,
+   616
+  ],
+  "duration_us": 23.103999999999996
+ },
+ "b|(6, 2)|cp_seq|3": {
+  "cz_min": 874,
+  "cz_all": [
+   925,
+   942,
+   924,
+   874
+  ],
+  "duration_us": 32.93999999999989
+ },
+ "c|(4, 2)|cp_seq|3": {
+  "n_qubits": 12,
+  "garnet_cz": 264,
+  "garnet_all": [
+   264,
+   278,
+   265,
+   275
+  ],
+  "kingston_free_cz": 357,
+  "kingston_all": [
+   362,
+   368,
+   357,
+   364
+  ],
+  "logical_2q": 124
+ },
+ "c|(4, 2)|cp_exact|3": {
+  "n_qubits": 12,
+  "garnet_cz": 250,
+  "garnet_all": [
+   257,
+   261,
+   250,
+   251
+  ],
+  "kingston_free_cz": 313,
+  "kingston_all": [
+   313,
+   337,
+   331,
+   319
+  ],
+  "logical_2q": 52
+ },
+ "c|(3, 3)|cp_seq|3": {
+  "n_qubits": 12,
+  "garnet_cz": 240,
+  "garnet_all": [
+   240,
+   260,
+   246,
+   249
+  ],
+  "kingston_free_cz": 368,
+  "kingston_all": [
+   377,
+   388,
+   375,
+   368
+  ],
+  "logical_2q": 117
+ },
+ "c|(4, 3)|cp_seq|3": {
+  "n_qubits": 16,
+  "garnet_cz": 440,
+  "garnet_all": [
+   461,
+   440,
+   472,
+   469
+  ],
+  "kingston_free_cz": 648,
+  "kingston_all": [
+   674,
+   648,
+   657,
+   656
+  ],
+  "logical_2q": 174
+ },
+ "c|(5, 3)|cp_seq|3": {
+  "n_qubits": 20,
+  "garnet_cz": 704,
+  "garnet_all": [
+   734,
+   723,
+   704,
+   730
+  ],
+  "kingston_free_cz": 1012,
+  "kingston_all": [
+   1077,
+   1067,
+   1012,
+   1089
+  ],
+  "logical_2q": 240
+ }
+}

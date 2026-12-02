@@ -1,0 +1,76 @@
+
+Gép: FakeKingston (helyi szimulátor)
+régió ring12: [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58] (pontszám -2.673, helyezés 1/16 - csak tájékoztatás; a rögzített régió)
+  elrendezés (i. logikai qubit -> fizikai qubit): [52, 53, 55, 71, 72, 74, 58, 73, 75, 51, 54, 59]
+
+áramkör                            régió    CZ (min/med/max 10 magon)  mélység  hossz [us]  csomagbeli CZ
+spam12_zeros                       ring12                       0/0/0        1         2.3              0
+spam12_ones                        ring12                       0/0/0        2         2.3              0
+cp_seq_r3_seed1022                 ring12                 393/408/422      409        16.0            393
+pen_r3_seed1022                    ring12                 338/353/371      398        16.1            338
+pen_r3_seed1013                    ring12                 338/353/371      399        16.1            338
+cp_seq_r3_seed1013                 ring12                 393/408/422      406        16.0            393
+cp_seq_r3_seed1026                 ring12                 393/408/422      408        16.0            393
+pen_r3_seed1026                    ring12                 338/353/371      401        16.1            338
+pen_r3_seed1029                    ring12                 338/353/371      398        16.1            338
+cp_seq_r3_seed1029                 ring12                 393/408/422      410        16.0            393
+cp_seq_r3_seed1016                 ring12                 393/408/422      411        16.0            393
+pen_r3_seed1016                    ring12                 338/353/371      396        16.1            338
+pen_r3_seed1031                    ring12                 338/353/371      395        16.1            338
+cp_seq_r3_seed1031                 ring12                 393/408/422      408        16.0            393
+cp_seq_r3_seed1032                 ring12                 393/408/422      407        16.0            393
+pen_r3_seed1032                    ring12                 338/353/371      397        16.1            338
+w_only_r0_seed1013                 ring12                    40/40/40       42         3.6             40
+pen_r3_seed1019                    ring12                 338/353/371      401        16.1            338
+cp_seq_r3_seed1019                 ring12                 393/408/422      408        16.0            393
+cp_seq_r3_seed1033                 ring12                 393/408/422      403        16.0            393
+pen_r3_seed1033                    ring12                 338/353/371      395        16.1            338
+pen_r3_seed1035                    ring12                 338/353/371      398        16.1            338
+cp_seq_r3_seed1035                 ring12                 393/408/422      409        16.0            393
+cp_seq_r3_seed1020                 ring12                 393/408/422      403        15.9            393
+pen_r3_seed1020                    ring12                 338/353/371      398        16.1            338
+pen_r3_seed1036                    ring12                 338/353/371      400        16.1            338
+cp_seq_r3_seed1036                 ring12                 393/408/422      410        16.0            393
+cp_seq_r3_seed1037                 ring12                 393/408/422      410        16.0            393
+pen_r3_seed1037                    ring12                 338/353/371      398        16.1            338
+pen_r3_seed1021                    ring12                 338/353/371      398        16.1            338
+cp_seq_r3_seed1021                 ring12                 393/408/422      406        16.0            393
+cp_seq_r3_seed1038                 ring12                 393/408/422      409        16.0            393
+pen_r3_seed1038                    ring12                 338/353/371      398        16.1            338
+w_only_r0_seed1016                 ring12                    40/40/40       42         3.6             40
+spam12_onehot0                     ring12                       0/0/0        2         2.3              0
+spam12_onehot1                     ring12                       0/0/0        2         2.3              0
+spam12_onehot2                     ring12                       0/0/0        2         2.3              0
+
+kar          régió   beállítás                     áramkör  minta  modell [s]  ELSZÁMOLT becslés [s]  időkorlát [s]
+J6_newinst12 ring12  DD ki, twirling ki                 37   2048        20.0                   25.8             72
+
+ÖSSZESEN: 1 job, 75776 minta, modellidő 20.0 s, becsült ELSZÁMOLT idő 26 s; a legrosszabb eset (minden job az időkorlátig fut): 72 s.
+A becslés szabálya: elszámolt ~ max(1.047 x modell + 3.95 s, 1.29 x modell), modell = minták x (áramkörhossz + 250 us). EGYETLEN mért jobból kalibrálva (első futás: modell 16,27 s -> elszámolt 21 s); tájékoztató érték.
+
+HELYI SZIMULÁCIÓ: a DD és a twirling beállítását a helyi mód figyelmen kívül hagyja (a karok csak a kódút próbái).
+[helyi szimuláció] J6_newinst12: 37 áramkör x 2048 minta, 530 s
+
+=== kar J6_newinst12 (job local-J6_newinst12; DD ki, twirling ki): átlag a példányokon, % (zárójelben a binomiális mintavételi SE) ===
+konfiguráció            r  n    CZ       érvényes   P(opt) nyers    P(opt|érv.) érv. RO-korr. P(opt|érv.) RO  ideális         súly 0/1/2/3 %
+cp_seq                  3 15   393   36.41 (0.27)    4.88 (0.12)   13.40 (0.32)         52.48          13.89    15.66      9.5/76.3/13.2/1.0
+pen                     3 15   338   26.02 (0.25)    0.51 (0.04)    1.98 (0.16)         36.63           2.01     1.17     14.8/70.9/12.5/1.8
+w_only                  0  2    40   62.01 (0.76)    0.78 (0.14)    1.26 (0.22)         95.89           1.24     1.23       5.1/88.7/6.1/0.2
+spam_onehot0            0  1     0   68.36 (1.03)     n/a (   n/a)     n/a (   n/a)        100.31            n/a      n/a       3.2/90.9/5.7/0.1
+spam_onehot1            0  1     0   59.47 (1.08)     n/a (   n/a)     n/a (   n/a)        102.13            n/a      n/a       8.0/88.1/3.8/0.0
+spam_onehot2            0  1     0   66.75 (1.04)     n/a (   n/a)     n/a (   n/a)        100.75            n/a      n/a       2.2/90.4/7.3/0.1
+spam_ones               0  1     0    0.00 (0.00)     n/a (   n/a)     n/a (   n/a)          0.00            n/a      n/a      0.0/0.4/14.1/85.4
+spam_zeros              0  1     0    0.00 (0.00)     n/a (   n/a)     n/a (   n/a)         -0.01            n/a      n/a       91.3/8.5/0.2/0.0
+nyers adatok: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw5\hw\runs\local_20261124_143348\result_J6_newinst12__local-J6_newinst12.json
+
+=== SPAM-áramkörök: érvényes arány, % (onehot*: szorzatállapot, regiszterenként egy 1-es) ===
+kar          áramkör                 mért érvényes     SE  tenzormodell jóslata
+J6_newinst12 spam12_zeros                     0.00   0.00                  0.00
+J6_newinst12 spam12_ones                      0.00   0.00                  0.00
+J6_newinst12 spam12_onehot0                  68.36   1.03                 68.28
+J6_newinst12 spam12_onehot1                  59.47   1.08                 58.31
+J6_newinst12 spam12_onehot2                  66.75   1.04                 66.31
+  J6_newinst12: átlagos P(1|0) = 2.99%, P(0|1) = 5.00%
+  (a |0...0> és |1...1> soha nem érvényes; az onehot-sorok jóslata a |0...0>, |1...1> áramkörből becsült, qubitenként független kiolvasási modellből jön - eltérés = állapotfüggő kiolvasási hiba / áthallás)
+
+futás mappája: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw5\hw\runs\local_20261124_143348

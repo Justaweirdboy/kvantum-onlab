@@ -1,0 +1,11 @@
+central none 5s
+central merged 18s
+central explicit 852s
+central explicit_delay 906s
+central leak_nomask 934s
+central leak_mask 956s
+var explicit 1165s
+var explicit_delay 1590s
+var none 1726s
+var merged 1852s
+done 2014s

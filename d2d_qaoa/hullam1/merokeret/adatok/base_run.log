@@ -1,0 +1,11 @@
+t_eval: pure 3.33 us, loop 3.69 us
+hangolas: SA
+  SA: legjobb (10, 0.05, 0.005), pontszam 239 eval (kivalaszto peldanyok, atlag p99)
+hangolas: tabu
+  tabu: legjobb (5, 1000000), pontszam 81 eval (kivalaszto peldanyok, atlag p99)
+hangolas: PT
+  PT: legjobb (8, 0.1, 0.4), pontszam 285 eval (kivalaszto peldanyok, atlag p99)
+  SA kiertekelve (156 s)
+  tabu kiertekelve (157 s)
+  PT kiertekelve (160 s)
+kesz 160 s

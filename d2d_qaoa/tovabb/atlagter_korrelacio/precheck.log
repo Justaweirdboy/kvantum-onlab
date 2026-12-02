@@ -1,0 +1,20 @@
+[1] W=0 p=4 r=12 (dg,db)=(2.37,0.175): max|P_pontos - P_atlagter| = 1.67e-16, |dP(opt)| = 3.33e-16, |d<C>| = 2.78e-16, keverő 0.0e+00
+[1] W=0 p=4 r= 3 (dg,db)=(1.0,0.5): max|P_pontos - P_atlagter| = 4.86e-17, |dP(opt)| = 2.22e-16, |d<C>| = 2.22e-15, keverő 0.0e+00
+[1] W=0 p=4 r=32 (dg,db)=(4.0,0.1): max|P_pontos - P_atlagter| = 1.46e-16, |dP(opt)| = 4.44e-16, |d<C>| = 2.66e-15, keverő 0.0e+00
+[1] W=0 p=4 r=64 (dg,db)=(0.7,0.33): max|P_pontos - P_atlagter| = 6.38e-16, |dP(opt)| = 4.77e-15, |d<C>| = 3.16e-15, keverő 0.0e+00
+[1] W=0 p=6 r=12 (dg,db)=(2.37,0.175): max|P_pontos - P_atlagter| = 1.60e-16, |dP(opt)| = 1.44e-15, |d<C>| = 1.61e-15, keverő 0.0e+00
+[1] W=0 p=6 r= 3 (dg,db)=(1.0,0.5): max|P_pontos - P_atlagter| = 1.04e-17, |dP(opt)| = 0.00e+00, |d<C>| = 4.44e-15, keverő 0.0e+00
+[1] W=0 p=6 r=32 (dg,db)=(4.0,0.1): max|P_pontos - P_atlagter| = 5.90e-17, |dP(opt)| = 4.44e-16, |d<C>| = 0.00e+00, keverő 0.0e+00
+[1] W=0 p=6 r=64 (dg,db)=(0.7,0.33): max|P_pontos - P_atlagter| = 2.08e-16, |dP(opt)| = 4.33e-15, |d<C>| = 5.00e-15, keverő 0.0e+00
+[2] p=8, projektrampa r=12, i00-i19: pontos 3.46%  atlagter 0.88%  (korabbi: 3,46 / 0,88)
+[2] p=8, r=12 projektrampa, 10 teszt: pontos 3.34%  szorzat 0.24%  Chow-Liu 1.18%
+[2] p=10, r=12 projektrampa, 8 teszt: pontos 0.82%  szorzat 0.06%  Chow-Liu 0.26%
+[3] hardveres rampa (v3, cp_seq|4,2|3): dg=2.01, db=0.235
+[3] 31 KM r=3 aramkor; max|post - tarolt| = 0.00e+00, max|ideal - tarolt| = 1.67e-16
+[3] idealis pontos/szorzat hanyados p=4 r=3: median 2.674, tartomany 1.953-3.300; pontos/fa: median 1.029; atl. ervenyes minta 760
+[4] IWS p=4: optimumszam [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; plafon e=0,2: atl. 41.0% (egy optimumra 41.0%)
+[4] IWS p=6: optimumszam [2, 1, 1, 1, 2, 1, 1, 2, 2, 1, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1]; plafon e=0,2: atl. 34.1% (egy optimumra 26.2%)
+[4] IWS p=8: optimumszam [2, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 1, 3, 2, 5, 1, 3, 1, 1, 1]; plafon e=0,2: atl. 26.8% (egy optimumra 16.8%)
+[4] IWS p=10: optimumszam [1, 2, 1, 2, 1, 2, 3, 1, 1, 1, 1, 1, 1, 2, 1, 1, 3, 1, 1, 1]; plafon e=0,2: atl. 15.0% (egy optimumra 10.7%)
+[4] IWS p=12: optimumszam [4, 1, 3, 1, 6, 1, 1, 1, 1, 2, 2, 1, 1, 2, 1, 1, 1, 7, 1, 2]; plafon e=0,2: atl. 13.7% (egy optimumra 6.9%)
+KESZ

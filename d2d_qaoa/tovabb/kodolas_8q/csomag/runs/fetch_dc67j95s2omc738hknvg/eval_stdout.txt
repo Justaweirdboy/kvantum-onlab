@@ -1,0 +1,15 @@
+hash-ellenőrzés OK: predictions bb68f1d226737845…, manifest 3106368089fa4628…
+a12_r3       érvényes  35.66%  nyers P(opt)  4.90% ± 0.32  utószűrt 13.70%
+c8_r3        érvényes  69.35%  nyers P(opt)  7.25% ± 0.12  utószűrt 10.42%
+d8_r4        érvényes  69.51%  nyers P(opt)  3.93% ± 0.29  utószűrt  5.63%
+D1: c8_r3: a 3 példányra átlagolt nyers P(opt) > 6,25% (egyoldali 95%, lövészaj)
+    mért 7.25 pont, 95%-os egyoldali határok [7.05; 7.44] -> TELJESÜL
+D2: c8_r3 − a12_r3: a nyers P(opt) példányonként párosított átlagos különbsége > 0 (egyoldali 95%)
+    mért 2.34 pont, 95%-os egyoldali határok [1.78; 2.90] -> TELJESÜL
+D3|c8_r3|valid               mért  69.35  sáv [72.37; 79.76]  -> SÁVON KÍVÜL
+D3|c8_r3|p_opt_raw           mért   7.25  sáv [7.18; 8.38]  -> SÁVBAN
+D3|a12_r3|valid              mért  35.66  sáv [32.47; 43.13]  -> SÁVBAN
+D3|a12_r3|p_opt_raw          mért   4.90  sáv [3.86; 5.57]  -> SÁVBAN
+D3|d8_r4|valid               mért  69.51  sáv [75.50; 78.78]  -> SÁVON KÍVÜL
+D3|d8_r4|p_opt_raw           mért   3.93  sáv [5.64; 7.19]  -> SÁVON KÍVÜL
+mentve: runs/fetch_dc67j95s2omc738hknvg/eredmeny.json

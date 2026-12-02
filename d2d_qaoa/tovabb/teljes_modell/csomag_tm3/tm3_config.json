@@ -1,0 +1,23 @@
+{
+ "experiment": "tm3", "tag": "d2d_tm3", "backend": "ibm_kingston",
+ "jobs": ["A", "B", "C", "D"],
+ "n_per_job": 34,
+ "models": ["T4_4", "L6"],
+ "seed_start": {"T4_4": 7000, "L6": 7000},
+ "arms": {
+   "T4_4": [{"role": "km", "fam": "c", "lam": null, "r": 4}, {"role": "pen", "fam": "d", "lam": "0.25gmax", "r": 4}, {"role": "km_shallow", "fam": "c", "lam": null, "r": 2}],
+   "L6":   [{"role": "km", "fam": "c", "lam": null, "r": 5}, {"role": "pen", "fam": "d", "lam": "0.75gmax", "r": 6}]
+ },
+ "shots_cap": 8192, "budget_job_s": 30.0, "qpu_total_cap_s": 300.0, "rep_delay_s": 0.00025,
+ "spam_shots": 512, "anchor_shots": 512, "spam_dur_s": 3e-06, "max_pubs": 175,
+ "calibration": {"name": "run15", "fetch_dir": "../csomag_tm2b/runs/fetch_A_dc71k5anj2vs73dnkd00", "job_meta": "job_meta.json", "counts": "counts_tm2b.json"},
+ "alpha": 0.05,
+ "sigma_extra_T": 0.0041, "sigma_extra_pess": 0.0062,
+ "scenarios": {
+   "M1": {"km": "none", "pen": 1.0},
+   "alacsony_loglin": {"km": [0.82, 0.62], "pen": 0.93},
+   "csaladtipusu": {"km": 0.68, "pen": 0.93},
+   "magas": {"km": [0.91, 0.74], "pen": 0.85}
+ },
+ "gate": {"power_M1_min": 0.70, "power_low_min": 0.50, "low_scenarios": ["alacsony_loglin", "csaladtipusu"]}
+}

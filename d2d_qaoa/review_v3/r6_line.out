@@ -1,0 +1,8 @@
+beta=+0.050: one-hot block error 1.5e-14, leakage out of one-hot 0.0e+00 | two-excitation block error 0.20 | full 8x8 error (best global phase) 1.83 | full 8x8 error with the one-hot phase 2.00
+beta=+0.190: one-hot block error 1.4e-14, leakage out of one-hot 0.0e+00 | two-excitation block error 0.71 | full 8x8 error (best global phase) 1.99 | full 8x8 error with the one-hot phase 2.00
+beta=+0.300: one-hot block error 1.3e-15, leakage out of one-hot 0.0e+00 | two-excitation block error 1.00 | full 8x8 error (best global phase) 1.65 | full 8x8 error with the one-hot phase 1.77
+beta=-0.215: one-hot block error 2.5e-14, leakage out of one-hot 0.0e+00 | two-excitation block error 0.78 | full 8x8 error (best global phase) 0.79 | full 8x8 error with the one-hot phase 0.80
+(4, 2) seed 1020 r=4: v3 line-mixer CIRCUIT on Aer P(opt)=0.23791540 feasible mass=1.0000000000 | stored (CP3 block exponential) 0.23791540
+(4, 2) seed 1020 r=8: v3 line-mixer CIRCUIT on Aer P(opt)=0.36479909 feasible mass=1.0000000000 | stored (CP3 block exponential) 0.36479909
+(5, 2) seed 1019 r=4: v3 line-mixer CIRCUIT on Aer P(opt)=0.18061117 feasible mass=1.0000000000 | stored (CP3 block exponential) 0.18061117
+(5, 2) seed 1019 r=8: v3 line-mixer CIRCUIT on Aer P(opt)=0.35070540 feasible mass=1.0000000000 | stored (CP3 block exponential) 0.35070540

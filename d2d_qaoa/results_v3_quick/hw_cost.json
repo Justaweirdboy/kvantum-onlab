@@ -1,0 +1,470 @@
+{
+ "meta": {
+  "backend": "FakeKingston",
+  "transpile": "preset level 3 on the 12-qubit ring target, pinned initial_layout",
+  "seeds": [
+   0,
+   1
+  ],
+  "ring": [
+   51,
+   52,
+   53,
+   54,
+   55,
+   59,
+   75,
+   74,
+   73,
+   72,
+   71,
+   58
+  ],
+  "layout": [
+   6,
+   5,
+   3,
+   10,
+   11,
+   1,
+   9,
+   0,
+   2,
+   7,
+   4,
+   8
+  ],
+  "time_s": 1.0008563995361328,
+  "choice": {
+   "rule": "Depths for the noisy simulation / hardware, from the IDEAL test results and the calibration-based cost only:\n    est = F * P_ideal + (1 - F) * P_background, F = product of (1 - gate/readout error) of the transpiled circuit\n    (mean over the costed instances), P_ideal = mean exact P(opt) of the fixed ramp over the 12-qubit test instances,\n    P_background = P(opt) of the initial state (uniform feasible for CP, uniform over 2^n for penalty).",
+   "table": {
+    "cp_seq|1": {
+     "F": 0.5833682401657705,
+     "p_ideal": 0.06388361785644743,
+     "background": 0.012345679012345678,
+     "est": 0.04241127569760042
+    },
+    "cp_seq|2": {
+     "F": 0.45399142759533023,
+     "p_ideal": 0.08009505179258129,
+     "background": 0.012345679012345678,
+     "est": 0.04310331347953305
+    },
+    "cp_exact|1": {
+     "F": 0.5875658774009624,
+     "p_ideal": 0.05802596783387787,
+     "background": 0.012345679012345678,
+     "est": 0.039185857993698614
+    },
+    "cp_exact|2": {
+     "F": 0.4581022410584459,
+     "p_ideal": 0.06835037462538544,
+     "background": 0.012345679012345678,
+     "est": 0.03800155558247531
+    },
+    "pen|1": {
+     "F": 0.5986022400789881,
+     "p_ideal": 0.0037719001054287702,
+     "background": 0.000244140625,
+     "est": 0.002355865352444549
+    },
+    "pen|2": {
+     "F": 0.48070400289394605,
+     "p_ideal": 0.007749655402338999,
+     "background": 0.000244140625,
+     "est": 0.003852071622246521
+    }
+   },
+   "chosen": {
+    "cp_method": "cp_seq",
+    "cp_rs": [
+     2,
+     1
+    ],
+    "pen_rs": [
+     2
+    ]
+   }
+  }
+ },
+ "rows": [
+  {
+   "seed": 1004,
+   "config": "cp_seq",
+   "r": 1,
+   "routing": "pinned",
+   "cz": 147,
+   "cz_all_seeds": [
+    151,
+    147
+   ],
+   "cz_median": 149.0,
+   "cz_max": 151,
+   "best_seed": 1,
+   "depth": 175,
+   "success_proxy": 0.5833682401657705,
+   "duration_s": 8.192e-06,
+   "transpile_time": 0.03301072120666504
+  },
+  {
+   "seed": 1004,
+   "config": "cp_seq",
+   "r": 1,
+   "routing": "free",
+   "cz": 123,
+   "cz_all_seeds": [
+    128,
+    123
+   ],
+   "cz_median": 125.5,
+   "cz_max": 128,
+   "best_seed": 1,
+   "depth": 195,
+   "success_proxy": 0.6634982654109182,
+   "duration_s": 8.628000000000001e-06,
+   "transpile_time": 0.09682488441467285
+  },
+  {
+   "seed": 1004,
+   "config": "cp_seq",
+   "r": 2,
+   "routing": "pinned",
+   "cz": 272,
+   "cz_all_seeds": [
+    273,
+    272
+   ],
+   "cz_median": 272.5,
+   "cz_max": 273,
+   "best_seed": 1,
+   "depth": 324,
+   "success_proxy": 0.45399142759533023,
+   "duration_s": 1.3312e-05,
+   "transpile_time": 0.04549407958984375
+  },
+  {
+   "seed": 1004,
+   "config": "cp_seq",
+   "r": 2,
+   "routing": "free",
+   "cz": 228,
+   "cz_all_seeds": [
+    266,
+    228
+   ],
+   "cz_median": 247.0,
+   "cz_max": 266,
+   "best_seed": 1,
+   "depth": 332,
+   "success_proxy": 0.5514491247890777,
+   "duration_s": 1.392e-05,
+   "transpile_time": 0.05853605270385742
+  },
+  {
+   "seed": 1004,
+   "config": "cp_exact",
+   "r": 1,
+   "routing": "pinned",
+   "cz": 142,
+   "cz_all_seeds": [
+    142,
+    142
+   ],
+   "cz_median": 142.0,
+   "cz_max": 142,
+   "best_seed": 0,
+   "depth": 170,
+   "success_proxy": 0.5875658774009624,
+   "duration_s": 7.956e-06,
+   "transpile_time": 0.031903743743896484
+  },
+  {
+   "seed": 1004,
+   "config": "cp_exact",
+   "r": 1,
+   "routing": "free",
+   "cz": 113,
+   "cz_all_seeds": [
+    113,
+    113
+   ],
+   "cz_median": 113.0,
+   "cz_max": 113,
+   "best_seed": 0,
+   "depth": 172,
+   "success_proxy": 0.6867239710018751,
+   "duration_s": 7.892e-06,
+   "transpile_time": 0.02971959114074707
+  },
+  {
+   "seed": 1004,
+   "config": "cp_exact",
+   "r": 2,
+   "routing": "pinned",
+   "cz": 272,
+   "cz_all_seeds": [
+    282,
+    272
+   ],
+   "cz_median": 277.0,
+   "cz_max": 282,
+   "best_seed": 1,
+   "depth": 266,
+   "success_proxy": 0.4581022410584459,
+   "duration_s": 1.1316000000000001e-05,
+   "transpile_time": 0.04710245132446289
+  },
+  {
+   "seed": 1004,
+   "config": "cp_exact",
+   "r": 2,
+   "routing": "free",
+   "cz": 219,
+   "cz_all_seeds": [
+    229,
+    219
+   ],
+   "cz_median": 224.0,
+   "cz_max": 229,
+   "best_seed": 1,
+   "depth": 289,
+   "success_proxy": 0.5575722187070131,
+   "duration_s": 1.2852000000000002e-05,
+   "transpile_time": 0.04655933380126953
+  },
+  {
+   "seed": 1004,
+   "config": "pen",
+   "r": 1,
+   "routing": "pinned",
+   "cz": 131,
+   "cz_all_seeds": [
+    131,
+    131
+   ],
+   "cz_median": 131.0,
+   "cz_max": 131,
+   "best_seed": 0,
+   "depth": 196,
+   "success_proxy": 0.5986022400789881,
+   "duration_s": 9.604e-06,
+   "transpile_time": 0.04127836227416992
+  },
+  {
+   "seed": 1004,
+   "config": "pen",
+   "r": 1,
+   "routing": "free",
+   "cz": 87,
+   "cz_all_seeds": [
+    99,
+    87
+   ],
+   "cz_median": 93.0,
+   "cz_max": 99,
+   "best_seed": 1,
+   "depth": 159,
+   "success_proxy": 0.7250893508187077,
+   "duration_s": 7.4600000000000006e-06,
+   "transpile_time": 0.04098081588745117
+  },
+  {
+   "seed": 1004,
+   "config": "pen",
+   "r": 2,
+   "routing": "pinned",
+   "cz": 245,
+   "cz_all_seeds": [
+    245,
+    258
+   ],
+   "cz_median": 251.5,
+   "cz_max": 258,
+   "best_seed": 0,
+   "depth": 305,
+   "success_proxy": 0.48070400289394605,
+   "duration_s": 1.3536e-05,
+   "transpile_time": 0.04527997970581055
+  },
+  {
+   "seed": 1004,
+   "config": "pen",
+   "r": 2,
+   "routing": "free",
+   "cz": 218,
+   "cz_all_seeds": [
+    236,
+    218
+   ],
+   "cz_median": 227.0,
+   "cz_max": 236,
+   "best_seed": 1,
+   "depth": 368,
+   "success_proxy": 0.5334563486395646,
+   "duration_s": 1.542e-05,
+   "transpile_time": 0.049103736877441406
+  },
+  {
+   "seed": 1004,
+   "config": "w_only",
+   "r": 0,
+   "routing": "pinned",
+   "cz": 34,
+   "cz_all_seeds": [
+    34,
+    37
+   ],
+   "cz_median": 35.5,
+   "cz_max": 37,
+   "best_seed": 0,
+   "depth": 42,
+   "success_proxy": 0.7201682516490941,
+   "duration_s": 3.608e-06,
+   "transpile_time": 0.015540838241577148
+  },
+  {
+   "seed": 1004,
+   "config": "gamma0_cp_seq",
+   "r": 1,
+   "routing": "pinned",
+   "cz": 65,
+   "cz_all_seeds": [
+    65,
+    67
+   ],
+   "cz_median": 66.0,
+   "cz_max": 67,
+   "best_seed": 0,
+   "depth": 100,
+   "success_proxy": 0.6742067747760514,
+   "duration_s": 5.636000000000001e-06,
+   "transpile_time": 0.024209976196289062
+  },
+  {
+   "seed": 1004,
+   "config": "gamma0_cp_exact",
+   "r": 1,
+   "routing": "pinned",
+   "cz": 61,
+   "cz_all_seeds": [
+    61,
+    61
+   ],
+   "cz_median": 61.0,
+   "cz_max": 61,
+   "best_seed": 0,
+   "depth": 100,
+   "success_proxy": 0.677527935226262,
+   "duration_s": 5.468e-06,
+   "transpile_time": 0.03160572052001953
+  },
+  {
+   "seed": 1004,
+   "config": "wrong_cp_seq",
+   "r": 1,
+   "routing": "pinned",
+   "cz": 147,
+   "cz_all_seeds": [
+    151,
+    147
+   ],
+   "cz_median": 149.0,
+   "cz_max": 151,
+   "best_seed": 1,
+   "depth": 174,
+   "success_proxy": 0.5835380731175406,
+   "duration_s": 8.16e-06,
+   "transpile_time": 0.03167104721069336
+  },
+  {
+   "seed": 1004,
+   "config": "wrong_cp_seq",
+   "r": 2,
+   "routing": "pinned",
+   "cz": 272,
+   "cz_all_seeds": [
+    273,
+    272
+   ],
+   "cz_median": 272.5,
+   "cz_max": 273,
+   "best_seed": 1,
+   "depth": 330,
+   "success_proxy": 0.4535387391941471,
+   "duration_s": 1.3344000000000001e-05,
+   "transpile_time": 0.047112464904785156
+  },
+  {
+   "seed": 1004,
+   "config": "wrong_cp_exact",
+   "r": 1,
+   "routing": "pinned",
+   "cz": 142,
+   "cz_all_seeds": [
+    142,
+    142
+   ],
+   "cz_median": 142.0,
+   "cz_max": 142,
+   "best_seed": 0,
+   "depth": 171,
+   "success_proxy": 0.5875070266103875,
+   "duration_s": 7.988e-06,
+   "transpile_time": 0.03422284126281738
+  },
+  {
+   "seed": 1004,
+   "config": "wrong_cp_exact",
+   "r": 2,
+   "routing": "pinned",
+   "cz": 272,
+   "cz_all_seeds": [
+    282,
+    272
+   ],
+   "cz_median": 277.0,
+   "cz_max": 282,
+   "best_seed": 1,
+   "depth": 266,
+   "success_proxy": 0.458137233527458,
+   "duration_s": 1.1316000000000001e-05,
+   "transpile_time": 0.047128915786743164
+  },
+  {
+   "seed": 1004,
+   "config": "wrong_pen",
+   "r": 1,
+   "routing": "pinned",
+   "cz": 131,
+   "cz_all_seeds": [
+    131,
+    131
+   ],
+   "cz_median": 131.0,
+   "cz_max": 131,
+   "best_seed": 0,
+   "depth": 195,
+   "success_proxy": 0.5986022400789881,
+   "duration_s": 9.604e-06,
+   "transpile_time": 0.03149271011352539
+  },
+  {
+   "seed": 1004,
+   "config": "wrong_pen",
+   "r": 2,
+   "routing": "pinned",
+   "cz": 245,
+   "cz_all_seeds": [
+    245,
+    258
+   ],
+   "cz_median": 251.5,
+   "cz_max": 258,
+   "best_seed": 0,
+   "depth": 305,
+   "success_proxy": 0.48029363912563405,
+   "duration_s": 1.3568000000000001e-05,
+   "transpile_time": 0.02860236167907715
+  }
+ ]
+}

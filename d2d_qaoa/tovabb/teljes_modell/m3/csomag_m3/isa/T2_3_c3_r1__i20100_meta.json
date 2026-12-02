@@ -1,0 +1,49 @@
+{
+ "name": "T2_3_c3_r1__i20100",
+ "n_cz": 440,
+ "cz_all_seeds": [
+  448,
+  458,
+  448,
+  446,
+  448,
+  440,
+  452,
+  458,
+  450,
+  462
+ ],
+ "best_tseed": 5,
+ "n_1q_pulses": 837,
+ "n_clbits": 10,
+ "duration_us": 23.752000000000002,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  54,
+  53,
+  52,
+  51,
+  55,
+  59,
+  75,
+  74,
+  73,
+  72
+ ],
+ "layout": [
+  1,
+  0,
+  3,
+  4,
+  2,
+  5,
+  7,
+  8,
+  9,
+  6
+ ],
+ "ideal_dev": 2.0903417885520525e-15,
+ "build_key": "2e8f1114dc1d778b746ad193949f7d12c81aaf4cb88d54d6326f158d2fe9bf55",
+ "qpy_sha256": "2cbb8c645daf452ddae4faa7630592f8c9724ffe85661b9403d0f3658a43cd39",
+ "t_sha256": "ee5bf969b5d4db08b36308fa3718297fa9d580d37f8b22be556e91b045639f8a"
+}

@@ -1,0 +1,5777 @@
+[
+ {
+  "name": "b+c: rzz + gyuru, SA elrendezes",
+  "cfg": {
+   "tgt": "rzz",
+   "layout": [
+    0,
+    11,
+    8,
+    3,
+    4,
+    2,
+    6,
+    5,
+    7,
+    1,
+    10,
+    9
+   ],
+   "check": "sector"
+  },
+  "main": {
+   "total_us": 17.588,
+   "idle_inner_mean_us": 8.104000000000001,
+   "idle_inner_max_us": 10.016,
+   "idle_inner_max_qubit": 51,
+   "idle_total_mean_us": 8.686666666666667,
+   "idle_total_max_us": 10.904000000000002,
+   "idle_total_max_qubit": 52,
+   "per_qubit_inner_us": {
+    "51": 10.016,
+    "52": 9.572,
+    "53": 8.588,
+    "54": 6.664,
+    "55": 6.884,
+    "59": 8.124,
+    "75": 8.976,
+    "74": 7.684,
+    "73": 7.688,
+    "72": 7.42,
+    "71": 7.0,
+    "58": 8.632
+   },
+   "per_qubit_total_us": {
+    "51": 10.048,
+    "52": 10.904,
+    "53": 9.452,
+    "54": 7.232,
+    "55": 7.42,
+    "59": 8.692,
+    "75": 9.576,
+    "74": 8.516,
+    "73": 8.52,
+    "72": 7.984,
+    "71": 7.264,
+    "58": 8.632
+   },
+   "cz": 0,
+   "rzz": 364,
+   "sx": 936,
+   "rz": 1174,
+   "depth": 547,
+   "depth_2q": 132,
+   "best_seed": 1,
+   "n2q_all_seeds": [
+    375,
+    364,
+    377,
+    371,
+    391,
+    375,
+    387,
+    389,
+    385,
+    381
+   ],
+   "n2q": 364,
+   "n2q_mean": 379.5
+  },
+  "main_no_measure_us": 15.308,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 364,
+    "total_us": 17.588,
+    "idle_inner_mean_us": 8.104000000000001
+   },
+   {
+    "seed": 1016,
+    "n2q": 364,
+    "total_us": 17.492,
+    "idle_inner_mean_us": 8.024000000000001
+   },
+   {
+    "seed": 1019,
+    "n2q": 364,
+    "total_us": 17.492,
+    "idle_inner_mean_us": 8.032
+   },
+   {
+    "seed": 1020,
+    "n2q": 364,
+    "total_us": 17.492,
+    "idle_inner_mean_us": 8.024000000000001
+   },
+   {
+    "seed": 1021,
+    "n2q": 364,
+    "total_us": 17.46,
+    "idle_inner_mean_us": 8.002666666666668
+   },
+   {
+    "seed": 1022,
+    "n2q": 364,
+    "total_us": 17.46,
+    "idle_inner_mean_us": 8.005333333333335
+   },
+   {
+    "seed": 1026,
+    "n2q": 364,
+    "total_us": 17.46,
+    "idle_inner_mean_us": 8.013333333333334
+   },
+   {
+    "seed": 1029,
+    "n2q": 364,
+    "total_us": 17.46,
+    "idle_inner_mean_us": 8.013333333333334
+   },
+   {
+    "seed": 1031,
+    "n2q": 364,
+    "total_us": 17.524,
+    "idle_inner_mean_us": 8.069333333333335
+   },
+   {
+    "seed": 1032,
+    "n2q": 364,
+    "total_us": 17.492,
+    "idle_inner_mean_us": 8.029333333333332
+   }
+  ],
+  "n2q_inst_mean": 364.0,
+  "n2q_inst_min": 364,
+  "n2q_inst_max": 364,
+  "total_us_inst_mean": 17.491999999999997,
+  "check_state_maxdiff": 1.8146968068381013e-14,
+  "check_sector_maxdiff": 6.124024617244107e-14,
+  "rzz_angle_min_max": [
+   0.04019999999999999,
+   1.5707963267948966
+  ],
+  "rzz_in_bounds": true
+ },
+ {
+  "name": "a+b+c: rzz + ut 01-12, SA elrendezes",
+  "cfg": {
+   "mixer": "ut_01_12",
+   "tgt": "rzz",
+   "layout": [
+    6,
+    5,
+    3,
+    8,
+    7,
+    4,
+    11,
+    10,
+    2,
+    9,
+    0,
+    1
+   ],
+   "check": "sector"
+  },
+  "main": {
+   "total_us": 15.16,
+   "idle_inner_mean_us": 6.815,
+   "idle_inner_max_us": 7.8,
+   "idle_inner_max_qubit": 58,
+   "idle_total_mean_us": 7.1160000000000005,
+   "idle_total_max_us": 7.932000000000001,
+   "idle_total_max_qubit": 58,
+   "per_qubit_inner_us": {
+    "51": 7.012,
+    "52": 6.596,
+    "53": 6.332,
+    "54": 6.748,
+    "55": 6.288,
+    "59": 5.992,
+    "75": 6.204,
+    "74": 6.62,
+    "73": 7.272,
+    "72": 7.228,
+    "71": 7.688,
+    "58": 7.8
+   },
+   "per_qubit_total_us": {
+    "51": 7.376,
+    "52": 7.26,
+    "53": 7.232,
+    "54": 7.28,
+    "55": 6.552,
+    "59": 5.992,
+    "75": 6.236,
+    "74": 6.684,
+    "73": 7.368,
+    "72": 7.692,
+    "71": 7.788,
+    "58": 7.932
+   },
+   "cz": 0,
+   "rzz": 322,
+   "sx": 793,
+   "rz": 1058,
+   "depth": 471,
+   "depth_2q": 116,
+   "best_seed": 1,
+   "n2q_all_seeds": [
+    327,
+    322,
+    326,
+    324,
+    329,
+    334,
+    329,
+    329,
+    327,
+    327
+   ],
+   "n2q": 322,
+   "n2q_mean": 327.4
+  },
+  "main_no_measure_us": 12.88,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 322,
+    "total_us": 15.16,
+    "idle_inner_mean_us": 6.815
+   },
+   {
+    "seed": 1016,
+    "n2q": 322,
+    "total_us": 15.064,
+    "idle_inner_mean_us": 6.729666666666667
+   },
+   {
+    "seed": 1019,
+    "n2q": 322,
+    "total_us": 15.064,
+    "idle_inner_mean_us": 6.735000000000002
+   },
+   {
+    "seed": 1020,
+    "n2q": 322,
+    "total_us": 15.064,
+    "idle_inner_mean_us": 6.745666666666668
+   },
+   {
+    "seed": 1021,
+    "n2q": 322,
+    "total_us": 15.064,
+    "idle_inner_mean_us": 6.737666666666667
+   },
+   {
+    "seed": 1022,
+    "n2q": 322,
+    "total_us": 15.096,
+    "idle_inner_mean_us": 6.761666666666667
+   },
+   {
+    "seed": 1026,
+    "n2q": 322,
+    "total_us": 15.096,
+    "idle_inner_mean_us": 6.780333333333334
+   },
+   {
+    "seed": 1029,
+    "n2q": 322,
+    "total_us": 15.096,
+    "idle_inner_mean_us": 6.748333333333335
+   },
+   {
+    "seed": 1031,
+    "n2q": 322,
+    "total_us": 15.096,
+    "idle_inner_mean_us": 6.772333333333333
+   },
+   {
+    "seed": 1032,
+    "n2q": 322,
+    "total_us": 15.192000000000002,
+    "idle_inner_mean_us": 6.860333333333333
+   }
+  ],
+  "n2q_inst_mean": 322.0,
+  "n2q_inst_min": 322,
+  "n2q_inst_max": 322,
+  "total_us_inst_mean": 15.099200000000002,
+  "check_state_maxdiff": 1.5397146804851755e-14,
+  "check_sector_maxdiff": 4.6336160806939033e-14,
+  "rzz_angle_min_max": [
+   0.07833333333333316,
+   1.5707963267948966
+  ],
+  "rzz_in_bounds": true
+ },
+ {
+  "name": "a+b+c: rzz + ut 01-20, SA elrendezes",
+  "cfg": {
+   "mixer": "ut_01_20",
+   "tgt": "rzz",
+   "layout": [
+    7,
+    6,
+    4,
+    10,
+    11,
+    2,
+    1,
+    0,
+    3,
+    9,
+    8,
+    5
+   ],
+   "check": "sector"
+  },
+  "main": {
+   "total_us": 15.404,
+   "idle_inner_mean_us": 7.04,
+   "idle_inner_max_us": 8.468000000000002,
+   "idle_inner_max_qubit": 52,
+   "idle_total_mean_us": 7.427333333333334,
+   "idle_total_max_us": 8.5,
+   "idle_total_max_qubit": 52,
+   "per_qubit_inner_us": {
+    "51": 8.148,
+    "52": 8.468,
+    "53": 8.16,
+    "54": 6.832,
+    "55": 7.228,
+    "59": 6.752,
+    "75": 5.716,
+    "74": 6.312,
+    "73": 6.368,
+    "72": 6.504,
+    "71": 6.844,
+    "58": 7.148
+   },
+   "per_qubit_total_us": {
+    "51": 8.148,
+    "52": 8.5,
+    "53": 8.424,
+    "54": 7.364,
+    "55": 7.76,
+    "59": 7.016,
+    "75": 5.716,
+    "74": 6.344,
+    "73": 7.168,
+    "72": 7.336,
+    "71": 7.54,
+    "58": 7.812
+   },
+   "cz": 0,
+   "rzz": 321,
+   "sx": 772,
+   "rz": 1017,
+   "depth": 472,
+   "depth_2q": 122,
+   "best_seed": 2,
+   "n2q_all_seeds": [
+    326,
+    326,
+    321,
+    323,
+    323,
+    328,
+    325,
+    328,
+    328,
+    326
+   ],
+   "n2q": 321,
+   "n2q_mean": 325.4
+  },
+  "main_no_measure_us": 13.124,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 321,
+    "total_us": 15.404,
+    "idle_inner_mean_us": 7.04
+   },
+   {
+    "seed": 1016,
+    "n2q": 321,
+    "total_us": 15.404,
+    "idle_inner_mean_us": 7.053333333333334
+   },
+   {
+    "seed": 1019,
+    "n2q": 321,
+    "total_us": 15.628,
+    "idle_inner_mean_us": 7.232000000000002
+   },
+   {
+    "seed": 1020,
+    "n2q": 321,
+    "total_us": 15.596000000000002,
+    "idle_inner_mean_us": 7.205333333333335
+   },
+   {
+    "seed": 1021,
+    "n2q": 321,
+    "total_us": 15.596000000000002,
+    "idle_inner_mean_us": 7.208000000000001
+   },
+   {
+    "seed": 1022,
+    "n2q": 321,
+    "total_us": 15.596000000000002,
+    "idle_inner_mean_us": 7.202666666666668
+   },
+   {
+    "seed": 1026,
+    "n2q": 321,
+    "total_us": 15.464,
+    "idle_inner_mean_us": 7.097333333333334
+   },
+   {
+    "seed": 1029,
+    "n2q": 321,
+    "total_us": 15.596000000000002,
+    "idle_inner_mean_us": 7.200000000000002
+   },
+   {
+    "seed": 1031,
+    "n2q": 321,
+    "total_us": 15.372000000000002,
+    "idle_inner_mean_us": 7.021333333333334
+   },
+   {
+    "seed": 1032,
+    "n2q": 321,
+    "total_us": 15.5,
+    "idle_inner_mean_us": 7.133333333333333
+   }
+  ],
+  "n2q_inst_mean": 321.0,
+  "n2q_inst_min": 321,
+  "n2q_inst_max": 321,
+  "total_us_inst_mean": 15.515600000000003,
+  "check_state_maxdiff": 3.6693873812285804e-14,
+  "check_sector_maxdiff": 3.133254142395437e-14,
+  "rzz_angle_min_max": [
+   0.04019999999999999,
+   1.5707963267948966
+  ],
+  "rzz_in_bounds": true
+ },
+ {
+  "name": "d: sorrend dist, gyuru, projekt elrendezes",
+  "cfg": {
+   "check": "state",
+   "order": "tmp"
+  },
+  "main": {
+   "total_us": 17.948,
+   "idle_inner_mean_us": 7.419333333333334,
+   "idle_inner_max_us": 9.444,
+   "idle_inner_max_qubit": 53,
+   "idle_total_mean_us": 8.260666666666667,
+   "idle_total_max_us": 9.48,
+   "idle_total_max_qubit": 53,
+   "per_qubit_inner_us": {
+    "51": 7.504,
+    "52": 8.52,
+    "53": 9.444,
+    "54": 7.896,
+    "55": 7.072,
+    "59": 7.24,
+    "75": 5.816,
+    "74": 5.688,
+    "73": 7.544,
+    "72": 7.74,
+    "71": 7.68,
+    "58": 6.888
+   },
+   "per_qubit_total_us": {
+    "51": 7.804,
+    "52": 8.556,
+    "53": 9.48,
+    "54": 8.196,
+    "55": 8.608,
+    "59": 9.04,
+    "75": 8.744,
+    "74": 8.352,
+    "73": 7.776,
+    "72": 7.74,
+    "71": 7.68,
+    "58": 7.152
+   },
+   "cz": 427,
+   "rzz": 0,
+   "sx": 963,
+   "rz": 545,
+   "depth": 430,
+   "depth_2q": 149,
+   "best_seed": 6,
+   "n2q_all_seeds": [
+    447,
+    437,
+    446,
+    461,
+    453,
+    452,
+    427,
+    445,
+    436,
+    445
+   ],
+   "n2q": 427,
+   "n2q_mean": 444.9
+  },
+  "main_no_measure_us": 15.668,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 427,
+    "total_us": 17.948,
+    "idle_inner_mean_us": 7.419333333333334
+   },
+   {
+    "seed": 1016,
+    "n2q": 427,
+    "total_us": 18.012,
+    "idle_inner_mean_us": 7.432666666666666
+   },
+   {
+    "seed": 1019,
+    "n2q": 427,
+    "total_us": 18.044,
+    "idle_inner_mean_us": 7.464666666666667
+   },
+   {
+    "seed": 1020,
+    "n2q": 427,
+    "total_us": 17.98,
+    "idle_inner_mean_us": 7.430000000000001
+   },
+   {
+    "seed": 1021,
+    "n2q": 427,
+    "total_us": 17.98,
+    "idle_inner_mean_us": 7.422000000000001
+   },
+   {
+    "seed": 1022,
+    "n2q": 427,
+    "total_us": 18.012,
+    "idle_inner_mean_us": 7.432666666666666
+   },
+   {
+    "seed": 1026,
+    "n2q": 427,
+    "total_us": 17.98,
+    "idle_inner_mean_us": 7.424666666666668
+   },
+   {
+    "seed": 1029,
+    "n2q": 427,
+    "total_us": 17.98,
+    "idle_inner_mean_us": 7.427333333333334
+   },
+   {
+    "seed": 1031,
+    "n2q": 427,
+    "total_us": 17.98,
+    "idle_inner_mean_us": 7.427333333333333
+   },
+   {
+    "seed": 1032,
+    "n2q": 427,
+    "total_us": 17.98,
+    "idle_inner_mean_us": 7.416666666666668
+   }
+  ],
+  "n2q_inst_mean": 427.0,
+  "n2q_inst_min": 427,
+  "n2q_inst_max": 427,
+  "total_us_inst_mean": 17.9896,
+  "check_state_maxdiff": 1.0121961542835754e-13
+ },
+ {
+  "name": "d: sorrend dist, ut 01-12, SA elrendezes",
+  "cfg": {
+   "mixer": "ut_01_12",
+   "layout": [
+    6,
+    5,
+    3,
+    8,
+    7,
+    4,
+    11,
+    10,
+    2,
+    9,
+    0,
+    1
+   ],
+   "check": "state",
+   "order": "tmp"
+  },
+  "main": {
+   "total_us": 16.552,
+   "idle_inner_mean_us": 7.091666666666666,
+   "idle_inner_max_us": 9.252,
+   "idle_inner_max_qubit": 71,
+   "idle_total_mean_us": 7.702666666666668,
+   "idle_total_max_us": 9.252,
+   "idle_total_max_qubit": 71,
+   "per_qubit_inner_us": {
+    "51": 7.248,
+    "52": 6.672,
+    "53": 6.644,
+    "54": 6.024,
+    "55": 5.516,
+    "59": 5.58,
+    "75": 6.948,
+    "74": 7.04,
+    "73": 6.88,
+    "72": 8.272,
+    "71": 9.252,
+    "58": 9.024
+   },
+   "per_qubit_total_us": {
+    "51": 7.48,
+    "52": 7.172,
+    "53": 7.476,
+    "54": 7.356,
+    "55": 6.548,
+    "59": 6.348,
+    "75": 7.716,
+    "74": 7.84,
+    "73": 7.68,
+    "72": 8.54,
+    "71": 9.252,
+    "58": 9.024
+   },
+   "cz": 382,
+   "rzz": 0,
+   "sx": 840,
+   "rz": 472,
+   "depth": 377,
+   "depth_2q": 136,
+   "best_seed": 4,
+   "n2q_all_seeds": [
+    384,
+    388,
+    389,
+    384,
+    382,
+    387,
+    386,
+    391,
+    382,
+    387
+   ],
+   "n2q": 382,
+   "n2q_mean": 386.0
+  },
+  "main_no_measure_us": 14.272000000000002,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 382,
+    "total_us": 16.552,
+    "idle_inner_mean_us": 7.091666666666666
+   },
+   {
+    "seed": 1016,
+    "n2q": 382,
+    "total_us": 16.52,
+    "idle_inner_mean_us": 7.073
+   },
+   {
+    "seed": 1019,
+    "n2q": 382,
+    "total_us": 16.552,
+    "idle_inner_mean_us": 7.097000000000001
+   },
+   {
+    "seed": 1020,
+    "n2q": 382,
+    "total_us": 16.52,
+    "idle_inner_mean_us": 7.065000000000001
+   },
+   {
+    "seed": 1021,
+    "n2q": 382,
+    "total_us": 16.552,
+    "idle_inner_mean_us": 7.086333333333333
+   },
+   {
+    "seed": 1022,
+    "n2q": 382,
+    "total_us": 16.552,
+    "idle_inner_mean_us": 7.097
+   },
+   {
+    "seed": 1026,
+    "n2q": 382,
+    "total_us": 16.52,
+    "idle_inner_mean_us": 7.067666666666667
+   },
+   {
+    "seed": 1029,
+    "n2q": 382,
+    "total_us": 16.52,
+    "idle_inner_mean_us": 7.075666666666667
+   },
+   {
+    "seed": 1031,
+    "n2q": 382,
+    "total_us": 16.552,
+    "idle_inner_mean_us": 7.081
+   },
+   {
+    "seed": 1032,
+    "n2q": 382,
+    "total_us": 16.552,
+    "idle_inner_mean_us": 7.083666666666667
+   }
+  ],
+  "n2q_inst_mean": 382.0,
+  "n2q_inst_min": 382,
+  "n2q_inst_max": 382,
+  "total_us_inst_mean": 16.5392,
+  "check_state_maxdiff": 7.061638820810489e-14
+ },
+ {
+  "name": "d: sorrend dist_fordit, gyuru, projekt elrendezes",
+  "cfg": {
+   "check": "state",
+   "order": "tmp"
+  },
+  "main": {
+   "total_us": 17.244,
+   "idle_inner_mean_us": 6.940666666666668,
+   "idle_inner_max_us": 8.336,
+   "idle_inner_max_qubit": 74,
+   "idle_total_mean_us": 7.452666666666668,
+   "idle_total_max_us": 8.968000000000002,
+   "idle_total_max_qubit": 74,
+   "per_qubit_inner_us": {
+    "51": 5.124,
+    "52": 6.668,
+    "53": 6.86,
+    "54": 6.332,
+    "55": 6.152,
+    "59": 6.352,
+    "75": 7.876,
+    "74": 8.336,
+    "73": 7.852,
+    "72": 8.08,
+    "71": 7.872,
+    "58": 5.784
+   },
+   "per_qubit_total_us": {
+    "51": 5.388,
+    "52": 6.668,
+    "53": 6.86,
+    "54": 6.696,
+    "55": 7.384,
+    "59": 8.448,
+    "75": 8.772,
+    "74": 8.968,
+    "73": 8.184,
+    "72": 8.112,
+    "71": 7.904,
+    "58": 6.048
+   },
+   "cz": 435,
+   "rzz": 0,
+   "sx": 968,
+   "rz": 557,
+   "depth": 434,
+   "depth_2q": 141,
+   "best_seed": 6,
+   "n2q_all_seeds": [
+    448,
+    463,
+    437,
+    444,
+    462,
+    444,
+    435,
+    448,
+    457,
+    460
+   ],
+   "n2q": 435,
+   "n2q_mean": 449.8
+  },
+  "main_no_measure_us": 14.964,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 435,
+    "total_us": 17.244,
+    "idle_inner_mean_us": 6.940666666666668
+   },
+   {
+    "seed": 1016,
+    "n2q": 435,
+    "total_us": 17.308,
+    "idle_inner_mean_us": 6.959333333333334
+   },
+   {
+    "seed": 1019,
+    "n2q": 435,
+    "total_us": 17.308,
+    "idle_inner_mean_us": 6.978000000000001
+   },
+   {
+    "seed": 1020,
+    "n2q": 435,
+    "total_us": 17.34,
+    "idle_inner_mean_us": 7.007333333333334
+   },
+   {
+    "seed": 1021,
+    "n2q": 435,
+    "total_us": 17.34,
+    "idle_inner_mean_us": 7.004666666666668
+   },
+   {
+    "seed": 1022,
+    "n2q": 435,
+    "total_us": 17.34,
+    "idle_inner_mean_us": 7.004666666666666
+   },
+   {
+    "seed": 1026,
+    "n2q": 435,
+    "total_us": 17.34,
+    "idle_inner_mean_us": 7.004666666666666
+   },
+   {
+    "seed": 1029,
+    "n2q": 435,
+    "total_us": 17.308,
+    "idle_inner_mean_us": 6.962000000000002
+   },
+   {
+    "seed": 1031,
+    "n2q": 435,
+    "total_us": 17.276000000000003,
+    "idle_inner_mean_us": 6.9460000000000015
+   },
+   {
+    "seed": 1032,
+    "n2q": 435,
+    "total_us": 17.276000000000003,
+    "idle_inner_mean_us": 6.951333333333333
+   }
+  ],
+  "n2q_inst_mean": 435.0,
+  "n2q_inst_min": 435,
+  "n2q_inst_max": 435,
+  "total_us_inst_mean": 17.308,
+  "check_state_maxdiff": 4.5944267392873727e-14
+ },
+ {
+  "name": "d: sorrend dist_fordit, ut 01-12, SA elrendezes",
+  "cfg": {
+   "mixer": "ut_01_12",
+   "layout": [
+    6,
+    5,
+    3,
+    8,
+    7,
+    4,
+    11,
+    10,
+    2,
+    9,
+    0,
+    1
+   ],
+   "check": "state",
+   "order": "tmp"
+  },
+  "main": {
+   "total_us": 21.452,
+   "idle_inner_mean_us": 11.441,
+   "idle_inner_max_us": 14.584000000000001,
+   "idle_inner_max_qubit": 59,
+   "idle_total_mean_us": 12.428666666666665,
+   "idle_total_max_us": 14.584000000000001,
+   "idle_total_max_qubit": 59,
+   "per_qubit_inner_us": {
+    "51": 11.816,
+    "52": 9.78,
+    "53": 9.844,
+    "54": 10.688,
+    "55": 12.828,
+    "59": 14.584,
+    "75": 13.684,
+    "74": 11.748,
+    "73": 10.256,
+    "72": 9.784,
+    "71": 10.624,
+    "58": 11.656
+   },
+   "per_qubit_total_us": {
+    "51": 12.448,
+    "52": 12.412,
+    "53": 12.776,
+    "54": 13.62,
+    "55": 14.324,
+    "59": 14.584,
+    "75": 13.684,
+    "74": 11.78,
+    "73": 10.288,
+    "72": 10.348,
+    "71": 10.924,
+    "58": 11.956
+   },
+   "cz": 387,
+   "rzz": 0,
+   "sx": 884,
+   "rz": 493,
+   "depth": 528,
+   "depth_2q": 185,
+   "best_seed": 2,
+   "n2q_all_seeds": [
+    401,
+    398,
+    387,
+    395,
+    398,
+    395,
+    396,
+    396,
+    394,
+    393
+   ],
+   "n2q": 387,
+   "n2q_mean": 395.3
+  },
+  "main_no_measure_us": 19.172,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 387,
+    "total_us": 21.452,
+    "idle_inner_mean_us": 11.441
+   },
+   {
+    "seed": 1016,
+    "n2q": 387,
+    "total_us": 21.452,
+    "idle_inner_mean_us": 11.446333333333333
+   },
+   {
+    "seed": 1019,
+    "n2q": 387,
+    "total_us": 21.452,
+    "idle_inner_mean_us": 11.438333333333333
+   },
+   {
+    "seed": 1020,
+    "n2q": 387,
+    "total_us": 21.452,
+    "idle_inner_mean_us": 11.443666666666667
+   },
+   {
+    "seed": 1021,
+    "n2q": 387,
+    "total_us": 21.452,
+    "idle_inner_mean_us": 11.433
+   },
+   {
+    "seed": 1022,
+    "n2q": 387,
+    "total_us": 21.452,
+    "idle_inner_mean_us": 11.454333333333336
+   },
+   {
+    "seed": 1026,
+    "n2q": 387,
+    "total_us": 21.452,
+    "idle_inner_mean_us": 11.454333333333336
+   },
+   {
+    "seed": 1029,
+    "n2q": 387,
+    "total_us": 21.42,
+    "idle_inner_mean_us": 11.427666666666667
+   },
+   {
+    "seed": 1031,
+    "n2q": 387,
+    "total_us": 21.42,
+    "idle_inner_mean_us": 11.411666666666667
+   },
+   {
+    "seed": 1032,
+    "n2q": 387,
+    "total_us": 21.452,
+    "idle_inner_mean_us": 11.443666666666667
+   }
+  ],
+  "n2q_inst_mean": 387.0,
+  "n2q_inst_min": 387,
+  "n2q_inst_max": 387,
+  "total_us_inst_mean": 21.445600000000002,
+  "check_state_maxdiff": 7.454738656692627e-14
+ },
+ {
+  "name": "d: sorrend layered, gyuru, projekt elrendezes",
+  "cfg": {
+   "check": "state",
+   "order": "tmp"
+  },
+  "main": {
+   "total_us": 17.580000000000002,
+   "idle_inner_mean_us": 6.964000000000001,
+   "idle_inner_max_us": 9.252,
+   "idle_inner_max_qubit": 53,
+   "idle_total_mean_us": 7.649333333333334,
+   "idle_total_max_us": 9.284,
+   "idle_total_max_qubit": 53,
+   "per_qubit_inner_us": {
+    "51": 6.712,
+    "52": 7.852,
+    "53": 9.252,
+    "54": 8.92,
+    "55": 8.144,
+    "59": 6.988,
+    "75": 4.96,
+    "74": 5.072,
+    "73": 6.56,
+    "72": 6.216,
+    "71": 6.316,
+    "58": 6.576
+   },
+   "per_qubit_total_us": {
+    "51": 7.008,
+    "52": 7.884,
+    "53": 9.284,
+    "54": 9.216,
+    "55": 9.208,
+    "59": 8.316,
+    "75": 7.416,
+    "74": 7.264,
+    "73": 6.824,
+    "72": 6.216,
+    "71": 6.316,
+    "58": 6.84
+   },
+   "cz": 444,
+   "rzz": 0,
+   "sx": 982,
+   "rz": 558,
+   "depth": 433,
+   "depth_2q": 145,
+   "best_seed": 0,
+   "n2q_all_seeds": [
+    444,
+    448,
+    457,
+    455,
+    448,
+    461,
+    456,
+    458,
+    446,
+    448
+   ],
+   "n2q": 444,
+   "n2q_mean": 452.1
+  },
+  "main_no_measure_us": 15.300000000000002,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 444,
+    "total_us": 17.580000000000002,
+    "idle_inner_mean_us": 6.964000000000001
+   },
+   {
+    "seed": 1016,
+    "n2q": 444,
+    "total_us": 17.576000000000004,
+    "idle_inner_mean_us": 6.965333333333334
+   },
+   {
+    "seed": 1019,
+    "n2q": 444,
+    "total_us": 17.576000000000004,
+    "idle_inner_mean_us": 6.965333333333334
+   },
+   {
+    "seed": 1020,
+    "n2q": 444,
+    "total_us": 17.576000000000004,
+    "idle_inner_mean_us": 6.970666666666667
+   },
+   {
+    "seed": 1021,
+    "n2q": 444,
+    "total_us": 17.576000000000004,
+    "idle_inner_mean_us": 6.960000000000001
+   },
+   {
+    "seed": 1022,
+    "n2q": 444,
+    "total_us": 17.576000000000004,
+    "idle_inner_mean_us": 6.962666666666667
+   },
+   {
+    "seed": 1026,
+    "n2q": 444,
+    "total_us": 17.576000000000004,
+    "idle_inner_mean_us": 6.970666666666667
+   },
+   {
+    "seed": 1029,
+    "n2q": 444,
+    "total_us": 17.576000000000004,
+    "idle_inner_mean_us": 6.9653333333333345
+   },
+   {
+    "seed": 1031,
+    "n2q": 444,
+    "total_us": 17.576000000000004,
+    "idle_inner_mean_us": 6.960000000000001
+   },
+   {
+    "seed": 1032,
+    "n2q": 444,
+    "total_us": 17.576000000000004,
+    "idle_inner_mean_us": 6.965333333333334
+   }
+  ],
+  "n2q_inst_mean": 444.0,
+  "n2q_inst_min": 444,
+  "n2q_inst_max": 444,
+  "total_us_inst_mean": 17.5764,
+  "check_state_maxdiff": 4.6582371831460137e-14
+ },
+ {
+  "name": "d: sorrend layered, ut 01-12, SA elrendezes",
+  "cfg": {
+   "mixer": "ut_01_12",
+   "layout": [
+    6,
+    5,
+    3,
+    8,
+    7,
+    4,
+    11,
+    10,
+    2,
+    9,
+    0,
+    1
+   ],
+   "check": "state",
+   "order": "tmp"
+  },
+  "main": {
+   "total_us": 16.152,
+   "idle_inner_mean_us": 6.956333333333334,
+   "idle_inner_max_us": 8.8,
+   "idle_inner_max_qubit": 58,
+   "idle_total_mean_us": 7.3066666666666675,
+   "idle_total_max_us": 8.8,
+   "idle_total_max_qubit": 58,
+   "per_qubit_inner_us": {
+    "51": 6.976,
+    "52": 5.68,
+    "53": 6.976,
+    "54": 7.04,
+    "55": 5.58,
+    "59": 6.516,
+    "75": 7.648,
+    "74": 7.264,
+    "73": 6.372,
+    "72": 6.436,
+    "71": 8.188,
+    "58": 8.8
+   },
+   "per_qubit_total_us": {
+    "51": 7.208,
+    "52": 6.18,
+    "53": 7.808,
+    "54": 7.872,
+    "55": 6.08,
+    "59": 6.752,
+    "75": 7.884,
+    "74": 7.532,
+    "73": 6.64,
+    "72": 6.736,
+    "71": 8.188,
+    "58": 8.8
+   },
+   "cz": 384,
+   "rzz": 0,
+   "sx": 830,
+   "rz": 502,
+   "depth": 391,
+   "depth_2q": 132,
+   "best_seed": 4,
+   "n2q_all_seeds": [
+    388,
+    389,
+    388,
+    396,
+    384,
+    388,
+    388,
+    396,
+    390,
+    391
+   ],
+   "n2q": 384,
+   "n2q_mean": 389.8
+  },
+  "main_no_measure_us": 13.872,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 384,
+    "total_us": 16.152,
+    "idle_inner_mean_us": 6.956333333333334
+   },
+   {
+    "seed": 1016,
+    "n2q": 384,
+    "total_us": 16.152,
+    "idle_inner_mean_us": 6.953666666666667
+   },
+   {
+    "seed": 1019,
+    "n2q": 384,
+    "total_us": 16.152,
+    "idle_inner_mean_us": 6.961666666666669
+   },
+   {
+    "seed": 1020,
+    "n2q": 384,
+    "total_us": 16.152,
+    "idle_inner_mean_us": 6.961666666666667
+   },
+   {
+    "seed": 1021,
+    "n2q": 384,
+    "total_us": 16.152,
+    "idle_inner_mean_us": 6.961666666666667
+   },
+   {
+    "seed": 1022,
+    "n2q": 384,
+    "total_us": 16.152,
+    "idle_inner_mean_us": 6.969666666666668
+   },
+   {
+    "seed": 1026,
+    "n2q": 384,
+    "total_us": 16.152,
+    "idle_inner_mean_us": 6.969666666666668
+   },
+   {
+    "seed": 1029,
+    "n2q": 384,
+    "total_us": 16.152,
+    "idle_inner_mean_us": 6.961666666666667
+   },
+   {
+    "seed": 1031,
+    "n2q": 384,
+    "total_us": 16.152,
+    "idle_inner_mean_us": 6.953666666666668
+   },
+   {
+    "seed": 1032,
+    "n2q": 384,
+    "total_us": 16.152,
+    "idle_inner_mean_us": 6.9590000000000005
+   }
+  ],
+  "n2q_inst_mean": 384.0,
+  "n2q_inst_min": 384,
+  "n2q_inst_max": 384,
+  "total_us_inst_mean": 16.151999999999997,
+  "check_state_maxdiff": 8.170670585285877e-15
+ },
+ {
+  "name": "d: veletlen sorrend 8",
+  "cfg": {
+   "order": [
+    "rand",
+    8
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 19.044000000000004,
+   "idle_inner_mean_us": 8.578000000000001,
+   "idle_inner_max_us": 9.708,
+   "idle_inner_max_qubit": 53,
+   "idle_total_mean_us": 9.270000000000001,
+   "idle_total_max_us": 10.628,
+   "idle_total_max_qubit": 59,
+   "per_qubit_inner_us": {
+    "51": 8.664,
+    "52": 8.652,
+    "53": 9.708,
+    "54": 9.544,
+    "55": 8.488,
+    "59": 9.3,
+    "75": 7.74,
+    "74": 6.644,
+    "73": 8.276,
+    "72": 9.108,
+    "71": 8.576,
+    "58": 8.236
+   },
+   "per_qubit_total_us": {
+    "51": 8.96,
+    "52": 8.684,
+    "53": 9.74,
+    "54": 9.812,
+    "55": 9.552,
+    "59": 10.628,
+    "75": 10.232,
+    "74": 8.872,
+    "73": 8.576,
+    "72": 9.108,
+    "71": 8.576,
+    "58": 8.5
+   },
+   "cz": 437,
+   "rzz": 0,
+   "sx": 953,
+   "rz": 552,
+   "depth": 468,
+   "depth_2q": 159,
+   "best_seed": 1,
+   "n2q_all_seeds": [
+    450,
+    437,
+    453,
+    449,
+    456,
+    441,
+    457,
+    455,
+    465,
+    446
+   ],
+   "n2q": 437,
+   "n2q_mean": 450.9
+  },
+  "main_no_measure_us": 16.764,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 437,
+    "total_us": 19.044000000000004,
+    "idle_inner_mean_us": 8.578000000000001
+   }
+  ],
+  "n2q_inst_mean": 437.0,
+  "n2q_inst_min": 437,
+  "n2q_inst_max": 437,
+  "total_us_inst_mean": 19.044000000000004
+ },
+ {
+  "name": "d: veletlen sorrend 9",
+  "cfg": {
+   "order": [
+    "rand",
+    9
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 18.840000000000003,
+   "idle_inner_mean_us": 8.092,
+   "idle_inner_max_us": 10.032,
+   "idle_inner_max_qubit": 72,
+   "idle_total_mean_us": 9.105333333333332,
+   "idle_total_max_us": 10.376,
+   "idle_total_max_qubit": 75,
+   "per_qubit_inner_us": {
+    "51": 8.08,
+    "52": 8.444,
+    "53": 7.812,
+    "54": 7.272,
+    "55": 5.776,
+    "59": 6.972,
+    "75": 8.512,
+    "74": 8.272,
+    "73": 8.724,
+    "72": 10.032,
+    "71": 9.04,
+    "58": 8.168
+   },
+   "per_qubit_total_us": {
+    "51": 8.808,
+    "52": 8.908,
+    "53": 8.276,
+    "54": 8.0,
+    "55": 8.536,
+    "59": 9.996,
+    "75": 10.376,
+    "74": 9.872,
+    "73": 8.988,
+    "72": 10.032,
+    "71": 9.04,
+    "58": 8.432
+   },
+   "cz": 430,
+   "rzz": 0,
+   "sx": 968,
+   "rz": 597,
+   "depth": 475,
+   "depth_2q": 156,
+   "best_seed": 0,
+   "n2q_all_seeds": [
+    430,
+    455,
+    456,
+    433,
+    436,
+    445,
+    451,
+    440,
+    430,
+    448
+   ],
+   "n2q": 430,
+   "n2q_mean": 442.4
+  },
+  "main_no_measure_us": 16.560000000000002,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 430,
+    "total_us": 18.840000000000003,
+    "idle_inner_mean_us": 8.092
+   }
+  ],
+  "n2q_inst_mean": 430.0,
+  "n2q_inst_min": 430,
+  "n2q_inst_max": 430,
+  "total_us_inst_mean": 18.840000000000003
+ },
+ {
+  "name": "d: veletlen sorrend 10",
+  "cfg": {
+   "order": [
+    "rand",
+    10
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 18.904,
+   "idle_inner_mean_us": 8.886999999999999,
+   "idle_inner_max_us": 10.356,
+   "idle_inner_max_qubit": 53,
+   "idle_total_mean_us": 9.314666666666666,
+   "idle_total_max_us": 10.356,
+   "idle_total_max_qubit": 53,
+   "per_qubit_inner_us": {
+    "51": 9.2,
+    "52": 9.836,
+    "53": 10.356,
+    "54": 8.836,
+    "55": 8.616,
+    "59": 8.44,
+    "75": 7.604,
+    "74": 7.504,
+    "73": 8.82,
+    "72": 9.616,
+    "71": 8.744,
+    "58": 9.072
+   },
+   "per_qubit_total_us": {
+    "51": 9.464,
+    "52": 9.836,
+    "53": 10.356,
+    "54": 9.068,
+    "55": 9.148,
+    "59": 9.872,
+    "75": 9.036,
+    "74": 8.072,
+    "73": 9.088,
+    "72": 9.652,
+    "71": 8.78,
+    "58": 9.404
+   },
+   "cz": 424,
+   "rzz": 0,
+   "sx": 939,
+   "rz": 570,
+   "depth": 475,
+   "depth_2q": 157,
+   "best_seed": 9,
+   "n2q_all_seeds": [
+    440,
+    429,
+    443,
+    443,
+    447,
+    432,
+    439,
+    444,
+    426,
+    424
+   ],
+   "n2q": 424,
+   "n2q_mean": 436.7
+  },
+  "main_no_measure_us": 16.624000000000002,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 424,
+    "total_us": 18.904,
+    "idle_inner_mean_us": 8.886999999999999
+   }
+  ],
+  "n2q_inst_mean": 424.0,
+  "n2q_inst_min": 424,
+  "n2q_inst_max": 424,
+  "total_us_inst_mean": 18.904
+ },
+ {
+  "name": "d: veletlen sorrend 11",
+  "cfg": {
+   "order": [
+    "rand",
+    11
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 18.308,
+   "idle_inner_mean_us": 7.7713333333333345,
+   "idle_inner_max_us": 9.18,
+   "idle_inner_max_qubit": 74,
+   "idle_total_mean_us": 8.562,
+   "idle_total_max_us": 10.176,
+   "idle_total_max_qubit": 74,
+   "per_qubit_inner_us": {
+    "51": 6.648,
+    "52": 6.608,
+    "53": 8.332,
+    "54": 7.184,
+    "55": 6.824,
+    "59": 7.484,
+    "75": 8.644,
+    "74": 9.18,
+    "73": 8.804,
+    "72": 7.888,
+    "71": 8.144,
+    "58": 7.516
+   },
+   "per_qubit_total_us": {
+    "51": 6.912,
+    "52": 6.608,
+    "53": 8.332,
+    "54": 7.448,
+    "55": 8.916,
+    "59": 9.84,
+    "75": 9.904,
+    "74": 10.176,
+    "73": 9.5,
+    "72": 8.32,
+    "71": 8.576,
+    "58": 8.212
+   },
+   "cz": 431,
+   "rzz": 0,
+   "sx": 968,
+   "rz": 560,
+   "depth": 437,
+   "depth_2q": 151,
+   "best_seed": 0,
+   "n2q_all_seeds": [
+    431,
+    442,
+    453,
+    439,
+    438,
+    448,
+    446,
+    456,
+    450,
+    431
+   ],
+   "n2q": 431,
+   "n2q_mean": 443.4
+  },
+  "main_no_measure_us": 16.028,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 431,
+    "total_us": 18.308,
+    "idle_inner_mean_us": 7.7713333333333345
+   }
+  ],
+  "n2q_inst_mean": 431.0,
+  "n2q_inst_min": 431,
+  "n2q_inst_max": 431,
+  "total_us_inst_mean": 18.308
+ },
+ {
+  "name": "d: veletlen sorrend 12",
+  "cfg": {
+   "order": [
+    "rand",
+    12
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 20.42,
+   "idle_inner_mean_us": 9.998333333333335,
+   "idle_inner_max_us": 11.040000000000001,
+   "idle_inner_max_qubit": 53,
+   "idle_total_mean_us": 10.645333333333333,
+   "idle_total_max_us": 11.488000000000001,
+   "idle_total_max_qubit": 59,
+   "per_qubit_inner_us": {
+    "51": 9.636,
+    "52": 10.956,
+    "53": 11.04,
+    "54": 10.448,
+    "55": 10.556,
+    "59": 10.092,
+    "75": 9.692,
+    "74": 9.268,
+    "73": 9.724,
+    "72": 10.12,
+    "71": 9.948,
+    "58": 8.5
+   },
+   "per_qubit_total_us": {
+    "51": 9.9,
+    "52": 10.956,
+    "53": 11.04,
+    "54": 10.68,
+    "55": 11.088,
+    "59": 11.488,
+    "75": 11.052,
+    "74": 10.364,
+    "73": 10.52,
+    "72": 10.684,
+    "71": 10.512,
+    "58": 9.46
+   },
+   "cz": 430,
+   "rzz": 0,
+   "sx": 983,
+   "rz": 564,
+   "depth": 521,
+   "depth_2q": 167,
+   "best_seed": 5,
+   "n2q_all_seeds": [
+    432,
+    456,
+    445,
+    441,
+    435,
+    430,
+    436,
+    442,
+    454,
+    452
+   ],
+   "n2q": 430,
+   "n2q_mean": 442.3
+  },
+  "main_no_measure_us": 18.140000000000004,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 430,
+    "total_us": 20.42,
+    "idle_inner_mean_us": 9.998333333333335
+   }
+  ],
+  "n2q_inst_mean": 430.0,
+  "n2q_inst_min": 430,
+  "n2q_inst_max": 430,
+  "total_us_inst_mean": 20.42
+ },
+ {
+  "name": "d: veletlen sorrend 13",
+  "cfg": {
+   "order": [
+    "rand",
+    13
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 21.360000000000003,
+   "idle_inner_mean_us": 10.889000000000001,
+   "idle_inner_max_us": 12.652000000000001,
+   "idle_inner_max_qubit": 72,
+   "idle_total_mean_us": 11.76266666666667,
+   "idle_total_max_us": 13.78,
+   "idle_total_max_qubit": 72,
+   "per_qubit_inner_us": {
+    "51": 10.18,
+    "52": 10.544,
+    "53": 11.78,
+    "54": 10.98,
+    "55": 9.8,
+    "59": 10.104,
+    "75": 9.836,
+    "74": 10.332,
+    "73": 10.912,
+    "72": 12.652,
+    "71": 12.556,
+    "58": 10.992
+   },
+   "per_qubit_total_us": {
+    "51": 10.476,
+    "52": 10.544,
+    "53": 11.78,
+    "54": 11.212,
+    "55": 10.332,
+    "59": 10.9,
+    "75": 11.76,
+    "74": 11.992,
+    "73": 12.272,
+    "72": 13.78,
+    "71": 13.684,
+    "58": 12.42
+   },
+   "cz": 420,
+   "rzz": 0,
+   "sx": 959,
+   "rz": 537,
+   "depth": 524,
+   "depth_2q": 178,
+   "best_seed": 9,
+   "n2q_all_seeds": [
+    428,
+    428,
+    422,
+    425,
+    432,
+    422,
+    426,
+    430,
+    443,
+    420
+   ],
+   "n2q": 420,
+   "n2q_mean": 427.6
+  },
+  "main_no_measure_us": 19.080000000000002,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 420,
+    "total_us": 21.360000000000003,
+    "idle_inner_mean_us": 10.889000000000001
+   }
+  ],
+  "n2q_inst_mean": 420.0,
+  "n2q_inst_min": 420,
+  "n2q_inst_max": 420,
+  "total_us_inst_mean": 21.360000000000003
+ },
+ {
+  "name": "d: veletlen sorrend 14",
+  "cfg": {
+   "order": [
+    "rand",
+    14
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 17.576000000000004,
+   "idle_inner_mean_us": 7.696000000000001,
+   "idle_inner_max_us": 9.448,
+   "idle_inner_max_qubit": 71,
+   "idle_total_mean_us": 8.055333333333332,
+   "idle_total_max_us": 9.448,
+   "idle_total_max_qubit": 71,
+   "per_qubit_inner_us": {
+    "51": 7.964,
+    "52": 7.88,
+    "53": 8.5,
+    "54": 7.98,
+    "55": 7.284,
+    "59": 6.372,
+    "75": 6.608,
+    "74": 6.116,
+    "73": 6.784,
+    "72": 8.868,
+    "71": 9.448,
+    "58": 8.548
+   },
+   "per_qubit_total_us": {
+    "51": 8.26,
+    "52": 7.88,
+    "53": 8.5,
+    "54": 8.212,
+    "55": 7.816,
+    "59": 7.768,
+    "75": 7.404,
+    "74": 6.648,
+    "73": 7.016,
+    "72": 8.868,
+    "71": 9.448,
+    "58": 8.844
+   },
+   "cz": 417,
+   "rzz": 0,
+   "sx": 943,
+   "rz": 559,
+   "depth": 423,
+   "depth_2q": 144,
+   "best_seed": 3,
+   "n2q_all_seeds": [
+    434,
+    422,
+    423,
+    417,
+    454,
+    428,
+    436,
+    440,
+    430,
+    419
+   ],
+   "n2q": 417,
+   "n2q_mean": 430.3
+  },
+  "main_no_measure_us": 15.296000000000001,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 417,
+    "total_us": 17.576000000000004,
+    "idle_inner_mean_us": 7.696000000000001
+   }
+  ],
+  "n2q_inst_mean": 417.0,
+  "n2q_inst_min": 417,
+  "n2q_inst_max": 417,
+  "total_us_inst_mean": 17.576000000000004
+ },
+ {
+  "name": "d: veletlen sorrend 15",
+  "cfg": {
+   "order": [
+    "rand",
+    15
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 19.1,
+   "idle_inner_mean_us": 9.132000000000001,
+   "idle_inner_max_us": 10.396,
+   "idle_inner_max_qubit": 72,
+   "idle_total_mean_us": 9.646,
+   "idle_total_max_us": 11.132000000000001,
+   "idle_total_max_qubit": 51,
+   "per_qubit_inner_us": {
+    "51": 10.3,
+    "52": 9.64,
+    "53": 9.004,
+    "54": 8.744,
+    "55": 7.468,
+    "59": 8.748,
+    "75": 8.948,
+    "74": 7.504,
+    "73": 8.604,
+    "72": 10.396,
+    "71": 10.076,
+    "58": 10.152
+   },
+   "per_qubit_total_us": {
+    "51": 11.132,
+    "52": 9.64,
+    "53": 9.004,
+    "54": 8.976,
+    "55": 8.568,
+    "59": 10.112,
+    "75": 10.38,
+    "74": 8.072,
+    "73": 8.872,
+    "72": 10.432,
+    "71": 10.112,
+    "58": 10.452
+   },
+   "cz": 417,
+   "rzz": 0,
+   "sx": 918,
+   "rz": 516,
+   "depth": 460,
+   "depth_2q": 157,
+   "best_seed": 9,
+   "n2q_all_seeds": [
+    421,
+    419,
+    431,
+    422,
+    431,
+    449,
+    419,
+    419,
+    419,
+    417
+   ],
+   "n2q": 417,
+   "n2q_mean": 424.7
+  },
+  "main_no_measure_us": 16.82,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 417,
+    "total_us": 19.1,
+    "idle_inner_mean_us": 9.132000000000001
+   }
+  ],
+  "n2q_inst_mean": 417.0,
+  "n2q_inst_min": 417,
+  "n2q_inst_max": 417,
+  "total_us_inst_mean": 19.1
+ },
+ {
+  "name": "d: veletlen sorrend 16",
+  "cfg": {
+   "order": [
+    "rand",
+    16
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 20.340000000000003,
+   "idle_inner_mean_us": 9.700000000000001,
+   "idle_inner_max_us": 12.268,
+   "idle_inner_max_qubit": 54,
+   "idle_total_mean_us": 10.650000000000002,
+   "idle_total_max_us": 12.532000000000002,
+   "idle_total_max_qubit": 54,
+   "per_qubit_inner_us": {
+    "51": 10.536,
+    "52": 10.744,
+    "53": 11.968,
+    "54": 12.268,
+    "55": 10.052,
+    "59": 10.472,
+    "75": 8.704,
+    "74": 7.408,
+    "73": 8.02,
+    "72": 9.008,
+    "71": 8.28,
+    "58": 8.94
+   },
+   "per_qubit_total_us": {
+    "51": 10.8,
+    "52": 10.744,
+    "53": 11.968,
+    "54": 12.532,
+    "55": 11.416,
+    "59": 12.1,
+    "75": 11.6,
+    "74": 10.04,
+    "73": 8.716,
+    "72": 9.472,
+    "71": 8.744,
+    "58": 9.668
+   },
+   "cz": 431,
+   "rzz": 0,
+   "sx": 947,
+   "rz": 561,
+   "depth": 518,
+   "depth_2q": 171,
+   "best_seed": 8,
+   "n2q_all_seeds": [
+    439,
+    454,
+    444,
+    444,
+    436,
+    457,
+    446,
+    442,
+    431,
+    438
+   ],
+   "n2q": 431,
+   "n2q_mean": 443.1
+  },
+  "main_no_measure_us": 18.06,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 431,
+    "total_us": 20.340000000000003,
+    "idle_inner_mean_us": 9.700000000000001
+   }
+  ],
+  "n2q_inst_mean": 431.0,
+  "n2q_inst_min": 431,
+  "n2q_inst_max": 431,
+  "total_us_inst_mean": 20.340000000000003
+ },
+ {
+  "name": "d: veletlen sorrend 17",
+  "cfg": {
+   "order": [
+    "rand",
+    17
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 20.532000000000004,
+   "idle_inner_mean_us": 10.127333333333336,
+   "idle_inner_max_us": 12.452,
+   "idle_inner_max_qubit": 71,
+   "idle_total_mean_us": 10.824666666666667,
+   "idle_total_max_us": 12.516,
+   "idle_total_max_qubit": 71,
+   "per_qubit_inner_us": {
+    "51": 10.528,
+    "52": 10.336,
+    "53": 10.38,
+    "54": 9.24,
+    "55": 8.472,
+    "59": 7.924,
+    "75": 8.936,
+    "74": 9.712,
+    "73": 10.284,
+    "72": 11.808,
+    "71": 12.452,
+    "58": 11.456
+   },
+   "per_qubit_total_us": {
+    "51": 10.792,
+    "52": 10.336,
+    "53": 10.38,
+    "54": 9.504,
+    "55": 10.704,
+    "59": 10.42,
+    "75": 10.264,
+    "74": 10.776,
+    "73": 10.58,
+    "72": 11.872,
+    "71": 12.516,
+    "58": 11.752
+   },
+   "cz": 429,
+   "rzz": 0,
+   "sx": 962,
+   "rz": 543,
+   "depth": 503,
+   "depth_2q": 172,
+   "best_seed": 5,
+   "n2q_all_seeds": [
+    449,
+    447,
+    452,
+    468,
+    472,
+    429,
+    443,
+    468,
+    433,
+    457
+   ],
+   "n2q": 429,
+   "n2q_mean": 451.8
+  },
+  "main_no_measure_us": 18.252000000000002,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 429,
+    "total_us": 20.532000000000004,
+    "idle_inner_mean_us": 10.127333333333336
+   }
+  ],
+  "n2q_inst_mean": 429.0,
+  "n2q_inst_min": 429,
+  "n2q_inst_max": 429,
+  "total_us_inst_mean": 20.532000000000004
+ },
+ {
+  "name": "d: veletlen sorrend 18",
+  "cfg": {
+   "order": [
+    "rand",
+    18
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 20.576,
+   "idle_inner_mean_us": 10.070333333333334,
+   "idle_inner_max_us": 11.712000000000002,
+   "idle_inner_max_qubit": 53,
+   "idle_total_mean_us": 10.788000000000002,
+   "idle_total_max_us": 12.5,
+   "idle_total_max_qubit": 55,
+   "per_qubit_inner_us": {
+    "51": 9.38,
+    "52": 10.384,
+    "53": 11.712,
+    "54": 11.64,
+    "55": 11.468,
+    "59": 10.944,
+    "75": 8.812,
+    "74": 8.18,
+    "73": 9.276,
+    "72": 10.72,
+    "71": 10.072,
+    "58": 8.256
+   },
+   "per_qubit_total_us": {
+    "51": 9.676,
+    "52": 10.416,
+    "53": 11.744,
+    "54": 12.372,
+    "55": 12.5,
+    "59": 12.24,
+    "75": 11.308,
+    "74": 10.412,
+    "73": 9.508,
+    "72": 10.72,
+    "71": 10.072,
+    "58": 8.488
+   },
+   "cz": 434,
+   "rzz": 0,
+   "sx": 971,
+   "rz": 570,
+   "depth": 514,
+   "depth_2q": 174,
+   "best_seed": 9,
+   "n2q_all_seeds": [
+    440,
+    441,
+    443,
+    451,
+    438,
+    443,
+    449,
+    455,
+    449,
+    434
+   ],
+   "n2q": 434,
+   "n2q_mean": 444.3
+  },
+  "main_no_measure_us": 18.296000000000003,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 434,
+    "total_us": 20.576,
+    "idle_inner_mean_us": 10.070333333333334
+   }
+  ],
+  "n2q_inst_mean": 434.0,
+  "n2q_inst_min": 434,
+  "n2q_inst_max": 434,
+  "total_us_inst_mean": 20.576
+ },
+ {
+  "name": "d: veletlen sorrend 19",
+  "cfg": {
+   "order": [
+    "rand",
+    19
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 18.928,
+   "idle_inner_mean_us": 9.160666666666666,
+   "idle_inner_max_us": 10.512,
+   "idle_inner_max_qubit": 52,
+   "idle_total_mean_us": 9.780666666666667,
+   "idle_total_max_us": 10.512,
+   "idle_total_max_qubit": 52,
+   "per_qubit_inner_us": {
+    "51": 9.716,
+    "52": 10.512,
+    "53": 9.728,
+    "54": 8.616,
+    "55": 9.108,
+    "59": 8.66,
+    "75": 9.184,
+    "74": 9.404,
+    "73": 8.276,
+    "72": 9.1,
+    "71": 8.74,
+    "58": 8.884
+   },
+   "per_qubit_total_us": {
+    "51": 9.98,
+    "52": 10.512,
+    "53": 9.728,
+    "54": 8.848,
+    "55": 9.64,
+    "59": 10.056,
+    "75": 10.512,
+    "74": 10.468,
+    "73": 9.04,
+    "72": 9.632,
+    "71": 9.272,
+    "58": 9.68
+   },
+   "cz": 397,
+   "rzz": 0,
+   "sx": 888,
+   "rz": 531,
+   "depth": 469,
+   "depth_2q": 154,
+   "best_seed": 1,
+   "n2q_all_seeds": [
+    430,
+    397,
+    447,
+    424,
+    420,
+    448,
+    433,
+    445,
+    431,
+    442
+   ],
+   "n2q": 397,
+   "n2q_mean": 431.7
+  },
+  "main_no_measure_us": 16.648,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 397,
+    "total_us": 18.928,
+    "idle_inner_mean_us": 9.160666666666666
+   }
+  ],
+  "n2q_inst_mean": 397.0,
+  "n2q_inst_min": 397,
+  "n2q_inst_max": 397,
+  "total_us_inst_mean": 18.928
+ },
+ {
+  "name": "d: veletlen sorrend 20",
+  "cfg": {
+   "order": [
+    "rand",
+    20
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 20.700000000000003,
+   "idle_inner_mean_us": 10.214999999999998,
+   "idle_inner_max_us": 10.828000000000001,
+   "idle_inner_max_qubit": 71,
+   "idle_total_mean_us": 11.160666666666666,
+   "idle_total_max_us": 12.940000000000001,
+   "idle_total_max_qubit": 75,
+   "per_qubit_inner_us": {
+    "51": 10.776,
+    "52": 10.804,
+    "53": 10.664,
+    "54": 10.148,
+    "55": 9.208,
+    "59": 10.268,
+    "75": 9.576,
+    "74": 8.656,
+    "73": 10.58,
+    "72": 10.484,
+    "71": 10.828,
+    "58": 10.588
+   },
+   "per_qubit_total_us": {
+    "51": 11.04,
+    "52": 10.804,
+    "53": 10.664,
+    "54": 10.412,
+    "55": 10.676,
+    "59": 12.0,
+    "75": 12.94,
+    "74": 11.756,
+    "73": 11.312,
+    "72": 10.548,
+    "71": 10.892,
+    "58": 10.884
+   },
+   "cz": 421,
+   "rzz": 0,
+   "sx": 933,
+   "rz": 539,
+   "depth": 502,
+   "depth_2q": 173,
+   "best_seed": 0,
+   "n2q_all_seeds": [
+    421,
+    427,
+    430,
+    435,
+    429,
+    433,
+    438,
+    440,
+    425,
+    423
+   ],
+   "n2q": 421,
+   "n2q_mean": 430.1
+  },
+  "main_no_measure_us": 18.419999999999998,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 421,
+    "total_us": 20.700000000000003,
+    "idle_inner_mean_us": 10.214999999999998
+   }
+  ],
+  "n2q_inst_mean": 421.0,
+  "n2q_inst_min": 421,
+  "n2q_inst_max": 421,
+  "total_us_inst_mean": 20.700000000000003
+ },
+ {
+  "name": "d: veletlen sorrend 21",
+  "cfg": {
+   "order": [
+    "rand",
+    21
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 18.036,
+   "idle_inner_mean_us": 7.741,
+   "idle_inner_max_us": 8.868,
+   "idle_inner_max_qubit": 71,
+   "idle_total_mean_us": 8.307999999999998,
+   "idle_total_max_us": 9.032000000000002,
+   "idle_total_max_qubit": 75,
+   "per_qubit_inner_us": {
+    "51": 7.172,
+    "52": 7.7,
+    "53": 8.132,
+    "54": 7.24,
+    "55": 6.008,
+    "59": 6.48,
+    "75": 8.236,
+    "74": 8.04,
+    "73": 8.112,
+    "72": 8.796,
+    "71": 8.868,
+    "58": 8.108
+   },
+   "per_qubit_total_us": {
+    "51": 7.636,
+    "52": 7.9,
+    "53": 8.332,
+    "54": 7.772,
+    "55": 7.668,
+    "59": 8.404,
+    "75": 9.032,
+    "74": 8.572,
+    "73": 8.344,
+    "72": 8.796,
+    "71": 8.868,
+    "58": 8.372
+   },
+   "cz": 428,
+   "rzz": 0,
+   "sx": 974,
+   "rz": 559,
+   "depth": 441,
+   "depth_2q": 147,
+   "best_seed": 2,
+   "n2q_all_seeds": [
+    446,
+    440,
+    428,
+    453,
+    437,
+    440,
+    435,
+    446,
+    441,
+    434
+   ],
+   "n2q": 428,
+   "n2q_mean": 440.0
+  },
+  "main_no_measure_us": 15.756,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 428,
+    "total_us": 18.036,
+    "idle_inner_mean_us": 7.741
+   }
+  ],
+  "n2q_inst_mean": 428.0,
+  "n2q_inst_min": 428,
+  "n2q_inst_max": 428,
+  "total_us_inst_mean": 18.036
+ },
+ {
+  "name": "d: veletlen sorrend 22",
+  "cfg": {
+   "order": [
+    "rand",
+    22
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 22.268,
+   "idle_inner_mean_us": 10.939333333333332,
+   "idle_inner_max_us": 14.068000000000001,
+   "idle_inner_max_qubit": 72,
+   "idle_total_mean_us": 12.367333333333335,
+   "idle_total_max_us": 14.068000000000001,
+   "idle_total_max_qubit": 72,
+   "per_qubit_inner_us": {
+    "51": 10.24,
+    "52": 10.284,
+    "53": 10.904,
+    "54": 12.376,
+    "55": 10.604,
+    "59": 7.672,
+    "75": 9.036,
+    "74": 9.032,
+    "73": 12.544,
+    "72": 14.068,
+    "71": 13.44,
+    "58": 11.072
+   },
+   "per_qubit_total_us": {
+    "51": 11.036,
+    "52": 10.816,
+    "53": 11.436,
+    "54": 13.172,
+    "55": 13.1,
+    "59": 12.696,
+    "75": 12.4,
+    "74": 12.132,
+    "73": 12.776,
+    "72": 14.068,
+    "71": 13.44,
+    "58": 11.336
+   },
+   "cz": 443,
+   "rzz": 0,
+   "sx": 975,
+   "rz": 545,
+   "depth": 568,
+   "depth_2q": 189,
+   "best_seed": 5,
+   "n2q_all_seeds": [
+    443,
+    451,
+    459,
+    463,
+    449,
+    443,
+    459,
+    447,
+    445,
+    451
+   ],
+   "n2q": 443,
+   "n2q_mean": 451.0
+  },
+  "main_no_measure_us": 19.988000000000003,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 443,
+    "total_us": 22.268,
+    "idle_inner_mean_us": 10.939333333333332
+   }
+  ],
+  "n2q_inst_mean": 443.0,
+  "n2q_inst_min": 443,
+  "n2q_inst_max": 443,
+  "total_us_inst_mean": 22.268
+ },
+ {
+  "name": "d: veletlen sorrend 23",
+  "cfg": {
+   "order": [
+    "rand",
+    23
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 18.932000000000002,
+   "idle_inner_mean_us": 8.209,
+   "idle_inner_max_us": 9.856,
+   "idle_inner_max_qubit": 59,
+   "idle_total_mean_us": 9.198000000000002,
+   "idle_total_max_us": 11.584000000000001,
+   "idle_total_max_qubit": 59,
+   "per_qubit_inner_us": {
+    "51": 7.4,
+    "52": 7.876,
+    "53": 9.14,
+    "54": 9.336,
+    "55": 8.724,
+    "59": 9.856,
+    "75": 8.48,
+    "74": 7.484,
+    "73": 8.428,
+    "72": 8.364,
+    "71": 7.352,
+    "58": 6.068
+   },
+   "per_qubit_total_us": {
+    "51": 7.664,
+    "52": 7.876,
+    "53": 9.14,
+    "54": 9.6,
+    "55": 10.188,
+    "59": 11.584,
+    "75": 11.376,
+    "74": 10.08,
+    "73": 9.224,
+    "72": 8.896,
+    "71": 7.884,
+    "58": 6.864
+   },
+   "cz": 429,
+   "rzz": 0,
+   "sx": 972,
+   "rz": 575,
+   "depth": 473,
+   "depth_2q": 155,
+   "best_seed": 0,
+   "n2q_all_seeds": [
+    429,
+    433,
+    437,
+    434,
+    455,
+    446,
+    450,
+    452,
+    455,
+    435
+   ],
+   "n2q": 429,
+   "n2q_mean": 442.6
+  },
+  "main_no_measure_us": 16.652,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 429,
+    "total_us": 18.932000000000002,
+    "idle_inner_mean_us": 8.209
+   }
+  ],
+  "n2q_inst_mean": 429.0,
+  "n2q_inst_min": 429,
+  "n2q_inst_max": 429,
+  "total_us_inst_mean": 18.932000000000002
+ },
+ {
+  "name": "d: veletlen sorrend 24",
+  "cfg": {
+   "order": [
+    "rand",
+    24
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 18.7,
+   "idle_inner_mean_us": 8.393666666666666,
+   "idle_inner_max_us": 9.536,
+   "idle_inner_max_qubit": 55,
+   "idle_total_mean_us": 9.048666666666668,
+   "idle_total_max_us": 10.664,
+   "idle_total_max_qubit": 55,
+   "per_qubit_inner_us": {
+    "51": 7.644,
+    "52": 8.516,
+    "53": 9.072,
+    "54": 9.176,
+    "55": 9.536,
+    "59": 8.532,
+    "75": 7.472,
+    "74": 8.032,
+    "73": 7.208,
+    "72": 7.704,
+    "71": 9.08,
+    "58": 8.752
+   },
+   "per_qubit_total_us": {
+    "51": 8.508,
+    "52": 9.112,
+    "53": 9.668,
+    "54": 10.004,
+    "55": 10.664,
+    "59": 9.924,
+    "75": 8.868,
+    "74": 8.564,
+    "73": 7.44,
+    "72": 7.704,
+    "71": 9.08,
+    "58": 9.048
+   },
+   "cz": 425,
+   "rzz": 0,
+   "sx": 958,
+   "rz": 561,
+   "depth": 462,
+   "depth_2q": 153,
+   "best_seed": 5,
+   "n2q_all_seeds": [
+    433,
+    448,
+    441,
+    434,
+    445,
+    425,
+    438,
+    437,
+    428,
+    439
+   ],
+   "n2q": 425,
+   "n2q_mean": 436.8
+  },
+  "main_no_measure_us": 16.42,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 425,
+    "total_us": 18.7,
+    "idle_inner_mean_us": 8.393666666666666
+   }
+  ],
+  "n2q_inst_mean": 425.0,
+  "n2q_inst_min": 425,
+  "n2q_inst_max": 425,
+  "total_us_inst_mean": 18.7
+ },
+ {
+  "name": "d: veletlen sorrend 25",
+  "cfg": {
+   "order": [
+    "rand",
+    25
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 20.668000000000003,
+   "idle_inner_mean_us": 9.736666666666666,
+   "idle_inner_max_us": 11.22,
+   "idle_inner_max_qubit": 58,
+   "idle_total_mean_us": 10.661333333333333,
+   "idle_total_max_us": 12.352000000000002,
+   "idle_total_max_qubit": 59,
+   "per_qubit_inner_us": {
+    "51": 10.616,
+    "52": 9.608,
+    "53": 9.676,
+    "54": 9.472,
+    "55": 8.332,
+    "59": 9.524,
+    "75": 10.128,
+    "74": 8.64,
+    "73": 9.74,
+    "72": 9.876,
+    "71": 10.008,
+    "58": 11.22
+   },
+   "per_qubit_total_us": {
+    "51": 11.316,
+    "52": 10.044,
+    "53": 10.112,
+    "54": 10.172,
+    "55": 10.896,
+    "59": 12.352,
+    "75": 11.728,
+    "74": 9.976,
+    "73": 9.972,
+    "72": 9.876,
+    "71": 10.008,
+    "58": 11.484
+   },
+   "cz": 446,
+   "rzz": 0,
+   "sx": 1002,
+   "rz": 550,
+   "depth": 500,
+   "depth_2q": 173,
+   "best_seed": 0,
+   "n2q_all_seeds": [
+    446,
+    448,
+    460,
+    454,
+    458,
+    450,
+    448,
+    456,
+    458,
+    458
+   ],
+   "n2q": 446,
+   "n2q_mean": 453.6
+  },
+  "main_no_measure_us": 18.388,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 446,
+    "total_us": 20.668000000000003,
+    "idle_inner_mean_us": 9.736666666666666
+   }
+  ],
+  "n2q_inst_mean": 446.0,
+  "n2q_inst_min": 446,
+  "n2q_inst_max": 446,
+  "total_us_inst_mean": 20.668000000000003
+ },
+ {
+  "name": "d: veletlen sorrend 26",
+  "cfg": {
+   "order": [
+    "rand",
+    26
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 17.012000000000004,
+   "idle_inner_mean_us": 6.697000000000002,
+   "idle_inner_max_us": 7.6080000000000005,
+   "idle_inner_max_qubit": 72,
+   "idle_total_mean_us": 7.352,
+   "idle_total_max_us": 8.108,
+   "idle_total_max_qubit": 54,
+   "per_qubit_inner_us": {
+    "51": 6.668,
+    "52": 6.416,
+    "53": 7.072,
+    "54": 7.28,
+    "55": 6.888,
+    "59": 6.024,
+    "75": 5.82,
+    "74": 5.912,
+    "73": 6.34,
+    "72": 7.608,
+    "71": 7.284,
+    "58": 7.052
+   },
+   "per_qubit_total_us": {
+    "51": 7.532,
+    "52": 7.012,
+    "53": 7.668,
+    "54": 8.108,
+    "55": 8.016,
+    "59": 7.416,
+    "75": 7.216,
+    "74": 6.444,
+    "73": 6.572,
+    "72": 7.608,
+    "71": 7.284,
+    "58": 7.348
+   },
+   "cz": 426,
+   "rzz": 0,
+   "sx": 957,
+   "rz": 591,
+   "depth": 414,
+   "depth_2q": 139,
+   "best_seed": 4,
+   "n2q_all_seeds": [
+    447,
+    445,
+    458,
+    439,
+    426,
+    451,
+    454,
+    452,
+    436,
+    464
+   ],
+   "n2q": 426,
+   "n2q_mean": 447.2
+  },
+  "main_no_measure_us": 14.732000000000001,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 426,
+    "total_us": 17.012000000000004,
+    "idle_inner_mean_us": 6.697000000000002
+   }
+  ],
+  "n2q_inst_mean": 426.0,
+  "n2q_inst_min": 426,
+  "n2q_inst_max": 426,
+  "total_us_inst_mean": 17.012000000000004
+ },
+ {
+  "name": "d: veletlen sorrend 27",
+  "cfg": {
+   "order": [
+    "rand",
+    27
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 20.756000000000004,
+   "idle_inner_mean_us": 10.114666666666666,
+   "idle_inner_max_us": 11.556000000000001,
+   "idle_inner_max_qubit": 72,
+   "idle_total_mean_us": 10.914666666666669,
+   "idle_total_max_us": 12.98,
+   "idle_total_max_qubit": 75,
+   "per_qubit_inner_us": {
+    "51": 9.704,
+    "52": 10.12,
+    "53": 10.116,
+    "54": 9.328,
+    "55": 8.74,
+    "59": 10.824,
+    "75": 10.516,
+    "74": 10.296,
+    "73": 11.156,
+    "72": 11.556,
+    "71": 10.46,
+    "58": 8.56
+   },
+   "per_qubit_total_us": {
+    "51": 10.504,
+    "52": 10.656,
+    "53": 10.652,
+    "54": 10.096,
+    "55": 9.808,
+    "59": 12.156,
+    "75": 12.98,
+    "74": 11.896,
+    "73": 11.388,
+    "72": 11.556,
+    "71": 10.46,
+    "58": 8.824
+   },
+   "cz": 434,
+   "rzz": 0,
+   "sx": 991,
+   "rz": 585,
+   "depth": 534,
+   "depth_2q": 172,
+   "best_seed": 1,
+   "n2q_all_seeds": [
+    444,
+    434,
+    450,
+    450,
+    449,
+    444,
+    440,
+    443,
+    444,
+    441
+   ],
+   "n2q": 434,
+   "n2q_mean": 443.9
+  },
+  "main_no_measure_us": 18.476,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 434,
+    "total_us": 20.756000000000004,
+    "idle_inner_mean_us": 10.114666666666666
+   }
+  ],
+  "n2q_inst_mean": 434.0,
+  "n2q_inst_min": 434,
+  "n2q_inst_max": 434,
+  "total_us_inst_mean": 20.756000000000004
+ },
+ {
+  "name": "d: veletlen sorrend 28",
+  "cfg": {
+   "order": [
+    "rand",
+    28
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 20.728,
+   "idle_inner_mean_us": 10.113333333333335,
+   "idle_inner_max_us": 12.816,
+   "idle_inner_max_qubit": 71,
+   "idle_total_mean_us": 11.126,
+   "idle_total_max_us": 12.816,
+   "idle_total_max_qubit": 71,
+   "per_qubit_inner_us": {
+    "51": 10.164,
+    "52": 10.052,
+    "53": 10.628,
+    "54": 9.336,
+    "55": 8.18,
+    "59": 7.32,
+    "75": 8.956,
+    "74": 9.408,
+    "73": 10.652,
+    "72": 11.9,
+    "71": 12.816,
+    "58": 11.948
+   },
+   "per_qubit_total_us": {
+    "51": 10.892,
+    "52": 10.516,
+    "53": 11.092,
+    "54": 10.064,
+    "55": 10.808,
+    "59": 10.812,
+    "75": 10.648,
+    "74": 10.836,
+    "73": 10.916,
+    "72": 11.9,
+    "71": 12.816,
+    "58": 12.212
+   },
+   "cz": 423,
+   "rzz": 0,
+   "sx": 948,
+   "rz": 554,
+   "depth": 533,
+   "depth_2q": 172,
+   "best_seed": 1,
+   "n2q_all_seeds": [
+    445,
+    423,
+    442,
+    444,
+    437,
+    440,
+    445,
+    430,
+    443,
+    441
+   ],
+   "n2q": 423,
+   "n2q_mean": 439.0
+  },
+  "main_no_measure_us": 18.448,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 423,
+    "total_us": 20.728,
+    "idle_inner_mean_us": 10.113333333333335
+   }
+  ],
+  "n2q_inst_mean": 423.0,
+  "n2q_inst_min": 423,
+  "n2q_inst_max": 423,
+  "total_us_inst_mean": 20.728
+ },
+ {
+  "name": "d: veletlen sorrend 29",
+  "cfg": {
+   "order": [
+    "rand",
+    29
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 20.1,
+   "idle_inner_mean_us": 9.143666666666668,
+   "idle_inner_max_us": 10.976,
+   "idle_inner_max_qubit": 54,
+   "idle_total_mean_us": 10.351333333333335,
+   "idle_total_max_us": 11.556000000000001,
+   "idle_total_max_qubit": 55,
+   "per_qubit_inner_us": {
+    "51": 8.628,
+    "52": 10.044,
+    "53": 10.844,
+    "54": 10.976,
+    "55": 10.02,
+    "59": 9.264,
+    "75": 6.904,
+    "74": 6.696,
+    "73": 8.18,
+    "72": 9.62,
+    "71": 9.56,
+    "58": 8.988
+   },
+   "per_qubit_total_us": {
+    "51": 9.46,
+    "52": 10.044,
+    "53": 10.844,
+    "54": 11.208,
+    "55": 11.556,
+    "59": 11.064,
+    "75": 10.4,
+    "74": 9.928,
+    "73": 9.48,
+    "72": 10.22,
+    "71": 10.16,
+    "58": 9.852
+   },
+   "cz": 431,
+   "rzz": 0,
+   "sx": 969,
+   "rz": 572,
+   "depth": 514,
+   "depth_2q": 168,
+   "best_seed": 6,
+   "n2q_all_seeds": [
+    455,
+    449,
+    434,
+    449,
+    458,
+    447,
+    431,
+    451,
+    462,
+    447
+   ],
+   "n2q": 431,
+   "n2q_mean": 448.3
+  },
+  "main_no_measure_us": 17.820000000000004,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 431,
+    "total_us": 20.1,
+    "idle_inner_mean_us": 9.143666666666668
+   }
+  ],
+  "n2q_inst_mean": 431.0,
+  "n2q_inst_min": 431,
+  "n2q_inst_max": 431,
+  "total_us_inst_mean": 20.1
+ },
+ {
+  "name": "d: veletlen sorrend 30",
+  "cfg": {
+   "order": [
+    "rand",
+    30
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 20.732,
+   "idle_inner_mean_us": 9.806666666666667,
+   "idle_inner_max_us": 12.028,
+   "idle_inner_max_qubit": 73,
+   "idle_total_mean_us": 10.727333333333334,
+   "idle_total_max_us": 13.028,
+   "idle_total_max_qubit": 75,
+   "per_qubit_inner_us": {
+    "51": 8.188,
+    "52": 8.444,
+    "53": 9.612,
+    "54": 9.156,
+    "55": 8.372,
+    "59": 9.68,
+    "75": 11.3,
+    "74": 11.052,
+    "73": 12.028,
+    "72": 11.692,
+    "71": 9.976,
+    "58": 8.18
+   },
+   "per_qubit_total_us": {
+    "51": 8.952,
+    "52": 8.944,
+    "53": 10.112,
+    "54": 9.92,
+    "55": 10.372,
+    "59": 11.944,
+    "75": 13.028,
+    "74": 12.516,
+    "73": 12.26,
+    "72": 11.692,
+    "71": 9.976,
+    "58": 9.012
+   },
+   "cz": 447,
+   "rzz": 0,
+   "sx": 997,
+   "rz": 558,
+   "depth": 526,
+   "depth_2q": 173,
+   "best_seed": 7,
+   "n2q_all_seeds": [
+    453,
+    466,
+    469,
+    458,
+    474,
+    464,
+    465,
+    447,
+    460,
+    457
+   ],
+   "n2q": 447,
+   "n2q_mean": 461.3
+  },
+  "main_no_measure_us": 18.452,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 447,
+    "total_us": 20.732,
+    "idle_inner_mean_us": 9.806666666666667
+   }
+  ],
+  "n2q_inst_mean": 447.0,
+  "n2q_inst_min": 447,
+  "n2q_inst_max": 447,
+  "total_us_inst_mean": 20.732
+ },
+ {
+  "name": "d: veletlen sorrend 31",
+  "cfg": {
+   "order": [
+    "rand",
+    31
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 19.272000000000002,
+   "idle_inner_mean_us": 9.013333333333334,
+   "idle_inner_max_us": 9.976,
+   "idle_inner_max_qubit": 55,
+   "idle_total_mean_us": 9.671333333333335,
+   "idle_total_max_us": 11.104000000000001,
+   "idle_total_max_qubit": 55,
+   "per_qubit_inner_us": {
+    "51": 8.16,
+    "52": 8.896,
+    "53": 8.644,
+    "54": 9.844,
+    "55": 9.976,
+    "59": 9.18,
+    "75": 9.256,
+    "74": 8.804,
+    "73": 8.248,
+    "72": 9.568,
+    "71": 9.34,
+    "58": 8.244
+   },
+   "per_qubit_total_us": {
+    "51": 9.456,
+    "52": 9.36,
+    "53": 9.108,
+    "54": 10.54,
+    "55": 11.104,
+    "59": 10.572,
+    "75": 10.652,
+    "74": 9.336,
+    "73": 8.48,
+    "72": 9.568,
+    "71": 9.34,
+    "58": 8.54
+   },
+   "cz": 425,
+   "rzz": 0,
+   "sx": 939,
+   "rz": 547,
+   "depth": 465,
+   "depth_2q": 161,
+   "best_seed": 1,
+   "n2q_all_seeds": [
+    446,
+    425,
+    425,
+    443,
+    454,
+    451,
+    428,
+    432,
+    441,
+    456
+   ],
+   "n2q": 425,
+   "n2q_mean": 440.1
+  },
+  "main_no_measure_us": 16.992,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 425,
+    "total_us": 19.272000000000002,
+    "idle_inner_mean_us": 9.013333333333334
+   }
+  ],
+  "n2q_inst_mean": 425.0,
+  "n2q_inst_min": 425,
+  "n2q_inst_max": 425,
+  "total_us_inst_mean": 19.272000000000002
+ },
+ {
+  "name": "d: veletlen sorrend 32",
+  "cfg": {
+   "order": [
+    "rand",
+    32
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 17.908,
+   "idle_inner_mean_us": 7.925333333333335,
+   "idle_inner_max_us": 9.396,
+   "idle_inner_max_qubit": 51,
+   "idle_total_mean_us": 8.545333333333334,
+   "idle_total_max_us": 10.092,
+   "idle_total_max_qubit": 58,
+   "per_qubit_inner_us": {
+    "51": 9.396,
+    "52": 7.916,
+    "53": 7.72,
+    "54": 7.316,
+    "55": 7.448,
+    "59": 8.1,
+    "75": 7.256,
+    "74": 6.304,
+    "73": 7.32,
+    "72": 8.48,
+    "71": 8.552,
+    "58": 9.296
+   },
+   "per_qubit_total_us": {
+    "51": 9.66,
+    "52": 7.916,
+    "53": 7.72,
+    "54": 7.548,
+    "55": 7.98,
+    "59": 9.496,
+    "75": 8.584,
+    "74": 7.368,
+    "73": 8.084,
+    "72": 9.012,
+    "71": 9.084,
+    "58": 10.092
+   },
+   "cz": 408,
+   "rzz": 0,
+   "sx": 922,
+   "rz": 538,
+   "depth": 439,
+   "depth_2q": 147,
+   "best_seed": 5,
+   "n2q_all_seeds": [
+    416,
+    429,
+    421,
+    414,
+    427,
+    408,
+    419,
+    415,
+    426,
+    410
+   ],
+   "n2q": 408,
+   "n2q_mean": 418.5
+  },
+  "main_no_measure_us": 15.628,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 408,
+    "total_us": 17.908,
+    "idle_inner_mean_us": 7.925333333333335
+   }
+  ],
+  "n2q_inst_mean": 408.0,
+  "n2q_inst_min": 408,
+  "n2q_inst_max": 408,
+  "total_us_inst_mean": 17.908
+ },
+ {
+  "name": "d: veletlen sorrend 33",
+  "cfg": {
+   "order": [
+    "rand",
+    33
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 19.076,
+   "idle_inner_mean_us": 8.620000000000001,
+   "idle_inner_max_us": 9.944,
+   "idle_inner_max_qubit": 72,
+   "idle_total_mean_us": 9.449333333333334,
+   "idle_total_max_us": 11.724,
+   "idle_total_max_qubit": 75,
+   "per_qubit_inner_us": {
+    "51": 8.288,
+    "52": 8.244,
+    "53": 8.372,
+    "54": 8.148,
+    "55": 7.952,
+    "59": 8.652,
+    "75": 9.46,
+    "74": 8.932,
+    "73": 9.556,
+    "72": 9.944,
+    "71": 8.744,
+    "58": 7.148
+   },
+   "per_qubit_total_us": {
+    "51": 8.584,
+    "52": 8.276,
+    "53": 8.404,
+    "54": 8.948,
+    "55": 9.852,
+    "59": 10.816,
+    "75": 11.724,
+    "74": 10.932,
+    "73": 9.788,
+    "72": 9.944,
+    "71": 8.744,
+    "58": 7.38
+   },
+   "cz": 424,
+   "rzz": 0,
+   "sx": 953,
+   "rz": 546,
+   "depth": 466,
+   "depth_2q": 159,
+   "best_seed": 4,
+   "n2q_all_seeds": [
+    461,
+    432,
+    448,
+    461,
+    424,
+    443,
+    454,
+    430,
+    447,
+    430
+   ],
+   "n2q": 424,
+   "n2q_mean": 443.0
+  },
+  "main_no_measure_us": 16.796,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 424,
+    "total_us": 19.076,
+    "idle_inner_mean_us": 8.620000000000001
+   }
+  ],
+  "n2q_inst_mean": 424.0,
+  "n2q_inst_min": 424,
+  "n2q_inst_max": 424,
+  "total_us_inst_mean": 19.076
+ },
+ {
+  "name": "d: veletlen sorrend 34",
+  "cfg": {
+   "order": [
+    "rand",
+    34
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 16.964000000000002,
+   "idle_inner_mean_us": 6.734666666666667,
+   "idle_inner_max_us": 8.088000000000001,
+   "idle_inner_max_qubit": 53,
+   "idle_total_mean_us": 7.2700000000000005,
+   "idle_total_max_us": 8.408,
+   "idle_total_max_qubit": 55,
+   "per_qubit_inner_us": {
+    "51": 5.412,
+    "52": 7.128,
+    "53": 8.088,
+    "54": 7.9,
+    "55": 7.28,
+    "59": 6.944,
+    "75": 6.572,
+    "74": 7.272,
+    "73": 6.992,
+    "72": 6.464,
+    "71": 5.464,
+    "58": 5.3
+   },
+   "per_qubit_total_us": {
+    "51": 6.34,
+    "52": 7.224,
+    "53": 8.184,
+    "54": 8.228,
+    "55": 8.408,
+    "59": 8.336,
+    "75": 7.968,
+    "74": 7.804,
+    "73": 7.224,
+    "72": 6.464,
+    "71": 5.464,
+    "58": 5.596
+   },
+   "cz": 425,
+   "rzz": 0,
+   "sx": 974,
+   "rz": 630,
+   "depth": 434,
+   "depth_2q": 136,
+   "best_seed": 7,
+   "n2q_all_seeds": [
+    439,
+    464,
+    456,
+    462,
+    453,
+    449,
+    461,
+    425,
+    442,
+    454
+   ],
+   "n2q": 425,
+   "n2q_mean": 450.5
+  },
+  "main_no_measure_us": 14.684000000000001,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 425,
+    "total_us": 16.964000000000002,
+    "idle_inner_mean_us": 6.734666666666667
+   }
+  ],
+  "n2q_inst_mean": 425.0,
+  "n2q_inst_min": 425,
+  "n2q_inst_max": 425,
+  "total_us_inst_mean": 16.964000000000002
+ },
+ {
+  "name": "d: veletlen sorrend 35",
+  "cfg": {
+   "order": [
+    "rand",
+    35
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 21.932000000000002,
+   "idle_inner_mean_us": 11.101666666666667,
+   "idle_inner_max_us": 13.180000000000001,
+   "idle_inner_max_qubit": 53,
+   "idle_total_mean_us": 12.104666666666668,
+   "idle_total_max_us": 14.044000000000002,
+   "idle_total_max_qubit": 53,
+   "per_qubit_inner_us": {
+    "51": 10.572,
+    "52": 11.504,
+    "53": 13.18,
+    "54": 11.404,
+    "55": 9.984,
+    "59": 10.892,
+    "75": 10.404,
+    "74": 9.912,
+    "73": 12.048,
+    "72": 11.888,
+    "71": 10.732,
+    "58": 10.7
+   },
+   "per_qubit_total_us": {
+    "51": 11.7,
+    "52": 12.368,
+    "53": 14.044,
+    "54": 12.8,
+    "55": 11.68,
+    "59": 12.852,
+    "75": 12.368,
+    "74": 11.012,
+    "73": 12.28,
+    "72": 11.888,
+    "71": 10.732,
+    "58": 11.532
+   },
+   "cz": 437,
+   "rzz": 0,
+   "sx": 973,
+   "rz": 536,
+   "depth": 540,
+   "depth_2q": 185,
+   "best_seed": 5,
+   "n2q_all_seeds": [
+    439,
+    441,
+    439,
+    452,
+    437,
+    437,
+    441,
+    441,
+    445,
+    443
+   ],
+   "n2q": 437,
+   "n2q_mean": 441.5
+  },
+  "main_no_measure_us": 19.652,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 437,
+    "total_us": 21.932000000000002,
+    "idle_inner_mean_us": 11.101666666666667
+   }
+  ],
+  "n2q_inst_mean": 437.0,
+  "n2q_inst_min": 437,
+  "n2q_inst_max": 437,
+  "total_us_inst_mean": 21.932000000000002
+ },
+ {
+  "name": "d: veletlen sorrend 36",
+  "cfg": {
+   "order": [
+    "rand",
+    36
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 17.176,
+   "idle_inner_mean_us": 6.850333333333334,
+   "idle_inner_max_us": 7.724000000000001,
+   "idle_inner_max_qubit": 53,
+   "idle_total_mean_us": 7.522666666666669,
+   "idle_total_max_us": 8.020000000000001,
+   "idle_total_max_qubit": 51,
+   "per_qubit_inner_us": {
+    "51": 7.152,
+    "52": 7.448,
+    "53": 7.724,
+    "54": 7.248,
+    "55": 6.732,
+    "59": 6.644,
+    "75": 6.204,
+    "74": 6.82,
+    "73": 6.484,
+    "72": 6.716,
+    "71": 6.184,
+    "58": 6.848
+   },
+   "per_qubit_total_us": {
+    "51": 8.02,
+    "52": 7.448,
+    "53": 7.724,
+    "54": 7.48,
+    "55": 7.264,
+    "59": 7.44,
+    "75": 7.636,
+    "74": 7.988,
+    "73": 7.352,
+    "72": 7.352,
+    "71": 6.82,
+    "58": 7.748
+   },
+   "cz": 428,
+   "rzz": 0,
+   "sx": 946,
+   "rz": 570,
+   "depth": 425,
+   "depth_2q": 140,
+   "best_seed": 8,
+   "n2q_all_seeds": [
+    450,
+    453,
+    447,
+    444,
+    456,
+    458,
+    430,
+    445,
+    428,
+    457
+   ],
+   "n2q": 428,
+   "n2q_mean": 446.8
+  },
+  "main_no_measure_us": 14.896,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 428,
+    "total_us": 17.176,
+    "idle_inner_mean_us": 6.850333333333334
+   }
+  ],
+  "n2q_inst_mean": 428.0,
+  "n2q_inst_min": 428,
+  "n2q_inst_max": 428,
+  "total_us_inst_mean": 17.176
+ },
+ {
+  "name": "d: veletlen sorrend 37",
+  "cfg": {
+   "order": [
+    "rand",
+    37
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 16.928,
+   "idle_inner_mean_us": 6.476333333333334,
+   "idle_inner_max_us": 7.652000000000001,
+   "idle_inner_max_qubit": 58,
+   "idle_total_mean_us": 7.120666666666666,
+   "idle_total_max_us": 7.916,
+   "idle_total_max_qubit": 58,
+   "per_qubit_inner_us": {
+    "51": 6.784,
+    "52": 6.892,
+    "53": 5.6,
+    "54": 4.916,
+    "55": 5.812,
+    "59": 6.296,
+    "75": 6.36,
+    "74": 6.364,
+    "73": 6.336,
+    "72": 7.264,
+    "71": 7.44,
+    "58": 7.652
+   },
+   "per_qubit_total_us": {
+    "51": 7.712,
+    "52": 7.456,
+    "53": 6.164,
+    "54": 5.712,
+    "55": 6.908,
+    "59": 7.656,
+    "75": 7.756,
+    "74": 6.896,
+    "73": 6.568,
+    "72": 7.264,
+    "71": 7.44,
+    "58": 7.916
+   },
+   "cz": 431,
+   "rzz": 0,
+   "sx": 991,
+   "rz": 598,
+   "depth": 437,
+   "depth_2q": 136,
+   "best_seed": 2,
+   "n2q_all_seeds": [
+    435,
+    442,
+    431,
+    441,
+    445,
+    446,
+    458,
+    435,
+    451,
+    436
+   ],
+   "n2q": 431,
+   "n2q_mean": 442.0
+  },
+  "main_no_measure_us": 14.648000000000001,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 431,
+    "total_us": 16.928,
+    "idle_inner_mean_us": 6.476333333333334
+   }
+  ],
+  "n2q_inst_mean": 431.0,
+  "n2q_inst_min": 431,
+  "n2q_inst_max": 431,
+  "total_us_inst_mean": 16.928
+ },
+ {
+  "name": "d: veletlen sorrend 38",
+  "cfg": {
+   "order": [
+    "rand",
+    38
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 22.46,
+   "idle_inner_mean_us": 11.302666666666667,
+   "idle_inner_max_us": 13.028,
+   "idle_inner_max_qubit": 53,
+   "idle_total_mean_us": 12.707333333333333,
+   "idle_total_max_us": 13.568000000000001,
+   "idle_total_max_qubit": 51,
+   "per_qubit_inner_us": {
+    "51": 12.736,
+    "52": 12.944,
+    "53": 13.028,
+    "54": 12.672,
+    "55": 10.836,
+    "59": 11.252,
+    "75": 8.224,
+    "74": 8.416,
+    "73": 10.264,
+    "72": 11.664,
+    "71": 11.7,
+    "58": 11.896
+   },
+   "per_qubit_total_us": {
+    "51": 13.568,
+    "52": 12.944,
+    "53": 13.028,
+    "54": 12.904,
+    "55": 12.804,
+    "59": 13.484,
+    "75": 12.788,
+    "74": 12.08,
+    "73": 11.564,
+    "72": 12.264,
+    "71": 12.3,
+    "58": 12.76
+   },
+   "cz": 433,
+   "rzz": 0,
+   "sx": 962,
+   "rz": 537,
+   "depth": 549,
+   "depth_2q": 189,
+   "best_seed": 5,
+   "n2q_all_seeds": [
+    447,
+    452,
+    450,
+    436,
+    453,
+    433,
+    457,
+    446,
+    455,
+    453
+   ],
+   "n2q": 433,
+   "n2q_mean": 448.2
+  },
+  "main_no_measure_us": 20.18,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 433,
+    "total_us": 22.46,
+    "idle_inner_mean_us": 11.302666666666667
+   }
+  ],
+  "n2q_inst_mean": 433.0,
+  "n2q_inst_min": 433,
+  "n2q_inst_max": 433,
+  "total_us_inst_mean": 22.46
+ },
+ {
+  "name": "d: veletlen sorrend 39",
+  "cfg": {
+   "order": [
+    "rand",
+    39
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 17.736,
+   "idle_inner_mean_us": 7.442000000000001,
+   "idle_inner_max_us": 9.352000000000002,
+   "idle_inner_max_qubit": 52,
+   "idle_total_mean_us": 8.328,
+   "idle_total_max_us": 9.352000000000002,
+   "idle_total_max_qubit": 52,
+   "per_qubit_inner_us": {
+    "51": 8.236,
+    "52": 9.352,
+    "53": 8.764,
+    "54": 7.452,
+    "55": 6.68,
+    "59": 6.2,
+    "75": 7.048,
+    "74": 6.896,
+    "73": 6.412,
+    "72": 7.98,
+    "71": 7.876,
+    "58": 6.408
+   },
+   "per_qubit_total_us": {
+    "51": 8.5,
+    "52": 9.352,
+    "53": 8.764,
+    "54": 7.684,
+    "55": 7.212,
+    "59": 6.996,
+    "75": 8.908,
+    "74": 8.492,
+    "73": 7.708,
+    "72": 9.044,
+    "71": 8.94,
+    "58": 8.336
+   },
+   "cz": 412,
+   "rzz": 0,
+   "sx": 922,
+   "rz": 581,
+   "depth": 451,
+   "depth_2q": 144,
+   "best_seed": 1,
+   "n2q_all_seeds": [
+    426,
+    412,
+    431,
+    444,
+    429,
+    442,
+    443,
+    441,
+    426,
+    437
+   ],
+   "n2q": 412,
+   "n2q_mean": 433.1
+  },
+  "main_no_measure_us": 15.456000000000003,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 412,
+    "total_us": 17.736,
+    "idle_inner_mean_us": 7.442000000000001
+   }
+  ],
+  "n2q_inst_mean": 412.0,
+  "n2q_inst_min": 412,
+  "n2q_inst_max": 412,
+  "total_us_inst_mean": 17.736
+ },
+ {
+  "name": "d: veletlen sorrend 40",
+  "cfg": {
+   "order": [
+    "rand",
+    40
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 19.596,
+   "idle_inner_mean_us": 9.675333333333333,
+   "idle_inner_max_us": 11.58,
+   "idle_inner_max_qubit": 58,
+   "idle_total_mean_us": 10.034666666666666,
+   "idle_total_max_us": 11.876000000000001,
+   "idle_total_max_qubit": 58,
+   "per_qubit_inner_us": {
+    "51": 10.936,
+    "52": 9.832,
+    "53": 9.64,
+    "54": 8.604,
+    "55": 8.6,
+    "59": 9.18,
+    "75": 9.016,
+    "74": 8.76,
+    "73": 9.544,
+    "72": 9.684,
+    "71": 10.728,
+    "58": 11.58
+   },
+   "per_qubit_total_us": {
+    "51": 11.232,
+    "52": 9.832,
+    "53": 9.64,
+    "54": 8.836,
+    "55": 9.132,
+    "59": 10.576,
+    "75": 9.812,
+    "74": 9.292,
+    "73": 9.776,
+    "72": 9.684,
+    "71": 10.728,
+    "58": 11.876
+   },
+   "cz": 422,
+   "rzz": 0,
+   "sx": 937,
+   "rz": 552,
+   "depth": 488,
+   "depth_2q": 161,
+   "best_seed": 4,
+   "n2q_all_seeds": [
+    446,
+    442,
+    436,
+    440,
+    422,
+    431,
+    448,
+    435,
+    434,
+    426
+   ],
+   "n2q": 422,
+   "n2q_mean": 436.0
+  },
+  "main_no_measure_us": 17.316000000000003,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 422,
+    "total_us": 19.596,
+    "idle_inner_mean_us": 9.675333333333333
+   }
+  ],
+  "n2q_inst_mean": 422.0,
+  "n2q_inst_min": 422,
+  "n2q_inst_max": 422,
+  "total_us_inst_mean": 19.596
+ },
+ {
+  "name": "d: veletlen sorrend 41",
+  "cfg": {
+   "order": [
+    "rand",
+    41
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 17.012000000000004,
+   "idle_inner_mean_us": 6.663999999999999,
+   "idle_inner_max_us": 8.06,
+   "idle_inner_max_qubit": 54,
+   "idle_total_mean_us": 7.3,
+   "idle_total_max_us": 8.392,
+   "idle_total_max_qubit": 54,
+   "per_qubit_inner_us": {
+    "51": 6.668,
+    "52": 6.848,
+    "53": 7.98,
+    "54": 8.06,
+    "55": 7.68,
+    "59": 7.148,
+    "75": 4.892,
+    "74": 5.024,
+    "73": 6.944,
+    "72": 6.616,
+    "71": 6.3,
+    "58": 5.808
+   },
+   "per_qubit_total_us": {
+    "51": 6.932,
+    "52": 6.848,
+    "53": 7.98,
+    "54": 8.392,
+    "55": 8.344,
+    "59": 8.076,
+    "75": 7.416,
+    "74": 7.284,
+    "73": 7.276,
+    "72": 6.648,
+    "71": 6.332,
+    "58": 6.072
+   },
+   "cz": 428,
+   "rzz": 0,
+   "sx": 968,
+   "rz": 591,
+   "depth": 419,
+   "depth_2q": 139,
+   "best_seed": 3,
+   "n2q_all_seeds": [
+    438,
+    444,
+    437,
+    428,
+    432,
+    440,
+    438,
+    432,
+    432,
+    434
+   ],
+   "n2q": 428,
+   "n2q_mean": 435.5
+  },
+  "main_no_measure_us": 14.732000000000001,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 428,
+    "total_us": 17.012000000000004,
+    "idle_inner_mean_us": 6.663999999999999
+   }
+  ],
+  "n2q_inst_mean": 428.0,
+  "n2q_inst_min": 428,
+  "n2q_inst_max": 428,
+  "total_us_inst_mean": 17.012000000000004
+ },
+ {
+  "name": "d: veletlen sorrend 42",
+  "cfg": {
+   "order": [
+    "rand",
+    42
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 21.292,
+   "idle_inner_mean_us": 10.131333333333334,
+   "idle_inner_max_us": 11.488000000000001,
+   "idle_inner_max_qubit": 52,
+   "idle_total_mean_us": 11.417333333333334,
+   "idle_total_max_us": 12.448,
+   "idle_total_max_qubit": 74,
+   "per_qubit_inner_us": {
+    "51": 10.02,
+    "52": 11.488,
+    "53": 11.192,
+    "54": 10.704,
+    "55": 10.432,
+    "59": 10.856,
+    "75": 9.9,
+    "74": 10.22,
+    "73": 9.536,
+    "72": 9.556,
+    "71": 8.848,
+    "58": 8.824
+   },
+   "per_qubit_total_us": {
+    "51": 10.852,
+    "52": 11.488,
+    "53": 11.192,
+    "54": 10.936,
+    "55": 11.532,
+    "59": 12.22,
+    "75": 12.392,
+    "74": 12.448,
+    "73": 11.464,
+    "72": 11.22,
+    "71": 10.512,
+    "58": 10.752
+   },
+   "cz": 436,
+   "rzz": 0,
+   "sx": 995,
+   "rz": 578,
+   "depth": 511,
+   "depth_2q": 177,
+   "best_seed": 8,
+   "n2q_all_seeds": [
+    457,
+    450,
+    458,
+    449,
+    446,
+    461,
+    451,
+    443,
+    436,
+    453
+   ],
+   "n2q": 436,
+   "n2q_mean": 450.4
+  },
+  "main_no_measure_us": 19.012,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 436,
+    "total_us": 21.292,
+    "idle_inner_mean_us": 10.131333333333334
+   }
+  ],
+  "n2q_inst_mean": 436.0,
+  "n2q_inst_min": 436,
+  "n2q_inst_max": 436,
+  "total_us_inst_mean": 21.292
+ },
+ {
+  "name": "d: veletlen sorrend 43",
+  "cfg": {
+   "order": [
+    "rand",
+    43
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 20.192000000000004,
+   "idle_inner_mean_us": 9.624333333333334,
+   "idle_inner_max_us": 11.668000000000001,
+   "idle_inner_max_qubit": 71,
+   "idle_total_mean_us": 10.458,
+   "idle_total_max_us": 12.748000000000001,
+   "idle_total_max_qubit": 58,
+   "per_qubit_inner_us": {
+    "51": 10.084,
+    "52": 10.256,
+    "53": 10.2,
+    "54": 9.336,
+    "55": 7.796,
+    "59": 8.244,
+    "75": 8.924,
+    "74": 8.56,
+    "73": 9.072,
+    "72": 10.1,
+    "71": 11.668,
+    "58": 11.252
+   },
+   "per_qubit_total_us": {
+    "51": 10.916,
+    "52": 10.256,
+    "53": 10.2,
+    "54": 9.568,
+    "55": 8.896,
+    "59": 10.208,
+    "75": 10.284,
+    "74": 9.656,
+    "73": 9.868,
+    "72": 10.664,
+    "71": 12.232,
+    "58": 12.748
+   },
+   "cz": 429,
+   "rzz": 0,
+   "sx": 972,
+   "rz": 543,
+   "depth": 504,
+   "depth_2q": 167,
+   "best_seed": 2,
+   "n2q_all_seeds": [
+    434,
+    436,
+    429,
+    430,
+    430,
+    434,
+    434,
+    436,
+    432,
+    434
+   ],
+   "n2q": 429,
+   "n2q_mean": 432.9
+  },
+  "main_no_measure_us": 17.912,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 429,
+    "total_us": 20.192000000000004,
+    "idle_inner_mean_us": 9.624333333333334
+   }
+  ],
+  "n2q_inst_mean": 429.0,
+  "n2q_inst_min": 429,
+  "n2q_inst_max": 429,
+  "total_us_inst_mean": 20.192000000000004
+ },
+ {
+  "name": "d: veletlen sorrend 44",
+  "cfg": {
+   "order": [
+    "rand",
+    44
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 19.96,
+   "idle_inner_mean_us": 9.679,
+   "idle_inner_max_us": 10.276000000000002,
+   "idle_inner_max_qubit": 58,
+   "idle_total_mean_us": 10.281333333333334,
+   "idle_total_max_us": 11.488000000000001,
+   "idle_total_max_qubit": 59,
+   "per_qubit_inner_us": {
+    "51": 9.06,
+    "52": 9.204,
+    "53": 9.168,
+    "54": 9.132,
+    "55": 9.792,
+    "59": 10.096,
+    "75": 10.064,
+    "74": 9.896,
+    "73": 10.104,
+    "72": 9.728,
+    "71": 9.628,
+    "58": 10.276
+   },
+   "per_qubit_total_us": {
+    "51": 9.924,
+    "52": 9.8,
+    "53": 9.764,
+    "54": 9.96,
+    "55": 10.92,
+    "59": 11.488,
+    "75": 10.86,
+    "74": 10.428,
+    "73": 10.336,
+    "72": 9.728,
+    "71": 9.628,
+    "58": 10.54
+   },
+   "cz": 426,
+   "rzz": 0,
+   "sx": 964,
+   "rz": 576,
+   "depth": 504,
+   "depth_2q": 165,
+   "best_seed": 8,
+   "n2q_all_seeds": [
+    443,
+    438,
+    439,
+    441,
+    437,
+    430,
+    446,
+    451,
+    426,
+    446
+   ],
+   "n2q": 426,
+   "n2q_mean": 439.7
+  },
+  "main_no_measure_us": 17.68,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 426,
+    "total_us": 19.96,
+    "idle_inner_mean_us": 9.679
+   }
+  ],
+  "n2q_inst_mean": 426.0,
+  "n2q_inst_min": 426,
+  "n2q_inst_max": 426,
+  "total_us_inst_mean": 19.96
+ },
+ {
+  "name": "d: veletlen sorrend 45",
+  "cfg": {
+   "order": [
+    "rand",
+    45
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 16.84,
+   "idle_inner_mean_us": 6.384666666666668,
+   "idle_inner_max_us": 8.280000000000001,
+   "idle_inner_max_qubit": 74,
+   "idle_total_mean_us": 7.082000000000001,
+   "idle_total_max_us": 9.276,
+   "idle_total_max_qubit": 74,
+   "per_qubit_inner_us": {
+    "51": 5.944,
+    "52": 6.996,
+    "53": 6.5,
+    "54": 6.02,
+    "55": 6.228,
+    "59": 6.2,
+    "75": 6.352,
+    "74": 8.28,
+    "73": 7.508,
+    "72": 5.552,
+    "71": 5.32,
+    "58": 5.716
+   },
+   "per_qubit_total_us": {
+    "51": 6.208,
+    "52": 6.996,
+    "53": 6.5,
+    "54": 6.284,
+    "55": 7.928,
+    "59": 8.164,
+    "75": 8.812,
+    "74": 9.276,
+    "73": 7.804,
+    "72": 5.616,
+    "71": 5.384,
+    "58": 6.012
+   },
+   "cz": 429,
+   "rzz": 0,
+   "sx": 981,
+   "rz": 606,
+   "depth": 434,
+   "depth_2q": 136,
+   "best_seed": 1,
+   "n2q_all_seeds": [
+    432,
+    429,
+    447,
+    432,
+    445,
+    440,
+    446,
+    440,
+    438,
+    439
+   ],
+   "n2q": 429,
+   "n2q_mean": 438.8
+  },
+  "main_no_measure_us": 14.56,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 429,
+    "total_us": 16.84,
+    "idle_inner_mean_us": 6.384666666666668
+   }
+  ],
+  "n2q_inst_mean": 429.0,
+  "n2q_inst_min": 429,
+  "n2q_inst_max": 429,
+  "total_us_inst_mean": 16.84
+ },
+ {
+  "name": "d: veletlen sorrend 46",
+  "cfg": {
+   "order": [
+    "rand",
+    46
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 17.996000000000002,
+   "idle_inner_mean_us": 7.507666666666666,
+   "idle_inner_max_us": 9.452,
+   "idle_inner_max_qubit": 51,
+   "idle_total_mean_us": 8.308666666666666,
+   "idle_total_max_us": 10.284,
+   "idle_total_max_qubit": 51,
+   "per_qubit_inner_us": {
+    "51": 9.452,
+    "52": 9.06,
+    "53": 6.844,
+    "54": 6.54,
+    "55": 6.364,
+    "59": 7.092,
+    "75": 7.876,
+    "74": 7.056,
+    "73": 7.368,
+    "72": 7.768,
+    "71": 7.032,
+    "58": 7.64
+   },
+   "per_qubit_total_us": {
+    "51": 10.284,
+    "52": 9.06,
+    "53": 6.844,
+    "54": 6.772,
+    "55": 7.464,
+    "59": 9.092,
+    "75": 9.276,
+    "74": 8.192,
+    "73": 8.204,
+    "72": 8.372,
+    "71": 7.636,
+    "58": 8.508
+   },
+   "cz": 427,
+   "rzz": 0,
+   "sx": 963,
+   "rz": 544,
+   "depth": 451,
+   "depth_2q": 146,
+   "best_seed": 7,
+   "n2q_all_seeds": [
+    447,
+    436,
+    446,
+    458,
+    439,
+    442,
+    452,
+    427,
+    456,
+    431
+   ],
+   "n2q": 427,
+   "n2q_mean": 443.4
+  },
+  "main_no_measure_us": 15.716,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 427,
+    "total_us": 17.996000000000002,
+    "idle_inner_mean_us": 7.507666666666666
+   }
+  ],
+  "n2q_inst_mean": 427.0,
+  "n2q_inst_min": 427,
+  "n2q_inst_max": 427,
+  "total_us_inst_mean": 17.996000000000002
+ },
+ {
+  "name": "d: veletlen sorrend 47",
+  "cfg": {
+   "order": [
+    "rand",
+    47
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 18.132,
+   "idle_inner_mean_us": 7.801333333333335,
+   "idle_inner_max_us": 9.736,
+   "idle_inner_max_qubit": 72,
+   "idle_total_mean_us": 8.445333333333334,
+   "idle_total_max_us": 10.304,
+   "idle_total_max_qubit": 72,
+   "per_qubit_inner_us": {
+    "51": 8.56,
+    "52": 8.088,
+    "53": 7.124,
+    "54": 6.444,
+    "55": 6.644,
+    "59": 6.832,
+    "75": 7.168,
+    "74": 7.72,
+    "73": 8.376,
+    "72": 9.736,
+    "71": 8.936,
+    "58": 7.988
+   },
+   "per_qubit_total_us": {
+    "51": 8.824,
+    "52": 8.088,
+    "53": 7.124,
+    "54": 6.676,
+    "55": 7.176,
+    "59": 8.232,
+    "75": 8.532,
+    "74": 8.82,
+    "73": 9.176,
+    "72": 10.304,
+    "71": 9.504,
+    "58": 8.888
+   },
+   "cz": 426,
+   "rzz": 0,
+   "sx": 967,
+   "rz": 572,
+   "depth": 461,
+   "depth_2q": 147,
+   "best_seed": 2,
+   "n2q_all_seeds": [
+    433,
+    438,
+    426,
+    430,
+    439,
+    440,
+    436,
+    434,
+    443,
+    431
+   ],
+   "n2q": 426,
+   "n2q_mean": 435.0
+  },
+  "main_no_measure_us": 15.852,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 426,
+    "total_us": 18.132,
+    "idle_inner_mean_us": 7.801333333333335
+   }
+  ],
+  "n2q_inst_mean": 426.0,
+  "n2q_inst_min": 426,
+  "n2q_inst_max": 426,
+  "total_us_inst_mean": 18.132
+ },
+ {
+  "name": "e: 100 mag, gyuru, projekt elrendezes",
+  "cfg": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 15.764,
+   "idle_inner_mean_us": 6.424333333333333,
+   "idle_inner_max_us": 7.652000000000001,
+   "idle_inner_max_qubit": 58,
+   "idle_total_mean_us": 6.799333333333333,
+   "idle_total_max_us": 8.292000000000002,
+   "idle_total_max_qubit": 51,
+   "per_qubit_inner_us": {
+    "51": 7.496,
+    "52": 6.74,
+    "53": 6.116,
+    "54": 6.148,
+    "55": 5.668,
+    "59": 6.2,
+    "75": 5.792,
+    "74": 6.156,
+    "73": 5.952,
+    "72": 5.916,
+    "71": 7.256,
+    "58": 7.652
+   },
+   "per_qubit_total_us": {
+    "51": 8.292,
+    "52": 6.804,
+    "53": 6.18,
+    "54": 6.444,
+    "55": 6.264,
+    "59": 7.06,
+    "75": 6.588,
+    "74": 6.688,
+    "73": 6.184,
+    "72": 5.916,
+    "71": 7.256,
+    "58": 7.916
+   },
+   "cz": 387,
+   "rzz": 0,
+   "sx": 862,
+   "rz": 523,
+   "depth": 403,
+   "depth_2q": 123,
+   "best_seed": 21,
+   "n2q_all_seeds": [
+    412,
+    396,
+    406,
+    410,
+    415,
+    401,
+    393,
+    398,
+    419,
+    422,
+    396,
+    418,
+    425,
+    394,
+    416,
+    392,
+    419,
+    396,
+    411,
+    408,
+    420,
+    387,
+    428,
+    409,
+    397,
+    399,
+    402,
+    406,
+    389,
+    408,
+    417,
+    409,
+    401,
+    398,
+    411,
+    400,
+    388,
+    398,
+    402,
+    431,
+    430,
+    406,
+    397,
+    403,
+    400,
+    409,
+    417,
+    424,
+    407,
+    411,
+    432,
+    409,
+    427,
+    441,
+    413,
+    414,
+    391,
+    397,
+    398,
+    411,
+    421,
+    398,
+    414,
+    389,
+    398,
+    401,
+    394,
+    401,
+    412,
+    408,
+    429,
+    409,
+    425,
+    400,
+    422,
+    422,
+    403,
+    391,
+    418,
+    425,
+    403,
+    392,
+    410,
+    409,
+    394,
+    415,
+    398,
+    392,
+    409,
+    423,
+    413,
+    408,
+    403,
+    397,
+    420,
+    401,
+    396,
+    424,
+    423,
+    403
+   ],
+   "n2q": 387,
+   "n2q_mean": 407.97
+  },
+  "main_no_measure_us": 13.484000000000002,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 387,
+    "total_us": 15.764,
+    "idle_inner_mean_us": 6.424333333333333
+   }
+  ],
+  "n2q_inst_mean": 387.0,
+  "n2q_inst_min": 387,
+  "n2q_inst_max": 387,
+  "total_us_inst_mean": 15.764
+ },
+ {
+  "name": "e: 100 mag, ut 01-12, SA elrendezes",
+  "cfg": {
+   "mixer": "ut_01_12",
+   "layout": [
+    6,
+    5,
+    3,
+    8,
+    7,
+    4,
+    11,
+    10,
+    2,
+    9,
+    0,
+    1
+   ],
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 15.240000000000002,
+   "idle_inner_mean_us": 6.589000000000001,
+   "idle_inner_max_us": 7.828,
+   "idle_inner_max_qubit": 71,
+   "idle_total_mean_us": 6.972,
+   "idle_total_max_us": 8.124,
+   "idle_total_max_qubit": 71,
+   "per_qubit_inner_us": {
+    "51": 6.256,
+    "52": 6.04,
+    "53": 5.736,
+    "54": 5.332,
+    "55": 5.096,
+    "59": 5.972,
+    "75": 6.948,
+    "74": 7.512,
+    "73": 7.672,
+    "72": 7.264,
+    "71": 7.828,
+    "58": 7.412
+   },
+   "per_qubit_total_us": {
+    "51": 6.784,
+    "52": 6.836,
+    "53": 6.832,
+    "54": 5.928,
+    "55": 5.36,
+    "59": 5.972,
+    "75": 6.948,
+    "74": 7.544,
+    "73": 7.704,
+    "72": 7.924,
+    "71": 8.124,
+    "58": 7.708
+   },
+   "cz": 346,
+   "rzz": 0,
+   "sx": 775,
+   "rz": 479,
+   "depth": 378,
+   "depth_2q": 121,
+   "best_seed": 32,
+   "n2q_all_seeds": [
+    354,
+    349,
+    349,
+    351,
+    356,
+    361,
+    356,
+    356,
+    354,
+    354,
+    356,
+    353,
+    370,
+    356,
+    354,
+    354,
+    354,
+    356,
+    353,
+    358,
+    354,
+    354,
+    356,
+    354,
+    356,
+    353,
+    356,
+    356,
+    356,
+    351,
+    354,
+    352,
+    346,
+    356,
+    353,
+    354,
+    359,
+    353,
+    353,
+    352,
+    354,
+    354,
+    354,
+    354,
+    354,
+    354,
+    356,
+    354,
+    354,
+    356,
+    354,
+    356,
+    356,
+    354,
+    354,
+    354,
+    356,
+    356,
+    356,
+    356,
+    354,
+    354,
+    354,
+    356,
+    354,
+    354,
+    356,
+    356,
+    356,
+    356,
+    354,
+    367,
+    355,
+    352,
+    354,
+    353,
+    356,
+    354,
+    356,
+    354,
+    360,
+    356,
+    354,
+    351,
+    350,
+    355,
+    356,
+    354,
+    352,
+    354,
+    356,
+    356,
+    352,
+    367,
+    356,
+    365,
+    375,
+    354,
+    354,
+    356
+   ],
+   "n2q": 346,
+   "n2q_mean": 355.16
+  },
+  "main_no_measure_us": 12.96,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 346,
+    "total_us": 15.240000000000002,
+    "idle_inner_mean_us": 6.589000000000001
+   }
+  ],
+  "n2q_inst_mean": 346.0,
+  "n2q_inst_min": 346,
+  "n2q_inst_max": 346,
+  "total_us_inst_mean": 15.240000000000002
+ },
+ {
+  "name": "e: opt_level=3, approximation_degree=0.99999",
+  "cfg": {
+   "approx": 0.99999,
+   "n_inst": 1,
+   "check": "sector"
+  },
+  "main": {
+   "total_us": 15.400000000000002,
+   "idle_inner_mean_us": 6.181333333333335,
+   "idle_inner_max_us": 7.816000000000001,
+   "idle_inner_max_qubit": 58,
+   "idle_total_mean_us": 6.751333333333334,
+   "idle_total_max_us": 8.432,
+   "idle_total_max_qubit": 51,
+   "per_qubit_inner_us": {
+    "51": 7.636,
+    "52": 6.336,
+    "53": 5.484,
+    "54": 5.548,
+    "55": 5.3,
+    "59": 5.452,
+    "75": 5.432,
+    "74": 5.656,
+    "73": 6.144,
+    "72": 6.344,
+    "71": 7.028,
+    "58": 7.816
+   },
+   "per_qubit_total_us": {
+    "51": 8.432,
+    "52": 6.868,
+    "53": 6.016,
+    "54": 6.312,
+    "55": 6.364,
+    "59": 6.78,
+    "75": 6.228,
+    "74": 6.188,
+    "73": 6.376,
+    "72": 6.344,
+    "71": 7.028,
+    "58": 8.08
+   },
+   "cz": 369,
+   "rzz": 0,
+   "sx": 820,
+   "rz": 487,
+   "depth": 385,
+   "depth_2q": 120,
+   "best_seed": 6,
+   "n2q_all_seeds": [
+    386,
+    376,
+    386,
+    382,
+    385,
+    381,
+    369,
+    378,
+    385,
+    396
+   ],
+   "n2q": 369,
+   "n2q_mean": 382.4
+  },
+  "main_no_measure_us": 13.120000000000001,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 369,
+    "total_us": 15.400000000000002,
+    "idle_inner_mean_us": 6.181333333333335
+   }
+  ],
+  "n2q_inst_mean": 369.0,
+  "n2q_inst_min": 369,
+  "n2q_inst_max": 369,
+  "total_us_inst_mean": 15.400000000000002,
+  "check_state_maxdiff": 0.06412989463353706,
+  "check_sector_maxdiff": 0.17709022239899058
+ },
+ {
+  "name": "e: opt_level=3, approximation_degree=0.999999",
+  "cfg": {
+   "approx": 0.999999,
+   "n_inst": 1,
+   "check": "sector"
+  },
+  "main": {
+   "total_us": 15.400000000000002,
+   "idle_inner_mean_us": 6.181333333333335,
+   "idle_inner_max_us": 7.816000000000001,
+   "idle_inner_max_qubit": 58,
+   "idle_total_mean_us": 6.751333333333334,
+   "idle_total_max_us": 8.432,
+   "idle_total_max_qubit": 51,
+   "per_qubit_inner_us": {
+    "51": 7.636,
+    "52": 6.336,
+    "53": 5.484,
+    "54": 5.548,
+    "55": 5.3,
+    "59": 5.452,
+    "75": 5.432,
+    "74": 5.656,
+    "73": 6.144,
+    "72": 6.344,
+    "71": 7.028,
+    "58": 7.816
+   },
+   "per_qubit_total_us": {
+    "51": 8.432,
+    "52": 6.868,
+    "53": 6.016,
+    "54": 6.312,
+    "55": 6.364,
+    "59": 6.78,
+    "75": 6.228,
+    "74": 6.188,
+    "73": 6.376,
+    "72": 6.344,
+    "71": 7.028,
+    "58": 8.08
+   },
+   "cz": 369,
+   "rzz": 0,
+   "sx": 820,
+   "rz": 487,
+   "depth": 385,
+   "depth_2q": 120,
+   "best_seed": 6,
+   "n2q_all_seeds": [
+    386,
+    376,
+    386,
+    382,
+    385,
+    381,
+    369,
+    378,
+    385,
+    396
+   ],
+   "n2q": 369,
+   "n2q_mean": 382.4
+  },
+  "main_no_measure_us": 13.120000000000001,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 369,
+    "total_us": 15.400000000000002,
+    "idle_inner_mean_us": 6.181333333333335
+   }
+  ],
+  "n2q_inst_mean": 369.0,
+  "n2q_inst_min": 369,
+  "n2q_inst_max": 369,
+  "total_us_inst_mean": 15.400000000000002,
+  "check_state_maxdiff": 0.06412989463353706,
+  "check_sector_maxdiff": 0.17709022239899058
+ },
+ {
+  "name": "e: opt_level=3, approximation_degree=0.9999999",
+  "cfg": {
+   "approx": 0.9999999,
+   "n_inst": 1,
+   "check": "sector"
+  },
+  "main": {
+   "total_us": 15.400000000000002,
+   "idle_inner_mean_us": 6.181333333333335,
+   "idle_inner_max_us": 7.816000000000001,
+   "idle_inner_max_qubit": 58,
+   "idle_total_mean_us": 6.751333333333334,
+   "idle_total_max_us": 8.432,
+   "idle_total_max_qubit": 51,
+   "per_qubit_inner_us": {
+    "51": 7.636,
+    "52": 6.336,
+    "53": 5.484,
+    "54": 5.548,
+    "55": 5.3,
+    "59": 5.452,
+    "75": 5.432,
+    "74": 5.656,
+    "73": 6.144,
+    "72": 6.344,
+    "71": 7.028,
+    "58": 7.816
+   },
+   "per_qubit_total_us": {
+    "51": 8.432,
+    "52": 6.868,
+    "53": 6.016,
+    "54": 6.312,
+    "55": 6.364,
+    "59": 6.78,
+    "75": 6.228,
+    "74": 6.188,
+    "73": 6.376,
+    "72": 6.344,
+    "71": 7.028,
+    "58": 8.08
+   },
+   "cz": 369,
+   "rzz": 0,
+   "sx": 820,
+   "rz": 487,
+   "depth": 385,
+   "depth_2q": 120,
+   "best_seed": 6,
+   "n2q_all_seeds": [
+    386,
+    376,
+    386,
+    382,
+    385,
+    381,
+    369,
+    378,
+    385,
+    396
+   ],
+   "n2q": 369,
+   "n2q_mean": 382.4
+  },
+  "main_no_measure_us": 13.120000000000001,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 369,
+    "total_us": 15.400000000000002,
+    "idle_inner_mean_us": 6.181333333333335
+   }
+  ],
+  "n2q_inst_mean": 369.0,
+  "n2q_inst_min": 369,
+  "n2q_inst_max": 369,
+  "total_us_inst_mean": 15.400000000000002,
+  "check_state_maxdiff": 0.06412989463353706,
+  "check_sector_maxdiff": 0.17709022239899058
+ },
+ {
+  "name": "e: opt_level=3 approximation_degree=1.0 (alap, kifejezetten)",
+  "cfg": {
+   "approx": 1.0,
+   "n_inst": 1,
+   "check": "sector"
+  },
+  "main": {
+   "total_us": 15.959999999999999,
+   "idle_inner_mean_us": 6.499000000000001,
+   "idle_inner_max_us": 7.788,
+   "idle_inner_max_qubit": 51,
+   "idle_total_mean_us": 6.874,
+   "idle_total_max_us": 8.584000000000001,
+   "idle_total_max_qubit": 51,
+   "per_qubit_inner_us": {
+    "51": 7.788,
+    "52": 7.132,
+    "53": 6.08,
+    "54": 6.08,
+    "55": 5.896,
+    "59": 5.976,
+    "75": 5.56,
+    "74": 6.216,
+    "73": 6.112,
+    "72": 6.112,
+    "71": 7.356,
+    "58": 7.68
+   },
+   "per_qubit_total_us": {
+    "51": 8.584,
+    "52": 7.196,
+    "53": 6.144,
+    "54": 6.376,
+    "55": 6.492,
+    "59": 6.836,
+    "75": 6.356,
+    "74": 6.748,
+    "73": 6.344,
+    "72": 6.112,
+    "71": 7.356,
+    "58": 7.944
+   },
+   "cz": 393,
+   "rzz": 0,
+   "sx": 882,
+   "rz": 540,
+   "depth": 406,
+   "depth_2q": 125,
+   "best_seed": 6,
+   "n2q_all_seeds": [
+    412,
+    396,
+    406,
+    410,
+    415,
+    401,
+    393,
+    398,
+    419,
+    422
+   ],
+   "n2q": 393,
+   "n2q_mean": 407.2
+  },
+  "main_no_measure_us": 13.680000000000001,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 393,
+    "total_us": 15.959999999999999,
+    "idle_inner_mean_us": 6.499000000000001
+   }
+  ],
+  "n2q_inst_mean": 393.0,
+  "n2q_inst_min": 393,
+  "n2q_inst_max": 393,
+  "total_us_inst_mean": 15.959999999999999,
+  "check_state_maxdiff": 3.9446105895073257e-14,
+  "check_sector_maxdiff": 5.795818227081938e-14
+ },
+ {
+  "name": "extra: cp_exact vonalas kever\u0151, regiszter-blokk [0, 1, 2]",
+  "cfg": {
+   "mixer": "exact",
+   "layout": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 19.496000000000002,
+   "idle_inner_mean_us": 9.382333333333335,
+   "idle_inner_max_us": 10.26,
+   "idle_inner_max_qubit": 75,
+   "idle_total_mean_us": 9.931333333333333,
+   "idle_total_max_us": 10.860000000000001,
+   "idle_total_max_qubit": 59,
+   "per_qubit_inner_us": {
+    "51": 9.992,
+    "52": 9.8,
+    "53": 9.372,
+    "54": 9.512,
+    "55": 9.012,
+    "59": 9.728,
+    "75": 10.26,
+    "74": 9.432,
+    "73": 8.5,
+    "72": 8.632,
+    "71": 9.132,
+    "58": 9.216
+   },
+   "per_qubit_total_us": {
+    "51": 9.992,
+    "52": 9.8,
+    "53": 9.604,
+    "54": 9.744,
+    "55": 9.244,
+    "59": 10.86,
+    "75": 10.86,
+    "74": 10.032,
+    "73": 9.332,
+    "72": 9.464,
+    "71": 9.964,
+    "58": 10.28
+   },
+   "cz": 419,
+   "rzz": 0,
+   "sx": 951,
+   "rz": 538,
+   "depth": 476,
+   "depth_2q": 160,
+   "best_seed": 2,
+   "n2q_all_seeds": [
+    444,
+    428,
+    419,
+    433,
+    430,
+    446,
+    430,
+    431,
+    434,
+    438
+   ],
+   "n2q": 419,
+   "n2q_mean": 433.3
+  },
+  "main_no_measure_us": 17.216,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 419,
+    "total_us": 19.496000000000002,
+    "idle_inner_mean_us": 9.382333333333335
+   }
+  ],
+  "n2q_inst_mean": 419.0,
+  "n2q_inst_min": 419,
+  "n2q_inst_max": 419,
+  "total_us_inst_mean": 19.496000000000002
+ },
+ {
+  "name": "extra: cp_exact vonalas kever\u0151, regiszter-blokk [1, 0, 2]",
+  "cfg": {
+   "mixer": "exact",
+   "layout": [
+    1,
+    0,
+    2,
+    4,
+    3,
+    5,
+    7,
+    6,
+    8,
+    10,
+    9,
+    11
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 20.924000000000003,
+   "idle_inner_mean_us": 10.225666666666667,
+   "idle_inner_max_us": 11.316,
+   "idle_inner_max_qubit": 51,
+   "idle_total_mean_us": 11.283333333333333,
+   "idle_total_max_us": 12.508000000000001,
+   "idle_total_max_qubit": 72,
+   "per_qubit_inner_us": {
+    "51": 11.316,
+    "52": 9.672,
+    "53": 10.424,
+    "54": 10.384,
+    "55": 10.74,
+    "59": 10.888,
+    "75": 9.188,
+    "74": 8.964,
+    "73": 9.368,
+    "72": 11.144,
+    "71": 10.256,
+    "58": 10.364
+   },
+   "per_qubit_total_us": {
+    "51": 11.316,
+    "52": 9.672,
+    "53": 10.688,
+    "54": 10.652,
+    "55": 11.008,
+    "59": 11.388,
+    "75": 11.456,
+    "74": 11.232,
+    "73": 11.868,
+    "72": 12.508,
+    "71": 11.62,
+    "58": 11.992
+   },
+   "cz": 425,
+   "rzz": 0,
+   "sx": 954,
+   "rz": 527,
+   "depth": 512,
+   "depth_2q": 173,
+   "best_seed": 9,
+   "n2q_all_seeds": [
+    431,
+    439,
+    432,
+    441,
+    435,
+    440,
+    441,
+    442,
+    438,
+    425
+   ],
+   "n2q": 425,
+   "n2q_mean": 436.4
+  },
+  "main_no_measure_us": 18.644,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 425,
+    "total_us": 20.924000000000003,
+    "idle_inner_mean_us": 10.225666666666667
+   }
+  ],
+  "n2q_inst_mean": 425.0,
+  "n2q_inst_min": 425,
+  "n2q_inst_max": 425,
+  "total_us_inst_mean": 20.924000000000003
+ },
+ {
+  "name": "extra: cp_exact vonalas kever\u0151, regiszter-blokk [0, 2, 1]",
+  "cfg": {
+   "mixer": "exact",
+   "layout": [
+    0,
+    2,
+    1,
+    3,
+    5,
+    4,
+    6,
+    8,
+    7,
+    9,
+    11,
+    10
+   ],
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 19.808,
+   "idle_inner_mean_us": 9.388666666666667,
+   "idle_inner_max_us": 10.636000000000001,
+   "idle_inner_max_qubit": 59,
+   "idle_total_mean_us": 9.91266666666667,
+   "idle_total_max_us": 11.408,
+   "idle_total_max_qubit": 75,
+   "per_qubit_inner_us": {
+    "51": 9.176,
+    "52": 9.2,
+    "53": 8.876,
+    "54": 8.88,
+    "55": 9.32,
+    "59": 10.636,
+    "75": 10.476,
+    "74": 9.972,
+    "73": 9.908,
+    "72": 9.536,
+    "71": 8.568,
+    "58": 8.116
+   },
+   "per_qubit_total_us": {
+    "51": 9.476,
+    "52": 9.2,
+    "53": 8.876,
+    "54": 9.412,
+    "55": 9.552,
+    "59": 10.868,
+    "75": 11.408,
+    "74": 10.604,
+    "73": 10.54,
+    "72": 10.668,
+    "71": 9.4,
+    "58": 8.948
+   },
+   "cz": 439,
+   "rzz": 0,
+   "sx": 990,
+   "rz": 581,
+   "depth": 482,
+   "depth_2q": 166,
+   "best_seed": 6,
+   "n2q_all_seeds": [
+    443,
+    444,
+    443,
+    441,
+    446,
+    443,
+    439,
+    444,
+    447,
+    443
+   ],
+   "n2q": 439,
+   "n2q_mean": 443.3
+  },
+  "main_no_measure_us": 17.528000000000002,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 439,
+    "total_us": 19.808,
+    "idle_inner_mean_us": 9.388666666666667
+   }
+  ],
+  "n2q_inst_mean": 439.0,
+  "n2q_inst_min": 439,
+  "n2q_inst_max": 439,
+  "total_us_inst_mean": 19.808
+ },
+ {
+  "name": "extra: cp_exact vonalas kever\u0151, projekt elrendezes",
+  "cfg": {
+   "mixer": "exact",
+   "n_inst": 1
+  },
+  "main": {
+   "total_us": 19.328000000000003,
+   "idle_inner_mean_us": 9.684333333333335,
+   "idle_inner_max_us": 10.820000000000002,
+   "idle_inner_max_qubit": 74,
+   "idle_total_mean_us": 10.059333333333335,
+   "idle_total_max_us": 11.352,
+   "idle_total_max_qubit": 74,
+   "per_qubit_inner_us": {
+    "51": 9.58,
+    "52": 9.524,
+    "53": 9.096,
+    "54": 8.576,
+    "55": 8.648,
+    "59": 9.88,
+    "75": 9.9,
+    "74": 10.82,
+    "73": 10.668,
+    "72": 10.236,
+    "71": 9.596,
+    "58": 9.688
+   },
+   "per_qubit_total_us": {
+    "51": 10.376,
+    "52": 9.588,
+    "53": 9.16,
+    "54": 8.872,
+    "55": 9.244,
+    "59": 10.74,
+    "75": 10.696,
+    "74": 11.352,
+    "73": 10.9,
+    "72": 10.236,
+    "71": 9.596,
+    "58": 9.952
+   },
+   "cz": 403,
+   "rzz": 0,
+   "sx": 908,
+   "rz": 559,
+   "depth": 495,
+   "depth_2q": 158,
+   "best_seed": 9,
+   "n2q_all_seeds": [
+    431,
+    413,
+    413,
+    406,
+    433,
+    425,
+    406,
+    406,
+    427,
+    403
+   ],
+   "n2q": 403,
+   "n2q_mean": 416.3
+  },
+  "main_no_measure_us": 17.048000000000002,
+  "instances": [
+   {
+    "seed": 1013,
+    "n2q": 403,
+    "total_us": 19.328000000000003,
+    "idle_inner_mean_us": 9.684333333333335
+   }
+  ],
+  "n2q_inst_mean": 403.0,
+  "n2q_inst_min": 403,
+  "n2q_inst_max": 403,
+  "total_us_inst_mean": 19.328000000000003
+ }
+]

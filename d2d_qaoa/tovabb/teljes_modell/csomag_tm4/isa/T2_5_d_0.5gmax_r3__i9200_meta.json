@@ -1,0 +1,53 @@
+{
+ "name": "T2_5_d_0.5gmax_r3__i9200",
+ "n_cz": 593,
+ "cz_all_seeds": [
+  619,
+  609,
+  649,
+  593,
+  631,
+  636,
+  601,
+  620,
+  608,
+  593
+ ],
+ "best_tseed": 9,
+ "n_1q_pulses": 1198,
+ "n_clbits": 12,
+ "duration_us": 25.984,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  73,
+  74,
+  72,
+  75,
+  71,
+  59,
+  58,
+  55,
+  51,
+  54,
+  52,
+  53
+ ],
+ "layout": [
+  2,
+  0,
+  1,
+  4,
+  3,
+  6,
+  5,
+  8,
+  7,
+  9,
+  10,
+  11
+ ],
+ "ideal_dev": 4.232725281383409e-15,
+ "build_key": "e3121f2b35fe5ea3fb7647326dbce4b99decdfc42c2973d597016e700c941e19",
+ "qpy_sha256": "24f29af2583bbdfaf2bb34723968101a9aaea96b5fa553ede5afa237a8bbdfae",
+ "t12_sha256": "67c880b88dc1170090b2ccccdd3a8ce47f238e111b3598d707c8a36c2b5afee8"
+}

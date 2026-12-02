@@ -1,0 +1,8 @@
+hash-ellenőrzés OK: predictions_8q3 1d0b2f43bf572bee…
+D1a: Δ = c8 − b8 átlag 1,72 pont, szórás 3,27 pont, N = 86, kétoldali 95% [1,02 pont; 2,42 pont] -> a KM jobb (58/86 példányon Δ > 0)
+D1b: 90% [1,13 pont; 2,30 pont], sáv ±1,00 pont -> az ekvivalencia nem mutatható ki
+    A c8 − b8 nyers P(opt)-különbség 90%-os t-intervalluma [1,13 pont; 2,30 pont] nem fér bele a ±1,0 pontos sávba: ekvivalencia ±1,0 ponton belül nem mutatható ki.
+Együtt: a KM jobb, és a különbség 1 pontnál nagyobb is lehet: a fő állítás a bináris kódban is áll
+Ugyanezen D1 alatt nincs ismétlés és nincs összevonás más futásokkal (a 8q2-vel sem). Egy esetleges új mérés új, előre rögzített terv.
+leíró: {"c8_r3": {"mean_raw": 0.06955473624503687, "mean_valid": 0.6948560692002269, "mean_post": 0.10025154574535257, "n_above_baseline": 49, "hw_over_m1": 0.9103938505860455}, "b8_r6_gmaxp1": {"mean_raw": 0.0523787577992059, "mean_valid": 0.6996596710153148, "mean_post": 0.07496072232662894, "n_above_baseline": 28, "hw_over_m1": 0.8319747530830136}, "anchor_c8_1013": {"raw": 0.11328125, "valid": 0.74609375, "run10": 0.101171875, "run11": 0.1025390625}}
+mentve: runs/fetch_dc69eklhdvas73bs4npg/eredmeny_8q3.json

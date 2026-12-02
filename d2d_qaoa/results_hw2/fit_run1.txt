@@ -1,0 +1,62 @@
+=== run 1 (DD off; twirling on), job dbus7qlarooc73fki3fg ===
+  M1 parameters (95% bootstrap interval; fit set [['w_only', 0], ['cp_seq', 3]]):
+      A          = 0.8039   [0.7903, 0.8181]
+      e_leak     = 0.2833 %/CZ   [0.2709, 0.2970]
+      e_in       = 0.1017 %/CZ   [0.0705, 0.1376]
+      f_r3       = 0.6706   [0.5823, 0.7581]
+  M2 parameters (95% bootstrap interval; fit set [['w_only', 0], ['gamma0_cp_seq', 1], ['cp_seq', 3]]):
+      A          = 0.8517   [0.8095, 0.8952]
+      e_nc       = 0.4278 %/CZ   [0.3323, 0.5397]
+      e_c        = 0.2196 %/CZ   [0.1765, 0.2533]
+      e_loc      = 0.1633 %/CZ   [0.1065, 0.2226]
+  PEN parameters (95% bootstrap interval; fit set [['pen', 6]]):
+      e_v        = 0.2355 %/CZ   [0.2213, 0.2510]
+      e_o        = 0.3261 %/CZ   [0.2680, 0.3854]
+      F_valid_r6 = 0.2007   [0.1805, 0.2211]
+      F_opt_r6   = 0.1081   [0.0722, 0.1608]
+  model config          r role                                 CZ | valid % meas / pred [95% PI]       | post-sel. P(opt) % meas / pred [PI]    | raw P(opt) % meas / pred [PI]
+  M1    cp_seq          3 fitted                              393 |  26.41 /  26.41 [24.95, 27.77] ok  |  11.07 /  11.20 [ 9.38, 13.26] ok  |   2.93 /   2.96 [ 2.47,  3.46] ok 
+  M1    cp_seq          4 held-out                            522 |  19.29 /  18.32 [16.95, 19.53] ok  |  11.72 /  11.95 [ 9.75, 14.52] ok  |   2.26 /   2.19 [ 1.73,  2.71] ok 
+  M1    gamma0_cp_seq   1 held-out                             76 |  61.53 /  64.82 [63.48, 66.06] OUT |   2.04 /   1.66 [ 1.38,  1.96] OUT |   1.26 /   1.08 [ 0.89,  1.27] ok 
+  M1    w_only          0 fitted                               40 |  71.78 /  71.78 [70.22, 72.98] ok  |   1.39 /   1.23 [ 0.97,  1.50] ok  |   1.00 /   0.89 [ 0.69,  1.08] ok 
+  M1    wrong_cp_seq    3 held-out                            393 |  26.75 /  26.41 [24.95, 27.77] ok  |   0.00 /   0.45 [ 0.22,  0.73] OUT |   0.00 /   0.12 [ 0.06,  0.20] OUT
+  M2    cp_seq          3 fitted                              393 |  26.41 /  26.41 [25.01, 27.69] ok  |  11.07 /  11.07 [ 9.32, 12.89] ok  |   2.93 /   2.92 [ 2.44,  3.39] ok 
+  M2    cp_seq          4 held-out                            522 |  19.29 /  18.46 [17.29, 19.51] ok  |  11.72 /  11.72 [ 9.44, 14.41] ok  |   2.26 /   2.16 [ 1.72,  2.68] ok 
+  M2    gamma0_cp_seq   1 fitted (valid) / held-out (post)     76 |  61.53 /  61.53 [59.17, 63.51] ok  |   2.04 /   1.69 [ 1.37,  2.03] OUT |   1.26 /   1.04 [ 0.85,  1.24] OUT
+  M2    w_only          0 fitted                               40 |  71.78 /  71.78 [70.44, 73.10] ok  |   1.39 /   1.23 [ 0.98,  1.50] ok  |   1.00 /   0.89 [ 0.71,  1.08] ok 
+  M2    wrong_cp_seq    3 held-out                            393 |  26.75 /  26.41 [25.01, 27.69] ok  |   0.00 /   0.11 [ 0.00,  0.25] ok  |   0.00 /   0.03 [ 0.00,  0.07] ok 
+  PEN   pen             6 fitted (single point)               682 |  15.69 /  15.69 [14.15, 17.13] ok  |   3.46 /   3.40 [ 1.86,  5.49] ok  |   0.54 /   0.54 [ 0.30,  0.82] ok 
+  M1: held-out (valid, post) pairs outside the 95% interval: 3 of 6 [('gamma0_cp_seq', 1, 'valid'), ('gamma0_cp_seq', 1, 'post'), ('wrong_cp_seq', 3, 'post')]
+  M2: held-out (valid, post) pairs outside the 95% interval: 1 of 5 [('gamma0_cp_seq', 1, 'post')]
+
+=== run 1 (DD on, XpXm; twirling on), job dbus7qff8rhs73bmt1rg ===
+  M1 parameters (95% bootstrap interval; fit set [['w_only', 0], ['cp_seq', 3]]):
+      A          = 0.7984   [0.7814, 0.8154]
+      e_leak     = 0.3076 %/CZ   [0.2934, 0.3227]
+      e_in       = 0.1241 %/CZ   [0.0832, 0.1788]
+      f_r3       = 0.6141   [0.4953, 0.7212]
+  M2 parameters (95% bootstrap interval; fit set [['w_only', 0], ['gamma0_cp_seq', 1], ['cp_seq', 3]]):
+      A          = 0.8993   [0.8645, 0.9415]
+      e_nc       = 0.6051 %/CZ   [0.5379, 0.6925]
+      e_c        = 0.1764 %/CZ   [0.1412, 0.2114]
+      e_loc      = 0.1902 %/CZ   [0.1325, 0.2635]
+  PEN parameters (95% bootstrap interval; fit set [['pen', 6]]):
+      e_v        = 0.2619 %/CZ   [0.2496, 0.2711]
+      e_o        = 0.3716 %/CZ   [0.3180, 0.4211]
+      F_valid_r6 = 0.1677   [0.1574, 0.1822]
+      F_opt_r6   = 0.0793   [0.0566, 0.1143]
+  model config          r role                                 CZ | valid % meas / pred [95% PI]       | post-sel. P(opt) % meas / pred [PI]    | raw P(opt) % meas / pred [PI]
+  M1    cp_seq          3 fitted                              393 |  23.84 /  23.84 [22.53, 25.22] ok  |  10.45 /  10.36 [ 8.41, 12.41] ok  |   2.49 /   2.47 [ 2.03,  3.00] ok 
+  M1    cp_seq          4 held-out                            522 |  15.93 /  16.03 [14.76, 17.29] ok  |  10.87 /  10.77 [ 8.00, 13.81] ok  |   1.73 /   1.73 [ 1.25,  2.26] ok 
+  M1    gamma0_cp_seq   1 held-out                             76 |  56.78 /  63.20 [61.94, 64.56] OUT |   1.99 /   1.66 [ 1.33,  1.98] OUT |   1.12 /   1.05 [ 0.84,  1.26] ok 
+  M1    w_only          0 fitted                               40 |  70.60 /  70.60 [69.07, 72.35] ok  |   1.30 /   1.23 [ 1.00,  1.49] ok  |   0.92 /   0.87 [ 0.70,  1.05] ok 
+  M1    wrong_cp_seq    3 held-out                            393 |  25.31 /  23.84 [22.53, 25.22] OUT |   0.12 /   0.52 [ 0.25,  0.88] OUT |   0.03 /   0.12 [ 0.06,  0.21] OUT
+  M2    cp_seq          3 fitted                              393 |  23.84 /  23.84 [22.46, 25.17] ok  |  10.45 /  10.45 [ 8.45, 12.59] ok  |   2.49 /   2.49 [ 2.01,  3.03] ok 
+  M2    cp_seq          4 held-out                            522 |  15.93 /  16.27 [14.98, 17.53] ok  |  10.87 /  10.85 [ 8.55, 13.86] ok  |   1.73 /   1.77 [ 1.37,  2.30] ok 
+  M2    gamma0_cp_seq   1 fitted (valid) / held-out (post)     76 |  56.78 /  56.78 [55.20, 58.39] ok  |   1.99 /   1.69 [ 1.37,  2.02] ok  |   1.12 /   0.96 [ 0.78,  1.15] ok 
+  M2    w_only          0 fitted                               40 |  70.60 /  70.60 [69.09, 72.12] ok  |   1.30 /   1.23 [ 0.98,  1.50] ok  |   0.92 /   0.87 [ 0.69,  1.06] ok 
+  M2    wrong_cp_seq    3 held-out                            393 |  25.31 /  23.84 [22.46, 25.17] OUT |   0.12 /   0.12 [ 0.00,  0.29] ok  |   0.03 /   0.03 [ 0.00,  0.07] ok 
+  PEN   pen             6 fitted (single point)               682 |  13.44 /  13.44 [12.43, 14.67] ok  |   2.98 /   2.96 [ 1.80,  4.25] ok  |   0.40 /   0.40 [ 0.24,  0.61] ok 
+  M1: held-out (valid, post) pairs outside the 95% interval: 4 of 6 [('gamma0_cp_seq', 1, 'valid'), ('gamma0_cp_seq', 1, 'post'), ('wrong_cp_seq', 3, 'valid'), ('wrong_cp_seq', 3, 'post')]
+  M2: held-out (valid, post) pairs outside the 95% interval: 1 of 5 [('wrong_cp_seq', 3, 'valid')]
+

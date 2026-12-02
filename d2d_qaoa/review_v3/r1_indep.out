@@ -1,0 +1,53 @@
+spectrum of -sum_ring(XX+YY), 3 qubits: [-4. -4. -0.  0.  2.  2.  2.  2.]
+  <W|H_M|W> = -4.0  min eigenvalue (all sectors) = -4.0
+  one-hot block eigenvalues: [-4.  2.  2.]
+(4,2) seed 1013 cp_seq   r= 4: independent P(opt)=0.227385 feasible=1.0000 | v3 JSON P(opt)=0.227385 feasible=1.0000 | diff 6.1e-16
+(4,2) seed 1013 cp_seq   r=12: independent P(opt)=0.444353 feasible=1.0000 | v3 JSON P(opt)=0.444353 feasible=1.0000 | diff 2.6e-15
+(4,2) seed 1013 cp_exact r= 4: independent P(opt)=0.230359 feasible=1.0000 | v3 JSON P(opt)=0.230359 feasible=1.0000 | diff 2.7e-15
+(4,2) seed 1013 cp_exact r=12: independent P(opt)=0.495162 feasible=1.0000 | v3 JSON P(opt)=0.495162 feasible=1.0000 | diff 1.8e-14
+(4,2) seed 1013 pen      r= 4: independent P(opt)=0.025253 feasible=0.3338 | v3 JSON P(opt)=0.025253 feasible=0.3338 | diff 1.0e-17
+(4,2) seed 1013 pen      r=12: independent P(opt)=0.140774 feasible=0.8035 | v3 JSON P(opt)=0.140774 feasible=0.8035 | diff 8.3e-17
+(4,2) seed 1013 wrong-sign cp_seq r=4: independent 0.000094 | v3 JSON 0.000094 | diff 1.1e-19
+(4,2) seed 1029 cp_seq   r= 4: independent P(opt)=0.169867 feasible=1.0000 | v3 JSON P(opt)=0.169867 feasible=1.0000 | diff 2.8e-16
+(4,2) seed 1029 cp_seq   r=12: independent P(opt)=0.362798 feasible=1.0000 | v3 JSON P(opt)=0.362798 feasible=1.0000 | diff 2.2e-15
+(4,2) seed 1029 cp_exact r= 4: independent P(opt)=0.163897 feasible=1.0000 | v3 JSON P(opt)=0.163897 feasible=1.0000 | diff 2.1e-15
+(4,2) seed 1029 cp_exact r=12: independent P(opt)=0.370568 feasible=1.0000 | v3 JSON P(opt)=0.370568 feasible=1.0000 | diff 1.5e-14
+(4,2) seed 1029 pen      r= 4: independent P(opt)=0.019669 feasible=0.4032 | v3 JSON P(opt)=0.019669 feasible=0.4032 | diff 1.7e-17
+(4,2) seed 1029 pen      r=12: independent P(opt)=0.092123 feasible=0.8375 | v3 JSON P(opt)=0.092123 feasible=0.8375 | diff 1.7e-16
+(4,2) seed 1029 wrong-sign cp_seq r=4: independent 0.000065 | v3 JSON 0.000065 | diff 5.6e-19
+(4,2) seed 1045 cp_seq   r= 4: independent P(opt)=0.180592 feasible=1.0000 | v3 JSON P(opt)=0.180592 feasible=1.0000 | diff 4.7e-16
+(4,2) seed 1045 cp_seq   r=12: independent P(opt)=0.330431 feasible=1.0000 | v3 JSON P(opt)=0.330431 feasible=1.0000 | diff 7.2e-16
+(4,2) seed 1045 cp_exact r= 4: independent P(opt)=0.178011 feasible=1.0000 | v3 JSON P(opt)=0.178011 feasible=1.0000 | diff 2.2e-15
+(4,2) seed 1045 cp_exact r=12: independent P(opt)=0.336725 feasible=1.0000 | v3 JSON P(opt)=0.336725 feasible=1.0000 | diff 1.3e-14
+(4,2) seed 1045 pen      r= 4: independent P(opt)=0.023042 feasible=0.3559 | v3 JSON P(opt)=0.023042 feasible=0.3559 | diff 4.9e-17
+(4,2) seed 1045 pen      r=12: independent P(opt)=0.111439 feasible=0.8300 | v3 JSON P(opt)=0.111439 feasible=0.8300 | diff 1.2e-16
+(4,2) seed 1045 wrong-sign cp_seq r=4: independent 0.000016 | v3 JSON 0.000016 | diff 1.1e-19
+(5,2) seed 1016 cp_seq   r= 4: independent P(opt)=0.205561 feasible=1.0000 | v3 JSON P(opt)=0.205561 feasible=1.0000 | diff 6.4e-16
+(5,2) seed 1016 cp_seq   r=12: independent P(opt)=0.378002 feasible=1.0000 | v3 JSON P(opt)=0.378002 feasible=1.0000 | diff 1.9e-15
+(5,2) seed 1016 cp_exact r= 4: independent P(opt)=0.199023 feasible=1.0000 | v3 JSON P(opt)=0.199023 feasible=1.0000 | diff 3.2e-15
+(5,2) seed 1016 cp_exact r=12: independent P(opt)=0.378633 feasible=1.0000 | v3 JSON P(opt)=0.378633 feasible=1.0000 | diff 1.8e-14
+(5,2) seed 1016 pen      r= 4: independent P(opt)=0.010787 feasible=0.1922 | v3 JSON P(opt)=0.010787 feasible=0.1922 | diff 4.0e-17
+(5,2) seed 1016 pen      r=12: independent P(opt)=0.092647 feasible=0.6324 | v3 JSON P(opt)=0.092647 feasible=0.6324 | diff 2.9e-16
+(5,2) seed 1016 wrong-sign cp_seq r=4: independent 0.000075 | v3 JSON 0.000075 | diff 2.3e-19
+(5,2) seed 1030 cp_seq   r= 4: independent P(opt)=0.130407 feasible=1.0000 | v3 JSON P(opt)=0.130407 feasible=1.0000 | diff 2.2e-16
+(5,2) seed 1030 cp_seq   r=12: independent P(opt)=0.406039 feasible=1.0000 | v3 JSON P(opt)=0.406039 feasible=1.0000 | diff 1.8e-15
+(5,2) seed 1030 cp_exact r= 4: independent P(opt)=0.135041 feasible=1.0000 | v3 JSON P(opt)=0.135041 feasible=1.0000 | diff 2.1e-15
+(5,2) seed 1030 cp_exact r=12: independent P(opt)=0.437421 feasible=1.0000 | v3 JSON P(opt)=0.437421 feasible=1.0000 | diff 2.0e-14
+(5,2) seed 1030 pen      r= 4: independent P(opt)=0.007284 feasible=0.1950 | v3 JSON P(opt)=0.007284 feasible=0.1950 | diff 4.4e-17
+(5,2) seed 1030 pen      r=12: independent P(opt)=0.055914 feasible=0.6423 | v3 JSON P(opt)=0.055914 feasible=0.6423 | diff 2.2e-16
+(5,2) seed 1030 wrong-sign cp_seq r=4: independent 0.000029 | v3 JSON 0.000029 | diff 2.5e-19
+(6,2) seed 1011 cp_seq   r= 4: independent P(opt)=0.028332 feasible=1.0000 | v3 JSON P(opt)=0.028332 feasible=1.0000 | diff 5.6e-17
+(6,2) seed 1011 cp_seq   r=12: independent P(opt)=0.122576 feasible=1.0000 | v3 JSON P(opt)=0.122576 feasible=1.0000 | diff 4.9e-16
+(6,2) seed 1011 cp_exact r= 4: independent P(opt)=0.023961 feasible=1.0000 | v3 JSON P(opt)=0.023961 feasible=1.0000 | diff 4.7e-16
+(6,2) seed 1011 cp_exact r=12: independent P(opt)=0.125846 feasible=1.0000 | v3 JSON P(opt)=0.125846 feasible=1.0000 | diff 7.4e-15
+(6,2) seed 1011 pen      r= 4: independent P(opt)=0.001329 feasible=0.1425 | v3 JSON P(opt)=0.001329 feasible=0.1425 | diff 7.4e-18
+(6,2) seed 1011 pen      r=12: independent P(opt)=0.008075 feasible=0.5326 | v3 JSON P(opt)=0.008075 feasible=0.5326 | diff 3.5e-17
+(6,2) seed 1011 wrong-sign cp_seq r=4: independent 0.000000 | v3 JSON 0.000000 | diff 6.7e-21
+(6,2) seed 1035 cp_seq   r= 4: independent P(opt)=0.096119 feasible=1.0000 | v3 JSON P(opt)=0.096119 feasible=1.0000 | diff 3.2e-16
+(6,2) seed 1035 cp_seq   r=12: independent P(opt)=0.467360 feasible=1.0000 | v3 JSON P(opt)=0.467360 feasible=1.0000 | diff 1.6e-15
+(6,2) seed 1035 cp_exact r= 4: independent P(opt)=0.109696 feasible=1.0000 | v3 JSON P(opt)=0.109696 feasible=1.0000 | diff 2.0e-15
+(6,2) seed 1035 cp_exact r=12: independent P(opt)=0.454249 feasible=1.0000 | v3 JSON P(opt)=0.454249 feasible=1.0000 | diff 2.7e-14
+(6,2) seed 1035 pen      r= 4: independent P(opt)=0.003089 feasible=0.1154 | v3 JSON P(opt)=0.003089 feasible=0.1154 | diff 1.8e-17
+(6,2) seed 1035 pen      r=12: independent P(opt)=0.033382 feasible=0.4943 | v3 JSON P(opt)=0.033382 feasible=0.4943 | diff 2.8e-17
+(6,2) seed 1035 wrong-sign cp_seq r=4: independent 0.000010 | v3 JSON 0.000010 | diff 1.2e-20
+MAX ABS DIFF over all checks: 2.65898414397725e-14

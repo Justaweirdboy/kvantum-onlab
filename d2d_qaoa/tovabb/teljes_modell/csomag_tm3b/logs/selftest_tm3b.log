@@ -1,0 +1,87 @@
+{
+ "prediction_hash": "58d735655d58ac58ef3159d377ab58315f4800ecca7a823bdded57ebedfd8e2a",
+ "shots": 480,
+ "jobs": [
+  "A",
+  "B",
+  "C"
+ ],
+ "pred_vs_evaluator_max_dev": 2.4952846788828253e-08,
+ "from_predictions": {
+  "verdict": "nincs kimutatható különbség",
+  "Z": -0.02006074498311148,
+  "se": 0.04126368334261762,
+  "p": 0.62749016518031,
+  "z_vs_pred": -0.4861598228288192
+ },
+ "ratio_tests_from_predictions": {
+  "V_b": {
+   "est": -0.0032812214239006554,
+   "se": 0.0388557567177354,
+   "est_over_se": -0.08444621083400412,
+   "p": 0.93280422935684
+  },
+  "W_b": {
+   "est": 0.016779523559210825,
+   "se": 0.041005454800533844,
+   "est_over_se": 0.40920223030893865,
+   "p": 0.6829265150353143
+  }
+ },
+ "injected_X": {
+  "X": 0.16505473337047047,
+  "over_predicted_se": 3.4998077779765624,
+  "over_synthetic_se": 4.0,
+  "note": "max(3 x predicted SE, 4 x the SE of the synthetic data, which has no sigma_extra); km P(opt) scaled by 1 -/+ X"
+ },
+ "km_scaled_down": {
+  "want": "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+  "n_ok": 10,
+  "n": 10,
+  "verdicts": [
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)"
+  ],
+  "Z": [
+   -0.18585785545236458,
+   -0.14010991280691862,
+   -0.1901138848505267,
+   -0.1522273447498823,
+   -0.14357237550953264,
+   -0.14057815137670543,
+   -0.15082483041037434,
+   -0.17907821552353273,
+   -0.1622456684170663,
+   -0.18977702888794853
+  ]
+ },
+ "km_scaled_up": {
+  "want": "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+  "n_ok": 10,
+  "n": 10,
+  "verdicts": [
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)"
+  ],
+  "Z": [
+   0.1759990112129155,
+   0.21502037671139088,
+   0.1592079990514934
+refusals: ['wrong job tag (wrong predictions hash)', 'wrong job tag (tag name)', "swapped job letters (job A's tags on job C's file)", 'missing pub', 'duplicate pub', 'unknown pub', 'pub of another job', 'non-empty problems', 'missing problems key', 'wrong backend', 'wrong shot count', 'wrong predictions hash']
+SELFTEST tm3b OK

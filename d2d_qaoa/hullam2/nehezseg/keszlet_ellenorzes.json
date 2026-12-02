@@ -1,0 +1,25 @@
+{
+ "bad": 0,
+ "worst": {
+  "4": {
+   "opt_dev": 0.0,
+   "beta_dev": 0.0
+  },
+  "6": {
+   "opt_dev": 0.0,
+   "beta_dev": 0.0
+  },
+  "8": {
+   "opt_dev": 0.0,
+   "beta_dev": 0.0
+  },
+  "10": {
+   "opt_dev": 0.0,
+   "beta_dev": 0.0
+  },
+  "12": {
+   "opt_dev": 0.0,
+   "beta_dev": 0.0
+  }
+ }
+}

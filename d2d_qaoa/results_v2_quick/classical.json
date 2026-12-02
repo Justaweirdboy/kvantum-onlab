@@ -1,0 +1,51 @@
+{
+ "config": {
+  "sa_restarts": 20,
+  "sa_steps": 3000,
+  "sa_T0": "max gamma",
+  "sa_T1": 0.1,
+  "sa_seed": "default_rng([seed,p,m,7])"
+ },
+ "runs": [
+  {
+   "greedy_cost": 18.0,
+   "greedy_optimal": false,
+   "greedy_1opt_cost": 18.0,
+   "greedy_1opt_optimal": false,
+   "sa_best": 14.0,
+   "sa_best_optimal": true,
+   "sa_restart_hit_rate": 1.0,
+   "sa_restarts": 20,
+   "sa_steps": 3000,
+   "p_rand_feasible": 0.012345679012345678,
+   "p_rand_norefuse": 0.0625,
+   "p_rand_all_bitstrings": 0.000244140625,
+   "p": 4,
+   "m": 2,
+   "seed": 0,
+   "opt": 14.0,
+   "n_opt": 1,
+   "opt_refuses": false
+  },
+  {
+   "greedy_cost": 15.0,
+   "greedy_optimal": false,
+   "greedy_1opt_cost": 15.0,
+   "greedy_1opt_optimal": false,
+   "sa_best": 14.0,
+   "sa_best_optimal": true,
+   "sa_restart_hit_rate": 1.0,
+   "sa_restarts": 20,
+   "sa_steps": 3000,
+   "p_rand_feasible": 0.012345679012345678,
+   "p_rand_norefuse": 0.0625,
+   "p_rand_all_bitstrings": 0.000244140625,
+   "p": 4,
+   "m": 2,
+   "seed": 2,
+   "opt": 14.0,
+   "n_opt": 1,
+   "opt_refuses": false
+  }
+ ]
+}

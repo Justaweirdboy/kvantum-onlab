@@ -1,0 +1,168 @@
+{
+ "checks": {
+  "V1 L(4) = v3 (4,2): seeds, beta, gamma, exact": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 0.0,
+   "detail": "sel seeds True, test seeds True, filter counts True [0s]"
+  },
+  "V1 L(5) = v3 (5,2): seeds, beta, gamma, exact": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 0.0,
+   "detail": "sel seeds True, test seeds True, filter counts True [0s]"
+  },
+  "V1 L(6) = v3 (6,2): seeds, beta, gamma, exact": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 0.0,
+   "detail": "sel seeds True, test seeds True, filter counts True [0s]"
+  },
+  "V2 KMSim == CP3 (n=0, r=3)": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 1e-10,
+   "detail": null
+  },
+  "V2 PenSim one-hot == Pen3 (lam=gmax+1)": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 1e-10,
+   "detail": null
+  },
+  "V2 PenSim one-hot == Pen3 (lam=0.5gmax)": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 1e-10,
+   "detail": null
+  },
+  "V2 PenSim binary == Pen8 (n=0,p=4, 0.75gmax)": {
+   "passed": true,
+   "max_dev": 2.42861286636753e-17,
+   "tol": 1e-10,
+   "detail": null
+  },
+  "V5 n=0 QUBO == D.build_qubo / E.qubo8": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 1e-12,
+   "detail": null
+  },
+  "V5 n=0 all_costs_full == V.all_costs": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 0.0,
+   "detail": null
+  },
+  "V5 n=0 greedy == D.greedy_assign": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 0.0,
+   "detail": null
+  },
+  "V5 one-hot QUBO diag on feasible == all_costs_full": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 1e-09,
+   "detail": null
+  },
+  "V5 binary QUBO diag on feasible == all_costs_full": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 1e-09,
+   "detail": null
+  },
+  "V5 one-hot penalised diag == QUBO route": {
+   "passed": true,
+   "max_dev": 1.1368683772161603e-13,
+   "tol": 1e-09,
+   "detail": null
+  },
+  "V5 binary penalised diag == QUBO route": {
+   "passed": true,
+   "max_dev": 2.842170943040401e-14,
+   "tol": 1e-09,
+   "detail": null
+  },
+  "V5 one-hot penalty = 0 on feasible": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 1e-12,
+   "detail": null
+  },
+  "V5 binary penalty = 0 on feasible": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 1e-12,
+   "detail": null
+  },
+  "V5 one-hot penalty > 0 on infeasible (min)": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 0.0,
+   "detail": "min 20.9"
+  },
+  "V5 binary penalty > 0 on infeasible (min)": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 0.0,
+   "detail": "min 28.6"
+  },
+  "V4 (a) circuit == KMSim (T2_3, r=2)": {
+   "passed": true,
+   "max_dev": 2.636779683484747e-16,
+   "tol": 1e-08,
+   "detail": null
+  },
+  "V4 (b) circuit == PenSim one-hot (lam1=lam2=gmax)": {
+   "passed": true,
+   "max_dev": 4.336808689942018e-17,
+   "tol": 1e-08,
+   "detail": null
+  },
+  "V4 (c) circuit == KMSim (binary embedding)": {
+   "passed": true,
+   "max_dev": 1.6653345369377348e-16,
+   "tol": 1e-08,
+   "detail": null
+  },
+  "V4 (c) weight on invalid states": {
+   "passed": true,
+   "max_dev": 1.4432899320127035e-15,
+   "tol": 1e-08,
+   "detail": null
+  },
+  "V4 (a) == (c) on valid states": {
+   "passed": true,
+   "max_dev": 1.3183898417423734e-16,
+   "tol": 1e-08,
+   "detail": null
+  },
+  "V4 (d) circuit == PenSim binary (lam=gmax)": {
+   "passed": true,
+   "max_dev": 1.0755285551056204e-16,
+   "tol": 1e-08,
+   "detail": null
+  },
+  "V3 KM L4 r=3 ramp == results_v3 cp_seq|4,2|3": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 1e-09,
+   "detail": "mine (2.010,0.235) ref (2.010,0.235) [1s]"
+  },
+  "V3 KM L4 r=3 test mean == ramps8 a12_c8|3": {
+   "passed": true,
+   "max_dev": 0.0,
+   "tol": 1e-06,
+   "detail": "mine 0.1453 ref 0.1453"
+  },
+  "V3 (d) L4 r=3 lam=0.75gmax test mean == ramps8": {
+   "passed": true,
+   "max_dev": 1.3877787807814457e-17,
+   "tol": 1e-06,
+   "detail": "mine 0.0684 ref 0.0684"
+  }
+ },
+ "all_pass": true,
+ "wall_s": 1.3881442546844482
+}

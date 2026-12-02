@@ -1,0 +1,49 @@
+{
+ "name": "T2_3_d3_r1__i20372",
+ "n_cz": 444,
+ "cz_all_seeds": [
+  454,
+  459,
+  452,
+  452,
+  463,
+  451,
+  444,
+  452,
+  459,
+  454
+ ],
+ "best_tseed": 6,
+ "n_1q_pulses": 834,
+ "n_clbits": 10,
+ "duration_us": 24.488,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  74,
+  75,
+  59,
+  71,
+  58,
+  51,
+  52,
+  53,
+  54,
+  55
+ ],
+ "layout": [
+  1,
+  0,
+  3,
+  4,
+  2,
+  5,
+  7,
+  8,
+  9,
+  6
+ ],
+ "ideal_dev": 1.0130785099704553e-15,
+ "build_key": "4f9285d1f2947315ea606848b162afa55e6d2b41a430e507dedd3d6c58461f55",
+ "qpy_sha256": "04f9f7b142ad3af0f3caacb52afc87d42563ae305ef048bed15fdae51829b3a5",
+ "t_sha256": "1e09998f9a8867431ddf4950c9b5daa5510461f3f6f7d127ecc413a2a80f8af7"
+}

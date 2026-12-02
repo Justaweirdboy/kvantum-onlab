@@ -1,0 +1,9 @@
+r= 4 pen    : P(opt)-selected ramp dg=2.1 db=0.85 lam=gmax+1 (sel P(opt) 2.36%) -> TEST P(opt) 2.73% feasible 48.1% | v3 energy-selected: dg=2.42 db=0.57 lam=gmax+1 -> TEST 2.09%   [32s]
+r= 4 cp_seq : P(opt)-selected ramp dg=3.1 db=0.225 lam=None (sel P(opt) 16.32%) -> TEST P(opt) 18.54% feasible 100.0% | v3 energy-selected: dg=2.12 db=0.215 lam=None -> TEST 17.36%   [33s]
+      ratio CP/penalty under the P(opt) rule: 6.8x
+r= 8 pen    : P(opt)-selected ramp dg=2.1 db=0.7 lam=gmax+1 (sel P(opt) 7.27%) -> TEST P(opt) 8.06% feasible 66.4% | v3 energy-selected: dg=1.38 db=0.55 lam=gmax+1 -> TEST 6.11%   [87s]
+r= 8 cp_seq : P(opt)-selected ramp dg=3.25 db=0.2 lam=None (sel P(opt) 25.97%) -> TEST P(opt) 28.43% feasible 100.0% | v3 energy-selected: dg=2.33 db=0.18 lam=None -> TEST 26.32%   [88s]
+      ratio CP/penalty under the P(opt) rule: 3.5x
+r=12 pen    : P(opt)-selected ramp dg=2.0 db=0.55 lam=gmax+1 (sel P(opt) 10.99%) -> TEST P(opt) 12.09% feasible 84.7% | v3 energy-selected: dg=1.44 db=0.54 lam=gmax+1 -> TEST 10.53%   [169s]
+r=12 cp_seq : P(opt)-selected ramp dg=2.85 db=0.25 lam=None (sel P(opt) 35.83%) -> TEST P(opt) 37.40% feasible 100.0% | v3 energy-selected: dg=2.27 db=0.17 lam=None -> TEST 33.92%   [170s]
+      ratio CP/penalty under the P(opt) rule: 3.1x

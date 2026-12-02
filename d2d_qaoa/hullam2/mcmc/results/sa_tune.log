@@ -1,0 +1,4 @@
+C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\hullam2\mcmc\bench_lib.py:33: RuntimeWarning: overflow encountered in exp
+  acc = (cn <= cc) | (rng.random(R) < np.exp(-(cn - cc) / Temp))
+6 (50, 0.8, 0.02) 129.70831415479282 191.24473711160584 1.0
+7 (50, 0.8, 0.05) 272.0723111324902 267.5718827672755 1.0

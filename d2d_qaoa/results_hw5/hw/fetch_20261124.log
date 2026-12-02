@@ -1,0 +1,26 @@
+
+=== kar J6_newinst12 (job dc2pj9ts2omc738cdalg; DD ki, twirling ki): átlag a példányokon, % (zárójelben a binomiális mintavételi SE) ===
+konfiguráció            r  n    CZ       érvényes   P(opt) nyers    P(opt|érv.) érv. RO-korr. P(opt|érv.) RO  ideális         súly 0/1/2/3 %
+cp_seq                  3 15   393   37.81 (0.28)    5.20 (0.13)   13.73 (0.32)         42.33          14.00    15.66     10.8/74.8/12.6/1.7
+pen                     3 15   338   32.83 (0.27)    0.66 (0.05)    2.04 (0.14)         36.49           2.05     1.17     11.2/72.1/13.5/3.2
+w_only                  0  2    40   77.12 (0.66)    1.25 (0.17)    1.61 (0.22)         87.55           1.63     1.23       4.0/92.7/2.9/0.4
+spam_onehot0            0  1     0   88.87 (0.70)     n/a (   n/a)     n/a (   n/a)         99.66            n/a      n/a       1.6/97.0/1.4/0.0
+spam_onehot1            0  1     0   86.13 (0.76)     n/a (   n/a)     n/a (   n/a)        100.15            n/a      n/a       2.6/96.3/1.1/0.0
+spam_onehot2            0  1     0   89.84 (0.67)     n/a (   n/a)     n/a (   n/a)        101.64            n/a      n/a       1.1/97.3/1.7/0.0
+spam_ones               0  1     0    0.00 (0.00)     n/a (   n/a)     n/a (   n/a)         -0.00            n/a      n/a       0.0/0.0/5.1/94.9
+spam_zeros              0  1     0    0.00 (0.00)     n/a (   n/a)     n/a (   n/a)         -0.00            n/a      n/a       97.7/2.3/0.0/0.0
+nyers adatok: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw5\hw\runs\submit_20261124_150528\result_J6_newinst12__dc2pj9ts2omc738cdalg.json
+elszámolt gépidő: 0 s (becslés volt: 25.7 s) - kar J6_newinst12
+
+=== SPAM-áramkörök: érvényes arány, % (onehot*: szorzatállapot, regiszterenként egy 1-es) ===
+kar          áramkör                 mért érvényes     SE  tenzormodell jóslata
+J6_newinst12 spam12_zeros                     0.00   0.00                  0.00
+J6_newinst12 spam12_ones                      0.00   0.00                  0.00
+J6_newinst12 spam12_onehot0                  88.87   0.70                 89.18
+J6_newinst12 spam12_onehot1                  86.13   0.76                 86.03
+J6_newinst12 spam12_onehot2                  89.84   0.67                 88.47
+  J6_newinst12: átlagos P(1|0) = 0.75%, P(0|1) = 1.72%
+  (a |0...0> és |1...1> soha nem érvényes; az onehot-sorok jóslata a |0...0>, |1...1> áramkörből becsült, qubitenként független kiolvasási modellből jön - eltérés = állapotfüggő kiolvasási hiba / áthallás)
+futás szintű kiértékelés: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw5\hw\runs\submit_20261124_150528\analysis.json
+jóslatok összevetése:  python C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw5\compare_hw2.py C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw5\hw\runs\submit_20261124_150528
+exit=0

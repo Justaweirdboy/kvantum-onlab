@@ -1,0 +1,11 @@
+[03:00:27] L6 c - r=6 i1000 selection cz=1004 valid=0.5032 raw=0.0212 post=0.0421 ideal=0.2376 dev=4.4e-14 tr=1.6 sim=77.4s [79s]
+[03:01:46] L6 c - r=6 i1001 selection cz=1004 valid=0.5533 raw=0.0138 post=0.0250 ideal=0.1381 dev=6.0e-14 tr=0.4 sim=78.0s [79s]
+[03:03:02] L6 c - r=6 i1002 selection cz=1004 valid=0.5038 raw=0.0135 post=0.0269 ideal=0.1384 dev=4.1e-14 tr=0.3 sim=75.8s [76s]
+[03:04:17] L6 c - r=6 i1003 selection cz=1004 valid=0.5349 raw=0.0172 post=0.0322 ideal=0.1778 dev=6.9e-14 tr=0.3 sim=74.2s [75s]
+[03:05:33] L6 c - r=6 i1004 selection cz=1004 valid=0.5152 raw=0.0234 post=0.0455 ideal=0.2221 dev=3.6e-14 tr=0.4 sim=75.5s [76s]
+[03:06:49] L6 c - r=6 i1005 selection cz=1004 valid=0.4935 raw=0.0041 post=0.0084 ideal=0.0452 dev=2.4e-14 tr=0.3 sim=75.3s [76s]
+[03:08:07] L6 c - r=6 i1007 selection cz=1004 valid=0.5142 raw=0.0261 post=0.0507 ideal=0.2033 dev=5.1e-14 tr=0.5 sim=77.0s [78s]
+[03:09:22] L6 c - r=6 i1008 selection cz=1004 valid=0.5406 raw=0.0175 post=0.0324 ideal=0.1738 dev=3.1e-14 tr=0.4 sim=75.2s [76s]
+[03:10:38] L6 c - r=6 i1009 selection cz=1004 valid=0.5180 raw=0.0252 post=0.0486 ideal=0.2521 dev=5.0e-14 tr=0.3 sim=75.3s [76s]
+[03:11:53] L6 c - r=6 i1010 selection cz=1004 valid=0.5444 raw=0.0091 post=0.0167 ideal=0.0779 dev=2.7e-14 tr=0.4 sim=74.6s [75s]
+[03:11:53] prefill L6 selection tm3_G done: c:-:6

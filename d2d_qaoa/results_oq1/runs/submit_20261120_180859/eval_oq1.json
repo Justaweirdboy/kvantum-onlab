@@ -1,0 +1,87 @@
+{
+ "run_dirs": [
+  "C:\\Users\\Laszlo\\kvantum-onlab\\d2d_qaoa\\results_oq1\\runs\\submit_20261120_180859"
+ ],
+ "circuits": {
+  "cp_seq_r3_seed1013": {
+   "n2": 160,
+   "route": "csak CX-kapuk",
+   "nonstd_ops": [],
+   "shots_requested": 300,
+   "shots_counted": 300,
+   "format": "bináris 12 bit; darabszám",
+   "run_dir": "C:\\Users\\Laszlo\\kvantum-onlab\\d2d_qaoa\\results_oq1\\runs\\submit_20261120_180859",
+   "predicted_valid": 0.4958737477480631,
+   "p2_model_ok": false,
+   "ibm": {
+    "shots": 2048.0,
+    "feasible": 0.38671875,
+    "feasible_se": 0.010761244083189781,
+    "p_opt_raw": 0.0615234375,
+    "p_opt_raw_se": 0.005309663955230355,
+    "p_opt_post": 0.1590909090909091,
+    "p_opt_post_se": 0.012996745500527287,
+    "ideal_p_opt": 0.18352619619417598,
+    "cz": 393
+   },
+   "ionq": {
+    "shots": 300.0,
+    "n_feasible": 74.0,
+    "feasible_raw": 0.24666666666666667,
+    "feasible_se": 0.024887896805624362,
+    "reg_weights": [
+     [
+      0.05,
+      0.5733333333333334,
+      0.31333333333333335,
+      0.06333333333333334
+     ],
+     [
+      0.03333333333333333,
+      0.7733333333333333,
+      0.15666666666666668,
+      0.03666666666666667
+     ],
+     [
+      0.07666666666666666,
+      0.75,
+      0.16666666666666666,
+      0.006666666666666667
+     ],
+     [
+      0.10333333333333333,
+      0.78,
+      0.1,
+      0.016666666666666666
+     ]
+    ],
+    "n_opt": 7.0,
+    "p_opt_raw": 0.023333333333333334,
+    "p_opt_raw_se": 0.008715673408461504,
+    "p_opt_post": 0.0945945945945946,
+    "p_opt_post_se": 0.03402035504924576,
+    "rel_excess_post": 1.788288288288288,
+    "shots_per_feasible": 4.054054054054054
+   }
+  }
+ },
+ "reversed_order_p_opt_raw": 0.0,
+ "P1": {
+  "diff": -0.14005208333333333,
+  "se": 0.027114788983604397,
+  "verdict": "rosszabb"
+ },
+ "P2": {
+  "model_ok": null,
+  "verdict": "nem teljes",
+  "circuits": [
+   "cp_seq_r3_seed1013"
+  ],
+  "missing": [
+   "w_only_r0_seed1013"
+  ]
+ },
+ "warnings": [],
+ "info": [],
+ "predictions_sha256_ok": true
+}

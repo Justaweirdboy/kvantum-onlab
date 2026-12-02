@@ -1,0 +1,2106 @@
+{
+ "note": "paired over TEST instances, metric P(opt) (exact). Wilcoxon signed-rank, two-sided. bonferroni_p = min(1, p * n_tests) over all tests in this file; sig_bonferroni: p < 0.05 / n_tests. family 'classical_ls': B is the exact P(opt) of one restart of uniform-random-start 1-opt local search",
+ "summary": {
+  "n_tests": 116,
+  "alpha": 0.05,
+  "bonferroni_threshold": 0.00043103448275862074,
+  "n_sig_uncorrected": 99,
+  "n_sig_bonferroni": 91,
+  "without_classical_ls": {
+   "n_tests": 107,
+   "bonferroni_threshold": 0.00046728971962616824,
+   "n_sig_uncorrected": 91,
+   "n_sig_bonferroni": 84
+  }
+ },
+ "tests": [
+  {
+   "n": 30,
+   "mean_a": 0.17187066495522096,
+   "mean_b": 0.17359199883810636,
+   "mean_diff": -0.0017213338828853874,
+   "frac_a_gt_b": 0.4666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.4161298982799053,
+   "label": "A r=4: CP pontos vs CP sorozatos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.17359199883810636,
+   "mean_b": 0.020913317302961986,
+   "mean_diff": 0.15267868153514433,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP sorozatos vs b\u00fcntet\u0151tagos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.17359199883810636,
+   "mean_b": 0.0625,
+   "mean_diff": 0.11109199883810633,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP sorozatos r\u00e1mpa vs legjobb k\u00f6z\u00f6s margin\u00e1lis",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.17359199883810636,
+   "mean_b": 0.012345679012345678,
+   "mean_diff": 0.16124631982576065,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP sorozatos r\u00e1mpa vs egyenletes \u00e9rv\u00e9nyes",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.17359199883810636,
+   "mean_b": 0.00014565621760775384,
+   "mean_diff": 0.17344634262049857,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "C r=4: CP sorozatos r\u00e1mpa vs ford\u00edtott el\u0151jel\u0171 r\u00e1mpa",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.27733245534593404,
+   "mean_b": 0.263242312826704,
+   "mean_diff": 0.014090142519230048,
+   "frac_a_gt_b": 0.7666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 6.286613643169403e-05,
+   "label": "A r=8: CP pontos vs CP sorozatos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 0.007292471826076508,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.263242312826704,
+   "mean_b": 0.06111772050239225,
+   "mean_diff": 0.20212459232431174,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=8: CP sorozatos vs b\u00fcntet\u0151tagos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.263242312826704,
+   "mean_b": 0.0625,
+   "mean_diff": 0.20074231282670404,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=8: CP sorozatos r\u00e1mpa vs legjobb k\u00f6z\u00f6s margin\u00e1lis",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.263242312826704,
+   "mean_b": 0.012345679012345678,
+   "mean_diff": 0.25089663381435834,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=8: CP sorozatos r\u00e1mpa vs egyenletes \u00e9rv\u00e9nyes",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.263242312826704,
+   "mean_b": 0.00010689675706387756,
+   "mean_diff": 0.26313541606964014,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "C r=8: CP sorozatos r\u00e1mpa vs ford\u00edtott el\u0151jel\u0171 r\u00e1mpa",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.3523844100858558,
+   "mean_b": 0.33924048911314664,
+   "mean_diff": 0.013143920972709186,
+   "frac_a_gt_b": 0.8,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 5.5925920605659485e-05,
+   "label": "A r=12: CP pontos vs CP sorozatos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 0.0064874067902565,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.33924048911314664,
+   "mean_b": 0.10527834491829842,
+   "mean_diff": 0.2339621441948482,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=12: CP sorozatos vs b\u00fcntet\u0151tagos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.33924048911314664,
+   "mean_b": 0.0625,
+   "mean_diff": 0.27674048911314664,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=12: CP sorozatos r\u00e1mpa vs legjobb k\u00f6z\u00f6s margin\u00e1lis",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.33924048911314664,
+   "mean_b": 0.012345679012345678,
+   "mean_diff": 0.32689481010080085,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=12: CP sorozatos r\u00e1mpa vs egyenletes \u00e9rv\u00e9nyes",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.33924048911314664,
+   "mean_b": 5.7275907829099726e-05,
+   "mean_diff": 0.33918321320531747,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "C r=12: CP sorozatos r\u00e1mpa vs ford\u00edtott el\u0151jel\u0171 r\u00e1mpa",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.13215260150844418,
+   "mean_b": 0.10593506740205923,
+   "mean_diff": 0.02621753410638493,
+   "frac_a_gt_b": 0.9666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 3.725290298461914e-09,
+   "label": "B vs A r=2: CP, sorozatos gy\u0171r\u0171kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 4.3213367462158203e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.15000883129967635,
+   "mean_b": 0.13215260150844418,
+   "mean_diff": 0.01785622979123217,
+   "frac_a_gt_b": 0.9666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 3.725290298461914e-09,
+   "label": "B r=2: CP, sorozatos gy\u0171r\u0171kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 4.3213367462158203e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.13022411908990764,
+   "mean_b": 0.09327229034949429,
+   "mean_diff": 0.03695182874041334,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B vs A r=2: CP, pontos (vonal) kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.150908908352979,
+   "mean_b": 0.13022411908990764,
+   "mean_diff": 0.020684789263071393,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B r=2: CP, pontos (vonal) kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.13022411908990764,
+   "mean_b": 0.13215260150844418,
+   "mean_diff": -0.001928482418536547,
+   "frac_a_gt_b": 0.36666666666666664,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.10039735585451126,
+   "label": "B r=2: INTERP (energia): CP pontos vs CP sorozatos",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2184331669524347,
+   "mean_b": 0.17359199883810636,
+   "mean_diff": 0.04484116811432836,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B vs A r=4: CP, sorozatos gy\u0171r\u0171kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.21905331144438608,
+   "mean_b": 0.2184331669524347,
+   "mean_diff": 0.0006201444919514187,
+   "frac_a_gt_b": 0.7,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.2621222734451294,
+   "label": "B r=4: CP, sorozatos gy\u0171r\u0171kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.22630480850783022,
+   "mean_b": 0.17187066495522096,
+   "mean_diff": 0.05443414355260927,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B vs A r=4: CP, pontos (vonal) kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.22500532976519239,
+   "mean_b": 0.22630480850783022,
+   "mean_diff": -0.0012994787426378375,
+   "frac_a_gt_b": 0.6333333333333333,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.308520769700408,
+   "label": "B r=4: CP, pontos (vonal) kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.22630480850783022,
+   "mean_b": 0.2184331669524347,
+   "mean_diff": 0.00787164155539553,
+   "frac_a_gt_b": 0.6333333333333333,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.019660815596580505,
+   "label": "B r=4: INTERP (energia): CP pontos vs CP sorozatos",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": true,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.29573644304463204,
+   "mean_b": 0.2202518544776107,
+   "mean_diff": 0.0754845885670213,
+   "frac_a_gt_b": 0.9666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-08,
+   "label": "B vs A r=6: CP, sorozatos gy\u0171r\u0171kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.16066837310791e-06,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2627931332771085,
+   "mean_b": 0.29573644304463204,
+   "mean_diff": -0.03294330976752357,
+   "frac_a_gt_b": 0.4,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.10483990423381329,
+   "label": "B r=6: CP, sorozatos gy\u0171r\u0171kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.314944743088276,
+   "mean_b": 0.22883611258931313,
+   "mean_diff": 0.08610863049896289,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B vs A r=6: CP, pontos (vonal) kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.26498823465677535,
+   "mean_b": 0.314944743088276,
+   "mean_diff": -0.049956508431500714,
+   "frac_a_gt_b": 0.3333333333333333,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.005382779985666275,
+   "label": "B r=6: CP, pontos (vonal) kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 0.6244024783372879,
+   "sig_uncorrected": true,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.314944743088276,
+   "mean_b": 0.29573644304463204,
+   "mean_diff": 0.019208300043644006,
+   "frac_a_gt_b": 0.8333333333333334,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 7.910653948783875e-05,
+   "label": "B r=6: INTERP (energia): CP pontos vs CP sorozatos",
+   "size": [
+    4,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 0.009176358580589294,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.0934615080036584,
+   "mean_b": 0.09592001123566897,
+   "mean_diff": -0.002458503232010557,
+   "frac_a_gt_b": 0.36666666666666664,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.052263347432017326,
+   "label": "A r=4: CP pontos vs CP sorozatos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.09592001123566897,
+   "mean_b": 0.007036588628374991,
+   "mean_diff": 0.08888342260729397,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP sorozatos vs b\u00fcntet\u0151tagos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.09592001123566897,
+   "mean_b": 0.021062666666666674,
+   "mean_diff": 0.07485734456900232,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP sorozatos r\u00e1mpa vs legjobb k\u00f6z\u00f6s margin\u00e1lis",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.09592001123566897,
+   "mean_b": 0.005212620027434845,
+   "mean_diff": 0.09070739120823412,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP sorozatos r\u00e1mpa vs egyenletes \u00e9rv\u00e9nyes",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.09592001123566897,
+   "mean_b": 2.6155225096262965e-05,
+   "mean_diff": 0.0958938560105727,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "C r=4: CP sorozatos r\u00e1mpa vs ford\u00edtott el\u0151jel\u0171 r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.10073965762459774,
+   "mean_b": 0.09592001123566897,
+   "mean_diff": 0.004819646388928792,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP, sorozatos gy\u0171r\u0171kever\u0151: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.10195473131998274,
+   "mean_b": 0.0934615080036584,
+   "mean_diff": 0.008493223316324334,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP, pontos (vonal) kever\u0151: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.00708342004331605,
+   "mean_b": 0.007036588628374991,
+   "mean_diff": 4.683141494105837e-05,
+   "frac_a_gt_b": 0.9666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 3.725290298461914e-09,
+   "label": "A r=4: B\u00fcntet\u0151tagos: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 4.3213367462158203e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.19073818582061702,
+   "mean_b": 0.19343061652108468,
+   "mean_diff": -0.0026924307004677172,
+   "frac_a_gt_b": 0.3333333333333333,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.22855282202363014,
+   "label": "A r=8: CP pontos vs CP sorozatos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.19343061652108468,
+   "mean_b": 0.02502437810849126,
+   "mean_diff": 0.16840623841259345,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=8: CP sorozatos vs b\u00fcntet\u0151tagos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.19343061652108468,
+   "mean_b": 0.021062666666666674,
+   "mean_diff": 0.17236794985441806,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=8: CP sorozatos r\u00e1mpa vs legjobb k\u00f6z\u00f6s margin\u00e1lis",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.19343061652108468,
+   "mean_b": 0.005212620027434845,
+   "mean_diff": 0.18821799649364987,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=8: CP sorozatos r\u00e1mpa vs egyenletes \u00e9rv\u00e9nyes",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.19343061652108468,
+   "mean_b": 1.732825107862438e-05,
+   "mean_diff": 0.1934132882700061,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "C r=8: CP sorozatos r\u00e1mpa vs ford\u00edtott el\u0151jel\u0171 r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.20055262420525502,
+   "mean_b": 0.19343061652108468,
+   "mean_diff": 0.007122007684170319,
+   "frac_a_gt_b": 0.9666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 5.587935447692871e-09,
+   "label": "A r=8: CP, sorozatos gy\u0171r\u0171kever\u0151: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 6.48200511932373e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2030674178929206,
+   "mean_b": 0.19073818582061702,
+   "mean_diff": 0.012329232072303622,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=8: CP, pontos (vonal) kever\u0151: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.02502437810849126,
+   "mean_b": 0.02502437810849126,
+   "mean_diff": 0.0,
+   "frac_a_gt_b": 0.0,
+   "frac_tie": 1.0,
+   "wilcoxon_p": 1.0,
+   "label": "A r=8: B\u00fcntet\u0151tagos: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2666355540848048,
+   "mean_b": 0.2668818055897167,
+   "mean_diff": -0.000246251504911849,
+   "frac_a_gt_b": 0.36666666666666664,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.370740607380867,
+   "label": "A r=12: CP pontos vs CP sorozatos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2668818055897167,
+   "mean_b": 0.045360033122110385,
+   "mean_diff": 0.2215217724676063,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=12: CP sorozatos vs b\u00fcntet\u0151tagos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2668818055897167,
+   "mean_b": 0.021062666666666674,
+   "mean_diff": 0.24581913892305,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=12: CP sorozatos r\u00e1mpa vs legjobb k\u00f6z\u00f6s margin\u00e1lis",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2668818055897167,
+   "mean_b": 0.005212620027434845,
+   "mean_diff": 0.2616691855622818,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=12: CP sorozatos r\u00e1mpa vs egyenletes \u00e9rv\u00e9nyes",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2668818055897167,
+   "mean_b": 1.09904411275773e-05,
+   "mean_diff": 0.2668708151485891,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "C r=12: CP sorozatos r\u00e1mpa vs ford\u00edtott el\u0151jel\u0171 r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.28193834221825875,
+   "mean_b": 0.2668818055897167,
+   "mean_diff": 0.015056536628542092,
+   "frac_a_gt_b": 0.9666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-08,
+   "label": "A r=12: CP, sorozatos gy\u0171r\u0171kever\u0151: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.16066837310791e-06,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2857514129154635,
+   "mean_b": 0.2666355540848048,
+   "mean_diff": 0.019115858830658652,
+   "frac_a_gt_b": 0.9666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 3.725290298461914e-09,
+   "label": "A r=12: CP, pontos (vonal) kever\u0151: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 4.3213367462158203e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.046149657961570396,
+   "mean_b": 0.045360033122110385,
+   "mean_diff": 0.0007896248394599883,
+   "frac_a_gt_b": 0.8666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 5.144625902175903e-06,
+   "label": "A r=12: B\u00fcntet\u0151tagos: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 0.0005967766046524048,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.06537394531093495,
+   "mean_b": 0.048632627560642336,
+   "mean_diff": 0.016741317750292608,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B vs A r=2: CP, sorozatos gy\u0171r\u0171kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.07500315346284396,
+   "mean_b": 0.06537394531093495,
+   "mean_diff": 0.009629208151909032,
+   "frac_a_gt_b": 0.9666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 3.725290298461914e-09,
+   "label": "B r=2: CP, sorozatos gy\u0171r\u0171kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 4.3213367462158203e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.06635216031281035,
+   "mean_b": 0.04459370604942966,
+   "mean_diff": 0.021758454263380682,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B vs A r=2: CP, pontos (vonal) kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.07778009153250985,
+   "mean_b": 0.06635216031281035,
+   "mean_diff": 0.011427931219699521,
+   "frac_a_gt_b": 0.9666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 5.587935447692871e-09,
+   "label": "B r=2: CP, pontos (vonal) kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 6.48200511932373e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.06635216031281035,
+   "mean_b": 0.06537394531093495,
+   "mean_diff": 0.0009782150018754045,
+   "frac_a_gt_b": 0.7,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.1459994912147522,
+   "label": "B r=2: INTERP (energia): CP pontos vs CP sorozatos",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.12668578739966135,
+   "mean_b": 0.09592001123566897,
+   "mean_diff": 0.03076577616399242,
+   "frac_a_gt_b": 0.9666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 3.725290298461914e-09,
+   "label": "B vs A r=4: CP, sorozatos gy\u0171r\u0171kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 4.3213367462158203e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.1686877352354497,
+   "mean_b": 0.12668578739966135,
+   "mean_diff": 0.04200194783578833,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B r=4: CP, sorozatos gy\u0171r\u0171kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.12558279805283643,
+   "mean_b": 0.0934615080036584,
+   "mean_diff": 0.032121290049178,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B vs A r=4: CP, pontos (vonal) kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.1654128891460827,
+   "mean_b": 0.12558279805283643,
+   "mean_diff": 0.03983009109324626,
+   "frac_a_gt_b": 0.9666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 5.587935447692871e-09,
+   "label": "B r=4: CP, pontos (vonal) kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 6.48200511932373e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.12558279805283643,
+   "mean_b": 0.12668578739966135,
+   "mean_diff": -0.001102989346824981,
+   "frac_a_gt_b": 0.4666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.5978077705949545,
+   "label": "B r=4: INTERP (energia): CP pontos vs CP sorozatos",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.20203390416946748,
+   "mean_b": 0.14485953083404263,
+   "mean_diff": 0.057174373335424904,
+   "frac_a_gt_b": 0.9666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 3.725290298461914e-09,
+   "label": "B vs A r=6: CP, sorozatos gy\u0171r\u0171kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 4.3213367462158203e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2175832929365317,
+   "mean_b": 0.20203390416946748,
+   "mean_diff": 0.015549388767064165,
+   "frac_a_gt_b": 0.7333333333333333,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.03098480962216854,
+   "label": "B r=6: CP, sorozatos gy\u0171r\u0171kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": true,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.1987499842027963,
+   "mean_b": 0.1427474263936354,
+   "mean_diff": 0.056002557809160886,
+   "frac_a_gt_b": 0.9666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 3.725290298461914e-09,
+   "label": "B vs A r=6: CP, pontos (vonal) kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 4.3213367462158203e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.21198133253141857,
+   "mean_b": 0.1987499842027963,
+   "mean_diff": 0.01323134832862229,
+   "frac_a_gt_b": 0.7333333333333333,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.05768792890012264,
+   "label": "B r=6: CP, pontos (vonal) kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.1987499842027963,
+   "mean_b": 0.20203390416946748,
+   "mean_diff": -0.003283919966671223,
+   "frac_a_gt_b": 0.4,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.1641840822994709,
+   "label": "B r=6: INTERP (energia): CP pontos vs CP sorozatos",
+   "size": [
+    5,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.05546449575810499,
+   "mean_b": 0.055537188012479505,
+   "mean_diff": -7.269225437451279e-05,
+   "frac_a_gt_b": 0.43333333333333335,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.6408254038542509,
+   "label": "A r=4: CP pontos vs CP sorozatos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.055537188012479505,
+   "mean_b": 0.002273970699751832,
+   "mean_diff": 0.05326321731272768,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP sorozatos vs b\u00fcntet\u0151tagos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.055537188012479505,
+   "mean_b": 0.004092830887706251,
+   "mean_diff": 0.05144435712477324,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP sorozatos r\u00e1mpa vs legjobb k\u00f6z\u00f6s margin\u00e1lis",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.055537188012479505,
+   "mean_b": 0.002194787379972565,
+   "mean_diff": 0.05334240063250694,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP sorozatos r\u00e1mpa vs egyenletes \u00e9rv\u00e9nyes",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.055537188012479505,
+   "mean_b": 8.038007239185366e-06,
+   "mean_diff": 0.05552915000524032,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "C r=4: CP sorozatos r\u00e1mpa vs ford\u00edtott el\u0151jel\u0171 r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.05823374746596421,
+   "mean_b": 0.055537188012479505,
+   "mean_diff": 0.0026965594534846993,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP, sorozatos gy\u0171r\u0171kever\u0151: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.060167673564946574,
+   "mean_b": 0.05546449575810499,
+   "mean_diff": 0.004703177806841596,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP, pontos (vonal) kever\u0151: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.0022829765605723836,
+   "mean_b": 0.002273970699751832,
+   "mean_diff": 9.00586082055164e-06,
+   "frac_a_gt_b": 0.6666666666666666,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.023410143330693245,
+   "label": "A r=4: B\u00fcntet\u0151tagos: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": true,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.14839702750781425,
+   "mean_b": 0.15335336415645257,
+   "mean_diff": -0.004956336648638288,
+   "frac_a_gt_b": 0.36666666666666664,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.08793856762349606,
+   "label": "A r=8: CP pontos vs CP sorozatos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.15335336415645257,
+   "mean_b": 0.009961477489762765,
+   "mean_diff": 0.14339188666668978,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=8: CP sorozatos vs b\u00fcntet\u0151tagos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.15335336415645257,
+   "mean_b": 0.004092830887706251,
+   "mean_diff": 0.1492605332687463,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=8: CP sorozatos r\u00e1mpa vs legjobb k\u00f6z\u00f6s margin\u00e1lis",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.15335336415645257,
+   "mean_b": 0.002194787379972565,
+   "mean_diff": 0.15115857677648,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=8: CP sorozatos r\u00e1mpa vs egyenletes \u00e9rv\u00e9nyes",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.15335336415645257,
+   "mean_b": 4.295930386185433e-06,
+   "mean_diff": 0.15334906822606642,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "C r=8: CP sorozatos r\u00e1mpa vs ford\u00edtott el\u0151jel\u0171 r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.16085239819457156,
+   "mean_b": 0.15335336415645257,
+   "mean_diff": 0.007499034038118979,
+   "frac_a_gt_b": 0.9333333333333333,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.30385160446167e-08,
+   "label": "A r=8: CP, sorozatos gy\u0171r\u0171kever\u0151: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.5124678611755371e-06,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.1589027493549335,
+   "mean_b": 0.14839702750781425,
+   "mean_diff": 0.010505721847119235,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=8: CP, pontos (vonal) kever\u0151: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.009759648025348407,
+   "mean_b": 0.009961477489762765,
+   "mean_diff": -0.00020182946441435584,
+   "frac_a_gt_b": 0.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=8: B\u00fcntet\u0151tagos: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.22295654421974015,
+   "mean_b": 0.2289671022756456,
+   "mean_diff": -0.00601055805590545,
+   "frac_a_gt_b": 0.3333333333333333,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.022098854184150696,
+   "label": "A r=12: CP pontos vs CP sorozatos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": true,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2289671022756456,
+   "mean_b": 0.01890458621471776,
+   "mean_diff": 0.21006251606092785,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=12: CP sorozatos vs b\u00fcntet\u0151tagos (r\u00f6gz\u00edtett r\u00e1mpa)",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2289671022756456,
+   "mean_b": 0.004092830887706251,
+   "mean_diff": 0.2248742713879394,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=12: CP sorozatos r\u00e1mpa vs legjobb k\u00f6z\u00f6s margin\u00e1lis",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2289671022756456,
+   "mean_b": 0.002194787379972565,
+   "mean_diff": 0.226772314895673,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=12: CP sorozatos r\u00e1mpa vs egyenletes \u00e9rv\u00e9nyes",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2289671022756456,
+   "mean_b": 2.310628178201934e-06,
+   "mean_diff": 0.22896479164746739,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "C r=12: CP sorozatos r\u00e1mpa vs ford\u00edtott el\u0151jel\u0171 r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.24175620325967756,
+   "mean_b": 0.2289671022756456,
+   "mean_diff": 0.01278910098403194,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=12: CP, sorozatos gy\u0171r\u0171kever\u0151: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.24262479758860842,
+   "mean_b": 0.22295654421974015,
+   "mean_diff": 0.019668253368868283,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=12: CP, pontos (vonal) kever\u0151: saj\u00e1t m\u00e9reten vs 12 qubiten v\u00e1lasztott r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.03016497569619275,
+   "mean_b": 0.02132425688036397,
+   "mean_diff": 0.008840718815828787,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B vs A r=2: CP, sorozatos gy\u0171r\u0171kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.041899740960388024,
+   "mean_b": 0.03016497569619275,
+   "mean_diff": 0.011734765264195266,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B r=2: CP, sorozatos gy\u0171r\u0171kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.03299672929098828,
+   "mean_b": 0.021374006644603392,
+   "mean_diff": 0.011622722646384883,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B vs A r=2: CP, pontos (vonal) kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.0457791840591962,
+   "mean_b": 0.03299672929098828,
+   "mean_diff": 0.012782454768207914,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B r=2: CP, pontos (vonal) kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.03299672929098828,
+   "mean_b": 0.03016497569619275,
+   "mean_diff": 0.0028317535947955256,
+   "frac_a_gt_b": 0.7666666666666667,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.0007978975772857666,
+   "label": "B r=2: INTERP (energia): CP pontos vs CP sorozatos",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 0.09255611896514893,
+   "sig_uncorrected": true,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.08346771401048234,
+   "mean_b": 0.055537188012479505,
+   "mean_diff": 0.02793052599800281,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B vs A r=4: CP, sorozatos gy\u0171r\u0171kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.13080765832101018,
+   "mean_b": 0.08346771401048234,
+   "mean_diff": 0.047339944310527876,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B r=4: CP, sorozatos gy\u0171r\u0171kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.08335001518636805,
+   "mean_b": 0.05546449575810499,
+   "mean_diff": 0.02788551942826307,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B vs A r=4: CP, pontos (vonal) kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.13184907862328396,
+   "mean_b": 0.08335001518636805,
+   "mean_diff": 0.04849906343691592,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B r=4: CP, pontos (vonal) kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.08335001518636805,
+   "mean_b": 0.08346771401048234,
+   "mean_diff": -0.00011769882411425034,
+   "frac_a_gt_b": 0.4,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.4161298982799053,
+   "label": "B r=4: INTERP (energia): CP pontos vs CP sorozatos",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.1609735428815639,
+   "mean_b": 0.10213015390377586,
+   "mean_diff": 0.05884338897778798,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B vs A r=6: CP, sorozatos gy\u0171r\u0171kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.18905455637058952,
+   "mean_b": 0.1609735428815639,
+   "mean_diff": 0.02808101348902566,
+   "frac_a_gt_b": 0.8333333333333334,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.00016989745199680328,
+   "label": "B r=6: CP, sorozatos gy\u0171r\u0171kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 0.01970810443162918,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.153510248182071,
+   "mean_b": 0.10012283921489937,
+   "mean_diff": 0.05338740896717164,
+   "frac_a_gt_b": 1.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "B vs A r=6: CP, pontos (vonal) kever\u0151: INTERP (energia) vs r\u00f6gz\u00edtett r\u00e1mpa",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.19315678608945702,
+   "mean_b": 0.153510248182071,
+   "mean_diff": 0.03964653790738601,
+   "frac_a_gt_b": 0.9,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.1920928955078125e-06,
+   "label": "B r=6: CP, pontos (vonal) kever\u0151: CVaR 0,25 vs energia",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 0.00013828277587890625,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.153510248182071,
+   "mean_b": 0.1609735428815639,
+   "mean_diff": -0.007463294699492847,
+   "frac_a_gt_b": 0.3,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.012047622352838516,
+   "label": "B r=6: INTERP (energia): CP pontos vs CP sorozatos",
+   "size": [
+    6,
+    2
+   ],
+   "family": "v3",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": true,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.17359199883810636,
+   "mean_b": 0.3580246913580246,
+   "mean_diff": -0.18443269251991834,
+   "frac_a_gt_b": 0.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP sorozatos r\u00e1mpa vs v\u00e9letlen ind\u00edt\u00e1s + 1-opt helyi keres\u00e9s (egy \u00fajraind\u00edt\u00e1s)",
+   "size": [
+    4,
+    2
+   ],
+   "family": "classical_ls",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.263242312826704,
+   "mean_b": 0.3580246913580246,
+   "mean_diff": -0.09478237853132065,
+   "frac_a_gt_b": 0.2,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 4.968419671058655e-05,
+   "label": "A r=8: CP sorozatos r\u00e1mpa vs v\u00e9letlen ind\u00edt\u00e1s + 1-opt helyi keres\u00e9s (egy \u00fajraind\u00edt\u00e1s)",
+   "size": [
+    4,
+    2
+   ],
+   "family": "classical_ls",
+   "bonferroni_p": 0.0057633668184280396,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.33924048911314664,
+   "mean_b": 0.3580246913580246,
+   "mean_diff": -0.01878420224487808,
+   "frac_a_gt_b": 0.5,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.8078304156661034,
+   "label": "A r=12: CP sorozatos r\u00e1mpa vs v\u00e9letlen ind\u00edt\u00e1s + 1-opt helyi keres\u00e9s (egy \u00fajraind\u00edt\u00e1s)",
+   "size": [
+    4,
+    2
+   ],
+   "family": "classical_ls",
+   "bonferroni_p": 1.0,
+   "sig_uncorrected": false,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.09592001123566897,
+   "mean_b": 0.3367626886145405,
+   "mean_diff": -0.2408426773788715,
+   "frac_a_gt_b": 0.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP sorozatos r\u00e1mpa vs v\u00e9letlen ind\u00edt\u00e1s + 1-opt helyi keres\u00e9s (egy \u00fajraind\u00edt\u00e1s)",
+   "size": [
+    5,
+    2
+   ],
+   "family": "classical_ls",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.19343061652108468,
+   "mean_b": 0.3367626886145405,
+   "mean_diff": -0.14333207209345575,
+   "frac_a_gt_b": 0.03333333333333333,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 3.725290298461914e-09,
+   "label": "A r=8: CP sorozatos r\u00e1mpa vs v\u00e9letlen ind\u00edt\u00e1s + 1-opt helyi keres\u00e9s (egy \u00fajraind\u00edt\u00e1s)",
+   "size": [
+    5,
+    2
+   ],
+   "family": "classical_ls",
+   "bonferroni_p": 4.3213367462158203e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2668818055897167,
+   "mean_b": 0.3367626886145405,
+   "mean_diff": -0.0698808830248238,
+   "frac_a_gt_b": 0.3,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 0.0021877754479646683,
+   "label": "A r=12: CP sorozatos r\u00e1mpa vs v\u00e9letlen ind\u00edt\u00e1s + 1-opt helyi keres\u00e9s (egy \u00fajraind\u00edt\u00e1s)",
+   "size": [
+    5,
+    2
+   ],
+   "family": "classical_ls",
+   "bonferroni_p": 0.2537819519639015,
+   "sig_uncorrected": true,
+   "sig_bonferroni": false
+  },
+  {
+   "n": 30,
+   "mean_a": 0.055537188012479505,
+   "mean_b": 0.32921810699588483,
+   "mean_diff": -0.2736809189834053,
+   "frac_a_gt_b": 0.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=4: CP sorozatos r\u00e1mpa vs v\u00e9letlen ind\u00edt\u00e1s + 1-opt helyi keres\u00e9s (egy \u00fajraind\u00edt\u00e1s)",
+   "size": [
+    6,
+    2
+   ],
+   "family": "classical_ls",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.15335336415645257,
+   "mean_b": 0.32921810699588483,
+   "mean_diff": -0.17586474283943224,
+   "frac_a_gt_b": 0.0,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.862645149230957e-09,
+   "label": "A r=8: CP sorozatos r\u00e1mpa vs v\u00e9letlen ind\u00edt\u00e1s + 1-opt helyi keres\u00e9s (egy \u00fajraind\u00edt\u00e1s)",
+   "size": [
+    6,
+    2
+   ],
+   "family": "classical_ls",
+   "bonferroni_p": 2.1606683731079102e-07,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  },
+  {
+   "n": 30,
+   "mean_a": 0.2289671022756456,
+   "mean_b": 0.32921810699588483,
+   "mean_diff": -0.10025100472023919,
+   "frac_a_gt_b": 0.1,
+   "frac_tie": 0.0,
+   "wilcoxon_p": 1.1920928955078125e-06,
+   "label": "A r=12: CP sorozatos r\u00e1mpa vs v\u00e9letlen ind\u00edt\u00e1s + 1-opt helyi keres\u00e9s (egy \u00fajraind\u00edt\u00e1s)",
+   "size": [
+    6,
+    2
+   ],
+   "family": "classical_ls",
+   "bonferroni_p": 0.00013828277587890625,
+   "sig_uncorrected": true,
+   "sig_bonferroni": true
+  }
+ ]
+}

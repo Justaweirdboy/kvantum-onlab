@@ -1,0 +1,422 @@
+{
+ "backend_target": "ibm_kingston",
+ "prepared_on": "FakeKingston (local model); nothing was authenticated or submitted",
+ "convention": "U_C = exp(-i gamma C/scale), U_M = exp(-i beta H_M), H_M = -sum_ring(XX+YY) (CP) / -sum X (penalty), gamma, beta >= 0",
+ "qubit_meaning": "logical qubit k*(m+1)+j = 1 <=> pair k uses option j (j = m: refused); bit strings are little-endian",
+ "ring": [
+  51,
+  52,
+  53,
+  54,
+  55,
+  59,
+  75,
+  74,
+  73,
+  72,
+  71,
+  58
+ ],
+ "layout": [
+  6,
+  5,
+  3,
+  10,
+  11,
+  1,
+  9,
+  0,
+  2,
+  7,
+  4,
+  8
+ ],
+ "physical_layout": [
+  75,
+  59,
+  54,
+  71,
+  58,
+  52,
+  72,
+  51,
+  53,
+  74,
+  55,
+  73
+ ],
+ "layout_meaning": "logical qubit i sits on physical qubit ring[layout[i]]",
+ "ring_score_fake": -2.6727214098282635,
+ "ring_detail_fake": {
+  "max_cz_err": 0.0018786968704838647,
+  "mean_cz_err": 0.0014896471368475023,
+  "max_readout_err": 0.0533447265625,
+  "mean_readout_err": 0.020945231119791668,
+  "min_t1_us": 195.9092621779001,
+  "min_t2_us": 58.753180107036016
+ },
+ "region_rule": "on the real calibration the pinned ring is replaced (with a printed warning) if any element is broken or its score is in the lower half of the usable 12-rings; the within-ring layout is kept",
+ "chosen": {
+  "cp_method": "cp_seq",
+  "cp_rs": [
+   2,
+   1
+  ],
+  "pen_rs": [
+   2
+  ]
+ },
+ "shots": 256,
+ "jobs": [
+  {
+   "dd": true,
+   "twirling": true
+  },
+  {
+   "dd": false,
+   "twirling": true
+  }
+ ],
+ "mode": "job mode: SamplerV2(mode=backend); no Batch, no Session",
+ "configs": {
+  "main": "cp_seq fixed ramp (12-qubit selection set), r in [2, 1]",
+  "penalty": "pen fixed ramp, r in [2]",
+  "w_only": "W states measured directly",
+  "gamma0": "r=1 mixer only (gamma=0)",
+  "wrong": "the r=2 ramp with the mixer sign flipped (same gates: noise-matched control)"
+ },
+ "instances": {
+  "1004": {
+   "p": 4,
+   "m": 2,
+   "beta": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      2.0
+     ],
+     [
+      2.0,
+      4.0
+     ],
+     [
+      4.0,
+      6.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      2.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      4.0,
+      3.0
+     ],
+     [
+      4.0,
+      5.0
+     ]
+    ],
+    [
+     [
+      4.0,
+      5.0
+     ],
+     [
+      3.0,
+      3.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      4.0,
+      4.0
+     ]
+    ],
+    [
+     [
+      8.0,
+      8.0
+     ],
+     [
+      6.0,
+      5.0
+     ],
+     [
+      5.0,
+      6.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "gamma": [
+    19.0,
+    10.0,
+    28.0,
+    30.0
+   ],
+   "opt": 12.0,
+   "opt_assignments": [
+    [
+     0,
+     0,
+     1,
+     1
+    ]
+   ]
+  }
+ },
+ "circuits": [
+  {
+   "name": "cp_seq_r2_seed1004",
+   "config": "cp_seq",
+   "r": 2,
+   "seed": 1004,
+   "lam_name": null,
+   "angles": [
+    0.43,
+    1.29,
+    0.18,
+    0.06
+   ],
+   "logical_file": "logical_cp_seq_r2_seed1004.qpy",
+   "isa_fake_file": "isa_fake_kingston_cp_seq_r2_seed1004.qpy",
+   "fake": {
+    "cz": 271,
+    "cz_all_seeds": [
+     273,
+     272,
+     271,
+     276,
+     271,
+     275,
+     273,
+     271,
+     271,
+     273
+    ],
+    "depth": 252,
+    "best_seed": 7,
+    "duration_s": 1.0888000000000001e-05,
+    "success_proxy": 0.4617090892853642
+   },
+   "ideal": {
+    "p_opt": 0.10003002178025189,
+    "feasible": 1.0,
+    "p_opt_given_feasible": 0.10003002178025189
+   }
+  },
+  {
+   "name": "cp_seq_r1_seed1004",
+   "config": "cp_seq",
+   "r": 1,
+   "seed": 1004,
+   "lam_name": null,
+   "angles": [
+    0.865,
+    0.1425
+   ],
+   "logical_file": "logical_cp_seq_r1_seed1004.qpy",
+   "isa_fake_file": "isa_fake_kingston_cp_seq_r1_seed1004.qpy",
+   "fake": {
+    "cz": 147,
+    "cz_all_seeds": [
+     151,
+     147,
+     147,
+     151,
+     147,
+     151,
+     151,
+     151,
+     149,
+     151
+    ],
+    "depth": 175,
+    "best_seed": 1,
+    "duration_s": 8.192e-06,
+    "success_proxy": 0.5833682401657705
+   },
+   "ideal": {
+    "p_opt": 0.07883111490285455,
+    "feasible": 1.0,
+    "p_opt_given_feasible": 0.07883111490285455
+   }
+  },
+  {
+   "name": "pen_r2_seed1004",
+   "config": "pen",
+   "r": 2,
+   "seed": 1004,
+   "lam_name": "2gmax",
+   "angles": [
+    0.3,
+    0.8999999999999999,
+    0.4275,
+    0.1425
+   ],
+   "logical_file": "logical_pen_r2_seed1004.qpy",
+   "isa_fake_file": "isa_fake_kingston_pen_r2_seed1004.qpy",
+   "fake": {
+    "cz": 236,
+    "cz_all_seeds": [
+     245,
+     258,
+     249,
+     249,
+     251,
+     249,
+     258,
+     236,
+     245,
+     245
+    ],
+    "depth": 285,
+    "best_seed": 7,
+    "duration_s": 1.2428e-05,
+    "success_proxy": 0.48185734827680105
+   },
+   "ideal": {
+    "p_opt": 0.008025717076698562,
+    "feasible": 0.5143014910106023,
+    "p_opt_given_feasible": 0.015605082265905996
+   }
+  },
+  {
+   "name": "w_only_r0_seed1004",
+   "config": "w_only",
+   "r": 0,
+   "seed": 1004,
+   "lam_name": null,
+   "angles": null,
+   "logical_file": "logical_w_only_r0_seed1004.qpy",
+   "isa_fake_file": "isa_fake_kingston_w_only_r0_seed1004.qpy",
+   "fake": {
+    "cz": 34,
+    "cz_all_seeds": [
+     34,
+     37,
+     34,
+     37,
+     37,
+     37,
+     34,
+     34,
+     34,
+     37
+    ],
+    "depth": 42,
+    "best_seed": 0,
+    "duration_s": 3.608e-06,
+    "success_proxy": 0.7201682516490941
+   },
+   "ideal": {
+    "p_opt": 0.012345679012345678,
+    "feasible": 1.0,
+    "p_opt_given_feasible": 0.012345679012345678
+   }
+  },
+  {
+   "name": "gamma0_cp_seq_r1_seed1004",
+   "config": "gamma0_cp_seq",
+   "r": 1,
+   "seed": 1004,
+   "lam_name": null,
+   "angles": [
+    0.0,
+    2.2462387473167023
+   ],
+   "logical_file": "logical_gamma0_cp_seq_r1_seed1004.qpy",
+   "isa_fake_file": "isa_fake_kingston_gamma0_cp_seq_r1_seed1004.qpy",
+   "fake": {
+    "cz": 65,
+    "cz_all_seeds": [
+     65,
+     67,
+     71,
+     71,
+     69,
+     69,
+     67,
+     65,
+     71,
+     69
+    ],
+    "depth": 100,
+    "best_seed": 0,
+    "duration_s": 5.636000000000001e-06,
+    "success_proxy": 0.6742067747760514
+   },
+   "ideal": {
+    "p_opt": 0.015255679369709303,
+    "feasible": 1.0,
+    "p_opt_given_feasible": 0.015255679369709303
+   }
+  },
+  {
+   "name": "wrong_cp_seq_r2_seed1004",
+   "config": "wrong_cp_seq",
+   "r": 2,
+   "seed": 1004,
+   "lam_name": null,
+   "angles": [
+    0.43,
+    1.29,
+    0.18,
+    0.06
+   ],
+   "logical_file": "logical_wrong_cp_seq_r2_seed1004.qpy",
+   "isa_fake_file": "isa_fake_kingston_wrong_cp_seq_r2_seed1004.qpy",
+   "fake": {
+    "cz": 271,
+    "cz_all_seeds": [
+     273,
+     272,
+     271,
+     276,
+     271,
+     275,
+     273,
+     271,
+     271,
+     273
+    ],
+    "depth": 258,
+    "best_seed": 7,
+    "duration_s": 1.092e-05,
+    "success_proxy": 0.4607336161126328
+   },
+   "ideal": {
+    "p_opt": 0.00014041721670554922,
+    "feasible": 1.0,
+    "p_opt_given_feasible": 0.00014041721670554922
+   }
+  }
+ ],
+ "qpu_time_estimate": {
+  "n_circuits": 6,
+  "shots_per_circuit": 256,
+  "jobs": 2,
+  "total_shots": 3072,
+  "rep_delay_s": 0.00025,
+  "mean_circuit_duration_us": 8.611999999999998,
+  "max_circuit_duration_us": 12.428,
+  "est_pure_shot_time_per_job_s": 0.397228032,
+  "est_pure_shot_time_total_s": 0.794456064,
+  "note": "ESTIMATE, not a measurement: shots x (ALAP circuit duration on FakeKingston + 250 us repetition delay), summed over circuits, times 2 jobs. Excludes twirling re-binding and IBM-side overhead; billed usage is typically larger (rule of thumb 1.5-3x)."
+ }
+}

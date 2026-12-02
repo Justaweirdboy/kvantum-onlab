@@ -1,0 +1,814 @@
+{
+ "config": {
+  "experiment": "m3gep",
+  "tag": "d2d_m3_smoke",
+  "backend": "ibm_kingston",
+  "account": "uj",
+  "model": "T2_3",
+  "arm_a": "c3",
+  "arm_b": "d3",
+  "r": 1,
+  "r_note": "K1 (terv_m3_gep.md 1.): depth_m3.json K1 r = 1; valid only if gate_m3.json pick = K1",
+  "seed_start": 20000,
+  "jobs": [
+   "A"
+  ],
+  "n_per_job": 2,
+  "shots_per_arm_instance": 480,
+  "shots_multiple": 16,
+  "spam_shots": 512,
+  "anchor_shots": 512,
+  "spam_dur_s": 3e-06,
+  "anchor": "kodolas_8q/csomag/qpy/c8_r3__i1013.qpy",
+  "rep_delay_s": 0.00025,
+  "budget_job_s": 28.5,
+  "max_exec_s": 30,
+  "qpu_total_cap_s": 150,
+  "max_pubs": 175,
+  "billing_formula": "max(1.047*m + 3.95, 1.29*m), m = sum shots*(duration + rep_delay)",
+  "alpha": 0.05,
+  "sigma_extra_Z": 0.645,
+  "sigma_extra_Z_sens": [
+   0.34,
+   0.0
+  ],
+  "gate": {
+   "Z_alt_main": -0.2,
+   "power_main_min": 0.0,
+   "Z_alt_half": -0.1,
+   "power_half_min": 0.0,
+   "claude_usage_max_pct": 45
+  },
+  "floor": {
+   "p_min": 0.0,
+   "rand_mult": 0.0
+  },
+  "smoke": true
+ },
+ "config_sha256": "f4fd16a405898bef4a24016c4929081a8785163cca51ced126bf4ee6213bd801",
+ "filter_log": [
+  {
+   "size": "T2_3",
+   "n": 2,
+   "p": 3,
+   "m": 3,
+   "seed_first": 20000,
+   "tried": 2,
+   "kept": 2,
+   "rej_greedy_optimal": 0,
+   "rej_p_rand": 0,
+   "rej_both": 0,
+   "rej_total": 0,
+   "scanned_opt_refuses": 0,
+   "seeds_selection": [],
+   "seeds_test": [
+    20000,
+    20001
+   ],
+   "seed_last": 20001,
+   "complete": true
+  }
+ ],
+ "overlap": {
+  "files_scanned": [
+   {
+    "file": "kodolas_8q/csomag2/circuits_manifest_8q2.json",
+    "n_keys": 87
+   },
+   {
+    "file": "kodolas_8q/csomag2/instances_8q2.json",
+    "n_keys": 100
+   },
+   {
+    "file": "kodolas_8q/csomag3/circuits_manifest_8q3.json",
+    "n_keys": 87
+   },
+   {
+    "file": "kodolas_8q/csomag3/instances_8q3.json",
+    "n_keys": 86
+   },
+   {
+    "file": "kodolas_8q/csomag4/circuits_manifest_8q4.json",
+    "n_keys": 44
+   },
+   {
+    "file": "kodolas_8q/csomag4/instances_8q4.json",
+    "n_keys": 43
+   },
+   {
+    "file": "kodolas_8q/csomag/circuits_manifest.json",
+    "n_keys": 3
+   },
+   {
+    "file": "kodolas_8q/csomag/circuits_manifest_v1.json",
+    "n_keys": 3
+   },
+   {
+    "file": "teljes_modell/cikkhu/instances.json",
+    "n_keys": 240
+   },
+   {
+    "file": "teljes_modell/cikkhu/lam16/instances.json",
+    "n_keys": 240
+   },
+   {
+    "file": "teljes_modell/cikkhu_d2/instances.json",
+    "n_keys": 240
+   },
+   {
+    "file": "teljes_modell/cikkhu_oh_L4/instances.json",
+    "n_keys": 240
+   },
+   {
+    "file": "teljes_modell/cikkhu_oh_L5/instances.json",
+    "n_keys": 240
+   },
+   {
+    "file": "teljes_modell/cikkhu_oh_T23/instances.json",
+    "n_keys": 240
+   },
+   {
+    "file": "teljes_modell/cikkhu_szuretlen/instances.json",
+    "n_keys": 240
+   },
+   {
+    "file": "teljes_modell/cikkhu_szuretlen_b/instances.json",
+    "n_keys": 240
+   },
+   {
+    "file": "teljes_modell/csomag_tm1/circuits_manifest_tm1.json",
+    "n_keys": 86
+   },
+   {
+    "file": "teljes_modell/csomag_tm1/instances_tm1.json",
+    "n_keys": 172
+   },
+   {
+    "file": "teljes_modell/csomag_tm2/instances.json",
+    "n_keys": 86
+   },
+   {
+    "file": "teljes_modell/csomag_tm2b/circuits_manifest_tm2b.json",
+    "n_keys": 172
+   },
+   {
+    "file": "teljes_modell/csomag_tm2b/instances.json",
+    "n_keys": 172
+   },
+   {
+    "file": "teljes_modell/csomag_tm3/circuits_manifest_tm3.json",
+    "n_keys": 272
+   },
+   {
+    "file": "teljes_modell/csomag_tm3/instances.json",
+    "n_keys": 272
+   },
+   {
+    "file": "teljes_modell/csomag_tm3b/circuits_manifest_tm3b.json",
+    "n_keys": 171
+   },
+   {
+    "file": "teljes_modell/csomag_tm3b/instances.json",
+    "n_keys": 171
+   },
+   {
+    "file": "teljes_modell/csomag_tm4/circuits_manifest_tm4.json",
+    "n_keys": 516
+   },
+   {
+    "file": "teljes_modell/csomag_tm4/hangolas/instances.json",
+    "n_keys": 40
+   },
+   {
+    "file": "teljes_modell/csomag_tm4/instances.json",
+    "n_keys": 516
+   },
+   {
+    "file": "teljes_modell/csomag_tm4/logs/circuits_manifest_tm4_448_nogo_0204.json",
+    "n_keys": 516
+   },
+   {
+    "file": "teljes_modell/instances.json",
+    "n_keys": 240
+   },
+   {
+    "file": "teljes_modell/m3/instances_m3.json",
+    "n_keys": 280
+   },
+   {
+    "file": "teljes_modell/quick/instances.json",
+    "n_keys": 8
+   },
+   {
+    "file": "teljes_modell/runs_ohL/instances.json",
+    "n_keys": 240
+   }
+  ],
+  "n_used_keys": 2619,
+  "overlap_n_p_m_seed": [],
+  "raw_seed_overlap_other_keys": [],
+  "note": "key (n, p, m, seed); entries without size info count as a match on the seed; csomag_m3 itself is not scanned"
+ },
+ "instances": [
+  {
+   "size": "T2_3",
+   "n": 2,
+   "p": 3,
+   "m": 3,
+   "seed": 20000,
+   "alpha": [
+    [
+     [
+      9.0,
+      8.0,
+      5.0
+     ],
+     [
+      7.0,
+      10.0,
+      11.0
+     ],
+     [
+      9.0,
+      7.0,
+      10.0
+     ]
+    ],
+    [
+     [
+      9.0,
+      10.0,
+      7.0
+     ],
+     [
+      9.0,
+      15.0,
+      13.0
+     ],
+     [
+      9.0,
+      6.0,
+      9.0
+     ]
+    ]
+   ],
+   "beta": [
+    [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      6.0,
+      8.0,
+      6.0
+     ],
+     [
+      8.0,
+      8.0,
+      8.0
+     ]
+    ],
+    [
+     [
+      5.0,
+      4.0,
+      5.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      4.0,
+      5.0,
+      5.0
+     ]
+    ],
+    [
+     [
+      6.0,
+      7.0,
+      6.0
+     ],
+     [
+      3.0,
+      4.0,
+      6.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "gamma": [
+    17.0,
+    18.0,
+    20.0
+   ],
+   "pts": [
+    [
+     344.6255206232708,
+     151.3938478053119
+    ],
+    [
+     192.27221510795667,
+     12.515868915662642
+    ],
+    [
+     453.41854976735186,
+     313.67397709997323
+    ]
+   ],
+   "P": [
+    6.574949380113069,
+    3.83595221423914,
+    4.864336963494949
+   ],
+   "pts_u": [
+    [
+     54.1071165524058,
+     378.24408746611704
+    ],
+    [
+     65.95494509700045,
+     101.21748954575594
+    ]
+   ],
+   "P_u": [
+    4.751559132502804,
+    4.71226229098717
+   ],
+   "raw_pair": [
+    [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      4.133609147283982e-08,
+      3.8805192689965183e-07,
+      2.670668676598468e-08
+     ],
+     [
+      3.4440937493414854e-07,
+      2.6250028526542503e-07,
+      2.9853074693812e-07
+     ]
+    ],
+    [
+     [
+      1.3628144534683272e-08,
+      2.5373886400227485e-09,
+      1.530252676755221e-08
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      3.031365647256322e-09,
+      1.3218262378288055e-08,
+      1.15790664588786e-08
+     ]
+    ],
+    [
+     [
+      7.197348889393727e-08,
+      1.7672726863903793e-07,
+      7.68960755826981e-08
+     ],
+     [
+      1.2444681495383982e-09,
+      5.5974886079383e-09,
+      2.4326207644687297e-08
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "raw_up": [
+    [
+     [
+      1.0441830558924265e-08,
+      3.508208100800264e-09,
+      1.3789397549457093e-10
+     ],
+     [
+      1.2386778226647945e-09,
+      1.0541343865636062e-08,
+      2.5054561494655906e-08
+     ],
+     [
+      5.749631937968274e-09,
+      4.90954723795977e-09,
+      1.374564147724526e-08
+     ]
+    ],
+    [
+     [
+      2.5675005520590663e-08,
+      1.0945555736916902e-08,
+      1.0910159912182025e-10
+     ],
+     [
+      6.404132306566031e-09,
+      3.8980788528088393e-07,
+      4.650990185544996e-07
+     ],
+     [
+      3.840862746092383e-09,
+      2.582286895114555e-09,
+      2.1845464880351852e-09
+     ]
+    ]
+   ],
+   "raw_pu": [
+    [
+     [
+      3.2613543195088643e-09,
+      3.4193518445209223e-09,
+      5.651039800184282e-09
+     ],
+     [
+      1.8058787008097384e-09,
+      1.8501977294795638e-08,
+      3.0729612928667005e-08
+     ]
+    ],
+    [
+     [
+      5.113521255942284e-09,
+      1.4074851897411511e-08,
+      1.594172727741591e-08
+     ],
+     [
+      9.727900826419996e-09,
+      1.3322122701534427e-07,
+      7.926837363380405e-09
+     ]
+    ],
+    [
+     [
+      1.1002243257374213e-08,
+      1.6061530762613007e-09,
+      1.7534059547901312e-08
+     ],
+     [
+      1.2473447858405928e-08,
+      4.950689525175502e-10,
+      1.469274371548027e-08
+     ]
+    ]
+   ],
+   "exact": {
+    "opt": 7.0,
+    "worst": 92.0,
+    "mean": 33.833333333333336,
+    "n_opt": 2,
+    "n_feas": 576,
+    "n_opt_norefuse": 2,
+    "n_norefuse": 243,
+    "opt_assignments": [
+     [
+      1,
+      1,
+      2,
+      0,
+      0
+     ],
+     [
+      2,
+      2,
+      1,
+      0,
+      0
+     ]
+    ],
+    "opt_refuses": false,
+    "p_rand_feasible": 0.003472222222222222,
+    "p_rand_norefuse": 0.00823045267489712,
+    "p_rand_all_bitstrings": 7.62939453125e-06,
+    "p_feasible_all_bitstrings": 0.002197265625,
+    "mean_rel_excess_random": 3.8333333333333335,
+    "quality_random": 0.6843137254901961
+   },
+   "role": "test",
+   "job": "A",
+   "k_in_job": 0,
+   "arm_order": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "size": "T2_3",
+   "n": 2,
+   "p": 3,
+   "m": 3,
+   "seed": 20001,
+   "alpha": [
+    [
+     [
+      6.0,
+      8.0,
+      6.0
+     ],
+     [
+      7.0,
+      10.0,
+      7.0
+     ],
+     [
+      11.0,
+      9.0,
+      10.0
+     ]
+    ],
+    [
+     [
+      10.0,
+      11.0,
+      9.0
+     ],
+     [
+      13.0,
+      9.0,
+      12.0
+     ],
+     [
+      13.0,
+      13.0,
+      12.0
+     ]
+    ]
+   ],
+   "beta": [
+    [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      4.0,
+      4.0,
+      7.0
+     ],
+     [
+      5.0,
+      4.0,
+      4.0
+     ]
+    ],
+    [
+     [
+      7.0,
+      7.0,
+      6.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      5.0,
+      3.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      4.0,
+      4.0,
+      1.0
+     ],
+     [
+      3.0,
+      3.0,
+      3.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "gamma": [
+    23.0,
+    28.0,
+    22.0
+   ],
+   "pts": [
+    [
+     0.8687166321649231,
+     235.69206129773445
+    ],
+    [
+     138.11052518213128,
+     48.77390672587884
+    ],
+    [
+     336.7623195155825,
+     370.7123439567457
+    ]
+   ],
+   "P": [
+    4.068062829308665,
+    4.067240746256343,
+    2.4071616425793145
+   ],
+   "pts_u": [
+    [
+     461.27791194326727,
+     108.0308761707996
+    ],
+    [
+     297.2577449423104,
+     202.19491075975898
+    ]
+   ],
+   "P_u": [
+    7.27331833578695,
+    2.828663764313114
+   ],
+   "raw_pair": [
+    [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      8.566566766041289e-09,
+      3.6222039633804055e-09,
+      6.990450866373255e-08
+     ],
+     [
+      1.1126336304519441e-08,
+      7.532051878725774e-09,
+      7.363693466687529e-09
+     ]
+    ],
+    [
+     [
+      7.330063485846735e-08,
+      7.184506634383888e-08,
+      4.949390598283188e-08
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.3758632318317315e-08,
+      1.5879633545291745e-09,
+      3.738727328233953e-10
+     ]
+    ],
+    [
+     [
+      5.7075096892940956e-09,
+      5.492473137088848e-09,
+      2.755582965148994e-10
+     ],
+     [
+      2.4564455719801025e-09,
+      2.2864540396981633e-09,
+      1.6363407932463027e-09
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "raw_up": [
+    [
+     [
+      3.4350949309582803e-09,
+      2.640574539871098e-09,
+      2.182605218599882e-09
+     ],
+     [
+      2.3780596480935983e-09,
+      6.175775084817334e-08,
+      1.5108133123207166e-09
+     ],
+     [
+      1.627847881360188e-07,
+      1.8040540827168858e-08,
+      5.366670804340733e-08
+     ]
+    ],
+    [
+     [
+      1.2354826223079394e-08,
+      2.6754796246138813e-08,
+      2.101356949230863e-09
+     ],
+     [
+      1.3173578584241714e-07,
+      1.4970545107367782e-09,
+      3.1468396188623585e-08
+     ],
+     [
+      1.5124824828249407e-07,
+      3.4061644412845794e-08,
+      2.743828238385811e-07
+     ]
+    ]
+   ],
+   "raw_pu": [
+    [
+     [
+      1.0767362010479218e-09,
+      1.0925540152538767e-08,
+      1.334436704686991e-09
+     ],
+     [
+      1.0853630996235927e-08,
+      2.0942567605057517e-08,
+      5.7854138683607536e-08
+     ]
+    ],
+    [
+     [
+      6.693949609604316e-09,
+      8.5645389406546e-09,
+      6.337633772445925e-09
+     ],
+     [
+      5.24254816095501e-08,
+      2.9447281439491372e-08,
+      2.6702106831755683e-08
+     ]
+    ],
+    [
+     [
+      7.27954232188213e-09,
+      4.063511930836092e-09,
+      4.31956297584704e-09
+     ],
+     [
+      3.3365450692687245e-08,
+      1.0392272911538008e-07,
+      3.5087351385000758e-09
+     ]
+    ]
+   ],
+   "exact": {
+    "opt": 4.0,
+    "worst": 88.0,
+    "mean": 37.604166666666664,
+    "n_opt": 2,
+    "n_feas": 576,
+    "n_opt_norefuse": 2,
+    "n_norefuse": 243,
+    "opt_assignments": [
+     [
+      0,
+      0,
+      1,
+      2,
+      2
+     ],
+     [
+      1,
+      1,
+      0,
+      2,
+      2
+     ]
+    ],
+    "opt_refuses": false,
+    "p_rand_feasible": 0.003472222222222222,
+    "p_rand_norefuse": 0.00823045267489712,
+    "p_rand_all_bitstrings": 7.62939453125e-06,
+    "p_feasible_all_bitstrings": 0.002197265625,
+    "mean_rel_excess_random": 8.401041666666666,
+    "quality_random": 0.5999503968253969
+   },
+   "role": "test",
+   "job": "A",
+   "k_in_job": 1,
+   "arm_order": [
+    "B",
+    "A"
+   ]
+  }
+ ]
+}

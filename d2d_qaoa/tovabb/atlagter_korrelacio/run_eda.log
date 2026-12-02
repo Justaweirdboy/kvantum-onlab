@@ -1,0 +1,11 @@
+p=4 eps=0.2 KESZ 8s
+p=4 eps=0.02 KESZ 8s
+p=6 eps=0.2 KESZ 13s
+p=6 eps=0.02 KESZ 11s
+p=8 eps=0.2 KESZ 19s
+p=8 eps=0.02 KESZ 24s
+p=10 eps=0.2 KESZ 50s
+p=10 eps=0.02 KESZ 49s
+p=12 eps=0.2 KESZ 290s
+p=12 eps=0.02 KESZ 279s
+KESZ

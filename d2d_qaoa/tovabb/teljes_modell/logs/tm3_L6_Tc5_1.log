@@ -1,0 +1,16 @@
+[03:13:11] L6 c - r=5 i1012 test cz=824 raw=0.0113 ideal=0.0850 sim=59.5s
+[03:14:10] L6 c - r=5 i1014 test cz=824 raw=0.0080 ideal=0.0549 sim=58.7s
+[03:15:07] L6 c - r=5 i1016 test cz=824 raw=0.0126 ideal=0.0717 sim=57.3s
+[03:16:06] L6 c - r=5 i1018 test cz=824 raw=0.0112 ideal=0.0702 sim=57.7s
+[03:17:03] L6 c - r=5 i1020 test cz=824 raw=0.0077 ideal=0.0558 sim=57.1s
+[03:18:01] L6 c - r=5 i1023 test cz=824 raw=0.0255 ideal=0.1373 sim=57.1s
+[03:18:56] L6 c - r=5 i1025 test cz=824 raw=0.0063 ideal=0.0442 sim=55.1s
+[03:19:53] L6 c - r=5 i1027 test cz=824 raw=0.0112 ideal=0.0891 sim=55.9s
+[03:20:49] L6 c - r=5 i1029 test cz=824 raw=0.0116 ideal=0.0804 sim=55.6s
+[03:21:45] L6 c - r=5 i1031 test cz=824 raw=0.0089 ideal=0.0516 sim=56.4s
+[03:22:42] L6 c - r=5 i1033 test cz=824 raw=0.0070 ideal=0.0571 sim=56.4s
+[03:23:39] L6 c - r=5 i1035 test cz=824 raw=0.0163 ideal=0.1467 sim=55.9s
+[03:24:35] L6 c - r=5 i1037 test cz=824 raw=0.0127 ideal=0.1013 sim=56.2s
+[03:25:31] L6 c - r=5 i1039 test cz=824 raw=0.0163 ideal=0.1057 sim=55.7s
+[03:26:28] L6 c - r=5 i1041 test cz=824 raw=0.0075 ideal=0.0608 sim=56.2s
+[03:26:28] l6_test_rows c None r=5 part 1/2 done

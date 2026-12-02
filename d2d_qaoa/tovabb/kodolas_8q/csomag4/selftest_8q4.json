@@ -1,0 +1,178 @@
+{
+ "holm_unit": {
+  "h1": {
+   "a": [
+    true,
+    0.03
+   ],
+   "c": [
+    false,
+    0.06
+   ],
+   "b": [
+    false,
+    0.06
+   ]
+  },
+  "h2": {
+   "a": [
+    true,
+    0.003
+   ],
+   "b": [
+    true,
+    0.04
+   ],
+   "c": [
+    true,
+    0.04
+   ]
+  },
+  "h3": {
+   "b": [
+    true,
+    0.003
+   ],
+   "a": [
+    false,
+    0.06
+   ],
+   "c": [
+    false,
+    0.2
+   ]
+  }
+ },
+ "ideal": {
+  "c8_r3": {
+   "eval": 0.1451550387596899,
+   "ideal": 0.14688678495208124,
+   "z": -0.702820451529094
+  },
+  "b8_r6": {
+   "eval": 0.1362887596899225,
+   "ideal": 0.13343505151553645,
+   "z": 1.2056711882178073
+  },
+  "b8_r8": {
+   "eval": 0.17800387596899225,
+   "ideal": 0.1755262307411532,
+   "z": 0.9356954802933167
+  },
+  "b8_r10": {
+   "eval": 0.21090116279069768,
+   "ideal": 0.20881529812929805,
+   "z": 0.7372603463269789
+  },
+  "verdicts": {
+   "b8_r6": "a KM jobb r = 6-on",
+   "b8_r8": "a b8 r = 8-on jobb",
+   "b8_r10": "a b8 r = 10-en jobb"
+  }
+ },
+ "m1_sampled": {
+  "b8_r6": {
+   "mean": 0.012596899224806201,
+   "pred": 0.01587704544466073,
+   "verdict": "a KM jobb r = 6-on",
+   "p_holm": 0.0008073517439747037
+  },
+  "b8_r8": {
+   "mean": 0.017877906976744184,
+   "pred": 0.01435929825024808,
+   "verdict": "a KM jobb r = 8-on",
+   "p_holm": 1.19215884660068e-06
+  },
+  "b8_r10": {
+   "mean": 0.018556201550387598,
+   "pred": 0.019786081653389315,
+   "verdict": "a KM jobb r = 10-en",
+   "p_holm": 1.671197566968363e-06
+  },
+  "overall": "a KM minden vizsgált b8-mélységnél jobb"
+ },
+ "branches": {
+  "mindhárom: KM jobb": {
+   "got": [
+    "a KM jobb r = 6-on",
+    "a KM jobb r = 8-on",
+    "a KM jobb r = 10-en"
+   ],
+   "overall": "a KM minden vizsgált b8-mélységnél jobb",
+   "p_holm": [
+    3.665485271536985e-68,
+    3.665485271536985e-68,
+    0.0
+   ],
+   "szoveg": [
+    null,
+    null,
+    null
+   ]
+  },
+  "vegyes: KM jobb / nincs / b8 jobb": {
+   "got": [
+    "a KM jobb r = 6-on",
+    "r = 8-nál nincs kimutatható különbség",
+    "a b8 r = 10-en jobb"
+   ],
+   "overall": null,
+   "p_holm": [
+    0.0,
+    0.8808901874685865,
+    8.668027192831808e-63
+   ],
+   "szoveg": [
+    null,
+    "A c8_r3 − b8_r8 nyers P(opt)-különbség példányátlaga 0,06 pont; a Holm-korrekció után a különbség nem szignifikáns (korrigált p = 0,881). Ez nem jelenti, hogy a két kar egyforma: ekvivalenciát ez a próba nem vizsgál.",
+    null
+   ]
+  },
+  "mindhárom: b8 jobb": {
+   "got": [
+    "a b8 r = 6-on jobb",
+    "a b8 r = 8-on jobb",
+    "a b8 r = 10-en jobb"
+   ],
+   "overall": null,
+   "p_holm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "szoveg": [
+    null,
+    null,
+    null
+   ]
+  },
+  "mindhárom: nincs különbség": {
+   "got": [
+    "r = 6-nál nincs kimutatható különbség",
+    "r = 8-nál nincs kimutatható különbség",
+    "r = 10-nél nincs kimutatható különbség"
+   ],
+   "overall": null,
+   "p_holm": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "szoveg": [
+    "A c8_r3 − b8_r6 nyers P(opt)-különbség példányátlaga 0,00 pont; a Holm-korrekció után a különbség nem szignifikáns (korrigált p = 1,000). Ez nem jelenti, hogy a két kar egyforma: ekvivalenciát ez a próba nem vizsgál.",
+    "A c8_r3 − b8_r8 nyers P(opt)-különbség példányátlaga 0,00 pont; a Holm-korrekció után a különbség nem szignifikáns (korrigált p = 1,000). Ez nem jelenti, hogy a két kar egyforma: ekvivalenciát ez a próba nem vizsgál.",
+    "A c8_r3 − b8_r10 nyers P(opt)-különbség példányátlaga 0,00 pont; a Holm-korrekció után a különbség nem szignifikáns (korrigált p = 1,000). Ez nem jelenti, hogy a két kar egyforma: ekvivalenciát ez a próba nem vizsgál."
+   ]
+  }
+ },
+ "stops": {
+  "hiányzó problems kulcs": "a counts fájlból hiányzik a 'problems' kulcs; nem értékelek ki.",
+  "nem üres problems": "a lekérés problémát jelzett: ['x']; nem értékelek ki.",
+  "duplikált pub": "azonos nevű pub kétszer a countsban: b8_r10__i1402; nem értékelek ki.",
+  "ismeretlen pub": "ismeretlen pub a countsban (nincs a manifestben): ismeretlen_pub; nem értékelek ki.",
+  "hiányzó pub": "hiányzó pub a countsban: b8_r10__i1405; nem értékelek ki (részleges job = nincs adat).",
+  "lövésszám-eltérés": "a(z) c8_r3__i1403 lövésszáma 481, a manifest szerint 480; nem értékelek ki.",
+  "N eltér": "a példányszám 42, a rögzített N = 43; nem értékelek ki.",
+  "rossz predictions-hash": "a predictions_8q4.json SHA-256-ja (160c58c169372d2cbdfcc41c2406399302b5195aefa20577ae537adc61c3d3b2) nem egyezik a predictions_8q4.sha256-tal (0000000"
+ }
+}

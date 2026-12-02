@@ -1,0 +1,42 @@
+10 kiválasztó, 30 teszt példány; λ: ['gmax+1', '1.5gmax', '2gmax', '3gmax', '1gmax', '0.75gmax', '0.5gmax']; r: [3, 4, 6, 12]
+[    6.5s] r= 3 λ=gmax+1    dg=1.940 db=0.580 interior=True sel P(opt)=0.98% feas=25.2% | test raw=1.10% post=4.11% feas=26.9% [6s]
+[   15.1s] r= 4 λ=gmax+1    dg=2.420 db=0.570 interior=True sel P(opt)=1.87% feas=33.1% | test raw=2.09% post=6.19% feas=34.3% [9s]
+[   27.8s] r= 6 λ=gmax+1    dg=1.440 db=0.670 interior=True sel P(opt)=3.82% feas=73.3% | test raw=4.39% post=5.86% feas=75.1% [13s]
+[   53.3s] r=12 λ=gmax+1    dg=1.440 db=0.540 interior=True sel P(opt)=9.38% feas=78.1% | test raw=10.53% post=13.16% feas=80.3% [25s]
+[   60.0s] r= 3 λ=1.5gmax   dg=1.840 db=0.550 interior=True sel P(opt)=1.09% feas=42.1% | test raw=1.16% post=2.67% feas=43.7% [7s]
+[   68.9s] r= 4 λ=1.5gmax   dg=2.140 db=0.550 interior=True sel P(opt)=1.65% feas=48.1% | test raw=1.76% post=3.61% feas=49.0% [9s]
+[   82.0s] r= 6 λ=1.5gmax   dg=1.260 db=0.680 interior=True sel P(opt)=3.07% feas=85.3% | test raw=3.43% post=3.99% feas=86.1% [13s]
+[  108.0s] r=12 λ=1.5gmax   dg=1.200 db=0.630 interior=True sel P(opt)=6.23% feas=94.5% | test raw=7.00% post=7.36% feas=95.2% [26s]
+[  113.5s] r= 3 λ=2gmax     dg=1.760 db=0.540 interior=True sel P(opt)=1.11% feas=53.4% | test raw=1.16% post=2.11% feas=54.7% [5s]
+[  120.7s] r= 4 λ=2gmax     dg=1.980 db=0.540 interior=True sel P(opt)=1.50% feas=58.5% | test raw=1.57% post=2.65% feas=59.3% [7s]
+[  131.5s] r= 6 λ=2gmax     dg=1.140 db=0.690 interior=True sel P(opt)=2.56% feas=89.7% | test raw=2.80% post=3.11% feas=90.1% [11s]
+[  153.2s] r=12 λ=2gmax     dg=1.080 db=0.640 interior=True sel P(opt)=4.70% feas=97.8% | test raw=5.22% post=5.32% feas=98.0% [22s]
+[  158.9s] r= 3 λ=3gmax     dg=1.620 db=0.530 interior=True sel P(opt)=1.08% feas=64.6% | test raw=1.11% post=1.70% feas=65.4% [6s]
+[  166.5s] r= 4 λ=3gmax     dg=1.840 db=0.530 interior=True sel P(opt)=1.32% feas=68.2% | test raw=1.36% post=1.98% feas=68.6% [8s]
+[  177.4s] r= 6 λ=3gmax     dg=1.020 db=0.690 interior=True sel P(opt)=2.05% feas=91.9% | test raw=2.18% post=2.37% feas=92.0% [11s]
+[  199.6s] r=12 λ=3gmax     dg=0.960 db=0.650 interior=True sel P(opt)=3.28% feas=99.2% | test raw=3.57% post=3.60% feas=99.2% [22s]
+[  206.1s] r= 3 λ=1gmax     dg=1.960 db=0.580 interior=True sel P(opt)=0.96% feas=23.8% | test raw=1.09% post=4.28% feas=25.6% [6s]
+[  214.6s] r= 4 λ=1gmax     dg=2.460 db=0.580 interior=True sel P(opt)=1.92% feas=31.9% | test raw=2.16% post=6.59% feas=33.3% [9s]
+[  227.4s] r= 6 λ=1gmax     dg=1.460 db=0.670 interior=True sel P(opt)=3.89% feas=71.5% | test raw=4.49% post=6.12% feas=73.7% [13s]
+[  252.8s] r=12 λ=1gmax     dg=1.460 db=0.530 interior=True sel P(opt)=9.65% feas=75.9% | test raw=10.80% post=13.83% feas=78.5% [25s]
+[  259.3s] r= 3 λ=0.75gmax  dg=2.060 db=0.620 interior=True sel P(opt)=0.77% feas=13.2% | test raw=0.94% post=6.42% feas=14.8% [6s]
+[  267.8s] r= 4 λ=0.75gmax  dg=2.660 db=0.590 interior=True sel P(opt)=1.92% feas=22.0% | test raw=2.32% post=9.76% feas=24.3% [9s]
+[  280.6s] r= 6 λ=0.75gmax  dg=1.620 db=0.670 interior=True sel P(opt)=4.36% feas=57.0% | test raw=5.13% post=8.55% feas=60.6% [13s]
+[  306.0s] r=12 λ=0.75gmax  dg=1.600 db=0.480 interior=True sel P(opt)=10.99% feas=64.6% | test raw=12.23% post=17.90% feas=68.9% [25s]
+[  313.8s] r= 3 λ=0.5gmax   dg=2.100 db=0.690 interior=True sel P(opt)=0.41% feas=5.2% | test raw=0.58% post=9.16% feas=6.3% [8s]
+[  323.7s] r= 4 λ=0.5gmax   dg=1.560 db=0.830 interior=True sel P(opt)=0.99% feas=11.1% | test raw=1.28% post=10.47% feas=12.5% [10s]
+[  340.6s] r= 6 λ=0.5gmax   dg=1.720 db=0.740 interior=True sel P(opt)=3.95% feas=32.9% | test raw=4.83% post=13.14% feas=37.6% [17s]
+[  374.6s] r=12 λ=0.5gmax   dg=1.740 db=0.480 interior=True sel P(opt)=9.75% feas=37.0% | test raw=11.59% post=26.36% feas=44.6% [34s]
+érvényesség λ=gmax+1   : érvényes optimum a minimum 40/40
+érvényesség λ=1.5gmax  : érvényes optimum a minimum 40/40
+érvényesség λ=2gmax    : érvényes optimum a minimum 40/40
+érvényesség λ=3gmax    : érvényes optimum a minimum 40/40
+érvényesség λ=1gmax    : érvényes optimum a minimum 40/40
+érvényesség λ=0.75gmax : érvényes optimum a minimum 40/40
+érvényesség λ=0.5gmax  : érvényes optimum a minimum 35/40
+KM r=3: újraszámolt 14.53% projekt 14.53% (n=30, max eltérés 0.0e+00); pen[2gmax] itt 1.16% (dg,db=1.76,0.54) vs projekt 1.16% (1.76,0.54)
+KM r=4: újraszámolt 17.36% projekt 17.36% (n=30, max eltérés 0.0e+00); pen[gmax+1] itt 2.09% (dg,db=2.42,0.57) vs projekt 2.09% (2.42,0.57)
+KM r=6: újraszámolt 22.03% projekt 22.03% (n=30, max eltérés 0.0e+00); pen[gmax+1] itt 4.39% (dg,db=1.44,0.67) vs projekt 4.39% (1.44,0.67)
+KM r=12: újraszámolt 33.92% projekt 33.92% (n=30, max eltérés 0.0e+00); pen[gmax+1] itt 10.53% (dg,db=1.44,0.54) vs projekt 10.53% (1.44,0.54)
+kész: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_lambda\lambda_sens.md
+kész: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_lambda\lambda_sens.md

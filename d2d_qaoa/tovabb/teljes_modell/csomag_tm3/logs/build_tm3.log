@@ -1,0 +1,41 @@
+[     4s] built 1/680 T4_4_c_r4__i7000
+[     6s] built 21/680 T4_4_c_r2__i7006
+[     8s] built 41/680 T4_4_d_0.25gmax_r4__i7013
+[    10s] built 61/680 T4_4_c_r4__i7020
+[    12s] built 81/680 T4_4_c_r2__i7026
+[    15s] built 101/680 T4_4_d_0.25gmax_r4__i7033
+[    17s] built 121/680 T4_4_c_r4__i7040
+[    19s] built 141/680 T4_4_c_r2__i7046
+[    21s] built 161/680 T4_4_d_0.25gmax_r4__i7053
+[    23s] built 181/680 T4_4_c_r4__i7060
+[    25s] built 201/680 T4_4_c_r2__i7066
+[    27s] built 221/680 T4_4_d_0.25gmax_r4__i7073
+[    30s] built 241/680 T4_4_c_r4__i7080
+[    32s] built 261/680 T4_4_c_r2__i7086
+[    34s] built 281/680 T4_4_d_0.25gmax_r4__i7093
+[    36s] built 301/680 T4_4_c_r4__i7100
+[    38s] built 321/680 T4_4_c_r2__i7106
+[    41s] built 341/680 T4_4_d_0.25gmax_r4__i7113
+[    43s] built 361/680 T4_4_c_r4__i7120
+[    45s] built 381/680 T4_4_c_r2__i7126
+[    48s] built 401/680 T4_4_d_0.25gmax_r4__i7133
+[    50s] built 421/680 L6_c_r5__i7007
+[    53s] built 441/680 L6_c_r5__i7018
+[    55s] built 461/680 L6_c_r5__i7030
+[    57s] built 481/680 L6_c_r5__i7040
+[    60s] built 501/680 L6_c_r5__i7050
+[    62s] built 521/680 L6_c_r5__i7061
+[    64s] built 541/680 L6_c_r5__i7071
+[    67s] built 561/680 L6_c_r5__i7083
+[    69s] built 581/680 L6_c_r5__i7095
+[    72s] built 601/680 L6_c_r5__i7106
+[    74s] built 621/680 L6_c_r5__i7116
+[    76s] built 641/680 L6_c_r5__i7126
+[    79s] built 661/680 L6_c_r5__i7137
+compile done [81s]
+T4_4 km T4_4_c_r4 CZ 840 840 us 33.98 34.21 delays not16 0
+T4_4 pen T4_4_d_0.25gmax_r4 CZ 854 854 us 31.58 31.87 delays not16 0
+T4_4 km_shallow T4_4_c_r2 CZ 393 393 us 16.16 16.23 delays not16 0
+L6 km L6_c_r5 CZ 824 824 us 31.08 31.18 delays not16 0
+L6 pen L6_d_0.75gmax_r6 CZ 612 612 us 15.94 16.01 delays not16 0
+shots/arm/inst 480; job A: 173 pubs, 83136 shots, model 22.903 s, billed 29.545 s; job B: 173 pubs, 83136 shots, model 22.903 s, billed 29.544 s; job C: 173 pubs, 83136 shots, model 22.903 s, billed 29.545 s; job D: 173 pubs, 83136 shots, model 22.903 s, billed 29.544 s; total billed 118.2 s

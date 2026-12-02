@@ -1,0 +1,11 @@
+[04:47:05] T4_4 d 0.25gmax r=6 i1000 selection cz=1318 valid=0.5853 raw=0.0050 post=0.0085 ideal=0.0741 dev=7.1e-14 tr=1.5 sim=90.7s [91s]
+[04:48:37] T4_4 d 0.25gmax r=6 i1001 selection cz=1318 valid=0.6019 raw=0.0083 post=0.0139 ideal=0.0854 dev=3.8e-14 tr=1.7 sim=90.7s [93s]
+[04:50:09] T4_4 d 0.25gmax r=6 i1002 selection cz=1318 valid=0.6242 raw=0.0103 post=0.0166 ideal=0.1036 dev=4.6e-14 tr=0.5 sim=90.8s [92s]
+[04:51:40] T4_4 d 0.25gmax r=6 i1003 selection cz=1318 valid=0.6404 raw=0.0082 post=0.0128 ideal=0.1029 dev=5.6e-14 tr=0.5 sim=90.4s [91s]
+[04:53:12] T4_4 d 0.25gmax r=6 i1004 selection cz=1318 valid=0.4539 raw=0.0086 post=0.0190 ideal=0.1047 dev=4.5e-14 tr=0.5 sim=91.5s [92s]
+[04:54:42] T4_4 d 0.25gmax r=6 i1005 selection cz=1318 valid=0.4979 raw=0.0142 post=0.0284 ideal=0.1919 dev=6.4e-14 tr=0.5 sim=89.8s [90s]
+[04:56:12] T4_4 d 0.25gmax r=6 i1006 selection cz=1318 valid=0.6707 raw=0.0304 post=0.0454 ideal=0.3908 dev=6.8e-14 tr=0.5 sim=89.3s [90s]
+[04:57:43] T4_4 d 0.25gmax r=6 i1007 selection cz=1318 valid=0.7154 raw=0.0131 post=0.0183 ideal=0.1619 dev=6.9e-14 tr=0.5 sim=89.6s [90s]
+[04:59:12] T4_4 d 0.25gmax r=6 i1008 selection cz=1318 valid=0.5944 raw=0.0106 post=0.0179 ideal=0.2064 dev=8.9e-14 tr=0.4 sim=88.4s [89s]
+[05:00:43] T4_4 d 0.25gmax r=6 i1009 selection cz=1318 valid=0.5113 raw=0.0097 post=0.0190 ideal=0.1062 dev=6.3e-14 tr=0.5 sim=90.4s [91s]
+[05:00:43] prefill T4_4 selection E done: d:0.25gmax:6

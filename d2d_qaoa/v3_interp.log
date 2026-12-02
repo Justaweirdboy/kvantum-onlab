@@ -1,0 +1,102 @@
+[   22.5s] interp (4,2) seed 1013 done
+[   62.0s] interp (4,2) seed 1016 done
+[   89.9s] interp (4,2) seed 1019 done
+[  111.9s] interp (4,2) seed 1020 done
+[  142.1s] interp (4,2) seed 1021 done
+[  164.1s] interp (4,2) seed 1022 done
+[  189.3s] interp (4,2) seed 1026 done
+[  214.7s] interp (4,2) seed 1029 done
+[  236.3s] interp (4,2) seed 1031 done
+[  268.4s] interp (4,2) seed 1032 done
+[  292.9s] interp (4,2) seed 1033 done
+[  317.7s] interp (4,2) seed 1035 done
+[  361.9s] interp (4,2) seed 1036 done
+[  397.7s] interp (4,2) seed 1037 done
+[  428.0s] interp (4,2) seed 1038 done
+[  456.6s] interp (4,2) seed 1039 done
+[  480.4s] interp (4,2) seed 1040 done
+[  509.3s] interp (4,2) seed 1041 done
+[  534.7s] interp (4,2) seed 1044 done
+[  554.5s] interp (4,2) seed 1045 done
+[  576.9s] interp (4,2) seed 1047 done
+[  601.1s] interp (4,2) seed 1048 done
+[  629.6s] interp (4,2) seed 1050 done
+[  659.7s] interp (4,2) seed 1051 done
+[  679.2s] interp (4,2) seed 1057 done
+[  698.1s] interp (4,2) seed 1060 done
+[  731.9s] interp (4,2) seed 1061 done
+[  752.9s] interp (4,2) seed 1062 done
+[  773.8s] interp (4,2) seed 1063 done
+[  790.7s] interp (4,2) seed 1064 done
+[  811.1s] interp (5,2) seed 1016 done
+[  839.6s] interp (5,2) seed 1017 done
+[  870.9s] interp (5,2) seed 1018 done
+[  891.5s] interp (5,2) seed 1019 done
+[  913.4s] interp (5,2) seed 1022 done
+[  944.5s] interp (5,2) seed 1024 done
+[  976.5s] interp (5,2) seed 1025 done
+[ 1006.8s] interp (5,2) seed 1026 done
+[ 1031.8s] interp (5,2) seed 1027 done
+[ 1063.9s] interp (5,2) seed 1028 done
+[ 1088.1s] interp (5,2) seed 1029 done
+[ 1107.3s] interp (5,2) seed 1030 done
+[ 1133.3s] interp (5,2) seed 1031 done
+[ 1166.3s] interp (5,2) seed 1033 done
+[ 1197.6s] interp (5,2) seed 1034 done
+[ 1220.5s] interp (5,2) seed 1035 done
+[ 1244.2s] interp (5,2) seed 1036 done
+[ 1276.6s] interp (5,2) seed 1037 done
+[ 1301.0s] interp (5,2) seed 1038 done
+[ 1326.9s] interp (5,2) seed 1039 done
+[ 1350.0s] interp (5,2) seed 1040 done
+[ 1382.9s] interp (5,2) seed 1041 done
+[ 1403.1s] interp (5,2) seed 1043 done
+[ 1434.3s] interp (5,2) seed 1044 done
+[ 1467.4s] interp (5,2) seed 1045 done
+[ 1496.6s] interp (5,2) seed 1046 done
+[ 1524.1s] interp (5,2) seed 1048 done
+[ 1555.4s] interp (5,2) seed 1049 done
+[ 1587.3s] interp (5,2) seed 1052 done
+[ 1618.0s] interp (5,2) seed 1053 done
+[ 1653.7s] interp (6,2) seed 1011 done
+[ 1679.6s] interp (6,2) seed 1012 done
+[ 1715.3s] interp (6,2) seed 1013 done
+[ 1751.4s] interp (6,2) seed 1014 done
+[ 1786.7s] interp (6,2) seed 1015 done
+[ 1820.4s] interp (6,2) seed 1016 done
+[ 1853.4s] interp (6,2) seed 1017 done
+[ 1889.3s] interp (6,2) seed 1018 done
+[ 1917.1s] interp (6,2) seed 1019 done
+[ 1950.6s] interp (6,2) seed 1020 done
+[ 1986.3s] interp (6,2) seed 1021 done
+[ 2014.4s] interp (6,2) seed 1023 done
+[ 2050.6s] interp (6,2) seed 1024 done
+[ 2085.6s] interp (6,2) seed 1025 done
+[ 2122.1s] interp (6,2) seed 1026 done
+[ 2148.8s] interp (6,2) seed 1027 done
+[ 2184.1s] interp (6,2) seed 1028 done
+[ 2218.3s] interp (6,2) seed 1029 done
+[ 2255.2s] interp (6,2) seed 1030 done
+[ 2291.3s] interp (6,2) seed 1031 done
+[ 2326.6s] interp (6,2) seed 1032 done
+[ 2362.2s] interp (6,2) seed 1033 done
+[ 2398.2s] interp (6,2) seed 1034 done
+[ 2423.0s] interp (6,2) seed 1035 done
+[ 2446.7s] interp (6,2) seed 1036 done
+[ 2482.0s] interp (6,2) seed 1037 done
+[ 2507.8s] interp (6,2) seed 1038 done
+[ 2543.6s] interp (6,2) seed 1039 done
+[ 2575.9s] interp (6,2) seed 1040 done
+[ 2611.4s] interp (6,2) seed 1041 done
+  (4,2) cp_seq   energy   mean P(opt)% r1:8.6 r2:13.2 r3:17.7 r4:21.8 r5:25.5 r6:29.6 | hit maxiter 0.79
+  (4,2) cp_seq   cvar0.25 mean P(opt)% r1:9.3 r2:15.0 r3:19.4 r4:21.9 r5:24.3 r6:26.3 | hit maxiter 0.52
+  (4,2) cp_exact energy   mean P(opt)% r1:8.2 r2:13.0 r3:18.0 r4:22.6 r5:27.2 r6:31.5 | hit maxiter 0.76
+  (4,2) cp_exact cvar0.25 mean P(opt)% r1:8.8 r2:15.1 r3:19.8 r4:22.5 r5:24.5 r6:26.5 | hit maxiter 0.49
+  (5,2) cp_seq   energy   mean P(opt)% r1:3.7 r2:6.5 r3:9.2 r4:12.7 r5:16.4 r6:20.2 | hit maxiter 0.81
+  (5,2) cp_seq   cvar0.25 mean P(opt)% r1:4.1 r2:7.5 r3:12.1 r4:16.9 r5:20.1 r6:21.8 | hit maxiter 0.64
+  (5,2) cp_exact energy   mean P(opt)% r1:3.6 r2:6.6 r3:9.3 r4:12.6 r5:16.2 r6:19.9 | hit maxiter 0.78
+  (5,2) cp_exact cvar0.25 mean P(opt)% r1:4.1 r2:7.8 r3:12.2 r4:16.5 r5:19.6 r6:21.2 | hit maxiter 0.65
+  (6,2) cp_seq   energy   mean P(opt)% r1:1.4 r2:3.0 r3:5.3 r4:8.3 r5:12.2 r6:16.1 | hit maxiter 0.83
+  (6,2) cp_seq   cvar0.25 mean P(opt)% r1:1.6 r2:4.2 r3:8.3 r4:13.1 r5:16.7 r6:18.9 | hit maxiter 0.86
+  (6,2) cp_exact energy   mean P(opt)% r1:1.4 r2:3.3 r3:5.6 r4:8.3 r5:11.7 r6:15.4 | hit maxiter 0.84
+  (6,2) cp_exact cvar0.25 mean P(opt)% r1:1.7 r2:4.6 r3:8.7 r4:13.2 r5:16.9 r6:19.3 | hit maxiter 0.89

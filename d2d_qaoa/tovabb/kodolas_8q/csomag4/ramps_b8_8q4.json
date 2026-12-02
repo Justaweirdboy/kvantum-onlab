@@ -1,0 +1,84 @@
+{
+ "rule": "V3.select_ramp_full(sims,\"pen\",r) a 10 kiválasztó példányon, energiaszabály, λ = γmax+1 (a ramps8.py szabálya, a 8q4-hez új r-ekre); ideális szimuláció, M1 nélkül",
+ "ramps8_selection_sha256": "76b3016c58bb9a3970d1a1f60a4c59fc5dada05d08a6b3ef9403dc49237eacd4",
+ "entries": {
+  "bin|7|gmax+1": {
+   "dg": 1.14,
+   "db": 0.74,
+   "e_rel": 0.5430056432090289,
+   "coarse_dg": 1.1,
+   "coarse_db": 0.75,
+   "coarse_e_rel": 0.5436905823294454,
+   "dg_range": [
+    0.1,
+    4.0
+   ],
+   "db_range": [
+    0.05,
+    1.0
+   ],
+   "dg_step": 0.1,
+   "db_step": 0.05,
+   "interior": true,
+   "n_grid": 921,
+   "search": "full grid + 5x local refinement",
+   "lam": "gmax+1",
+   "r": 7,
+   "sel_p_opt": 0.134756630938482,
+   "sel_feasible": 0.9674857223876495,
+   "t_s": 2.5106680393218994
+  },
+  "bin|8|gmax+1": {
+   "dg": 1.14,
+   "db": 0.71,
+   "e_rel": 0.5254978234501687,
+   "coarse_dg": 1.1,
+   "coarse_db": 0.7,
+   "coarse_e_rel": 0.5260458318490928,
+   "dg_range": [
+    0.1,
+    4.0
+   ],
+   "db_range": [
+    0.05,
+    1.0
+   ],
+   "dg_step": 0.1,
+   "db_step": 0.05,
+   "interior": true,
+   "n_grid": 921,
+   "search": "full grid + 5x local refinement",
+   "lam": "gmax+1",
+   "r": 8,
+   "sel_p_opt": 0.15511180759231533,
+   "sel_feasible": 0.978699112940013,
+   "t_s": 3.0866072177886963
+  },
+  "bin|10|gmax+1": {
+   "dg": 1.16,
+   "db": 0.64,
+   "e_rel": 0.5016525331705793,
+   "coarse_dg": 1.2,
+   "coarse_db": 0.65,
+   "coarse_e_rel": 0.5023140062416076,
+   "dg_range": [
+    0.1,
+    4.0
+   ],
+   "db_range": [
+    0.05,
+    1.0
+   ],
+   "dg_step": 0.1,
+   "db_step": 0.05,
+   "interior": true,
+   "n_grid": 921,
+   "search": "full grid + 5x local refinement",
+   "lam": "gmax+1",
+   "r": 10,
+   "sel_p_opt": 0.19035201238865665,
+   "sel_feasible": 0.9873696378826777,
+   "t_s": 3.8831229209899902
+  }
+ }
+}

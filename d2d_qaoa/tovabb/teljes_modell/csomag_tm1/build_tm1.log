@@ -1,0 +1,13 @@
+[     4s] built 1/172 c_r4__i5000
+[     8s] built 21/172 c_r4__i5010
+[    13s] built 41/172 c_r4__i5020
+[    17s] built 61/172 c_r4__i5030
+[    22s] built 81/172 c_r4__i5040
+[    27s] built 101/172 c_r4__i5050
+[    31s] built 121/172 c_r4__i5060
+[    36s] built 141/172 c_r4__i5070
+[    40s] built 161/172 c_r4__i5080
+compile done [43s]
+c CZ 840 840 us 34.02 34.21 delays not16 0
+d CZ 854 854 us 31.65 31.9 delays not16 0
+shots/arm/inst 624, 175 pubs, 108864 shots, model 30.761 s, billed 39.682 s

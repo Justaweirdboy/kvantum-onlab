@@ -1,0 +1,153 @@
+{
+ "prediction_hash": "58d735655d58ac58ef3159d377ab58315f4800ecca7a823bdded57ebedfd8e2a",
+ "shots": 480,
+ "jobs": [
+  "A",
+  "B",
+  "C"
+ ],
+ "pred_vs_evaluator_max_dev": 2.4952846788828253e-08,
+ "from_predictions": {
+  "verdict": "nincs kimutatható különbség",
+  "Z": -0.02006074498311148,
+  "se": 0.04126368334261762,
+  "p": 0.62749016518031,
+  "z_vs_pred": -0.4861598228288192
+ },
+ "ratio_tests_from_predictions": {
+  "V_b": {
+   "est": -0.0032812214239006554,
+   "se": 0.0388557567177354,
+   "est_over_se": -0.08444621083400412,
+   "p": 0.93280422935684
+  },
+  "W_b": {
+   "est": 0.016779523559210825,
+   "se": 0.041005454800533844,
+   "est_over_se": 0.40920223030893865,
+   "p": 0.6829265150353143
+  }
+ },
+ "injected_X": {
+  "X": 0.16505473337047047,
+  "over_predicted_se": 3.4998077779765624,
+  "over_synthetic_se": 4.0,
+  "note": "max(3 x predicted SE, 4 x the SE of the synthetic data, which has no sigma_extra); km P(opt) scaled by 1 -/+ X"
+ },
+ "km_scaled_down": {
+  "want": "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+  "n_ok": 10,
+  "n": 10,
+  "verdicts": [
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége nagyobb, mint a büntetőtagosé (felhasználók nélkül)"
+  ],
+  "Z": [
+   -0.18585785545236458,
+   -0.14010991280691862,
+   -0.1901138848505267,
+   -0.1522273447498823,
+   -0.14357237550953264,
+   -0.14057815137670543,
+   -0.15082483041037434,
+   -0.17907821552353273,
+   -0.1622456684170663,
+   -0.18977702888794853
+  ]
+ },
+ "km_scaled_up": {
+  "want": "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+  "n_ok": 10,
+  "n": 10,
+  "verdicts": [
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)",
+   "azonos CZ-számnál a KM M1-hez viszonyított gépi vesztesége kisebb, mint a büntetőtagosé (felhasználók nélkül)"
+  ],
+  "Z": [
+   0.1759990112129155,
+   0.21502037671139088,
+   0.15920799905149347,
+   0.1671478950841608,
+   0.1578400682224361,
+   0.11598129190434657,
+   0.17314549615426142,
+   0.22526247934283675,
+   0.19801948845489456,
+   0.22357854685498255
+  ]
+ },
+ "null": {
+  "n_seeds": 40,
+  "false_rejections": 0,
+  "rate": 0.0,
+  "nominal": 0.05,
+  "Z_mean": 0.004193991273289635
+ },
+ "two_complete_jobs": {
+  "used": [
+   "A",
+   "B"
+  ],
+  "excluded": [
+   "C"
+  ],
+  "verdict": "nincs kimutatható különbség",
+  "Z": 0.032454281598337825,
+  "se": 0.04880034252671539
+ },
+ "incomplete": {
+  "last_job_one_pub_16_short": {
+   "branch": "ítélet",
+   "used": [
+    "A",
+    "B"
+   ],
+   "excluded": {
+    "C": [
+     "1 pub(s) with a shot total different from the manifest's: L6_c_r5__i8002: 464 instead of 480"
+    ]
+   },
+   "verdict": "nincs kimutatható különbség"
+  },
+  "single_job": {
+   "branch": "egy job, leíró, nincs ítélet",
+   "Z_j": 0.006263497525245625,
+   "ci95": [
+    -0.1366730763701763,
+    0.14920007142066757
+   ]
+  },
+  "none": "nincs adat",
+  "one_bad_no_other": "nincs adat"
+ },
+ "refusals": {
+  "wrong job tag (wrong predictions hash)": "job tags ['d2d_tm3b', 'd2d_tm3b_C', 'psha_a_00000000000000000000000000000000', 'psha_b_00000000000000000000000000000000'] differ from the ex",
+  "wrong job tag (tag name)": "job tags ['d2d_other', 'd2d_tm3b_C', 'psha_a_58d735655d58ac58ef3159d377ab5831', 'psha_b_5f4800ecca7a823bdded57ebedfd8e2a'] differ from the e",
+  "swapped job letters (job A's tags on job C's file)": "job tags ['d2d_tm3b', 'd2d_tm3b_A', 'psha_a_58d735655d58ac58ef3159d377ab5831', 'psha_b_5f4800ecca7a823bdded57ebedfd8e2a'] differ from the ex",
+  "missing pub": "173 pubs instead of the manifest's 174",
+  "duplicate pub": "175 pubs instead of the manifest's 174",
+  "unknown pub": "unknown pub (not in this job's manifest): unknown_pub",
+  "pub of another job": "unknown pub (not in this job's manifest): L6_c_r5__i8000",
+  "non-empty problems": "fetch problems: ['x']",
+  "missing problems key": "missing 'problems' key",
+  "wrong backend": "backend ibm_other is not ibm_kingston",
+  "wrong shot count": "1 pub(s) with a shot total different from the manifest's: L6_c_r5__i8002: 464 instead of 480",
+  "wrong predictions hash": "predictions_tm3b.json SHA-256 (58d735655d58ac58ef3159d377ab58315f4800ecca7a823bdded57ebedfd8e2a) does not match predictions_tm3b.sha256 (000"
+ }
+}

@@ -1,0 +1,58 @@
+[     2s] built 1/1032 T2_5_c_r3__i9000
+[     2s] built 21/1032 T2_5_c_r3__i9010
+[     2s] built 41/1032 T2_5_c_r3__i9020
+[     3s] built 61/1032 T2_5_c_r3__i9030
+[     3s] built 81/1032 T2_5_c_r3__i9040
+[     3s] built 101/1032 T2_5_c_r3__i9050
+[     3s] built 121/1032 T2_5_c_r3__i9060
+[     3s] built 141/1032 T2_5_c_r3__i9070
+[     3s] built 161/1032 T2_5_c_r3__i9080
+[     3s] built 181/1032 T2_5_c_r3__i9090
+[     3s] built 201/1032 T2_5_c_r3__i9100
+[     3s] built 221/1032 T2_5_c_r3__i9110
+[     3s] built 241/1032 T2_5_c_r3__i9120
+[     3s] built 261/1032 T2_5_c_r3__i9130
+[     3s] built 281/1032 T2_5_c_r3__i9140
+[     4s] built 301/1032 T2_5_c_r3__i9150
+[     4s] built 321/1032 T2_5_c_r3__i9160
+[     4s] built 341/1032 T2_5_c_r3__i9170
+[     4s] built 361/1032 T2_5_c_r3__i9180
+[     4s] built 381/1032 T2_5_c_r3__i9190
+[     4s] built 401/1032 T2_5_c_r3__i9200
+[     4s] built 421/1032 T2_5_c_r3__i9210
+[     4s] built 441/1032 T2_5_c_r3__i9220
+[     4s] built 461/1032 T2_5_c_r3__i9230
+[     4s] built 481/1032 T2_5_c_r3__i9240
+[     4s] built 501/1032 T2_5_c_r3__i9251
+[     4s] built 521/1032 T2_5_c_r3__i9261
+[     5s] built 541/1032 T2_5_c_r3__i9271
+[     5s] built 561/1032 T2_5_c_r3__i9282
+[     5s] built 581/1032 T2_5_c_r3__i9292
+[     5s] built 601/1032 T2_5_c_r3__i9302
+[     5s] built 621/1032 T2_5_c_r3__i9312
+[     5s] built 641/1032 T2_5_c_r3__i9322
+[     5s] built 661/1032 T2_5_c_r3__i9332
+[     5s] built 681/1032 T4_4_c_r4__i10004
+[     5s] built 701/1032 T4_4_c_r4__i10014
+[     5s] built 721/1032 T4_4_c_r4__i10024
+[     6s] built 741/1032 T4_4_c_r4__i10034
+[     6s] built 761/1032 T4_4_c_r4__i10044
+[     6s] built 781/1032 T4_4_c_r4__i10054
+[     6s] built 801/1032 T4_4_c_r4__i10064
+[     6s] built 821/1032 T4_4_c_r4__i10074
+[     6s] built 841/1032 T4_4_c_r4__i10084
+[     6s] built 861/1032 T4_4_c_r4__i10094
+[     6s] built 881/1032 T4_4_c_r4__i10104
+[     6s] built 901/1032 T4_4_c_r4__i10114
+[     7s] built 921/1032 T4_4_c_r4__i10124
+[     7s] built 941/1032 T4_4_c_r4__i10134
+[     7s] built 961/1032 T4_4_c_r4__i10144
+[     7s] built 981/1032 T4_4_c_r4__i10154
+[     7s] built 1001/1032 T4_4_c_r4__i10164
+[     7s] built 1021/1032 T4_4_c_r4__i10174
+compile done [7s]
+T2_5 km T2_5_c_r3 n 336 CZ 644 644 us 25.54 26.02 delays not16 0
+T2_5 pen T2_5_d_0.5gmax_r3 n 336 CZ 593 593 us 25.79 26.02 delays not16 0
+T4_4 km T4_4_c_r4 n 180 CZ 840 840 us 33.98 34.21 delays not16 0
+T4_4 pen T4_4_d_0.25gmax_r4 n 180 CZ 854 854 us 31.65 31.84 delays not16 0
+shots/arm/inst 576; job A: 175 pubs, 100608 shots, model 27.968 s, billed 36.078 s; job B: 175 pubs, 100608 shots, model 27.968 s, billed 36.079 s; job C: 175 pubs, 100608 shots, model 27.968 s, billed 36.079 s; job D: 175 pubs, 100608 shots, model 27.968 s, billed 36.079 s; job E: 175 pubs, 100608 shots, model 27.968 s, billed 36.079 s; job F: 175 pubs, 100608 shots, model 27.969 s, billed 36.080 s; total billed 216.5 s

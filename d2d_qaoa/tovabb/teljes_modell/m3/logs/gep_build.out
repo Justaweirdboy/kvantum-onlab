@@ -1,0 +1,43 @@
+[     4s] built 1/780 T2_3_c3_r1__i20000
+[     8s] built 21/780 T2_3_c3_r1__i20013
+[    12s] built 41/780 T2_3_c3_r1__i20024
+[    16s] built 61/780 T2_3_c3_r1__i20037
+[    20s] built 81/780 T2_3_c3_r1__i20049
+[    24s] built 101/780 T2_3_c3_r1__i20061
+[    28s] built 121/780 T2_3_c3_r1__i20074
+[    32s] built 141/780 T2_3_c3_r1__i20089
+[    35s] built 161/780 T2_3_c3_r1__i20101
+[    39s] built 181/780 T2_3_c3_r1__i20114
+[    43s] built 201/780 T2_3_c3_r1__i20126
+[    47s] built 221/780 T2_3_c3_r1__i20138
+[    51s] built 241/780 T2_3_c3_r1__i20151
+[    55s] built 261/780 T2_3_c3_r1__i20165
+[    59s] built 281/780 T2_3_c3_r1__i20175
+[    63s] built 301/780 T2_3_c3_r1__i20185
+[    67s] built 321/780 T2_3_c3_r1__i20198
+[    72s] built 341/780 T2_3_c3_r1__i20212
+[    76s] built 361/780 T2_3_c3_r1__i20223
+[    79s] built 381/780 T2_3_c3_r1__i20234
+[    83s] built 401/780 T2_3_c3_r1__i20247
+[    87s] built 421/780 T2_3_c3_r1__i20260
+[    92s] built 441/780 T2_3_c3_r1__i20270
+[    96s] built 461/780 T2_3_c3_r1__i20282
+[   100s] built 481/780 T2_3_c3_r1__i20295
+[   104s] built 501/780 T2_3_c3_r1__i20309
+[   108s] built 521/780 T2_3_c3_r1__i20322
+[   112s] built 541/780 T2_3_c3_r1__i20335
+[   116s] built 561/780 T2_3_c3_r1__i20350
+[   120s] built 581/780 T2_3_c3_r1__i20363
+[   124s] built 601/780 T2_3_c3_r1__i20374
+[   128s] built 621/780 T2_3_c3_r1__i20386
+[   132s] built 641/780 T2_3_c3_r1__i20398
+[   136s] built 661/780 T2_3_c3_r1__i20409
+[   140s] built 681/780 T2_3_c3_r1__i20422
+[   144s] built 701/780 T2_3_c3_r1__i20432
+[   148s] built 721/780 T2_3_c3_r1__i20444
+[   152s] built 741/780 T2_3_c3_r1__i20460
+[   156s] built 761/780 T2_3_c3_r1__i20472
+compile done [160s]
+A c3 n 390 CZ 417 485 us 22.35 28.59 delays not16 0
+B d3 n 390 CZ 422 482 us 23.18 28.49 delays not16 0
+shots/arm/inst 480; job A: 159 pubs, 76416 shots, model 21.000 s, billed 27.090 s; job B: 159 pubs, 76416 shots, model 21.016 s, billed 27.110 s; job C: 159 pubs, 76416 shots, model 21.012 s, billed 27.105 s; job D: 159 pubs, 76416 shots, model 20.999 s, billed 27.089 s; job E: 159 pubs, 76416 shots, model 21.011 s, billed 27.105 s; total billed 135.5 s

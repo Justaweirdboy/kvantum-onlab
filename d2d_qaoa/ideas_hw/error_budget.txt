@@ -1,0 +1,61 @@
+calibration 'last_update_date': 2026-11-18 15:00:13+01:00 | job created: 2026-11-18 16:27:38.474675+01:00
+dates of the ring's calibration entries: {'2026-11-12': 24}
+
+=== 1. readout mitigation with the calibration's tensored assignment matrices (mean over 5 instances, %) ===
+config          r  job | CZ  | feasible raw->mitig | P(opt) raw->mitig | P(opt|feas) raw->mitig | calib. prod(1-e): CZ, 1q
+w_only          0  dd0 | 40 |  71.78 ->  82.72     |  1.00 ->  1.14   |  1.39 ->  1.38        | 0.923, 0.973
+w_only          0  dd1 | 40 |  70.60 ->  81.31     |  0.92 ->  1.05   |  1.30 ->  1.29        | 0.923, 0.973
+gamma0_cp_seq   1  dd0 | 76 |  61.53 ->  70.74     |  1.26 ->  1.44   |  2.04 ->  2.03        | 0.848, 0.949
+gamma0_cp_seq   1  dd1 | 76 |  56.78 ->  65.10     |  1.12 ->  1.28   |  1.99 ->  1.99        | 0.848, 0.949
+cp_seq          3  dd0 | 393 |  26.41 ->  29.78     |  2.93 ->  3.40   | 11.07 -> 11.40        | 0.464, 0.799
+cp_seq          3  dd1 | 393 |  23.84 ->  26.70     |  2.49 ->  2.87   | 10.45 -> 10.77        | 0.464, 0.799
+wrong_cp_seq    3  dd0 | 393 |  26.75 ->  29.66     |  0.00 -> -0.00   |  0.00 -> -0.01        | 0.464, 0.801
+wrong_cp_seq    3  dd1 | 393 |  25.31 ->  28.04     |  0.03 ->  0.03   |  0.12 ->  0.12        | 0.464, 0.801
+cp_seq          4  dd0 | 522 |  19.29 ->  21.38     |  2.26 ->  2.56   | 11.72 -> 12.01        | 0.365, 0.742
+cp_seq          4  dd1 | 522 |  15.93 ->  17.45     |  1.73 ->  1.97   | 10.87 -> 11.28        | 0.365, 0.742
+pen             6  dd0 | 682 |  15.69 ->  17.34     |  0.54 ->  0.61   |  3.46 ->  3.57        | 0.257, 0.712
+pen             6  dd1 | 682 |  13.44 ->  14.74     |  0.40 ->  0.45   |  2.98 ->  3.06        | 0.257, 0.712
+
+=== 2. readout share: what the calibration's readout errors alone do to an ideal W state / to a feasible state ===
+ideal W states read out through the calibrated assignment errors: feasible = 86.26%  (observed 71.78% DD off / 70.60% DD on)
+  per measured qubit p(1->0), p(0->1) %: [(51, 2.44, 0.1), (53, 1.27, 0.68), (59, 0.29, 0.2), (58, 0.39, 2.93), (72, 4.1, 4.1), (75, 0.98, 1.17), (71, 0.78, 0.29), (73, 3.32, 0.29), (74, 1.07, 0.29), (52, 2.73, 0.2), (54, 1.66, 1.86), (55, 0.78, 0.1)]
+W-state preparation: 40 CZ; calibration product CZ 0.923 x 1q 0.973; observed feasible after readout correction 82.7%
+
+=== 3. per-register Hamming weight (mean over instances and registers), raw counts, % ===
+config          r  job |  w=0    w=1    w=2    w=3  | prod over registers of P(w=1) vs joint feasible
+w_only          0  dd0 |  3.24  91.24   5.13   0.39 | 69.02 vs 71.78
+w_only          0  dd1 |  3.28  90.91   5.30   0.51 | 68.03 vs 70.60
+gamma0_cp_seq   1  dd0 |  3.61  87.93   7.34   1.12 | 59.59 vs 61.53
+gamma0_cp_seq   1  dd1 |  4.25  86.15   8.30   1.30 | 54.90 vs 56.78
+cp_seq          3  dd0 |  9.89  68.40  18.91   2.80 | 21.80 vs 26.41
+cp_seq          3  dd1 |  9.74  66.97  20.24   3.05 | 19.96 vs 23.84
+wrong_cp_seq    3  dd0 |  9.28  68.58  19.30   2.84 | 22.04 vs 26.75
+wrong_cp_seq    3  dd1 |  9.11  67.58  20.22   3.10 | 20.76 vs 25.31
+cp_seq          4  dd0 | 10.88  62.38  23.05   3.69 | 15.11 vs 19.29
+cp_seq          4  dd1 | 11.24  59.88  24.65   4.24 | 12.81 vs 15.93
+pen             6  dd0 | 14.38  59.24  21.51   4.86 | 12.32 vs 15.69
+pen             6  dd1 | 14.34  56.68  23.68   5.31 | 10.30 vs 13.44
+per-register P(w=1) for cp_seq r=3 (DD off), mean over instances; registers = pairs 0..3:
+   [71.8, 63.7, 69.5, 68.5]  DD on: [70.4, 60.5, 70.6, 66.3]
+per-register P(w=1) for w_only (DD off): [94.0, 84.5, 92.9, 93.5]
+
+=== 4. feasibility decay with CZ count (CP family, DD off; a fully scrambled 12-bit string is feasible with 81/4096 = 1.98%) ===
+  w_only          r=0  CZ=40  feasible raw 71.78%  readout-corrected 82.72%
+  gamma0_cp_seq   r=1  CZ=76  feasible raw 61.53%  readout-corrected 70.74%
+  cp_seq          r=3  CZ=393  feasible raw 26.41%  readout-corrected 29.78%
+  wrong_cp_seq    r=3  CZ=393  feasible raw 26.75%  readout-corrected 29.66%
+  cp_seq          r=4  CZ=522  feasible raw 19.29%  readout-corrected 21.38%
+  fit ln(feasible - floor) = a + b*CZ on raw: b = -0.00286 per CZ (effective loss 0.285% per CZ), exp(a) = 76.0%
+  fit ln(feasible - floor) = a + b*CZ on readout-corrected: b = -0.00292 per CZ (effective loss 0.292% per CZ), exp(a) = 88.2%
+  DD on, raw: b = -0.00312 per CZ (0.311% per CZ), exp(a) = 74.3%
+  cp_seq r=3: CZ per edge {(52, 53): 32, (51, 52): 29, (53, 54): 36, (54, 55): 30, (55, 59): 39, (71, 72): 32, (72, 73): 36, (73, 74): 30, (74, 75): 39, (59, 75): 32, (58, 71): 29, (51, 58): 29}; usage-weighted calibrated CZ error 0.195%; 1q gates (sx/x) 885, mean sx error 0.024%
+  cp_seq r=3 calibration products: CZ 0.464, 1q 0.799, product 0.371; observed readout-corrected feasible 0.298
+  same fit on the FakeKingston scheduled simulation (DD off, raw): b = -0.00213 per CZ (0.213% per CZ), exp(a) = 77.0%
+
+=== 5. DD on vs off: size of the effect against shot noise ===
+  w_only          r=0: feasible(DD off) - feasible(DD on) = +1.18 pp (shot-noise SE 0.63); post-selected P(opt) diff +0.09 pp (SE 0.19)
+  gamma0_cp_seq   r=1: feasible(DD off) - feasible(DD on) = +4.76 pp (shot-noise SE 0.69); post-selected P(opt) diff +0.05 pp (SE 0.26)
+  cp_seq          r=3: feasible(DD off) - feasible(DD on) = +2.57 pp (shot-noise SE 0.61); post-selected P(opt) diff +0.62 pp (SE 0.86)
+  wrong_cp_seq    r=3: feasible(DD off) - feasible(DD on) = +1.44 pp (shot-noise SE 0.61); post-selected P(opt) diff -0.12 pp (SE 0.07)
+  cp_seq          r=4: feasible(DD off) - feasible(DD on) = +3.36 pp (shot-noise SE 0.53); post-selected P(opt) diff +0.85 pp (SE 1.06)
+  pen             r=6: feasible(DD off) - feasible(DD on) = +2.26 pp (shot-noise SE 0.49); post-selected P(opt) diff +0.48 pp (SE 0.65)

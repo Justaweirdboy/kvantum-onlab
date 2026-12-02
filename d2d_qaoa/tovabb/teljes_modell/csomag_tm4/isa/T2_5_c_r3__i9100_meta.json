@@ -1,0 +1,53 @@
+{
+ "name": "T2_5_c_r3__i9100",
+ "n_cz": 644,
+ "cz_all_seeds": [
+  685,
+  653,
+  644,
+  682,
+  656,
+  670,
+  686,
+  648,
+  644,
+  699
+ ],
+ "best_tseed": 8,
+ "n_1q_pulses": 1364,
+ "n_clbits": 12,
+ "duration_us": 25.824,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  54,
+  53,
+  52,
+  51,
+  59,
+  55,
+  75,
+  74,
+  71,
+  58,
+  73,
+  72
+ ],
+ "layout": [
+  9,
+  6,
+  8,
+  7,
+  10,
+  11,
+  0,
+  1,
+  3,
+  2,
+  4,
+  5
+ ],
+ "ideal_dev": 5.325601071248798e-15,
+ "build_key": "69a5c19bced9dbdad0c8dfdf890485cf531a35f3bc34658c490d1bdd7ccd80ff",
+ "qpy_sha256": "87cc6ab41005baf53ce72b65bb3eecf0fb3178256f380b10e6517737d3c41763",
+ "t12_sha256": "31365ce9bbd4148744f2284c8f95ecf976ce666c262a6b54c183be22ea8b9991"
+}

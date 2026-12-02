@@ -1,0 +1,98 @@
+[21:53:28] m3 instances T1_3: tried 96, kept 40 (rej greedy 41, p_rand 35)
+[21:53:28] m3 instances L4: tried 66, kept 40 (rej greedy 26, p_rand 4)
+[21:53:28] m3 instances T2_3: tried 46, kept 40 (rej greedy 6, p_rand 1)
+[21:53:28] m3 instances L5: tried 49, kept 40 (rej greedy 9, p_rand 0)
+[21:53:28] m3 instances T3_3: tried 41, kept 40 (rej greedy 1, p_rand 0)
+[21:53:29] m3 instances T2_4: tried 41, kept 40 (rej greedy 1, p_rand 0)
+[21:53:29] m3 instances L6: tried 44, kept 40 (rej greedy 4, p_rand 0)
+[21:53:29] instances T1_3 tried 96 kept 40 complete True seeds 1000 - 1095
+[21:53:29] instances L4 tried 66 kept 40 complete True seeds 1000 - 1065
+[21:53:29] instances T2_3 tried 46 kept 40 complete True seeds 1000 - 1045
+[21:53:29] instances L5 tried 49 kept 40 complete True seeds 1000 - 1048
+[21:53:29] instances T3_3 tried 41 kept 40 complete True seeds 1000 - 1040
+[21:53:29] instances T2_4 tried 41 kept 40 complete True seeds 1000 - 1040
+[21:53:29] instances L6 tried 44 kept 40 complete True seeds 1000 - 1043
+[21:53:31] c3 T1_3 r=1: dg=1.930 db=0.305 selP=0.0518 int=True [0s]
+[21:53:32] c3 T1_3 r=2: dg=1.790 db=0.280 selP=0.0584 int=True [1s]
+[21:53:33] c3 T1_3 r=3: dg=2.140 db=0.270 selP=0.0893 int=True [1s]
+[21:53:34] c3 T1_3 r=4: dg=2.030 db=0.265 selP=0.1127 int=True [1s]
+[21:53:36] c3 T1_3 r=5: dg=2.320 db=0.250 selP=0.1471 int=True [2s]
+[21:53:39] c3 T1_3 r=6: dg=2.210 db=0.240 selP=0.1696 int=True [3s]
+[21:53:40] c3 T1_3 eval kesz
+[21:53:40] c3 L4 r=1: dg=1.910 db=0.355 selP=0.0470 int=True [1s]
+[21:53:42] c3 L4 r=2: dg=1.670 db=0.340 selP=0.0585 int=True [1s]
+[21:53:44] c3 L4 r=3: dg=2.040 db=0.295 selP=0.0941 int=True [2s]
+[21:53:47] c3 L4 r=4: dg=1.950 db=0.285 selP=0.1205 int=True [3s]
+[21:53:50] c3 L4 r=5: dg=2.120 db=0.275 selP=0.1451 int=True [3s]
+[21:53:52] c3 L4 r=6: dg=2.110 db=0.265 selP=0.1600 int=True [2s]
+[21:53:52] c3 L4 eval kesz
+[21:53:54] c3 T2_3 r=1: dg=2.010 db=0.275 selP=0.0360 int=True [1s]
+[21:53:56] c3 T2_3 r=2: dg=1.960 db=0.250 selP=0.0494 int=True [2s]
+[21:53:59] c3 T2_3 r=3: dg=2.400 db=0.240 selP=0.0861 int=True [3s]
+[21:54:03] c3 T2_3 r=4: dg=2.240 db=0.235 selP=0.1136 int=True [4s]
+[21:54:08] c3 T2_3 r=5: dg=2.370 db=0.220 selP=0.1461 int=True [5s]
+[21:54:15] c3 T2_3 r=6: dg=2.350 db=0.210 selP=0.1709 int=True [6s]
+[21:54:15] c3 T2_3 eval kesz
+[21:54:18] c3 L5 r=1: dg=1.980 db=0.315 selP=0.0157 int=True [3s]
+[21:54:26] c3 L5 r=2: dg=1.710 db=0.310 selP=0.0207 int=True [8s]
+[21:54:38] c3 L5 r=3: dg=1.900 db=0.275 selP=0.0324 int=True [12s]
+[21:54:49] c3 L5 r=4: dg=1.890 db=0.270 selP=0.0444 int=True [11s]
+[21:55:01] c3 L5 r=5: dg=1.970 db=0.255 selP=0.0570 int=True [12s]
+[21:55:15] c3 L5 r=6: dg=2.060 db=0.245 selP=0.0702 int=True [14s]
+[21:55:15] c3 L5 eval kesz
+[21:55:19] c3 T3_3 r=1: dg=2.210 db=0.265 selP=0.0181 int=True [4s]
+[21:55:26] c3 T3_3 r=2: dg=2.220 db=0.235 selP=0.0276 int=True [7s]
+[21:55:35] c3 T3_3 r=3: dg=2.650 db=0.230 selP=0.0540 int=True [9s]
+[21:55:47] c3 T3_3 r=4: dg=2.510 db=0.230 selP=0.0774 int=True [12s]
+[21:56:02] c3 T3_3 r=5: dg=2.670 db=0.220 selP=0.1071 int=True [15s]
+[21:56:25] c3 T3_3 r=6: dg=2.610 db=0.215 selP=0.1298 int=True [23s]
+[21:56:26] c3 T3_3 eval kesz
+[21:56:31] c3 T2_4 r=1: dg=2.010 db=0.260 selP=0.0072 int=True [6s]
+[21:56:41] c3 T2_4 r=2: dg=1.950 db=0.240 selP=0.0094 int=True [10s]
+[21:56:56] c3 T2_4 r=3: dg=2.210 db=0.235 selP=0.0154 int=True [15s]
+[21:57:15] c3 T2_4 r=4: dg=2.230 db=0.225 selP=0.0213 int=True [19s]
+[21:57:40] c3 T2_4 r=5: dg=2.280 db=0.225 selP=0.0283 int=True [25s]
+[21:58:13] c3 T2_4 r=6: dg=2.380 db=0.215 selP=0.0368 int=True [33s]
+[21:58:13] c3 T2_4 eval kesz
+[21:58:22] c3 L6 r=1: dg=1.990 db=0.270 selP=0.0041 int=True [9s]
+[21:58:39] c3 L6 r=2: dg=1.780 db=0.270 selP=0.0063 int=True [17s]
+[21:59:02] c3 L6 r=3: dg=2.030 db=0.245 selP=0.0115 int=True [23s]
+[21:59:37] c3 L6 r=4: dg=2.060 db=0.245 selP=0.0176 int=True [36s]
+[22:00:12] c3 L6 r=5: dg=2.150 db=0.240 selP=0.0251 int=True [35s]
+[22:00:54] c3 L6 r=6: dg=2.230 db=0.230 selP=0.0330 int=True [41s]
+[22:00:54] c3 L6 eval kesz
+[22:00:59] d3 T1_3 r=1: lam=0.75gmax dg=0.700 db=0.650 selP=0.0381 int=True edge=False [2s]
+[22:01:03] d3 T1_3 r=2: lam=gmax+1 dg=0.820 db=0.610 selP=0.0499 int=True edge=False [4s]
+[22:01:10] d3 T1_3 r=3: lam=1gmax dg=0.800 db=0.600 selP=0.0717 int=True edge=False [6s]
+[22:01:19] d3 T1_3 r=4: lam=1gmax dg=0.860 db=0.560 selP=0.0956 int=True edge=False [9s]
+[22:01:29] d3 T1_3 r=5: lam=1gmax dg=0.860 db=0.520 selP=0.1146 int=True edge=False [11s]
+[22:01:42] d3 T1_3 r=6: lam=1gmax dg=0.860 db=0.480 selP=0.1320 int=True edge=False [13s]
+[22:01:43] d3 T1_3 eval kesz
+[22:01:50] d3 T2_3 r=1: lam=0.75gmax dg=0.660 db=0.620 selP=0.0213 int=True edge=False [7s]
+[22:02:04] d3 T2_3 r=2: lam=1.5gmax dg=1.240 db=0.570 selP=0.0349 int=True edge=False [14s]
+[22:02:26] d3 T2_3 r=3: lam=0.75gmax dg=0.720 db=0.560 selP=0.0565 int=True edge=False [21s]
+[22:02:55] d3 T2_3 r=4: lam=0.75gmax dg=0.760 db=0.550 selP=0.0848 int=True edge=False [29s]
+[22:03:29] d3 T2_3 r=5: lam=0.75gmax dg=0.800 db=0.520 selP=0.1110 int=True edge=False [34s]
+[22:04:08] d3 T2_3 r=6: lam=1gmax dg=0.900 db=0.500 selP=0.1303 int=True edge=False [39s]
+[22:04:09] d3 T2_3 eval kesz
+[22:04:39] d3 T3_3 r=1: lam=0.75gmax dg=0.640 db=0.630 selP=0.0079 int=True edge=False [30s]
+[22:05:34] d3 T3_3 r=2: lam=0.75gmax dg=0.720 db=0.570 selP=0.0144 int=True edge=False [55s]
+[22:06:51] d3 T3_3 r=3: lam=0.75gmax dg=0.760 db=0.560 selP=0.0274 int=True edge=False [77s]
+[22:08:34] d3 T3_3 r=4: lam=0.75gmax dg=0.780 db=0.560 selP=0.0454 int=True edge=False [103s]
+[22:11:43] d3 T3_3 r=5: lam=0.75gmax dg=0.800 db=0.540 selP=0.0647 int=True edge=False [189s]
+[22:15:36] d3 T3_3 r=6: lam=0.75gmax dg=0.820 db=0.510 selP=0.0834 int=True edge=False [233s]
+[22:15:37] d3 T3_3 eval kesz
+[22:16:23] d3 T2_4 r=1: lam=0.5gmax dg=0.640 db=0.560 selP=0.0039 int=True edge=False [46s]
+[22:17:45] d3 T2_4 r=2: lam=2gmax dg=1.540 db=0.540 selP=0.0072 int=True edge=False [82s]
+[22:19:44] d3 T2_4 r=3: lam=3gmax dg=2.620 db=0.420 selP=0.0126 int=True edge=False [119s]
+[22:22:19] d3 T2_4 r=4: lam=gmax+1 dg=0.860 db=0.560 selP=0.0200 int=True edge=False [155s]
+[22:25:02] d3 T2_4 r=5: lam=1gmax dg=0.880 db=0.520 selP=0.0286 int=True edge=False [162s]
+[22:28:17] d3 T2_4 r=6: lam=gmax+1 dg=0.920 db=0.490 selP=0.0366 int=True edge=False [195s]
+[22:28:18] d3 T2_4 eval kesz
+[22:29:12] o3pen L4 r=1: lam=1gmax dg=0.820 db=0.780 selP=0.0094 int=True edge=False [51s]
+[22:30:44] o3pen L4 r=2: lam=1gmax dg=1.340 db=0.620 selP=0.0233 int=True edge=False [93s]
+[22:32:55] o3pen L4 r=3: lam=1gmax dg=1.680 db=0.580 selP=0.0373 int=True edge=False [131s]
+[22:35:46] o3pen L4 r=4: lam=1gmax dg=1.260 db=0.540 selP=0.0401 int=True edge=False [171s]
+[22:39:08] o3pen L4 r=5: lam=1gmax dg=1.380 db=0.510 selP=0.0520 int=True edge=False [202s]
+[22:42:33] o3pen L4 r=6: lam=1gmax dg=1.560 db=0.490 selP=0.0658 int=True edge=False [205s]
+[22:42:34] o3pen L4 eval kesz

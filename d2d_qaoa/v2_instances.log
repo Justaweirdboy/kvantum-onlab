@@ -1,0 +1,19 @@
+(4,2): tried 8 seeds, kept 5; rejected: greedy optimal 3, random P(opt)>0.02 0 (both 0), total 3
+  seed 0: opt=14 n_opt=1 refuses=False greedy=18 g+1opt=18 SA best=14 hit=1.00
+  seed 2: opt=14 n_opt=1 refuses=False greedy=15 g+1opt=15 SA best=14 hit=1.00
+  seed 3: opt=17 n_opt=1 refuses=False greedy=19 g+1opt=19 SA best=17 hit=1.00
+  seed 5: opt=17 n_opt=1 refuses=False greedy=21 g+1opt=21 SA best=17 hit=1.00
+  seed 7: opt=15 n_opt=1 refuses=False greedy=19 g+1opt=19 SA best=15 hit=1.00
+(5,2): tried 9 seeds, kept 5; rejected: greedy optimal 4, random P(opt)>0.02 0 (both 0), total 4
+  seed 1: opt=26 n_opt=1 refuses=True greedy=39 g+1opt=26 SA best=26 hit=1.00
+  seed 3: opt=30 n_opt=1 refuses=False greedy=32 g+1opt=32 SA best=30 hit=1.00
+  seed 6: opt=23 n_opt=1 refuses=True greedy=26 g+1opt=26 SA best=23 hit=1.00
+  seed 7: opt=25 n_opt=1 refuses=True greedy=29 g+1opt=27 SA best=25 hit=1.00
+  seed 8: opt=35 n_opt=1 refuses=True greedy=38 g+1opt=38 SA best=35 hit=1.00
+(6,2): tried 5 seeds, kept 5; rejected: greedy optimal 0, random P(opt)>0.02 0 (both 0), total 0
+  seed 0: opt=34 n_opt=2 refuses=True greedy=42 g+1opt=34 SA best=34 hit=1.00
+  seed 1: opt=45 n_opt=1 refuses=False greedy=47 g+1opt=47 SA best=45 hit=1.00
+  seed 2: opt=31 n_opt=1 refuses=True greedy=50 g+1opt=35 SA best=31 hit=1.00
+  seed 3: opt=34 n_opt=1 refuses=True greedy=40 g+1opt=34 SA best=34 hit=1.00
+  seed 4: opt=51 n_opt=2 refuses=True greedy=53 g+1opt=53 SA best=51 hit=1.00
+refusal-in-optimum rate: kept 0.53, scanned 0.41; instances stage 5.4s

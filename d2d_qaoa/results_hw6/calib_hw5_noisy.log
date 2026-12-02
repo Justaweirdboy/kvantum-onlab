@@ -1,0 +1,60 @@
+=== calib_hw5_noisy: 10 példány x 2 áramkör, 4096 minta ===
+a logikai áramkörök egyeznek a results_hw5/hw/qpy fájlokkal (20/20, QuantumCircuit ==)
+[    13s] 1/20 seed 1022 KM r3            CZ=393 feas=0.359 post=0.1409 [13s]
+[    26s] 2/20 seed 1022 pen r3 λ=2γmax   CZ=338 feas=0.271 post=0.0162 [13s]
+[    40s] 3/20 seed 1026 KM r3            CZ=393 feas=0.359 post=0.1225 [13s]
+[    52s] 4/20 seed 1026 pen r3 λ=2γmax   CZ=338 feas=0.278 post=0.0167 [12s]
+[    66s] 5/20 seed 1029 KM r3            CZ=393 feas=0.351 post=0.1065 [13s]
+[    79s] 6/20 seed 1029 pen r3 λ=2γmax   CZ=338 feas=0.283 post=0.0198 [13s]
+[    93s] 7/20 seed 1031 KM r3            CZ=393 feas=0.352 post=0.1472 [14s]
+[   105s] 8/20 seed 1031 pen r3 λ=2γmax   CZ=338 feas=0.278 post=0.0237 [12s]
+[   119s] 9/20 seed 1032 KM r3            CZ=393 feas=0.361 post=0.0994 [14s]
+[   132s] 10/20 seed 1032 pen r3 λ=2γmax   CZ=338 feas=0.300 post=0.0220 [13s]
+[   146s] 11/20 seed 1033 KM r3            CZ=393 feas=0.352 post=0.1436 [14s]
+[   159s] 12/20 seed 1033 pen r3 λ=2γmax   CZ=338 feas=0.269 post=0.0209 [13s]
+[   174s] 13/20 seed 1035 KM r3            CZ=393 feas=0.357 post=0.1586 [14s]
+[   187s] 14/20 seed 1035 pen r3 λ=2γmax   CZ=338 feas=0.275 post=0.0240 [13s]
+[   201s] 15/20 seed 1036 KM r3            CZ=393 feas=0.354 post=0.0930 [14s]
+[   214s] 16/20 seed 1036 pen r3 λ=2γmax   CZ=338 feas=0.289 post=0.0161 [13s]
+[   228s] 17/20 seed 1037 KM r3            CZ=393 feas=0.352 post=0.1090 [14s]
+[   240s] 18/20 seed 1037 pen r3 λ=2γmax   CZ=338 feas=0.281 post=0.0156 [12s]
+[   254s] 19/20 seed 1038 KM r3            CZ=393 feas=0.361 post=0.0905 [13s]
+[   266s] 20/20 seed 1038 pen r3 λ=2γmax   CZ=338 feas=0.276 post=0.0230 [12s]
+# A zajos szimuláció kalibrálása a hw5 mért értékeihez
+
+- Módszer: `results_lambda/lambda_noisy.py` (importálva, nem módosítva): FakeKingston density_matrix, ALAP, DD nélkül, 4096 minta, rögzített gyűrű és elrendezés, 10 fordítómag. Seed-címke: `calibhw5`.
+- Példányok: 1022, 1026, 1029, 1031, 1032, 1033, 1035, 1036, 1037, 1038 (a hw5 10 új példánya). Áramkörök: KM r = 3 és pen r = 3 (λ = 2γmax), a projekt rámpájával; egyeznek a `results_hw5/hw/qpy` logikai QPY-kkal (20/20).
+- Mért oldal: `results_hw5\hw\runs\submit_20261124_150528\result_J6_newinst12__dc2pj9ts2omc738cdalg.json` (job dc2pj9ts2omc738cdalg), nyers countsból újraszámolva.
+
+| Módszer | mennyiség | hw5 mért átlag | szimulált átlag | korrekciós szorzó c |
+|---|---|---|---|---|
+| KM | érvényes arány | 37,42% | 35,57% | 1.0519 |
+| KM | utószűrt P(opt) | 13,43% | 12,11% | 1.1090 |
+| KM | (tájékoztató) nyers P(opt) | 5,04% | 4,31% | 1.1701 |
+| pen | érvényes arány | 33,33% | 28,00% | 1.1907 |
+| pen | utószűrt P(opt) | 1,90% | 1,98% | 0.9606 |
+| pen | (tájékoztató) nyers P(opt) | 0,63% | 0,55% | 1.1366 |
+
+A döntéshez csak az érvényes arány és az utószűrt P(opt) szorzója számít; a nyers P(opt) csak tájékoztató.
+
+KÉSZ 266s
+=== calib_hw5_noisy: 10 példány x 2 áramkör, 4096 minta ===
+a logikai áramkörök egyeznek a results_hw5/hw/qpy fájlokkal (20/20, QuantumCircuit ==)
+# A zajos szimuláció kalibrálása a hw5 mért értékeihez
+
+- Módszer: `results_lambda/lambda_noisy.py` (importálva, nem módosítva): FakeKingston density_matrix, ALAP, DD nélkül, 4096 minta, rögzített gyűrű és elrendezés, 10 fordítómag. Seed-címke: `calibhw5`.
+- Példányok: 1022, 1026, 1029, 1031, 1032, 1033, 1035, 1036, 1037, 1038 (a hw5 10 új példánya). Áramkörök: KM r = 3 és pen r = 3 (λ = 2γmax), a projekt rámpájával; egyeznek a `results_hw5/hw/qpy` logikai QPY-kkal (20/20).
+- Mért oldal: `results_hw5\hw\runs\submit_20261124_150528\result_J6_newinst12__dc2pj9ts2omc738cdalg.json` (job dc2pj9ts2omc738cdalg), nyers countsból újraszámolva.
+
+| Módszer | mennyiség | hw5 mért átlag | szimulált átlag | korrekciós szorzó c |
+|---|---|---|---|---|
+| KM | érvényes arány | 37,42% | 35,57% | 1,0519 |
+| KM | utószűrt P(opt) | 13,43% | 12,11% | 1,1090 |
+| KM | (tájékoztató) nyers P(opt) | 5,04% | 4,31% | 1,1701 |
+| pen | érvényes arány | 33,33% | 28,00% | 1,1907 |
+| pen | utószűrt P(opt) | 1,90% | 1,98% | 0,9606 |
+| pen | (tájékoztató) nyers P(opt) | 0,63% | 0,55% | 1,1366 |
+
+A döntéshez csak az érvényes arány és az utószűrt P(opt) szorzója számít; a nyers P(opt) csak tájékoztató.
+
+KÉSZ 0s

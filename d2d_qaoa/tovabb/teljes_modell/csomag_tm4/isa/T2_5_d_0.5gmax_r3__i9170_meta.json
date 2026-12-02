@@ -1,0 +1,53 @@
+{
+ "name": "T2_5_d_0.5gmax_r3__i9170",
+ "n_cz": 593,
+ "cz_all_seeds": [
+  619,
+  609,
+  649,
+  593,
+  631,
+  636,
+  601,
+  620,
+  608,
+  593
+ ],
+ "best_tseed": 9,
+ "n_1q_pulses": 1198,
+ "n_clbits": 12,
+ "duration_us": 25.984,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  73,
+  74,
+  72,
+  75,
+  71,
+  59,
+  58,
+  55,
+  51,
+  54,
+  52,
+  53
+ ],
+ "layout": [
+  2,
+  0,
+  1,
+  4,
+  3,
+  6,
+  5,
+  8,
+  7,
+  9,
+  10,
+  11
+ ],
+ "ideal_dev": 3.854555563620465e-15,
+ "build_key": "849ba061bfd30d91122fda12135fe3826e916299f80a743cbe99c597e0256e29",
+ "qpy_sha256": "6aee2ba71e28b74e5bcb3ffeb7849b393dca98d1fea06ccbe7a46a625746778d",
+ "t12_sha256": "6389a79d2c933257971aeb015980c17b34bead62db38077ca409dcc5c8ecd083"
+}

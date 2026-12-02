@@ -1,0 +1,10 @@
+exact p=6 D=12: E-szabaly (2.83,0.135) belso=True teszt P(opt) 11.16% | Q-szabaly (3.67,0.19) belso=True teszt 13.55% | 180 pont, 6 s
+exact p=6 D=32: E-szabaly (2.83,0.104) belso=True teszt P(opt) 31.08% | Q-szabaly (3.67,0.16) belso=True teszt 36.57% | 180 pont, 13 s
+exact p=6 D=64: E-szabaly (2.59,0.0872) belso=True teszt P(opt) 50.23% | Q-szabaly (3.67,0.135) belso=True teszt 58.85% | 179 pont, 27 s
+exact p=8 D=12: E-szabaly (3.36,0.113) belso=True teszt P(opt) 4.52% | Q-szabaly (4.76,0.16) belso=True teszt 6.85% | 179 pont, 19 s
+exact p=8 D=32: E-szabaly (3.36,0.0951) belso=True teszt P(opt) 17.94% | Q-szabaly (4.76,0.135) belso=True teszt 23.41% | 180 pont, 57 s
+exact p=8 D=64: E-szabaly (3.08,0.0872) belso=True teszt P(opt) 35.25% | Q-szabaly (4.36,0.123) belso=True teszt 42.84% | 180 pont, 93 s
+exact p=10 D=12: E-szabaly (4,0.113) belso=True teszt P(opt) 1.94% | Q-szabaly (6.73,0.16) belso=True teszt 3.90% | 183 pont, 300 s
+exact p=10 D=32: E-szabaly (4,0.0872) belso=True teszt P(opt) 14.74% | Q-szabaly (6.17,0.123) belso=True teszt 22.32% | 182 pont, 658 s
+exact p=10 D=64: E-szabaly (3.67,0.08) belso=True teszt P(opt) 35.90% | Q-szabaly (5.66,0.104) belso=True teszt 47.64% | 183 pont, 1100 s
+KESZ

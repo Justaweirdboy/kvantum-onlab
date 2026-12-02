@@ -1,0 +1,82 @@
+
+Gép: ibm_kingston (VALÓDI kalibráció)
+régió ring12: [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58] (pontszám -2.963, helyezés 3/17 - csak tájékoztatás; a rögzített régió)
+  elrendezés (i. logikai qubit -> fizikai qubit): [52, 53, 55, 71, 72, 74, 58, 73, 75, 51, 54, 59]
+
+áramkör                            régió    CZ (min/med/max 10 magon)  mélység  hossz [us]  csomagbeli CZ
+spam12_zeros                       ring12                       0/0/0        1         2.2              0
+spam12_ones                        ring12                       0/0/0        2         2.2              0
+cp_seq_r3_seed1039                 ring12                 393/408/422      411        15.9            393
+pen_r3_lam0.5gmax_seed1039         ring12                 338/353/371      382        16.0            338
+pen_r6_lam0.5gmax_seed1039         ring12                 682/700/730      713        27.3            682
+pen_r3_lamgmax+1_seed1039          ring12                 338/353/371      386        16.0            338
+pen_r3_lam0.5gmax_seed1040         ring12                 338/353/371      383        16.0            338
+pen_r6_lam0.5gmax_seed1040         ring12                 682/700/730      717        27.4            682
+pen_r3_lamgmax+1_seed1040          ring12                 338/353/371      384        16.0            338
+cp_seq_r3_seed1040                 ring12                 393/408/422      408        15.9            393
+pen_r6_lam0.5gmax_seed1041         ring12                 682/700/730      718        27.4            682
+pen_r3_lamgmax+1_seed1041          ring12                 338/353/371      381        16.0            338
+cp_seq_r3_seed1041                 ring12                 393/408/422      409        15.9            393
+pen_r3_lam0.5gmax_seed1041         ring12                 338/353/371      388        16.1            338
+pen_r3_lamgmax+1_seed1044          ring12                 338/353/371      385        16.0            338
+cp_seq_r3_seed1044                 ring12                 393/408/422      411        15.9            393
+pen_r3_lam0.5gmax_seed1044         ring12                 338/353/371      386        16.0            338
+pen_r6_lam0.5gmax_seed1044         ring12                 682/700/730      714        27.4            682
+pen_r3_lamgmax+1_seed1045          ring12                 338/353/371      385        16.0            338
+pen_r6_lam0.5gmax_seed1045         ring12                 682/700/730      711        27.4            682
+pen_r3_lam0.5gmax_seed1045         ring12                 338/353/371      384        16.0            338
+cp_seq_r3_seed1045                 ring12                 393/408/422      407        15.9            393
+cp_seq_r3_seed1047                 ring12                 393/408/422      409        15.9            393
+pen_r3_lamgmax+1_seed1047          ring12                 338/353/371      385        16.0            338
+pen_r6_lam0.5gmax_seed1047         ring12                 682/700/730      709        27.3            682
+pen_r3_lam0.5gmax_seed1047         ring12                 338/353/371      382        16.0            338
+pen_r3_lam0.5gmax_seed1048         ring12                 338/353/371      387        16.0            338
+cp_seq_r3_seed1048                 ring12                 393/408/422      411        15.9            393
+pen_r3_lamgmax+1_seed1048          ring12                 338/353/371      381        16.0            338
+pen_r6_lam0.5gmax_seed1048         ring12                 682/700/730      715        27.4            682
+pen_r6_lam0.5gmax_seed1050         ring12                 682/700/730      704        27.3            682
+pen_r3_lam0.5gmax_seed1050         ring12                 338/353/371      383        16.0            338
+cp_seq_r3_seed1050                 ring12                 393/408/422      409        15.9            393
+pen_r3_lamgmax+1_seed1050          ring12                 338/353/371      389        16.0            338
+cp_seq_r3_seed1013                 ring12                 393/408/422      411        15.9            393
+pen_r3_seed1013                    ring12                 338/353/371      388        16.0            338
+cp_seq_r3_seed1051                 ring12                 393/408/422      409        15.9            393
+pen_r3_lam0.5gmax_seed1051         ring12                 338/353/371      385        16.0            338
+pen_r6_lam0.5gmax_seed1051         ring12                 682/700/730      713        27.4            682
+pen_r3_lamgmax+1_seed1051          ring12                 338/353/371      384        16.0            338
+pen_r3_lam0.5gmax_seed1057         ring12                 338/353/371      386        16.0            338
+pen_r6_lam0.5gmax_seed1057         ring12                 682/700/730      713        27.4            682
+pen_r3_lamgmax+1_seed1057          ring12                 338/353/371      384        16.0            338
+cp_seq_r3_seed1057                 ring12                 393/408/422      412        15.9            393
+pen_r6_lam0.5gmax_seed1060         ring12                 682/700/730      708        27.3            682
+pen_r3_lamgmax+1_seed1060          ring12                 338/353/371      387        16.0            338
+cp_seq_r3_seed1060                 ring12                 393/408/422      412        15.9            393
+pen_r3_lam0.5gmax_seed1060         ring12                 338/353/371      381        16.0            338
+pen_r3_lamgmax+1_seed1061          ring12                 338/353/371      380        16.0            338
+cp_seq_r3_seed1061                 ring12                 393/408/422      411        15.9            393
+pen_r3_lam0.5gmax_seed1061         ring12                 338/353/371      384        16.0            338
+pen_r6_lam0.5gmax_seed1061         ring12                 682/700/730      714        27.4            682
+pen_r3_lamgmax+1_seed1062          ring12                 338/353/371      383        16.1            338
+pen_r6_lam0.5gmax_seed1062         ring12                 682/700/730      712        27.3            682
+pen_r3_lam0.5gmax_seed1062         ring12                 338/353/371      384        16.0            338
+cp_seq_r3_seed1062                 ring12                 393/408/422      408        15.9            393
+cp_seq_r3_seed1063                 ring12                 393/408/422      410        15.9            393
+pen_r3_lamgmax+1_seed1063          ring12                 338/353/371      385        16.0            338
+pen_r6_lam0.5gmax_seed1063         ring12                 682/700/730      717        27.4            682
+pen_r3_lam0.5gmax_seed1063         ring12                 338/353/371      385        16.0            338
+pen_r3_lam0.5gmax_seed1064         ring12                 338/353/371      382        16.0            338
+cp_seq_r3_seed1064                 ring12                 393/408/422      412        15.9            393
+pen_r3_lamgmax+1_seed1064          ring12                 338/353/371      381        16.0            338
+pen_r6_lam0.5gmax_seed1064         ring12                 682/700/730      715        27.4            682
+spam12_onehot0                     ring12                       0/0/0        2         2.2              0
+spam12_onehot1                     ring12                       0/0/0        2         2.2              0
+spam12_onehot2                     ring12                       0/0/0        2         2.2              0
+
+kar          régió   beállítás                     áramkör  minta  modell [s]  ELSZÁMOLT becslés [s]  időkorlát [s]
+J7_pen_lam12 ring12  DD ki, twirling ki                 67   2048        36.7                   47.3            115
+
+ÖSSZESEN: 1 job, 137216 minta, modellidő 36.7 s, becsült ELSZÁMOLT idő 47 s; a legrosszabb eset (minden job az időkorlátig fut): 115 s.
+A becslés szabálya: elszámolt ~ max(1.047 x modell + 3.95 s, 1.29 x modell), modell = minták x (áramkörhossz + 250 us). EGYETLEN mért jobból kalibrálva (első futás: modell 16,27 s -> elszámolt 21 s); tájékoztató érték.
+Napi keret (--budget-s): 200 s -> BELEFÉR.
+
+--real-dryrun: semmit nem küldtem be. Tényleges beküldés: python run_ibm_hw2.py --submit

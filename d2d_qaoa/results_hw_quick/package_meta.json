@@ -1,0 +1,311 @@
+{
+ "backend_target": "ibm_kingston",
+ "chosen": {
+  "strategy": "cp_exact",
+  "r": 2,
+  "neighbour_r": 1,
+  "score_p_opt_post": 0.06910462287104624
+ },
+ "ranking": [
+  [
+   0.06910462287104624,
+   [
+    "cp_exact",
+    2
+   ]
+  ],
+  [
+   0.06159640808181592,
+   [
+    "cp_exact",
+    1
+   ]
+  ],
+  [
+   0.05249523692458976,
+   [
+    "cp_seq",
+    2
+   ]
+  ],
+  [
+   0.030309382201800718,
+   [
+    "cp_seq",
+    1
+   ]
+  ]
+ ],
+ "circuits": [
+  {
+   "name": "cp_exact_r1_seed0",
+   "variant": "cp_exact",
+   "r": 1,
+   "seed": 0,
+   "cz": 207,
+   "depth": 358,
+   "duration_s": 1.3696e-05,
+   "logical_file": "logical_cp_exact_r1_seed0.qpy",
+   "isa_file": "isa_kingston_fake_cp_exact_r1_seed0.qpy"
+  },
+  {
+   "name": "cp_exact_r2_seed0",
+   "variant": "cp_exact",
+   "r": 2,
+   "seed": 0,
+   "cz": 400,
+   "depth": 691,
+   "duration_s": 2.3848000000000003e-05,
+   "logical_file": "logical_cp_exact_r2_seed0.qpy",
+   "isa_file": "isa_kingston_fake_cp_exact_r2_seed0.qpy"
+  },
+  {
+   "name": "pen_r1_seed0",
+   "variant": "pen",
+   "r": 1,
+   "seed": 0,
+   "cz": 87,
+   "depth": 156,
+   "duration_s": 7.4920000000000004e-06,
+   "logical_file": "logical_pen_r1_seed0.qpy",
+   "isa_file": "isa_kingston_fake_pen_r1_seed0.qpy"
+  },
+  {
+   "name": "pen_r2_seed0",
+   "variant": "pen",
+   "r": 2,
+   "seed": 0,
+   "cz": 218,
+   "depth": 357,
+   "duration_s": 1.5388000000000002e-05,
+   "logical_file": "logical_pen_r2_seed0.qpy",
+   "isa_file": "isa_kingston_fake_pen_r2_seed0.qpy"
+  },
+  {
+   "name": "cp_exact_r1_seed2",
+   "variant": "cp_exact",
+   "r": 1,
+   "seed": 2,
+   "cz": 207,
+   "depth": 362,
+   "duration_s": 1.3632000000000001e-05,
+   "logical_file": "logical_cp_exact_r1_seed2.qpy",
+   "isa_file": "isa_kingston_fake_cp_exact_r1_seed2.qpy"
+  },
+  {
+   "name": "cp_exact_r2_seed2",
+   "variant": "cp_exact",
+   "r": 2,
+   "seed": 2,
+   "cz": 400,
+   "depth": 690,
+   "duration_s": 2.3784e-05,
+   "logical_file": "logical_cp_exact_r2_seed2.qpy",
+   "isa_file": "isa_kingston_fake_cp_exact_r2_seed2.qpy"
+  },
+  {
+   "name": "pen_r1_seed2",
+   "variant": "pen",
+   "r": 1,
+   "seed": 2,
+   "cz": 87,
+   "depth": 157,
+   "duration_s": 7.428000000000001e-06,
+   "logical_file": "logical_pen_r1_seed2.qpy",
+   "isa_file": "isa_kingston_fake_pen_r1_seed2.qpy"
+  },
+  {
+   "name": "pen_r2_seed2",
+   "variant": "pen",
+   "r": 2,
+   "seed": 2,
+   "cz": 218,
+   "depth": 364,
+   "duration_s": 1.542e-05,
+   "logical_file": "logical_pen_r2_seed2.qpy",
+   "isa_file": "isa_kingston_fake_pen_r2_seed2.qpy"
+  }
+ ],
+ "instances": {
+  "0": {
+   "p": 4,
+   "m": 2,
+   "beta": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      7.0,
+      5.0
+     ],
+     [
+      6.0,
+      5.0
+     ],
+     [
+      6.0,
+      5.0
+     ]
+    ],
+    [
+     [
+      7.0,
+      6.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      8.0,
+      8.0
+     ],
+     [
+      6.0,
+      3.0
+     ]
+    ],
+    [
+     [
+      5.0,
+      6.0
+     ],
+     [
+      6.0,
+      5.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      5.0,
+      6.0
+     ],
+     [
+      2.0,
+      4.0
+     ],
+     [
+      2.0,
+      4.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "gamma": [
+    17.0,
+    17.0,
+    23.0,
+    15.0
+   ],
+   "opt": 14.0
+  },
+  "2": {
+   "p": 4,
+   "m": 2,
+   "beta": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      6.0,
+      7.0
+     ],
+     [
+      4.0,
+      6.0
+     ],
+     [
+      1.0,
+      3.0
+     ]
+    ],
+    [
+     [
+      8.0,
+      7.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      5.0,
+      5.0
+     ],
+     [
+      2.0,
+      4.0
+     ]
+    ],
+    [
+     [
+      5.0,
+      5.0
+     ],
+     [
+      4.0,
+      5.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     [
+      3.0,
+      3.0
+     ],
+     [
+      3.0,
+      4.0
+     ],
+     [
+      2.0,
+      3.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "gamma": [
+    15.0,
+    20.0,
+    16.0,
+    14.0
+   ],
+   "opt": 14.0
+  }
+ },
+ "qpu_time_estimate": {
+  "n_circuits": 8,
+  "shots": 4096,
+  "rep_delay_s": 0.00025,
+  "mean_circuit_duration_us": 15.086,
+  "max_circuit_duration_us": 23.848000000000003,
+  "pure_shot_time_s": 8.686338048,
+  "jobs_in_10min_pure_shot_time": 69.07398683823364,
+  "note": "ESTIMATE: shots x (scheduled circuit duration + 250 us rep delay), summed over circuits. Excludes per-circuit loading/compilation overhead, twirling randomization overhead and the real device's different (usually longer) durations; the real billed QPU time is typically higher."
+ }
+}

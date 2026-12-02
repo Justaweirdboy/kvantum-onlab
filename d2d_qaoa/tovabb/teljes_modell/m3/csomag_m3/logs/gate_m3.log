@@ -1,0 +1,8 @@
+2026-12-02 03:54:40
+lövés/kar-példány 480, jobok ['A', 'B', 'C', 'D', 'E'], N = 390, M̄(M1) {'A': 0.014134731038072541, 'B': 0.00960210353434216}
+  σ_extra,Z = 0.645 (elsődleges): job-blokkolt SE 0.0452 df 384.5 erő(-0,20) 0.993 erő(-0,10) 0.598; erő a jósolt Z̄/2-nél (-0.0000): 0.050; [pooled m3_gate-forma: SE 0.0452 df 385 erő 0.993/0.598]
+  érzékenység sigma_extra_0.34: job-blokkolt SE 0.0357 df 383.7 erő(-0,20) 1.000 erő(-0,10) 0.799; erő a jósolt Z̄/2-nél (-0.0000): 0.050; [pooled m3_gate-forma: SE 0.0357 df 385 erő 1.000/0.799]
+  érzékenység sigma_extra_0.0: job-blokkolt SE 0.0312 df 382.8 erő(-0,20) 1.000 erő(-0,10) 0.891; erő a jósolt Z̄/2-nél (-0.0000): 0.050; [pooled m3_gate-forma: SE 0.0312 df 385 erő 1.000/0.891]
+padló: M1-átlag {'A': 0.014134731038072541, 'B': 0.00960210353434216} (>= 0.005 és >= 3.0 x {'A': 0.002892127403846154, 'B': 0.002892127403846154}) -> teljesül
+KAPU: erő(-0,20) = 0.993 (>= 0.8), erő(-0,10) = 0.598 (>= 0.5) -> 1. feltétel teljesül; Claude-használat 39.0 % (< 45.0 kell) -> teljesül; QPU: becsült 135.5 s <= 150.0 -> teljesül; review: nem ez a program dönti el (a freeze --review-ok jelzőjével rögzítendő)
+gépi feltételek: GO

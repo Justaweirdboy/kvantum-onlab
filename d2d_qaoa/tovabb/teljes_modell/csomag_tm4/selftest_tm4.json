@@ -1,0 +1,103 @@
+{
+ "prediction_hash": "bfebf61ac49cb3c6de0cc624c4d837a0f25b8e54790f314c412b9ec16881938f",
+ "shots": 576,
+ "jobs": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "labels_used": [],
+ "pred_vs_evaluator_max_dev": 3.263372398698561e-08,
+ "reading_table": {
+  "K+F rej(<0), J not": "jelenlét-jellegű: 2 felhasználóval a 4 felhasználóséhoz mérhető",
+  "J rej(<0), F rej(>0), K not": "a T(4,4)-hez (több felhasználóhoz) kötött",
+  "K<0, J<0 rej, F not": "közbülső (fokozatos)",
+  "all three": "egyik nevesített hipotézis sem illik",
+  "S1 not sig": "a T(4,4)-többletveszteség ma nem ismétlődött; a nevesített olvasat nem alkalmazható",
+  "S1 > 0": "S1 szignifikánsan > 0: a nevesített olvasat nem alkalmazható (a terv erre az esetre nem rendelkezik)"
+ },
+ "six_jobs_from_predictions": {
+  "verdict": "2 felhasználóval nem mutatható ki",
+  "reading": "a T(4,4)-többletveszteség ma nem ismétlődött; a nevesített olvasat nem alkalmazható",
+  "tests": {
+   "Z_T25": {
+    "est": -0.002864374606541001,
+    "se": 0.04354767416795431,
+    "p": 0.9475995069961934
+   },
+   "Z_T44": {
+    "est": -0.024011364002455775,
+    "se": 0.0448062384759343,
+    "p": 0.5927487035398882
+   },
+   "D": {
+    "est": -0.021146989395914775,
+    "se": 0.062481988859195335,
+    "p": 0.735192468831263
+   },
+   "Q": {
+    "est": 0.009141307394686887,
+    "se": 0.04897243793225828,
+    "p": 0.852012885195593
+   }
+  }
+ },
+ "null_M1": {
+  "n": 40,
+  "false_rejections_Z_T25": 0,
+  "false_rejections_Z_T44": 1,
+  "nominal": 0.05
+ },
+ "injected_both_0.5": {
+  "verdict": "a KM M1-en felüli többletvesztesége 2 felhasználóval is kimutatható",
+  "reading": "jelenlét-jellegű: 2 felhasználóval a 4 felhasználóséhoz mérhető",
+  "phi": 1.1758920766013035,
+  "phi_ci": [
+   0.9146763472111206,
+   1.5286326527667615
+  ]
+ },
+ "injected_T44_only_0.5": {
+  "verdict": "2 felhasználóval nem mutatható ki",
+  "reading": "a T(4,4)-hez (több felhasználóhoz) kötött"
+ },
+ "branches": {
+  "six": "ítélet",
+  "five": {
+   "used": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "verdict": "2 felhasználóval nem mutatható ki"
+  },
+  "two": {
+   "used": [
+    "A",
+    "B"
+   ],
+   "verdict": "2 felhasználóval nem mutatható ki"
+  },
+  "one": {
+   "branch": "egy job, nincs ítélet",
+   "Z_T25": -0.022184418091212067
+  },
+  "none": "nincs adat"
+ },
+ "refusals": {
+  "wrong job tag (hash)": "job tags ['d2d_tm4', 'd2d_tm4_F', 'psha_a_00000000000000000000000000000000', 'psha_b_00000000000000000000000000000000'] differ from the expe",
+  "swapped job letters": "job tags ['d2d_tm4', 'd2d_tm4_A', 'psha_a_bfebf61ac49cb3c6de0cc624c4d837a0', 'psha_b_f25b8e54790f314c412b9ec16881938f'] differ from the expe",
+  "missing pub": "174 pubs instead of the manifest's 175",
+  "duplicate pub": "176 pubs instead of the manifest's 175",
+  "unknown pub": "unknown pub (not in this job's manifest): unknown_pub",
+  "non-empty problems": "fetch problems: ['x']",
+  "missing problems key": "missing 'problems' key",
+  "wrong backend": "backend ibm_other is not ibm_kingston",
+  "job_id differs from the submission record": "job_id 'synthetic' differs from the local submission record's job_id 'OTHER_JOB_ID'"
+ }
+}

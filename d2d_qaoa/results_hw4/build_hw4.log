@@ -1,0 +1,45 @@
+csomag: 47 áramkör, becsült elszámolt idő 34.2 s (keret 45 s) [9s]
+dt = 4.00 ns; rések: {'stretch2': 1136, 'stretch3': 2272} dt rétegenként; r = 3 kapuidő 13.67 us
+  widle12_16us_rep1              CZ 40 (alap 40)  hossz 19.61 us (alap 3.61, +16.00, szándék +16.00)  delay az ISA-ban 48000 dt (várt 48000)  OK
+  widle12_16us_rep2              CZ 40 (alap 40)  hossz 19.61 us (alap 3.61, +16.00, szándék +16.00)  delay az ISA-ban 48000 dt (várt 48000)  OK
+  widle12_16us_rep3              CZ 40 (alap 40)  hossz 19.61 us (alap 3.61, +16.00, szándék +16.00)  delay az ISA-ban 48000 dt (várt 48000)  OK
+  cp_seq_stretch2_r3_seed1013    CZ 393 (alap 393)  hossz 29.59 us (alap 15.96, +13.63, szándék +13.63)  delay az ISA-ban 40896 dt (várt 40896)  OK
+  cp_seq_stretch2_r3_seed1016    CZ 393 (alap 393)  hossz 29.59 us (alap 15.96, +13.63, szándék +13.63)  delay az ISA-ban 40896 dt (várt 40896)  OK
+  cp_seq_stretch2_r3_seed1019    CZ 393 (alap 393)  hossz 29.59 us (alap 15.96, +13.63, szándék +13.63)  delay az ISA-ban 40896 dt (várt 40896)  OK
+  cp_seq_stretch2_r3_seed1020    CZ 393 (alap 393)  hossz 29.56 us (alap 15.93, +13.63, szándék +13.63)  delay az ISA-ban 40896 dt (várt 40896)  OK
+  cp_seq_stretch2_r3_seed1021    CZ 393 (alap 393)  hossz 29.59 us (alap 15.96, +13.63, szándék +13.63)  delay az ISA-ban 40896 dt (várt 40896)  OK
+  widle12_8us_rep1               CZ 40 (alap 40)  hossz 11.61 us (alap 3.61, +8.00, szándék +8.00)  delay az ISA-ban 24000 dt (várt 24000)  OK
+  widle12_8us_rep2               CZ 40 (alap 40)  hossz 11.61 us (alap 3.61, +8.00, szándék +8.00)  delay az ISA-ban 24000 dt (várt 24000)  OK
+  widle12_8us_rep3               CZ 40 (alap 40)  hossz 11.61 us (alap 3.61, +8.00, szándék +8.00)  delay az ISA-ban 24000 dt (várt 24000)  OK
+  widle12_32us_rep1              CZ 40 (alap 40)  hossz 35.61 us (alap 3.61, +32.00, szándék +32.00)  delay az ISA-ban 96000 dt (várt 96000)  OK
+  widle12_32us_rep2              CZ 40 (alap 40)  hossz 35.61 us (alap 3.61, +32.00, szándék +32.00)  delay az ISA-ban 96000 dt (várt 96000)  OK
+  widle12_32us_rep3              CZ 40 (alap 40)  hossz 35.61 us (alap 3.61, +32.00, szándék +32.00)  delay az ISA-ban 96000 dt (várt 96000)  OK
+  cp_seq_stretch3_r3_seed1013    CZ 393 (alap 393)  hossz 43.22 us (alap 15.96, +27.26, szándék +27.26)  delay az ISA-ban 81792 dt (várt 81792)  OK
+  cp_seq_stretch3_r3_seed1016    CZ 393 (alap 393)  hossz 43.22 us (alap 15.96, +27.26, szándék +27.26)  delay az ISA-ban 81792 dt (várt 81792)  OK
+  cp_seq_stretch3_r3_seed1019    CZ 393 (alap 393)  hossz 43.22 us (alap 15.96, +27.26, szándék +27.26)  delay az ISA-ban 81792 dt (várt 81792)  OK
+  cp_seq_stretch3_r3_seed1020    CZ 393 (alap 393)  hossz 43.19 us (alap 15.93, +27.26, szándék +27.26)  delay az ISA-ban 81792 dt (várt 81792)  OK
+  cp_seq_stretch3_r3_seed1021    CZ 393 (alap 393)  hossz 43.22 us (alap 15.96, +27.26, szándék +27.26)  delay az ISA-ban 81792 dt (várt 81792)  OK
+  widle12_48us_rep1              CZ 40 (alap 40)  hossz 51.61 us (alap 3.61, +48.00, szándék +48.00)  delay az ISA-ban 144000 dt (várt 144000)  OK
+  widle12_48us_rep2              CZ 40 (alap 40)  hossz 51.61 us (alap 3.61, +48.00, szándék +48.00)  delay az ISA-ban 144000 dt (várt 144000)  OK
+  widle12_48us_rep3              CZ 40 (alap 40)  hossz 51.61 us (alap 3.61, +48.00, szándék +48.00)  delay az ISA-ban 144000 dt (várt 144000)  OK
+run_ibm_hw4.py --budget-s 45: exit 0 -> dry_run.txt [20s]
+
+ÖSSZESEN: 1 job, 96256 minta, modellidő 26.5 s, becsült ELSZÁMOLT idő 34 s; a legrosszabb eset (minden job az időkorlátig fut): 89 s.
+A becslés szabálya: elszámolt ~ max(1.047 x modell + 3.95 s, 1.29 x modell), modell = minták x (áramkörhossz + 250 us). EGYETLEN mért jobból kalibrálva (első futás: modell 16,27 s -> elszámolt 21 s); tájékoztató érték.
+Napi keret (--budget-s): 45 s -> BELEFÉR.
+
+Semmit nem küldtem be. Valódi gépre fordítás beküldés nélkül: --real-dryrun; tényleges beküldés: --submit (megerősítést kér: 'igen')
+run_ibm_hw4.py --local-sim: exit 0 -> local_sim.txt [1079s]
+J5_m3test    spam12_onehot1                  57.52   1.09                 61.35
+J5_m3test    spam12_onehot2                  67.53   1.03                 70.92
+  J5_m3test: átlagos P(1|0) = 2.61%, P(0|1) = 4.61%
+  (a |0...0> és |1...1> soha nem érvényes; az onehot-sorok jóslata a |0...0>, |1...1> áramkörből becsült, qubitenként független kiolvasási modellből jön - eltérés = állapotfüggő kiolvasási hiba / áthallás)
+
+futás mappája: C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw4\hw\runs\local_20261120_133025
+run_ibm_hw2.py --selftest: exit 1 -> selftest_on_hw2_package.txt [1271s]
+selftest 4 OK: elszámolási szabály: 16,27 s modell -> 21,0 s (az első futás mért jobja); kis jobnál a fix tag dominál
+selftest 5 OK: W + várakozás: ugyanaz a W-áramkör + késleltetés a mérés előtt, a hossza 16 dt-n belül egyezik a KM r=3 / r=4 áramkörökével; a SPAM-áramkörök az elrendezés szerinti fizikai qubiteken mérnek
+selftest 6 OK: régióválasztás (12-es gyűrű és 15 qubites régió): a rögzített marad (a legrosszabb helyezésű is), hibás élnél a legjobb használható jelöltre vált, --ring auto a legjobbat adja; a 12-es gyűrű pontszáma == a v3-é
+selftest 7 OK: a --submit megerősítése: csak az 'igen' válasz küld; üres / EOF / más válasz megszakít; --yes kihagyja; napi keret vagy időkorlát fölött nem küld; karonként és összesen kiírja a becsült elszámolt időt
+selftest 8 OK: karonkénti Sampler-beállítások (DD ki / XpXm / XY4, twirling be / ki) beállítva és visszaolvasva; a submission.json karnévvel rögzíti a jobokat; --fetch ellenőrzések: áramkör- és mintaszám, mentett sorrend, DD, DD-sorozat, twirling, kar (hibás esetben megáll)
+selftest 9 OK: karok összevetése: különbség, binomiális SE, A/A különbség, 'kimutatható' jelölés

@@ -1,0 +1,70 @@
+
+Gép: ibm_kingston (VALÓDI kalibráció)
+régió ring12: [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58] (pontszám -2.976, helyezés 2/17 - csak tájékoztatás; a rögzített régió)
+  elrendezés (i. logikai qubit -> fizikai qubit): [52, 53, 55, 71, 72, 74, 58, 73, 75, 51, 54, 59]
+
+áramkör                            régió    CZ (min/med/max 10 magon)  mélység  hossz [us]  csomagbeli CZ
+spam12_zeros                       ring12                       0/0/0        1         2.2              0
+spam12_ones                        ring12                       0/0/0        2         2.2              0
+w_only_r0_seed1013                 ring12                    40/40/40       42         3.5             40
+w_only_r0_seed1016                 ring12                    40/40/40       42         3.5             40
+w_only_r0_seed1019                 ring12                    40/40/40       42         3.5             40
+w_only_r0_seed1020                 ring12                    40/40/40       42         3.5             40
+w_only_r0_seed1021                 ring12                    40/40/40       42         3.5             40
+cp_seq_r3_seed1013                 ring12                 393/408/422      404        15.9            393
+cp_seq_r3_seed1016                 ring12                 393/408/422      407        15.9            393
+cp_seq_r3_seed1019                 ring12                 393/408/422      405        15.9            393
+cp_seq_r3_seed1020                 ring12                 393/408/422      401        15.8            393
+cp_seq_r3_seed1021                 ring12                 393/408/422      403        15.9            393
+cp_seq_r6_seed1013                 ring12                 807/821/845      805        29.3            807
+cp_seq_r6_seed1016                 ring12                 807/821/845      802        29.3            807
+cp_seq_r6_seed1019                 ring12                 807/821/845      801        29.3            807
+cp_seq_r6_seed1020                 ring12                 807/821/845      800        29.3            807
+cp_seq_r6_seed1021                 ring12                 807/821/845      797        29.3            807
+cp_seq_r8_seed1013                 ring12              1089/1112/1129     1096        40.8           1089
+cp_seq_r8_seed1016                 ring12              1089/1112/1129     1092        40.9           1089
+cp_seq_r8_seed1019                 ring12              1089/1112/1129     1092        40.8           1089
+cp_seq_r8_seed1020                 ring12              1089/1112/1129     1092        40.9           1089
+cp_seq_r8_seed1021                 ring12              1089/1112/1129     1090        40.9           1089
+spam12_onehot0                     ring12                       0/0/0        2         2.2              0
+spam12_onehot1                     ring12                       0/0/0        2         2.2              0
+spam12_onehot2                     ring12                       0/0/0        2         2.2              0
+widle12_16us_rep1                  ring12                          40       43        19.5             40
+widle12_16us_rep2                  ring12                          40       43        19.5             40
+widle12_16us_rep3                  ring12                          40       43        19.5             40
+cp_seq_stretch2_r3_seed1013        ring12                         393      407        29.5            393
+cp_seq_stretch2_r3_seed1016        ring12                         393      410        29.5            393
+cp_seq_stretch2_r3_seed1019        ring12                         393      408        29.5            393
+cp_seq_stretch2_r3_seed1020        ring12                         393      404        29.5            393
+cp_seq_stretch2_r3_seed1021        ring12                         393      406        29.5            393
+widle12_8us_rep1                   ring12                          40       43        11.5             40
+widle12_8us_rep2                   ring12                          40       43        11.5             40
+widle12_8us_rep3                   ring12                          40       43        11.5             40
+widle12_32us_rep1                  ring12                          40       43        35.5             40
+widle12_32us_rep2                  ring12                          40       43        35.5             40
+widle12_32us_rep3                  ring12                          40       43        35.5             40
+cp_seq_stretch3_r3_seed1013        ring12                         393      407        43.1            393
+cp_seq_stretch3_r3_seed1016        ring12                         393      410        43.1            393
+cp_seq_stretch3_r3_seed1019        ring12                         393      408        43.1            393
+cp_seq_stretch3_r3_seed1020        ring12                         393      404        43.1            393
+cp_seq_stretch3_r3_seed1021        ring12                         393      406        43.1            393
+widle12_48us_rep1                  ring12                          40       43        51.5             40
+widle12_48us_rep2                  ring12                          40       43        51.5             40
+widle12_48us_rep3                  ring12                          40       43        51.5             40
+
+kar          régió   beállítás                     áramkör  minta  modell [s]  ELSZÁMOLT becslés [s]  időkorlát [s]
+J5_m3test    ring12  DD ki, twirling ki                 47   2048        26.5                   34.1             89
+
+ÖSSZESEN: 1 job, 96256 minta, modellidő 26.5 s, becsült ELSZÁMOLT idő 34 s; a legrosszabb eset (minden job az időkorlátig fut): 89 s.
+A becslés szabálya: elszámolt ~ max(1.047 x modell + 3.95 s, 1.29 x modell), modell = minták x (áramkörhossz + 250 us). EGYETLEN mért jobból kalibrálva (első futás: modell 16,27 s -> elszámolt 21 s); tájékoztató érték.
+
+=== BEKÜLDÉS ELŐTT ===
+gép:                  ibm_kingston
+régió ring12:      [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58] (a rögzített régió), helyezés 2/17, mód: pinned
+kar J5_m3test     47 áramkör x 2048 minta; DD ki, twirling ki; becsült ELSZÁMOLT idő 34.1 s; időkorlát 89 s
+ÖSSZESEN:             1 job, becsült ELSZÁMOLT idő 34 s (napi keret: 45 s); legrosszabb eset az időkorlátokkal: 89 s
+--yes: megerősítés nélkül beküldöm.
+JOB (J5_m3test; DD ki, twirling ki): dc04amlhdvas73biu8b0
+beküldési jegyzőkönyv (ISA QPY, régiók, kalibráció, karok, job-azonosítók): C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw4\hw\runs\submit_20261120_140428
+eredmények letöltése:  python run_ibm_hw2.py --fetch        (vagy: --fetch dc04amlhdvas73biu8b0)
+exit 0

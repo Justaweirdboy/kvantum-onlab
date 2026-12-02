@@ -1,0 +1,46 @@
+{
+ "experiment": "m3gep",
+ "tag": "d2d_m3_smoke",
+ "backend": "ibm_kingston",
+ "account": "uj",
+ "model": "T2_3",
+ "arm_a": "c3",
+ "arm_b": "d3",
+ "r": 1,
+ "r_note": "K1 (terv_m3_gep.md 1.): depth_m3.json K1 r = 1; valid only if gate_m3.json pick = K1",
+ "seed_start": 20000,
+ "jobs": [
+  "A"
+ ],
+ "n_per_job": 2,
+ "shots_per_arm_instance": 480,
+ "shots_multiple": 16,
+ "spam_shots": 512,
+ "anchor_shots": 512,
+ "spam_dur_s": 3e-06,
+ "anchor": "kodolas_8q/csomag/qpy/c8_r3__i1013.qpy",
+ "rep_delay_s": 0.00025,
+ "budget_job_s": 28.5,
+ "max_exec_s": 30,
+ "qpu_total_cap_s": 150,
+ "max_pubs": 175,
+ "billing_formula": "max(1.047*m + 3.95, 1.29*m), m = sum shots*(duration + rep_delay)",
+ "alpha": 0.05,
+ "sigma_extra_Z": 0.645,
+ "sigma_extra_Z_sens": [
+  0.34,
+  0.0
+ ],
+ "gate": {
+  "Z_alt_main": -0.2,
+  "power_main_min": 0.0,
+  "Z_alt_half": -0.1,
+  "power_half_min": 0.0,
+  "claude_usage_max_pct": 45
+ },
+ "floor": {
+  "p_min": 0.0,
+  "rand_mult": 0.0
+ },
+ "smoke": true
+}

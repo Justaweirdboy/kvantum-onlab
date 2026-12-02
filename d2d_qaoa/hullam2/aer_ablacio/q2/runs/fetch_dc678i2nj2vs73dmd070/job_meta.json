@@ -1,0 +1,110 @@
+{
+ "A": {
+  "job_id": "dc678i2nj2vs73dmd070",
+  "tags": [
+   "d2d_q2a",
+   "psha_a_8defd7996118f7e89e343df57d03b82a",
+   "psha_b_d4b1852b5fabf30e57e33f4269a4969c"
+  ],
+  "backend": "ibm_kingston",
+  "metrics": {
+   "caller": "qiskit_ibm_runtime~sampler.py",
+   "qiskit_version": "qiskit_ibm_runtime-0.51.0,qiskit-2.6.1*,qiskit_aer-0.18.2",
+   "timestamps": {
+    "created": "2026-11-29T18:51:52.459908Z",
+    "finished": "2026-11-29T18:52:54.438125Z",
+    "running": "2026-11-29T18:51:54.463328Z"
+   },
+   "usage": {
+    "qpu_charge_time_seconds": 18,
+    "value": 0.290146,
+    "unit": "resource_units",
+    "status": "complete",
+    "details": [
+     {
+      "value": 0.290146,
+      "unit": "resource_units",
+      "metric": {
+       "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+       "value": 18
+      }
+     }
+    ]
+   },
+   "circuits_execution_time_ns": 15532411136
+  },
+  "creation_date": "2026-11-29 19:51:52.459908+01:00"
+ },
+ "B": {
+  "job_id": "dc678ieq4uuc73ab62ig",
+  "tags": [
+   "d2d_q2b",
+   "psha_a_8defd7996118f7e89e343df57d03b82a",
+   "psha_b_d4b1852b5fabf30e57e33f4269a4969c"
+  ],
+  "backend": "ibm_kingston",
+  "metrics": {
+   "caller": "qiskit_ibm_runtime~sampler.py",
+   "qiskit_version": "qiskit_ibm_runtime-0.51.0,qiskit-2.6.1*,qiskit_aer-0.18.2",
+   "timestamps": {
+    "created": "2026-11-29T18:51:53.866033Z",
+    "finished": "2026-11-29T18:52:56.687807Z",
+    "running": "2026-11-29T18:51:55.751821Z"
+   },
+   "usage": {
+    "qpu_charge_time_seconds": 4,
+    "value": 0.052816,
+    "unit": "resource_units",
+    "status": "complete",
+    "details": [
+     {
+      "value": 0.052816,
+      "unit": "resource_units",
+      "metric": {
+       "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+       "value": 4
+      }
+     }
+    ]
+   },
+   "circuits_execution_time_ns": 1324881152
+  },
+  "creation_date": "2026-11-29 19:51:53.866033+01:00"
+ },
+ "C": {
+  "job_id": "dc678iqnj2vs73dmd08g",
+  "tags": [
+   "d2d_q2c",
+   "psha_a_8defd7996118f7e89e343df57d03b82a",
+   "psha_b_d4b1852b5fabf30e57e33f4269a4969c"
+  ],
+  "backend": "ibm_kingston",
+  "metrics": {
+   "caller": "qiskit_ibm_runtime~sampler.py",
+   "qiskit_version": "qiskit_ibm_runtime-0.51.0,qiskit-2.6.1*,qiskit_aer-0.18.2",
+   "timestamps": {
+    "created": "2026-11-29T18:51:55.228605Z",
+    "finished": "2026-11-29T18:52:05.540626Z",
+    "running": "2026-11-29T18:51:56.793031Z"
+   },
+   "usage": {
+    "qpu_charge_time_seconds": 3,
+    "value": 0.049841,
+    "unit": "resource_units",
+    "status": "complete",
+    "details": [
+     {
+      "value": 0.049841,
+      "unit": "resource_units",
+      "metric": {
+       "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+       "value": 3
+      }
+     }
+    ]
+   },
+   "circuits_execution_time_ns": 1266390528
+  },
+  "creation_date": "2026-11-29 19:51:55.228605+01:00"
+ }
+}

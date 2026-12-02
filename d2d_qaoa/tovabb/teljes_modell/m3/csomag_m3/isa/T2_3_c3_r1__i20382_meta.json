@@ -1,0 +1,49 @@
+{
+ "name": "T2_3_c3_r1__i20382",
+ "n_cz": 456,
+ "cz_all_seeds": [
+  462,
+  456,
+  472,
+  471,
+  460,
+  482,
+  458,
+  474,
+  468,
+  462
+ ],
+ "best_tseed": 1,
+ "n_1q_pulses": 865,
+ "n_clbits": 10,
+ "duration_us": 24.816000000000003,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  54,
+  53,
+  52,
+  51,
+  55,
+  59,
+  75,
+  74,
+  73,
+  72
+ ],
+ "layout": [
+  1,
+  0,
+  3,
+  4,
+  2,
+  5,
+  7,
+  8,
+  9,
+  6
+ ],
+ "ideal_dev": 2.112893193739751e-15,
+ "build_key": "7e4d078536d8bc717508441019c3abee9f52357a9f7bd3fcc692e4e0a928572b",
+ "qpy_sha256": "340f2edfa7d82e3b39720f3254c92ffc8a2100a40ee9932bc06d967a9a1be308",
+ "t_sha256": "4a965858eadf8dbdf892a1181ef9e9d19e4710815aeecc26dfcfb38a09da07af"
+}

@@ -1,0 +1,6 @@
+[16:37:53] instances T2_3: tried 456, kept 40 (rej greedy-opt 416, p_rand 146) [0s]
+[16:37:53] instances T2_4: tried 93, kept 40 (rej greedy-opt 53, p_rand 0) [0s]
+[16:37:53] instances T4_4: tried 40, kept 40 (rej greedy-opt 0, p_rand 0) [0s]
+[16:37:55] instances L4: tried 4907, kept 40 (rej greedy-opt 4866, p_rand 2743) [1s]
+[16:37:55] instances L5: tried 1186, kept 40 (rej greedy-opt 1146, p_rand 486) [1s]
+[16:37:56] instances L6: tried 844, kept 40 (rej greedy-opt 804, p_rand 0) [1s]

@@ -1,0 +1,49 @@
+{
+ "name": "T2_3_c3_r1__i20480",
+ "n_cz": 440,
+ "cz_all_seeds": [
+  447,
+  454,
+  447,
+  452,
+  445,
+  441,
+  447,
+  440,
+  457,
+  440
+ ],
+ "best_tseed": 9,
+ "n_1q_pulses": 837,
+ "n_clbits": 10,
+ "duration_us": 25.212000000000003,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  54,
+  53,
+  52,
+  51,
+  55,
+  59,
+  75,
+  74,
+  73,
+  72
+ ],
+ "layout": [
+  1,
+  0,
+  3,
+  4,
+  2,
+  5,
+  7,
+  8,
+  9,
+  6
+ ],
+ "ideal_dev": 1.9463597400459776e-15,
+ "build_key": "6159746e74bdf8485af39192c678ee8d8bc59080a190d8ec7702b355c6db2745",
+ "qpy_sha256": "67b7170b000388d63ff24c504e92b63e9677e94bd15aa0b95be76d69e8fe9db4",
+ "t_sha256": "acc1e132dd3e308e8c95e3519412ec0464f44bc1d275ddda4efdb9f31225efed"
+}

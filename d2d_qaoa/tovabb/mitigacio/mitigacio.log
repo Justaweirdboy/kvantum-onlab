@@ -1,0 +1,47 @@
+mitigacio.py, indítva 2026-11-30 02:15:19
+terv.md SHA-256 OK: 73b36de3303523080d75ec13def4f4f021af3b68d99e77caf51b54d484120958
+szintetikus oda-vissza próba OK: {"n8": {"roundtrip": 8.326672684688674e-17, "lin_opt_vs_full": 0.0, "lin_valid_vs_full": 5.551115123125783e-16, "lin_opt_vs_true": 8.326672684688674e-17, "reversed_order_error": 0.03185656387293249}, "n12": {"roundtrip": 6.938893903907228e-17, "lin_opt_vs_full": 4.163336342344337e-17, "lin_valid_vs_full": 1.3961294400789207e-18, "lin_opt_vs_true": 1.1102230246251565e-16, "reversed_order_error": 0.055401514540209335}}
+hash-ellenőrzés OK: predictions bb68f1d226737845…, manifest 3106368089fa4628…
+
+== 10. futás (dc67j95s2omc738hknvg): hash, qpy-térképek, dekóder, nyers = modul (0.0e+00, 0.0e+00), egységmátrix (0.0e+00) OK
+   bootstrap: B = 2000, 2 s
+   c8_r3          N =  3, 8 mért qubit: P(opt) nyers 7,25% -> korr. 8,24% (szorzó 1,138 [1,109; 1,168]); érvényes 69,35% -> 72,48%; V1 8,24%, V2 7,82%, V3 7,79%
+   a12_r3         N =  3, 12 mért qubit: P(opt) nyers 4,90% -> korr. 5,99% (szorzó 1,222 [1,184; 1,263]); érvényes 35,66% -> 42,42%; V1 5,98%, V2 5,84%, V3 5,77%
+   d8_r4          N =  3, 8 mért qubit: P(opt) nyers 3,93% -> korr. 4,19% (szorzó 1,067 [1,048; 1,088]); érvényes 69,51% -> 70,60%; V1 4,19%, V2 4,17%, V3 4,07%
+   rule|D1|label          nyers 7,25 [7,05; 7,44] -> korr. 8,24 [8,01; 8,47]; címke: nyers „TELJESÜL” -> korr. „TELJESÜL” (bootstrap: 100.0% ugyanaz; V1 „TELJESÜL”, V2 „TELJESÜL”, V3 „TELJESÜL”)
+   rule|D2|label          nyers 2,34 [1,78; 2,90] -> korr. 2,25 [1,56; 2,94]; címke: nyers „TELJESÜL” -> korr. „TELJESÜL” (bootstrap: 100.0% ugyanaz; V1 „TELJESÜL”, V2 „TELJESÜL”, V3 „TELJESÜL”)
+   base|c8|label          nyers 7,25 [7,05; 7,44] -> korr. 8,24 [8,01; 8,47]; címke: nyers „TELJESÜL” -> korr. „TELJESÜL” (bootstrap: 100.0% ugyanaz; V1 „TELJESÜL”, V2 „TELJESÜL”, V3 „TELJESÜL”)
+
+== 11. futás (8q2) (dc68dbqnj2vs73dmemlg): hash, qpy-térképek, dekóder, nyers = modul (0.0e+00, 0.0e+00), egységmátrix (0.0e+00) OK
+   bootstrap: B = 2000, 14 s
+   anchor_c8_1013 N =  1, 8 mért qubit: P(opt) nyers 10,25% -> korr. 11,39% (szorzó 1,110 [1,079; 1,147]); érvényes 71,48% -> 73,90%; V1 11,38%, V2 11,14%, V3 11,51%
+   c8_r3          N = 86, 8 mért qubit: P(opt) nyers 6,06% -> korr. 6,61% (szorzó 1,091 [1,073; 1,110]); érvényes 67,19% -> 69,25%; V1 6,60%, V2 6,59%, V3 6,59%
+   a12_r3         N = 86, 12 mért qubit: P(opt) nyers 4,07% -> korr. 4,73% (szorzó 1,164 [1,130; 1,200]); érvényes 32,27% -> 36,82%; V1 4,71%, V2 4,76%, V3 4,72%
+   rule|D1|label          nyers 6,06 [5,75; 6,37] -> korr. 6,61 [6,26; 6,96]; címke: nyers „NEM DÖNTHETŐ” -> korr. „TELJESÜL” (bootstrap: 57.8% ugyanaz; V1 „NEM DÖNTHETŐ”, V2 „NEM DÖNTHETŐ”, V3 „NEM DÖNTHETŐ”)
+   rule|D2|label          nyers 1,99 [1,73; 2,26] -> korr. 1,87 [1,58; 2,17]; címke: nyers „TELJESÜL” -> korr. „TELJESÜL” (bootstrap: 100.0% ugyanaz; V1 „TELJESÜL”, V2 „TELJESÜL”, V3 „TELJESÜL”)
+   base|c8|label          nyers 6,06 [5,75; 6,37] -> korr. 6,61 [6,26; 6,96]; címke: nyers „NEM DÖNTHETŐ” -> korr. „TELJESÜL” (bootstrap: 57.8% ugyanaz; V1 „NEM DÖNTHETŐ”, V2 „NEM DÖNTHETŐ”, V3 „NEM DÖNTHETŐ”)
+
+== 12. futás (8q3) (dc69eklhdvas73bs4npg): hash, qpy-térképek, dekóder, nyers = modul (0.0e+00, 0.0e+00), egységmátrix (0.0e+00) OK
+   bootstrap: B = 2000, 7 s
+   anchor_c8_1013 N =  1, 8 mért qubit: P(opt) nyers 11,33% -> korr. 12,52% (szorzó 1,105 [1,076; 1,140]); érvényes 74,61% -> 77,00%; V1 12,52%, V2 12,21%, V3 12,40%
+   c8_r3          N = 86, 8 mért qubit: P(opt) nyers 6,96% -> korr. 7,54% (szorzó 1,084 [1,068; 1,104]); érvényes 69,49% -> 71,49%; V1 7,53%, V2 7,51%, V3 7,51%
+   b8_r6_gmaxp1   N = 86, 8 mért qubit: P(opt) nyers 5,24% -> korr. 5,71% (szorzó 1,091 [1,073; 1,110]); érvényes 69,97% -> 71,12%; V1 5,70%, V2 5,66%, V3 5,67%
+   rule|D1a|label         nyers 1,72 [1,02; 2,42] -> korr. 1,83 [1,08; 2,58]; címke: nyers „a KM jobb” -> korr. „a KM jobb” (bootstrap: 100.0% ugyanaz; V1 „a KM jobb”, V2 „a KM jobb”, V3 „a KM jobb”)
+   rule|D1b|label         nyers 1,72 [1,13; 2,30] -> korr. 1,83 [1,20; 2,46]; címke: nyers „az ekvivalencia nem mutatható ki” -> korr. „az ekvivalencia nem mutatható ki” (bootstrap: 100.0% ugyanaz; V1 „az ekvivalencia nem mutatható ki”, V2 „az ekvivalencia nem mutatható ki”, V3 „az ekvivalencia nem mutatható ki”)
+   base|c8|label          nyers 6,96 [6,56; 7,35] -> korr. 7,54 [7,12; 7,96]; címke: nyers „TELJESÜL” -> korr. „TELJESÜL” (bootstrap: 100.0% ugyanaz; V1 „TELJESÜL”, V2 „TELJESÜL”, V3 „TELJESÜL”)
+
+== 13. futás (8q4) (dc6aj6mq4uuc73abamk0): hash, qpy-térképek, dekóder, nyers = modul (0.0e+00, 1.9e-17), egységmátrix (0.0e+00) OK
+   bootstrap: B = 2000, 7 s
+   anchor_c8_1013 N =  1, 8 mért qubit: P(opt) nyers 11,91% -> korr. 12,89% (szorzó 1,082 [1,057; 1,112]); érvényes 74,22% -> 76,26%; V1 12,88%, V2 12,76%, V3 12,91%
+   c8_r3          N = 43, 8 mért qubit: P(opt) nyers 6,93% -> korr. 7,53% (szorzó 1,087 [1,069; 1,107]); érvényes 72,49% -> 74,42%; V1 7,51%, V2 7,43%, V3 7,42%
+   b8_r6          N = 43, 8 mért qubit: P(opt) nyers 5,28% -> korr. 5,77% (szorzó 1,093 [1,075; 1,113]); érvényes 69,53% -> 71,34%; V1 5,75%, V2 5,68%, V3 5,70%
+   b8_r8          N = 43, 8 mért qubit: P(opt) nyers 5,43% -> korr. 5,93% (szorzó 1,092 [1,075; 1,113]); érvényes 66,42% -> 68,05%; V1 5,92%, V2 5,85%, V3 5,86%
+   b8_r10         N = 43, 8 mért qubit: P(opt) nyers 5,13% -> korr. 5,60% (szorzó 1,092 [1,075; 1,112]); érvényes 62,12% -> 63,47%; V1 5,59%, V2 5,52%, V3 5,53%
+   rule|b8_r6|label       nyers 1,66 [0,53; 2,78] -> korr. 1,77 [0,54; 3,00]; címke: nyers „a KM jobb r = 6-on” -> korr. „a KM jobb r = 6-on” (bootstrap: 100.0% ugyanaz; V1 „a KM jobb r = 6-on”, V2 „a KM jobb r = 6-on”, V3 „a KM jobb r = 6-on”)
+   rule|b8_r8|label       nyers 1,50 [0,35; 2,65] -> korr. 1,60 [0,34; 2,86]; címke: nyers „a KM jobb r = 8-on” -> korr. „a KM jobb r = 8-on” (bootstrap: 100.0% ugyanaz; V1 „a KM jobb r = 8-on”, V2 „a KM jobb r = 8-on”, V3 „a KM jobb r = 8-on”)
+   rule|b8_r10|label      nyers 1,80 [0,73; 2,88] -> korr. 1,93 [0,75; 3,11]; címke: nyers „a KM jobb r = 10-en” -> korr. „a KM jobb r = 10-en” (bootstrap: 100.0% ugyanaz; V1 „a KM jobb r = 10-en”, V2 „a KM jobb r = 10-en”, V3 „a KM jobb r = 10-en”)
+   rule|összesen|label    címke: nyers „a KM minden vizsgált b8-mélységnél jobb” -> korr. „a KM minden vizsgált b8-mélységnél jobb” (bootstrap: 100.0% ugyanaz; V1 „a KM minden vizsgált b8-mélységnél jobb”, V2 „a KM minden vizsgált b8-mélységnél jobb”, V3 „a KM minden vizsgált b8-mélységnél jobb”)
+   base|c8|label          nyers 6,93 [6,23; 7,63] -> korr. 7,53 [6,77; 8,29]; címke: nyers „NEM DÖNTHETŐ” -> korr. „TELJESÜL” (bootstrap: 100.0% ugyanaz; V1 „TELJESÜL”, V2 „TELJESÜL”, V3 „TELJESÜL”)
+
+csomagmappák érintetlenek (nincs újabb fájl, nincs __pycache__) OK
+mentve: mitigacio.json, mitigacio.md (táblák), mitigacio.log

@@ -1,0 +1,25 @@
+{
+ "experiment": "tm4", "tag": "d2d_tm4", "backend": "ibm_kingston", "account": "uj",
+ "jobs": ["A", "B", "C", "D", "E", "F"],
+ "n_per_job": {"T2_5": 56, "T4_4": 30},
+ "models": ["T2_5", "T4_4"],
+ "model_sizes": {"T2_5": [2, 5], "T4_4": [4, 4]},
+ "seed_start": {"T2_5": 9000, "T4_4": 10000},
+ "position_rule": "T4_4 at i if floor((i+1)*30/86) > floor(i*30/86), else T2_5; arm order by within-job per-model index parity (even: km,pen; odd: pen,km)",
+ "arms": {
+   "T4_4": [{"role": "km", "fam": "c", "lam": null, "r": 4}, {"role": "pen", "fam": "d", "lam": "0.25gmax", "r": 4}],
+   "T2_5": "terv_tm4.md 5.: km = terv2-tuned c r; pen = terv2-tuned lambda, r CZ-matched to km (+-10%, else nearest r in 1..10; tie: larger selection M1 mean, if missing smaller r)"
+ },
+ "t25_sources": {"instances": "hangolas/instances.json", "sel_km": "hangolas/sel_km.json", "sel_penbin": "hangolas/sel_penbin.json",
+                 "layouts": "hangolas/noisy2/layouts.json", "ramps_extra": "hangolas/noisy2/ramps_extra.json", "tuning": "hangolas/noisy2_T2_5.json"},
+ "anchor": "kodolas_8q/csomag/qpy/c8_r3__i1013.qpy",
+ "shots_cap": 8192, "shots_multiple": 16, "budget_job_s": 28.5, "max_exec_s": 33, "qpu_total_cap_s": 200.0, "rep_delay_s": 0.00025,
+ "spam_shots": 512, "anchor_shots": 512, "spam_dur_s": 3e-06, "max_pubs": 175,
+ "billing_formula": "max(1.047*m + 3.95, 1.29*m), m = sum shots*(duration + rep_delay)",
+ "calibration": {"name": "run15", "fetch_dir": "../csomag_tm2b/runs/fetch_A_dc71k5anj2vs73dnkd00", "job_meta": "job_meta.json", "counts": "counts_tm2b.json"},
+ "alpha": 0.05,
+ "sigma_extra_Z": 0.34, "sigma_extra_Z_sens": [0.0, 0.45],
+ "gate": {"Z_alt_main": -0.20, "power_main_min": 0.80, "Z_alt_half": -0.10, "power_half_min": 0.50, "claude_usage_max_pct": 37},
+ "named_phi": {"K": 0.0, "F": 0.5, "J": 1.0, "np_descriptive": 0.625},
+ "cz_match_tol": 0.10, "time_ratio_band": [0.8, 1.25]
+}

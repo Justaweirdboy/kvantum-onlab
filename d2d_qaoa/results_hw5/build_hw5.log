@@ -1,0 +1,47 @@
+csomag: 37 áramkör, becsült elszámolt idő 25.8 s (modellidő 20.0 s; keret 45 s) [7s]
+   1 spam12_zeros             CZ    0  hossz   2.3 us  ideális P(opt) nan valid nan utószűrt nan
+   2 spam12_ones              CZ    0  hossz   2.3 us  ideális P(opt) nan valid nan utószűrt nan
+   3 cp_seq_r3_seed1022       CZ  393  hossz  16.0 us  ideális P(opt) 0.1812 valid 1.000 utószűrt 0.1812
+   4 pen_r3_seed1022          CZ  338  hossz  16.1 us  ideális P(opt) 0.0123 valid 0.534 utószűrt 0.0231
+   5 pen_r3_seed1013          CZ  338  hossz  16.1 us  ideális P(opt) 0.0129 valid 0.539 utószűrt 0.0238
+   6 cp_seq_r3_seed1013       CZ  393  hossz  16.0 us  ideális P(opt) 0.1835 valid 1.000 utószűrt 0.1835
+   7 cp_seq_r3_seed1026       CZ  393  hossz  16.0 us  ideális P(opt) 0.1644 valid 1.000 utószűrt 0.1644
+   8 pen_r3_seed1026          CZ  338  hossz  16.1 us  ideális P(opt) 0.0116 valid 0.552 utószűrt 0.0211
+   9 pen_r3_seed1029          CZ  338  hossz  16.1 us  ideális P(opt) 0.0114 valid 0.583 utószűrt 0.0196
+  10 cp_seq_r3_seed1029       CZ  393  hossz  16.0 us  ideális P(opt) 0.1391 valid 1.000 utószűrt 0.1391
+  11 cp_seq_r3_seed1016       CZ  393  hossz  16.0 us  ideális P(opt) 0.1310 valid 1.000 utószűrt 0.1310
+  12 pen_r3_seed1016          CZ  338  hossz  16.1 us  ideális P(opt) 0.0093 valid 0.449 utószűrt 0.0206
+  13 pen_r3_seed1031          CZ  338  hossz  16.1 us  ideális P(opt) 0.0128 valid 0.537 utószűrt 0.0239
+  14 cp_seq_r3_seed1031       CZ  393  hossz  16.0 us  ideális P(opt) 0.2031 valid 1.000 utószűrt 0.2031
+  15 cp_seq_r3_seed1032       CZ  393  hossz  16.0 us  ideális P(opt) 0.1264 valid 1.000 utószűrt 0.1264
+  16 pen_r3_seed1032          CZ  338  hossz  16.1 us  ideális P(opt) 0.0117 valid 0.612 utószűrt 0.0191
+  17 w_only_r0_seed1013       CZ   40  hossz   3.6 us  ideális P(opt) 0.0123 valid 1.000 utószűrt 0.0123
+  18 pen_r3_seed1019          CZ  338  hossz  16.1 us  ideális P(opt) 0.0100 valid 0.496 utószűrt 0.0201
+  19 cp_seq_r3_seed1019       CZ  393  hossz  16.0 us  ideális P(opt) 0.1427 valid 1.000 utószűrt 0.1427
+  20 cp_seq_r3_seed1033       CZ  393  hossz  16.0 us  ideális P(opt) 0.1821 valid 1.000 utószűrt 0.1821
+  21 pen_r3_seed1033          CZ  338  hossz  16.1 us  ideális P(opt) 0.0125 valid 0.526 utószűrt 0.0238
+  22 pen_r3_seed1035          CZ  338  hossz  16.1 us  ideális P(opt) 0.0119 valid 0.551 utószűrt 0.0216
+  23 cp_seq_r3_seed1035       CZ  393  hossz  16.0 us  ideális P(opt) 0.1796 valid 1.000 utószűrt 0.1796
+  24 cp_seq_r3_seed1020       CZ  393  hossz  15.9 us  ideális P(opt) 0.1942 valid 1.000 utószűrt 0.1942
+  25 pen_r3_seed1020          CZ  338  hossz  16.1 us  ideális P(opt) 0.0132 valid 0.526 utószűrt 0.0252
+  26 pen_r3_seed1036          CZ  338  hossz  16.1 us  ideális P(opt) 0.0114 valid 0.571 utószűrt 0.0199
+  27 cp_seq_r3_seed1036       CZ  393  hossz  16.0 us  ideális P(opt) 0.1050 valid 1.000 utószűrt 0.1050
+  28 cp_seq_r3_seed1037       CZ  393  hossz  16.0 us  ideális P(opt) 0.1348 valid 1.000 utószűrt 0.1348
+  29 pen_r3_seed1037          CZ  338  hossz  16.1 us  ideális P(opt) 0.0118 valid 0.591 utószűrt 0.0199
+  30 pen_r3_seed1021          CZ  338  hossz  16.1 us  ideális P(opt) 0.0117 valid 0.539 utószűrt 0.0217
+  31 cp_seq_r3_seed1021       CZ  393  hossz  16.0 us  ideális P(opt) 0.1531 valid 1.000 utószűrt 0.1531
+  32 cp_seq_r3_seed1038       CZ  393  hossz  16.0 us  ideális P(opt) 0.1290 valid 1.000 utószűrt 0.1290
+  33 pen_r3_seed1038          CZ  338  hossz  16.1 us  ideális P(opt) 0.0114 valid 0.553 utószűrt 0.0206
+  34 w_only_r0_seed1016       CZ   40  hossz   3.6 us  ideális P(opt) 0.0123 valid 1.000 utószűrt 0.0123
+  35 spam12_onehot0           CZ    0  hossz   2.3 us  ideális P(opt) nan valid nan utószűrt nan
+  36 spam12_onehot1           CZ    0  hossz   2.3 us  ideális P(opt) nan valid nan utószűrt nan
+  37 spam12_onehot2           CZ    0  hossz   2.3 us  ideális P(opt) nan valid nan utószűrt nan
+run_ibm_hw5.py --budget-s 45: exit 0 -> dry_run.txt [16s]
+
+ÖSSZESEN: 1 job, 75776 minta, modellidő 20.0 s, becsült ELSZÁMOLT idő 26 s; a legrosszabb eset (minden job az időkorlátig fut): 72 s.
+A becslés szabálya: elszámolt ~ max(1.047 x modell + 3.95 s, 1.29 x modell), modell = minták x (áramkörhossz + 250 us). EGYETLEN mért jobból kalibrálva (első futás: modell 16,27 s -> elszámolt 21 s); tájékoztató érték.
+Napi keret (--budget-s): 45 s -> BELEFÉR.
+
+Semmit nem küldtem be. Valódi gépre fordítás beküldés nélkül: --real-dryrun; tényleges beküldés: --submit (megerősítést kér: 'igen')
+run_ibm_hw5.py --local-sim: exit 143 -> local_sim.txt [587s]
+

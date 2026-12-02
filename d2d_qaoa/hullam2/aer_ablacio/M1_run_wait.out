@@ -1,0 +1,5 @@
+01:37:11 wait all done [112s] ref|none:v=0.287 end|none:v=0.223 layer|none:v=0.216 rot|none:v=0.134
+01:38:14 wait T1 done [175s] ref|none:v=0.523 end|none:v=0.377 layer|none:v=0.369 rot|none:v=0.416
+01:39:17 wait T2 done [238s] ref|none:v=0.747 end|none:v=0.747 layer|none:v=0.747 rot|none:v=0.606
+01:41:29 wait ZZ done [370s] ref|none:v=0.824 end|none:v=0.824 layer|none:v=0.822 rot|none:v=0.303
+01:42:31 wait all-ZZ done [432s] ref|none:v=0.283 end|none:v=0.219 layer|none:v=0.214 rot|none:v=0.201

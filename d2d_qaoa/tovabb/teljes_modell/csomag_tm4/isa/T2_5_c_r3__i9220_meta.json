@@ -1,0 +1,53 @@
+{
+ "name": "T2_5_c_r3__i9220",
+ "n_cz": 644,
+ "cz_all_seeds": [
+  685,
+  653,
+  644,
+  682,
+  656,
+  670,
+  686,
+  648,
+  644,
+  699
+ ],
+ "best_tseed": 8,
+ "n_1q_pulses": 1355,
+ "n_clbits": 12,
+ "duration_us": 25.76,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  54,
+  53,
+  52,
+  51,
+  59,
+  55,
+  75,
+  74,
+  71,
+  58,
+  73,
+  72
+ ],
+ "layout": [
+  9,
+  6,
+  8,
+  7,
+  10,
+  11,
+  0,
+  1,
+  3,
+  2,
+  4,
+  5
+ ],
+ "ideal_dev": 5.6517290847324375e-15,
+ "build_key": "2b09eab3f0dcd511f03affbe95689d38be98ee076bd483cb334c754d76af918f",
+ "qpy_sha256": "e7177fd01a248a89f10e8d3d624448e1fb50c1c67faded767a59f83d8574afea",
+ "t12_sha256": "2e33f5236f1c81942d57b092b76173ff59c3b341e181352243e6aa710c013dd2"
+}

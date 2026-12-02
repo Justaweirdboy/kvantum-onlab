@@ -1,0 +1,8 @@
+fiók-keret (service.usage()): {"instance_id": "crn:REDACTED", "plan_id": "850b21a7-71de-4e53-9441-1abdd202f35d", "usage_consumed_seconds": 408, "usage_consumed_ru": 6.729077, "usage_period": {"start_time": "2026-11-04T01:38:50.427Z", "end_time": "2026-12-02T01:38:50.427Z"}, "usage_limit_seconds": 600, "usage_limit_ru": 10, "usage_limit_reached": false, "usage_remaining_seconds": 192}
+d2d_tm4 tagű jobok a szerveren: 6
+   dc7n9ucqtr3c73bcsq2g ['d2d_tm4', 'd2d_tm4_F'] DONE
+   dc7n9qfm9nnc73d7lkt0 ['d2d_tm4', 'd2d_tm4_E'] DONE
+   dc7n9m9h8vic73c7q1rg ['d2d_tm4', 'd2d_tm4_D'] DONE
+   dc7n9idpv6mc73bsor7g ['d2d_tm4', 'd2d_tm4_C'] DONE
+   dc7n9dvm9nnc73d7lk90 ['d2d_tm4', 'd2d_tm4_B'] DONE
+   dc7n99kqtr3c73bcsoo0 ['d2d_tm4', 'd2d_tm4_A'] DONE

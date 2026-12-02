@@ -1,0 +1,4 @@
+(4, 2) n=30 cp_seq energy r=6: stored COBYLA P(opt) 29.6% -> continued to convergence 29.9% (improved on 83% of instances, max gain 1.9 pts) | rel. excess energy 24.3% -> 24.1%
+      fixed ramp r=6: 22.0%   fixed ramp r=12: 33.9%   converged INTERP r=6 >= ramp r=12 on 7% of instances | extra nfev mean 1654 (stored nfev 2391) | min beta after convergence 0.028
+(6, 2) n=12 cp_seq energy r=6: stored COBYLA P(opt) 17.0% -> continued to convergence 17.1% (improved on 42% of instances, max gain 1.3 pts) | rel. excess energy 13.6% -> 13.5%
+      fixed ramp r=6: 10.7%   fixed ramp r=12: 24.4%   converged INTERP r=6 >= ramp r=12 on 8% of instances | extra nfev mean 1327 (stored nfev 2384) | min beta after convergence 0.036

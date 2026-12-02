@@ -1,0 +1,90 @@
+[20:59:52] extra ramp T2_5|0.5gmax|7: dg=1.320 db=0.540 [8s]
+[21:00:04] extra ramp T2_5|0.5gmax|9: dg=1.280 db=0.520 [11s]
+[21:00:16] extra ramp T2_5|0.5gmax|10: dg=1.220 db=0.530 [12s]
+{
+ "km": {
+  "fam": "c",
+  "lam": null,
+  "r": 3
+ },
+ "pen": {
+  "fam": "d",
+  "lam": "0.5gmax",
+  "r": 3
+ },
+ "info": {
+  "tuned_c": {
+   "r": 3,
+   "cz": 644,
+   "dur_us": 25.952,
+   "sel_mean": 0.008128306304503324
+  },
+  "tuned_d": {
+   "lam": "0.5gmax",
+   "r": 4,
+   "cz": 807
+  },
+  "rule": "a legkozelebbi CZ",
+  "d_table": {
+   "1": {
+    "cz": 173,
+    "dur_us": 8.8,
+    "sel_mean": 0.004597862878062998
+   },
+   "2": {
+    "cz": 368,
+    "dur_us": 16.86,
+    "sel_mean": 0.005378004445291714
+   },
+   "3": {
+    "cz": 593,
+    "dur_us": 25.824,
+    "sel_mean": null
+   },
+   "4": {
+    "cz": 807,
+    "dur_us": 33.744,
+    "sel_mean": 0.006060269170778334
+   },
+   "5": {
+    "cz": 1031,
+    "dur_us": 42.708000000000006,
+    "sel_mean": null
+   },
+   "6": {
+    "cz": 1268,
+    "dur_us": 50.964,
+    "sel_mean": 0.004567115741393166
+   },
+   "7": {
+    "cz": 1499,
+    "dur_us": 59.812000000000005,
+    "sel_mean": null
+   },
+   "8": {
+    "cz": 1736,
+    "dur_us": 69.444,
+    "sel_mean": 0.003015210344880056
+   },
+   "9": {
+    "cz": 1967,
+    "dur_us": 79.504,
+    "sel_mean": null
+   },
+   "10": {
+    "cz": 2206,
+    "dur_us": 87.292,
+    "sel_mean": null
+   }
+  },
+  "cz_matched": true,
+  "time_ratio_km_pen": 1.0049566294919454,
+  "time_matched": true,
+  "labels": [],
+  "ref_seed": 1000,
+  "band": null,
+  "extension_log": [
+   "d: lam 0.25gmax added for all r (best 0.5gmax at lower edge)"
+  ]
+ }
+}

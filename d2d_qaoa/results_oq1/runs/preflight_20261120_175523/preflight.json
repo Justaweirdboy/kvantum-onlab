@@ -1,0 +1,142 @@
+{
+ "backend": "ionq:forte-1",
+ "sim_backend": "ibm:qiskit",
+ "route": "auto",
+ "shots": {
+  "cp_seq_r3_seed1013": 300,
+  "w_only_r0_seed1013": 200
+ },
+ "configuration_data": {},
+ "created_local": "2026-11-20T17:55:23",
+ "circuits": {
+  "cp_seq_r3_seed1013": {
+   "route": "natív ZZ-kapuk",
+   "n2": 124,
+   "nonstd_ops": [
+    "rxx",
+    "ryy",
+    "rzz"
+   ],
+   "identity_readout": true,
+   "uploaded_sha256": "5ee4931b4a618899877b37b02a75c39d5fefe03dabed2dd49d7b4ef86a48383a",
+   "seed": 0,
+   "quote": [
+    {
+     "plan": "Public Plan",
+     "price": 15,
+     "priorities": [
+      [
+       "Standard Queue",
+       0
+      ],
+      [
+       "Priority Queue",
+       2
+      ]
+     ]
+    },
+    {
+     "plan": "Private Plan",
+     "price": 30,
+     "priorities": [
+      [
+       "Standard Queue",
+       0
+      ],
+      [
+       "Priority Queue",
+       2
+      ]
+     ]
+    }
+   ],
+   "selection": {
+    "execution_plan_id": "072f7eb6-574b-4bae-aafa-d3399c4abe7a",
+    "queue_priority_id": "0f7b91a3-d1bf-46fb-af9c-55b77fa72bed",
+    "plan": "Public Plan",
+    "priority": "Standard Queue",
+    "total_credits": 15
+   },
+   "shots_echo": 300,
+   "processed_data": true,
+   "processed_url_present": true,
+   "processed_error": null,
+   "prepare_message": null,
+   "sim": {
+    "verdict": "nem dönthető el",
+    "job_id": "b40ce7ce-1c03-4bbe-9c81-d6b03320f409",
+    "message": "a szimulátor-job elbukott: RuntimeError: \"12,0: gate 'rzz' is not defined.\""
+   }
+  },
+  "w_only_r0_seed1013": {
+   "route": "teljes célgép",
+   "n2": 16,
+   "nonstd_ops": [],
+   "identity_readout": true,
+   "uploaded_sha256": "e2333f9baada4ed2c3b2b30d3c46a39fae6f4869ba57fe0f350c836759eb8aaa",
+   "seed": 0,
+   "quote": [
+    {
+     "plan": "Public Plan",
+     "price": 10,
+     "priorities": [
+      [
+       "Standard Queue",
+       0
+      ],
+      [
+       "Priority Queue",
+       2
+      ]
+     ]
+    },
+    {
+     "plan": "Private Plan",
+     "price": 20,
+     "priorities": [
+      [
+       "Standard Queue",
+       0
+      ],
+      [
+       "Priority Queue",
+       2
+      ]
+     ]
+    }
+   ],
+   "selection": {
+    "execution_plan_id": "072f7eb6-574b-4bae-aafa-d3399c4abe7a",
+    "queue_priority_id": "0f7b91a3-d1bf-46fb-af9c-55b77fa72bed",
+    "plan": "Public Plan",
+    "priority": "Standard Queue",
+    "total_credits": 10
+   },
+   "shots_echo": 200,
+   "processed_data": true,
+   "processed_url_present": true,
+   "processed_error": null,
+   "prepare_message": null,
+   "sim": {
+    "verdict": "PASS",
+    "job_id": "93e35a34-b0c1-45e7-b204-6ffe49d61ef1",
+    "format": "bináris 12 bit; darabszám",
+    "ideal_p_opt": 0.012345679012345678,
+    "four_sigma": 0.006983770678385654,
+    "metrics": {
+     "shots": 4000.0,
+     "n_feasible": 4000.0,
+     "feasible_raw": 1.0,
+     "feasible_se": 0.0,
+     "n_opt": 58.0,
+     "p_opt_raw": 0.0145,
+     "p_opt_raw_se": 0.001890089283605407,
+     "p_opt_post": 0.0145,
+     "p_opt_post_se": 0.001890089283605407,
+     "rel_excess_post": 3.2058333333333335,
+     "shots_per_feasible": 1.0
+    }
+   }
+  }
+ }
+}

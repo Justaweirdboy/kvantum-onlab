@@ -1,0 +1,15 @@
+
+Gép: FakeKingston (helyi modell, SZÁRAZ FUTÁS); gyűrű: [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58] (pontszám -2.673, helyezés 1/16)
+Elrendezés (i. logikai qubit -> fizikai qubit): [75, 59, 54, 71, 58, 52, 72, 51, 53, 74, 55, 73]
+áramkör                             CZ (min/med/max 10 magon)  mélység  hossz [us]  csomagbeli CZ
+cp_seq_r2_seed1004                        271/272/276           252        10.9            271
+cp_seq_r1_seed1004                        147/151/151           175         8.2            147
+pen_r2_seed1004                           236/249/258           285        12.4            236
+w_only_r0_seed1004                         34/35/37             42         3.6             34
+gamma0_cp_seq_r1_seed1004                  65/69/71            100         5.6             65
+wrong_cp_seq_r2_seed1004                  271/272/276           258        10.9            271
+
+Mintaszám-keret: 6 áramkör x 256 minta x 2 job (DD be / DD ki) = 3072 minta.
+QPU-idő BECSLÉS (nem mért érték): jobonként kb. 0.4 s tiszta mintavételi idő (minta x (áramkörhossz + 250 us ismétlési késleltetés)), a két jobra együtt kb. 0.8 s. Ebben nincs benne a twirling miatti újratöltés és az IBM saját többlete; a ténylegesen elszámolt idő ennél jellemzően nagyobb (ökölszabály: 1,5-3x).
+
+Semmit nem küldtem be. Valódi gépre fordítás beküldés nélkül: --real-dryrun; tényleges beküldés: --submit

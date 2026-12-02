@@ -1,0 +1,123 @@
+
+Gép: ibm_kingston (VALÓDI kalibráció)
+régió reg15: [105, 106, 107, 108, 109, 118, 129, 128, 127, 126, 125, 117, 97, 104, 110] (pontszám -3.471, helyezés 1/5 - csak tájékoztatás; a rögzített régió)
+  elrendezés (i. logikai qubit -> fizikai qubit): [127, 126, 117, 109, 108, 97, 129, 128, 125, 107, 118, 110, 106, 104, 105]
+régió ring12: [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58] (pontszám -2.976, helyezés 2/17 - csak tájékoztatás; a rögzített régió)
+  elrendezés (i. logikai qubit -> fizikai qubit): [52, 53, 55, 71, 72, 74, 58, 73, 75, 51, 54, 59]
+
+áramkör                            régió    CZ (min/med/max 10 magon)  mélység  hossz [us]  csomagbeli CZ
+q15_cp_seq_r2_seed1016             reg15                  384/389/414      441        17.8            384
+q15_cp_seq_r3_seed1016             reg15                  582/601/614      701        26.9            582
+q15_wrong_cp_seq_r3_seed1016       reg15                  582/601/614      689        26.7            582
+q15_w_only_r0_seed1016             reg15                     35/35/35       31         3.2             35
+q15_cp_seq_r2_seed1017             reg15                  384/389/414      444        17.8            384
+q15_cp_seq_r3_seed1017             reg15                  582/601/614      697        26.9            582
+q15_wrong_cp_seq_r3_seed1017       reg15                  582/601/614      690        26.7            582
+q15_w_only_r0_seed1017             reg15                     35/35/35       31         3.2             35
+q15_cp_seq_r2_seed1018             reg15                  384/389/414      441        17.9            384
+q15_cp_seq_r3_seed1018             reg15                  582/601/614      699        26.9            582
+q15_wrong_cp_seq_r3_seed1018       reg15                  582/601/614      690        26.7            582
+q15_w_only_r0_seed1018             reg15                     35/35/35       31         3.2             35
+q15_cp_seq_r2_seed1019             reg15                  384/389/414      444        17.9            384
+q15_cp_seq_r3_seed1019             reg15                  582/601/614      699        26.9            582
+q15_wrong_cp_seq_r3_seed1019       reg15                  582/601/614      690        26.7            582
+q15_w_only_r0_seed1019             reg15                     35/35/35       31         3.2             35
+q15_cp_seq_r2_seed1022             reg15                  384/389/414      443        17.9            384
+q15_cp_seq_r3_seed1022             reg15                  582/601/614      697        26.9            582
+q15_wrong_cp_seq_r3_seed1022       reg15                  582/601/614      685        26.7            582
+q15_w_only_r0_seed1022             reg15                     35/35/35       31         3.2             35
+spam15_zeros                       reg15                        0/0/0        1         2.2              0
+spam15_ones                        reg15                        0/0/0        2         2.2              0
+cp_seq_r1_seed1013                 ring12                 147/151/152      175         8.1            147
+cp_seq_r2_seed1013                 ring12                 269/270/274      287        11.9            269
+cp_seq_r3_seed1013                 ring12                 393/408/422      404        15.9            393
+cp_seq_r4_seed1013                 ring12                 522/540/556      565        20.9            522
+cp_seq_r6_seed1013                 ring12                 807/821/845      805        29.3            807
+pen_r3_seed1013                    ring12                 338/353/371      393        16.0            338
+pen_r6_seed1013                    ring12                 682/700/730      723        27.4            682
+w_only_r0_seed1013                 ring12                    40/40/40       42         3.5             40
+gamma0_cp_seq_r1_seed1013          ring12                    76/78/80      105         5.7             76
+wrong_cp_seq_r3_seed1013           ring12                 393/408/422      409        15.8            393
+cp_seq_r1_seed1016                 ring12                 147/151/152      172         8.1            147
+cp_seq_r2_seed1016                 ring12                 269/270/274      287        11.9            269
+cp_seq_r3_seed1016                 ring12                 393/408/422      407        15.9            393
+cp_seq_r4_seed1016                 ring12                 522/540/556      566        21.0            522
+cp_seq_r6_seed1016                 ring12                 807/821/845      802        29.3            807
+pen_r3_seed1016                    ring12                 338/353/371      394        16.0            338
+pen_r6_seed1016                    ring12                 682/700/730      725        27.5            682
+w_only_r0_seed1016                 ring12                    40/40/40       42         3.5             40
+gamma0_cp_seq_r1_seed1016          ring12                    76/78/80      103         5.8             76
+wrong_cp_seq_r3_seed1016           ring12                 393/408/422      407        15.8            393
+cp_seq_r1_seed1019                 ring12                 147/151/152      177         8.1            147
+cp_seq_r2_seed1019                 ring12                 269/270/274      289        11.9            269
+cp_seq_r3_seed1019                 ring12                 393/408/422      405        15.9            393
+cp_seq_r4_seed1019                 ring12                 522/540/556      566        21.0            522
+cp_seq_r6_seed1019                 ring12                 807/821/845      801        29.3            807
+pen_r3_seed1019                    ring12                 338/353/371      394        16.0            338
+pen_r6_seed1019                    ring12                 682/700/730      718        27.4            682
+w_only_r0_seed1019                 ring12                    40/40/40       42         3.5             40
+gamma0_cp_seq_r1_seed1019          ring12                    76/78/80      104         5.8             76
+wrong_cp_seq_r3_seed1019           ring12                 393/408/422      408        15.8            393
+cp_seq_r1_seed1020                 ring12                 147/151/152      174         8.1            147
+cp_seq_r2_seed1020                 ring12                 269/270/274      290        11.9            269
+cp_seq_r3_seed1020                 ring12                 393/408/422      401        15.8            393
+cp_seq_r4_seed1020                 ring12                 522/540/556      568        21.0            522
+cp_seq_r6_seed1020                 ring12                 807/821/845      800        29.3            807
+pen_r3_seed1020                    ring12                 338/353/371      396        16.0            338
+pen_r6_seed1020                    ring12                 682/700/730      715        27.4            682
+w_only_r0_seed1020                 ring12                    40/40/40       42         3.5             40
+gamma0_cp_seq_r1_seed1020          ring12                    76/78/80      104         5.8             76
+wrong_cp_seq_r3_seed1020           ring12                 393/408/422      409        15.8            393
+cp_seq_r1_seed1021                 ring12                 147/151/152      173         8.1            147
+cp_seq_r2_seed1021                 ring12                 269/270/274      290        11.9            269
+cp_seq_r3_seed1021                 ring12                 393/408/422      403        15.9            393
+cp_seq_r4_seed1021                 ring12                 522/540/556      563        21.0            522
+cp_seq_r6_seed1021                 ring12                 807/821/845      797        29.3            807
+pen_r3_seed1021                    ring12                 338/353/371      393        16.0            338
+pen_r6_seed1021                    ring12                 682/700/730      719        27.4            682
+w_only_r0_seed1021                 ring12                    40/40/40       42         3.5             40
+gamma0_cp_seq_r1_seed1021          ring12                    76/78/80      110         5.8             76
+wrong_cp_seq_r3_seed1021           ring12                 393/408/422      407        15.8            393
+spam12_zeros                       ring12                       0/0/0        1         2.2              0
+spam12_ones                        ring12                       0/0/0        2         2.2              0
+spam12_onehot0                     ring12                       0/0/0        2         2.2              0
+spam12_onehot1                     ring12                       0/0/0        2         2.2              0
+spam12_onehot2                     ring12                       0/0/0        2         2.2              0
+wdelay12_match_r3                  ring12                          40       43        15.9             40
+wdelay12_match_r4                  ring12                          40       43        21.0             40
+
+kar          régió   beállítás                     áramkör  minta  modell [s]  ELSZÁMOLT becslés [s]  időkorlát [s]
+J1_main12    ring12  DD ki, twirling be                 57   2048        30.9                   39.8            100
+J2_A1        ring12  DD ki, twirling be                 17   2048         9.0                   13.3             47
+J2_xpxm      ring12  DD XpXm, twirling be               17   2048         9.0                   13.3             47
+J2_xy4       ring12  DD XY4, twirling be                17   2048         9.0                   13.3             47
+J2_notwirl   ring12  DD ki, twirling ki                 17   2048         9.0                   13.3             47
+J2_A2        ring12  DD ki, twirling be                 17   2048         9.0                   13.3             47
+J3_q15       reg15   DD ki, twirling be                 22   4096        24.1                   31.1             83
+
+ÖSSZESEN: 7 job, 380928 minta, modellidő 99.8 s, becsült ELSZÁMOLT idő 138 s; a legrosszabb eset (minden job az időkorlátig fut): 418 s.
+A becslés szabálya: elszámolt ~ max(1.047 x modell + 3.95 s, 1.29 x modell), modell = minták x (áramkörhossz + 250 us). EGYETLEN mért jobból kalibrálva (első futás: modell 16,27 s -> elszámolt 21 s); tájékoztató érték.
+
+=== BEKÜLDÉS ELŐTT ===
+gép:                  ibm_kingston
+régió reg15:      [105, 106, 107, 108, 109, 118, 129, 128, 127, 126, 125, 117, 97, 104, 110] (a rögzített régió), helyezés 1/5, mód: pinned
+régió ring12:      [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58] (a rögzített régió), helyezés 2/17, mód: pinned
+kar J1_main12     57 áramkör x 2048 minta; DD ki, twirling be; becsült ELSZÁMOLT idő 39.8 s; időkorlát 100 s
+kar J2_A1         17 áramkör x 2048 minta; DD ki, twirling be; becsült ELSZÁMOLT idő 13.3 s; időkorlát 47 s
+kar J2_xpxm       17 áramkör x 2048 minta; DD XpXm, twirling be; becsült ELSZÁMOLT idő 13.3 s; időkorlát 47 s
+kar J2_xy4        17 áramkör x 2048 minta; DD XY4, twirling be; becsült ELSZÁMOLT idő 13.3 s; időkorlát 47 s
+kar J2_notwirl    17 áramkör x 2048 minta; DD ki, twirling ki; becsült ELSZÁMOLT idő 13.3 s; időkorlát 47 s
+kar J2_A2         17 áramkör x 2048 minta; DD ki, twirling be; becsült ELSZÁMOLT idő 13.3 s; időkorlát 47 s
+kar J3_q15        22 áramkör x 4096 minta; DD ki, twirling be; becsült ELSZÁMOLT idő 31.1 s; időkorlát 83 s
+ÖSSZESEN:             7 job, becsült ELSZÁMOLT idő 138 s (napi keret: 200 s); legrosszabb eset az időkorlátokkal: 418 s
+--yes: megerősítés nélkül beküldöm.
+JOB (J1_main12; DD ki, twirling be): dbvh694ii22c73ckd60g
+JOB (J2_A1; DD ki, twirling be): dbvh69813mdc73dfbcvg
+JOB (J2_xpxm; DD XpXm, twirling be): dbvh69ol0c4s739ln70g
+JOB (J2_xy4; DD XY4, twirling be): dbvh6a013mdc73dfbd1g
+JOB (J2_notwirl; DD ki, twirling ki): dbvh6a9cn7vc73egtl60
+JOB (J2_A2; DD ki, twirling be): dbvh6agl0c4s739ln730
+JOB (J3_q15; DD ki, twirling be): dbvh6apcn7vc73egtl70
+beküldési jegyzőkönyv (ISA QPY, régiók, kalibráció, karok, job-azonosítók): C:\Users\Laszlo\kvantum-onlab\d2d_qaoa\results_hw2\hw\runs\submit_20261119_161757
+eredmények letöltése:  python run_ibm_hw2.py --fetch        (vagy: --fetch dbvh694ii22c73ckd60g dbvh69813mdc73dfbcvg dbvh69ol0c4s739ln70g dbvh6a013mdc73dfbd1g dbvh6a9cn7vc73egtl60 dbvh6agl0c4s739ln730 dbvh6apcn7vc73egtl70)
+exit 0

@@ -1,0 +1,125 @@
+{
+ "rows": [
+  {
+   "p": 8,
+   "i": 0,
+   "ref": 18.0,
+   "walk": 18.0,
+   "n_solve": 8,
+   "reason": null
+  },
+  {
+   "p": 8,
+   "i": 1,
+   "ref": 16.0,
+   "walk": 15.999999999999986,
+   "n_solve": 5,
+   "reason": null
+  },
+  {
+   "p": 8,
+   "i": 2,
+   "ref": 21.5,
+   "walk": 21.5,
+   "n_solve": 6,
+   "reason": null
+  },
+  {
+   "p": 8,
+   "i": 3,
+   "ref": 15.0,
+   "walk": 15.0,
+   "n_solve": 5,
+   "reason": null
+  },
+  {
+   "p": 8,
+   "i": 4,
+   "ref": 22.0,
+   "walk": 22.0,
+   "n_solve": 6,
+   "reason": null
+  },
+  {
+   "p": 10,
+   "i": 0,
+   "ref": 26.0,
+   "walk": 26.00000000000002,
+   "n_solve": 5,
+   "reason": null
+  },
+  {
+   "p": 10,
+   "i": 1,
+   "ref": 22.5,
+   "walk": 22.5,
+   "n_solve": 5,
+   "reason": null
+  },
+  {
+   "p": 10,
+   "i": 2,
+   "ref": 23.0,
+   "walk": 23.0,
+   "n_solve": 5,
+   "reason": null
+  },
+  {
+   "p": 10,
+   "i": 3,
+   "ref": 20.5,
+   "walk": 20.499999999999986,
+   "n_solve": 5,
+   "reason": null
+  },
+  {
+   "p": 10,
+   "i": 4,
+   "ref": 21.5,
+   "walk": 21.5,
+   "n_solve": 5,
+   "reason": null
+  },
+  {
+   "p": 12,
+   "i": 0,
+   "ref": 26.0,
+   "walk": 25.999999999999964,
+   "n_solve": 7,
+   "reason": null
+  },
+  {
+   "p": 12,
+   "i": 1,
+   "ref": 24.0,
+   "walk": 24.00000000000002,
+   "n_solve": 7,
+   "reason": null
+  },
+  {
+   "p": 12,
+   "i": 2,
+   "ref": 29.5,
+   "walk": 29.49999999999997,
+   "n_solve": 6,
+   "reason": null
+  },
+  {
+   "p": 12,
+   "i": 3,
+   "ref": 27.5,
+   "walk": 27.49999999999997,
+   "n_solve": 5,
+   "reason": null
+  },
+  {
+   "p": 12,
+   "i": 4,
+   "ref": 26.5,
+   "walk": 26.5,
+   "n_solve": 7,
+   "reason": null
+  }
+ ],
+ "ok": true
+}

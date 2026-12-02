@@ -1,0 +1,6 @@
+[01:34:10] classical T2_3: n=30 uniform 0.0105 greedy-opt 0.00 g+1opt 0.13 1opt-rand 0.443 SA hit 1.000 [17s]
+[01:34:26] classical T2_4: n=30 uniform 0.0044 greedy-opt 0.00 g+1opt 0.40 1opt-rand 0.346 SA hit 0.998 [16s]
+[01:34:42] classical T4_4: n=30 uniform 0.0011 greedy-opt 0.00 g+1opt 0.53 1opt-rand 0.477 SA hit 0.968 [16s]
+[01:34:56] classical L4: n=30 uniform 0.0123 greedy-opt 0.00 g+1opt 0.03 1opt-rand 0.358 SA hit 1.000 [15s]
+[01:35:12] classical L5: n=30 uniform 0.0052 greedy-opt 0.00 g+1opt 0.23 1opt-rand 0.337 SA hit 1.000 [16s]
+[01:35:28] classical L6: n=30 uniform 0.0022 greedy-opt 0.00 g+1opt 0.43 1opt-rand 0.329 SA hit 0.995 [16s]

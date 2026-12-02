@@ -1,0 +1,3 @@
+exact p=12 D=12: E-szabaly (4.76,0.113) belso=True teszt P(opt) 0.81% | Q-szabaly (6.73,0.16) belso=True teszt 1.43% | 242 pont, 3076 s
+exact p=12 D=32: E-szabaly (4.76,0.0872) belso=True teszt P(opt) 6.97% | Q-szabaly (7.34,0.123) belso=True teszt 10.77% | 242 pont, 5345 s
+KESZ

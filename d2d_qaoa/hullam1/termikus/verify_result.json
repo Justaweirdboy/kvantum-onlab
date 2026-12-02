@@ -1,0 +1,21 @@
+{
+ "scale_vs_stored": {
+  "n_values": 1890,
+  "max_abs_diff": 2.55351295663786e-15,
+  "ok": true,
+  "n_instances": 270
+ },
+ "v3_vs_fixed_ramp": {
+  "n_values": 210,
+  "max_abs_diff": 6.661338147750939e-16,
+  "ok": true,
+  "n_instances": 30,
+  "instance_regen_max_diff": 0.0,
+  "ramp_mismatch": 0
+ },
+ "cp3_vs_sim_full_distribution": {
+  "n": 28,
+  "max_abs_diff_P": 4.440892098500626e-16,
+  "ok": true
+ }
+}

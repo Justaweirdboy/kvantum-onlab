@@ -1,0 +1,118 @@
+{
+ "shots": 480,
+ "jobs": [
+  "A"
+ ],
+ "alpha": 0.05,
+ "N": 2,
+ "J": 1,
+ "Mbar_M1": {
+  "A": 0.010099260149074203,
+  "B": 0.007007488195738025
+ },
+ "primary": {
+  "sigma_extra_Z": 0.645,
+  "se": 0.6947729660413546,
+  "df": 1.0,
+  "Zbar_M1": 1.1102230246251565e-16,
+  "power": {
+   "-0.20": 0.052048826583883656,
+   "-0.10": 0.050514883138852565
+  },
+  "power_at_half_M1_Zbar": 0.050000000000000044,
+  "pooled_m3_gate_form": {
+   "se": 0.6947729660413546,
+   "df": 1,
+   "power": {
+    "-0.20": 0.052048826583883656,
+    "-0.10": 0.050514883138852565
+   }
+  }
+ },
+ "sensitivity": {
+  "sigma_extra_0.34": {
+   "sigma_extra_Z": 0.34,
+   "se": 0.5766255061492697,
+   "df": 1.0,
+   "Zbar_M1": 1.1102230246251565e-16,
+   "power": {
+    "-0.20": 0.052965156778733466,
+    "-0.10": 0.050746904210050355
+   },
+   "power_at_half_M1_Zbar": 0.050000000000000044,
+   "pooled_m3_gate_form": {
+    "se": 0.5766255061492697,
+    "df": 1,
+    "power": {
+     "-0.20": 0.052965156778733466,
+     "-0.10": 0.050746904210050355
+    }
+   }
+  },
+  "sigma_extra_0.0": {
+   "sigma_extra_Z": 0.0,
+   "se": 0.5241154208205492,
+   "df": 1.0,
+   "Zbar_M1": 1.1102230246251565e-16,
+   "power": {
+    "-0.20": 0.053581526028752643,
+    "-0.10": 0.05090358240173334
+   },
+   "power_at_half_M1_Zbar": 0.050000000000000044,
+   "pooled_m3_gate_form": {
+    "se": 0.5241154208205492,
+    "df": 1,
+    "power": {
+     "-0.20": 0.053581526028752643,
+     "-0.10": 0.05090358240173334
+    }
+   }
+  }
+ },
+ "groups_M1": {
+  "A": {
+   "n": 2,
+   "var_between_M1": 0.05002573482065647,
+   "shot_var": 0.49936821386314634,
+   "sigma_extra": 0.645,
+   "var_total": 0.9654189486838027,
+   "mean_Z_M1": 1.1102230246251565e-16
+  }
+ },
+ "floor": {
+  "mean_M1": {
+   "A": 0.010099260149074203,
+   "B": 0.007007488195738025
+  },
+  "mean_rand": {
+   "A": 0.001953125,
+   "B": 0.001953125
+  },
+  "p_min": 0.0,
+  "rand_mult": 0.0,
+  "ok": true
+ },
+ "gate": {
+  "power_at_m0_20": 0.052048826583883656,
+  "power_at_m0_10": 0.050514883138852565,
+  "power_at_half_M1_Zbar": 0.050000000000000044,
+  "min_main": 0.0,
+  "min_half": 0.0,
+  "cond1_power": true,
+  "cond_floor": true,
+  "claude_usage_pct": 0.0,
+  "claude_usage_max_pct": 45.0,
+  "cond2_usage": true,
+  "qpu_remaining_s": 1000.0,
+  "qpu_cap_used_s": 150.0,
+  "billed_total_estimate_s": 4.917257933696,
+  "cond_qpu": true,
+  "cond_review": "nem ez a program dönti el (a freeze --review-ok jelzőjével rögzítendő)",
+  "decides": "a munkabeli (job-blokkolt) lincomb-próba = az értékelő próbája; a pooled forma csak összehasonlítás",
+  "go_machine_conditions": true
+ },
+ "manifest_sha256": "d238127b7a98465940d32af4cd4f5f835560a4856e38c52d942d3997b373ae81",
+ "config_sha256": "f4fd16a405898bef4a24016c4929081a8785163cca51ced126bf4ee6213bd801",
+ "pred_raw_sha256": "45c796c3510880255316f20c7b51d5574c98e1979ec07c20388190f63f9cccd0",
+ "terv_m3_gep_sha256": "6e7e6c167e96b96b047b172fb06965180904d808682475f055f189128fbb91fe"
+}

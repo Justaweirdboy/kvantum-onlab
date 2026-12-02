@@ -1,0 +1,1051 @@
+{
+ "arms": [
+  {
+   "description": "KM r=3, 393 CZ, twirl nélkül (referencia)",
+   "duration_us": 15.860000000000047,
+   "group": "twirl",
+   "id": "twirl|none",
+   "n_cz": 393,
+   "n_dd_pulses": 0,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.18091850292180386,
+     "lo": 0.06928389679459993,
+     "pred": 0.1251011998582019,
+     "sd_frames": 0.009862678045904433,
+     "sd_model_oos": 0.025822787441236904,
+     "sd_shot": 0.00684981813313594,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "p_opt_raw": {
+     "hi": 0.06984818117836333,
+     "lo": 0.025146978697785313,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.047497579938074325
+    },
+    "valid": {
+     "hi": 0.4364409402260584,
+     "lo": 0.32290557270765086,
+     "pred": 0.3796732564668546,
+     "sd_frames": 0.003360516645184935,
+     "sd_model_oos": 0.02809332207898348,
+     "sd_shot": 0.006191411258419487,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w0": {
+     "hi": 0.11244341153488595,
+     "lo": 0.09325511946411978,
+     "pred": 0.10284926549950286,
+     "sd_frames": 0.0006941836433804261,
+     "sd_model_oos": 0.0039962241411593095,
+     "sd_shot": 0.002740265887807569,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w2": {
+     "hi": 0.14184455171234578,
+     "lo": 0.09249756482826434,
+     "pred": 0.11717105827030506,
+     "sd_frames": 0.0009086088759954206,
+     "sd_model_oos": 0.01221585281980646,
+     "sd_shot": 0.0029014016650996443,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    }
+   },
+   "weights": {
+    "w0": 0.10284926549950286,
+    "w1": 0.771209805995908,
+    "w2": 0.11717105827030506,
+    "w3": 0.008769605919377248
+   }
+  },
+  {
+   "description": "kliensoldali Pauli-twirl a CZ-k körül, a Paulik az 1q-kapukba összevonva (fizikai sx-szám változatlan), randomizációnként külön áramkör",
+   "duration_us": 15.864000000000047,
+   "group": "twirl",
+   "id": "twirl|pauli_merged",
+   "n_cz": 393,
+   "n_dd_pulses": 0,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.19667260857533028,
+     "lo": 0.040447416855476204,
+     "pred": 0.11856001271540324,
+     "sd_frames": 0.006390110457682911,
+     "sd_model_oos": 0.038734181161855355,
+     "sd_shot": 0.0068644314102568535,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "p_opt_raw": {
+     "hi": 0.07268023729455446,
+     "lo": 0.012912885600867358,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.04279656144771091
+    },
+    "valid": {
+     "hi": 0.44446917926529067,
+     "lo": 0.2774700389843174,
+     "pred": 0.360969609124804,
+     "sd_frames": 0.0012621343096819605,
+     "sd_model_oos": 0.04213998311847522,
+     "sd_shot": 0.006127318736442874,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w0": {
+     "hi": 0.09810349116016089,
+     "lo": 0.07254256610548533,
+     "pred": 0.08532302863282311,
+     "sd_frames": 0.0004853628558709645,
+     "sd_model_oos": 0.005994336211738964,
+     "sd_shot": 0.0025201500680269873,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w2": {
+     "hi": 0.17881311153968296,
+     "lo": 0.10581118147915006,
+     "pred": 0.1423121465094165,
+     "sd_frames": 0.0010582247445071456,
+     "sd_model_oos": 0.01832377922970969,
+     "sd_shot": 0.003151701026037777,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    }
+   },
+   "weights": {
+    "w0": 0.08532302863282311,
+    "w1": 0.7611354329769298,
+    "w2": 0.1423121465094165,
+    "w3": 0.011229259745432868
+   }
+  },
+  {
+   "description": "kliensoldali Pauli-twirl, a Paulik külön x/rz kapukként (kb. +800 x impulzus)",
+   "duration_us": 20.888000000000027,
+   "group": "twirl",
+   "id": "twirl|pauli_explicit",
+   "n_cz": 393,
+   "n_dd_pulses": 0,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.18096212724397287,
+     "lo": 0.017639755211012728,
+     "pred": 0.09930094122749279,
+     "sd_frames": 0.012920971094126878,
+     "sd_model_oos": 0.038734181161855355,
+     "sd_shot": 0.008281896750996475,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "p_opt_raw": {
+     "hi": 0.0403636620317073,
+     "lo": 0.0017871168063343205,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.02107538941902081
+    },
+    "valid": {
+     "hi": 0.29748222236631316,
+     "lo": 0.12699289657013876,
+     "pred": 0.21223755946822595,
+     "sd_frames": 0.009411627824179576,
+     "sd_model_oos": 0.04213998311847522,
+     "sd_shot": 0.005216547342975999,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w0": {
+     "hi": 0.14281934355768733,
+     "lo": 0.11244877161328254,
+     "pred": 0.12763405758548493,
+     "sd_frames": 0.0038771115663585173,
+     "sd_model_oos": 0.005994336211738964,
+     "sd_shot": 0.003010177032296841,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w2": {
+     "hi": 0.2276321832659605,
+     "lo": 0.153113925283369,
+     "pred": 0.19037305427466475,
+     "sd_frames": 0.003614810192621989,
+     "sd_model_oos": 0.01832377922970969,
+     "sd_shot": 0.003541641633805531,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    }
+   },
+   "weights": {
+    "w0": 0.12763405758548493,
+    "w1": 0.6631099226128591,
+    "w2": 0.19037305427466475,
+    "w3": 0.01888274647616567
+   }
+  },
+  {
+   "description": "Runtime-szerű twirl: a beszúrások 50%-a külön impulzus (a 3. futás eltolódására illesztett interpretáció)",
+   "duration_us": 18.616000000000053,
+   "group": "twirl",
+   "id": "twirl|pauli_runtimelike50",
+   "n_cz": 393,
+   "n_dd_pulses": 0,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.1874353907002818,
+     "lo": 0.029286819812692752,
+     "pred": 0.10836110525648728,
+     "sd_frames": 0.00700871259476954,
+     "sd_model_oos": 0.038734181161855355,
+     "sd_shot": 0.0074161563241650855,
+     "sd_twirl_impl": 0.004814767871977613,
+     "sd_zz_envelope": 0.0
+    },
+    "p_opt_raw": {
+     "hi": 0.056589660822956564,
+     "lo": 0.005376828811897303,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.030983244817426935
+    },
+    "valid": {
+     "hi": 0.39686044959344047,
+     "lo": 0.17499131851266336,
+     "pred": 0.2859258840530519,
+     "sd_frames": 0.0034483908642460254,
+     "sd_model_oos": 0.04213998311847522,
+     "sd_shot": 0.005764647795484007,
+     "sd_twirl_impl": 0.03718301241414452,
+     "sd_zz_envelope": 0.0
+    },
+    "w0": {
+     "hi": 0.12784943522470488,
+     "lo": 0.07878677761751653,
+     "pred": 0.10331810642111071,
+     "sd_frames": 0.0011355604111968024,
+     "sd_model_oos": 0.005994336211738964,
+     "sd_shot": 0.0027457868309795214,
+     "sd_twirl_impl": 0.010577757238165456,
+     "sd_zz_envelope": 0.0
+    },
+    "w2": {
+     "hi": 0.20914796993908522,
+     "lo": 0.12198985696672501,
+     "pred": 0.16556891345290511,
+     "sd_frames": 0.0017293032556415292,
+     "sd_model_oos": 0.01832377922970969,
+     "sd_shot": 0.0033530809297222536,
+     "sd_twirl_impl": 0.01201522694131206,
+     "sd_zz_envelope": 0.0
+    }
+   },
+   "weights": {
+    "w0": 0.10331810642111071,
+    "w1": 0.7162785009226158,
+    "w2": 0.16556891345290511,
+    "w3": 0.014834099021169334
+   }
+  },
+  {
+   "description": "összevont Pauli-twirl + mérés-twirl (a kiolvasási aszimmetria szimmetrizálva: p01=p10=átlag)",
+   "duration_us": 15.864000000000047,
+   "group": "twirl",
+   "id": "twirl|pauli_merged+meas",
+   "n_cz": 393,
+   "n_dd_pulses": 0,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.19691292526464693,
+     "lo": 0.04038655088703545,
+     "pred": 0.11864973807584119,
+     "sd_frames": 0.006809283214142315,
+     "sd_model_oos": 0.038734181161855355,
+     "sd_shot": 0.00690778892537793,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "p_opt_raw": {
+     "hi": 0.07194179193477633,
+     "lo": 0.012699596081383904,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.04232069400808012
+    },
+    "valid": {
+     "hi": 0.4401805848388657,
+     "lo": 0.27319130614716636,
+     "pred": 0.356685945493016,
+     "sd_frames": 0.0012551873064485246,
+     "sd_model_oos": 0.04213998311847522,
+     "sd_shot": 0.00611123402263586,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w0": {
+     "hi": 0.09318940509219824,
+     "lo": 0.0677283504714563,
+     "pred": 0.08045887778182727,
+     "sd_frames": 0.00048393478810610516,
+     "sd_model_oos": 0.005994336211738964,
+     "sd_shot": 0.0024537593189973015,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w2": {
+     "hi": 0.18533141864883135,
+     "lo": 0.11229110615433259,
+     "pred": 0.14881126240158196,
+     "sd_frames": 0.001053423845034751,
+     "sd_model_oos": 0.01832377922970969,
+     "sd_shot": 0.00321062980814923,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    }
+   },
+   "weights": {
+    "w0": 0.08045887778182727,
+    "w1": 0.7588039283219983,
+    "w2": 0.14881126240158196,
+    "w3": 0.011925799359194687
+   }
+  },
+  {
+   "description": "csak-Z twirl (véletlen rz(pi) a CZ-k körül, virtuális)",
+   "duration_us": 15.860000000000047,
+   "group": "twirl",
+   "id": "twirl|z_only",
+   "n_cz": 393,
+   "n_dd_pulses": 0,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.1788725924706614,
+     "lo": 0.071329813658751,
+     "pred": 0.1251012030647062,
+     "sd_frames": 0.006237705960779734,
+     "sd_model_oos": 0.025822787441236904,
+     "sd_shot": 0.006849818102423449,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "p_opt_raw": {
+     "hi": 0.06910364425779277,
+     "lo": 0.02589152099175297,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.04749758262477287
+    },
+    "valid": {
+     "hi": 0.4362112193036994,
+     "lo": 0.3231353171193861,
+     "pred": 0.37967326821154274,
+     "sd_frames": 0.0021253817559517313,
+     "sd_model_oos": 0.02809332207898348,
+     "sd_shot": 0.006191411295569825,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w0": {
+     "hi": 0.11238534997926992,
+     "lo": 0.09331318170520224,
+     "pred": 0.10284926584223608,
+     "sd_frames": 0.0004390408057556759,
+     "sd_model_oos": 0.0039962241411593095,
+     "sd_shot": 0.002740265891849954,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w2": {
+     "hi": 0.14180596176100607,
+     "lo": 0.09253615872310614,
+     "pred": 0.1171710602420561,
+     "sd_frames": 0.0005746546592409062,
+     "sd_model_oos": 0.01221585281980646,
+     "sd_shot": 0.0029014016862719317,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    }
+   },
+   "weights": {
+    "w0": 0.10284926584223608,
+    "w1": 0.7712098226458707,
+    "w2": 0.1171710602420561,
+    "w3": 0.008769606609620617
+   }
+  },
+  {
+   "description": "jelölt KM r=3 (432 CZ), várakozás nélkül (a várakozási karok kontrollja)",
+   "duration_us": 22.264000000000003,
+   "group": "wait",
+   "id": "wait|ref",
+   "n_cz": 432,
+   "n_dd_pulses": 0,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.18187433072346595,
+     "lo": 0.06425523967658983,
+     "pred": 0.12306478520002789,
+     "sd_frames": 0.01331959909464636,
+     "sd_model_oos": 0.025822787441236904,
+     "sd_shot": 0.007487600573098583,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "p_opt_raw": {
+     "hi": 0.05824835598337053,
+     "lo": 0.01886481411155736,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.03855658504746395
+    },
+    "valid": {
+     "hi": 0.36976271387834564,
+     "lo": 0.2568435892130639,
+     "pred": 0.31330315154570476,
+     "sd_frames": 0.002351192592537771,
+     "sd_model_oos": 0.02809332207898348,
+     "sd_shot": 0.005917514153706387,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w0": {
+     "hi": 0.14404482432103652,
+     "lo": 0.1241919974986921,
+     "pred": 0.13411841090986432,
+     "sd_frames": 0.00047810175048028364,
+     "sd_model_oos": 0.0039962241411593095,
+     "sd_shot": 0.003074205186661062,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w2": {
+     "hi": 0.146858706523245,
+     "lo": 0.09744437561686495,
+     "pred": 0.12215154107005498,
+     "sd_frames": 0.0009747226831127719,
+     "sd_model_oos": 0.01221585281980646,
+     "sd_shot": 0.002954055492795253,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    }
+   },
+   "weights": {
+    "w0": 0.13411841090986432,
+    "w1": 0.7345362812438312,
+    "w2": 0.12215154107005498,
+    "w3": 0.009193237916534338
+   }
+  },
+  {
+   "description": "jelölt KM r=3, 13,63 us várakozás a végén",
+   "duration_us": 35.896,
+   "group": "wait",
+   "id": "wait|end",
+   "n_cz": 432,
+   "n_dd_pulses": 0,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.1875799716605871,
+     "lo": 0.05288664248086314,
+     "pred": 0.12023330707072512,
+     "sd_frames": 0.015815698624853894,
+     "sd_model_oos": 0.029247629461402608,
+     "sd_shot": 0.008616573792732209,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0009172949851877672
+    },
+    "p_opt_raw": {
+     "hi": 0.04574637301123666,
+     "lo": 0.010014127933744347,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.0278802504724905
+    },
+    "valid": {
+     "hi": 0.3040660941618585,
+     "lo": 0.1597030751597578,
+     "pred": 0.23188458466080814,
+     "sd_frames": 0.0012592244682810697,
+     "sd_model_oos": 0.036400127537249145,
+     "sd_shot": 0.005384229661317936,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0008397747688821978
+    },
+    "w0": {
+     "hi": 0.23699662914859232,
+     "lo": 0.1725307552302806,
+     "pred": 0.20476369218943646,
+     "sd_frames": 0.00021221877453524163,
+     "sd_model_oos": 0.0160354706097738,
+     "sd_shot": 0.003640273169587363,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.00013209289461654046
+    },
+    "w2": {
+     "hi": 0.11711853197875044,
+     "lo": 0.0899528370007445,
+     "pred": 0.10353568448974747,
+     "sd_frames": 0.000812881732904197,
+     "sd_model_oos": 0.0062925524978799,
+     "sd_shot": 0.0027483429922487033,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0004635223429059479
+    }
+   },
+   "weights": {
+    "w0": 0.20476369218943646,
+    "w1": 0.6847337253011432,
+    "w2": 0.10353568448974747,
+    "w3": 0.006966437397950727
+   }
+  },
+  {
+   "description": "jelölt KM r=3, 3 x 4,54 us várakozás a rétegek között (számítási bázis)",
+   "duration_us": 35.896000000000065,
+   "group": "wait",
+   "id": "wait|layer",
+   "n_cz": 432,
+   "n_dd_pulses": 0,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.15866210274969317,
+     "lo": 0.03593104793826189,
+     "pred": 0.09729657534397754,
+     "sd_frames": 0.007104786112908961,
+     "sd_model_oos": 0.029247629461402608,
+     "sd_shot": 0.007857198106564631,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0035514091482405363
+    },
+    "p_opt_raw": {
+     "hi": 0.03838053713527201,
+     "lo": 0.0066786736194479265,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.022529605377359967
+    },
+    "valid": {
+     "hi": 0.30375055836287346,
+     "lo": 0.15936143294226562,
+     "pred": 0.23155599565256954,
+     "sd_frames": 0.0011408431423999832,
+     "sd_model_oos": 0.036400127537249145,
+     "sd_shot": 0.005381564192608514,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0012282548800597452
+    },
+    "w0": {
+     "hi": 0.2302295164639706,
+     "lo": 0.16579002744896065,
+     "pred": 0.19800977195646563,
+     "sd_frames": 0.0003460179844970851,
+     "sd_model_oos": 0.0160354706097738,
+     "sd_shot": 0.003594903598431552,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.00022288245696278075
+    },
+    "w2": {
+     "hi": 0.1237521393877763,
+     "lo": 0.09638059656973749,
+     "pred": 0.1100663679787569,
+     "sd_frames": 0.0006580588314727547,
+     "sd_model_oos": 0.0062925524978799,
+     "sd_shot": 0.002823355246604435,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0008690349980340245
+    }
+   },
+   "weights": {
+    "w0": 0.19800977195646563,
+    "w1": 0.6840329945820136,
+    "w2": 0.1100663679787569,
+    "w3": 0.007890289797075022
+   }
+  },
+  {
+   "description": "jelölt KM r=3, 3 x 4,54 us várakozás a keverők közepén H-szendvicsben (forgatott bázis)",
+   "duration_us": 35.89599999999995,
+   "group": "wait",
+   "id": "wait|rot",
+   "n_cz": 432,
+   "n_dd_pulses": 0,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.18316103503737724,
+     "lo": 0.0,
+     "pred": 0.09045154995696779,
+     "sd_frames": 0.013410116310654294,
+     "sd_model_oos": 0.04387144419210391,
+     "sd_shot": 0.009506024068433112,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.00651631413291932
+    },
+    "p_opt_raw": {
+     "hi": 0.030603014657266996,
+     "lo": 0.0,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.01340321050367246
+    },
+    "valid": {
+     "hi": 0.2650130065225348,
+     "lo": 0.03134920087024114,
+     "pred": 0.14818110369638796,
+     "sd_frames": 0.007230716082566202,
+     "sd_model_oos": 0.05460019130587372,
+     "sd_shot": 0.004532569208176048,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.02234096882339757
+    },
+    "w0": {
+     "hi": 0.23605574456838574,
+     "lo": 0.1268493882053373,
+     "pred": 0.18145256638686152,
+     "sd_frames": 0.006111016332980778,
+     "sd_model_oos": 0.024053205914660702,
+     "sd_shot": 0.003476665290363411,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.01217055116874297
+    },
+    "w2": {
+     "hi": 0.22191324743038632,
+     "lo": 0.16259390232811333,
+     "pred": 0.19225357487924982,
+     "sd_frames": 0.0016388474443530395,
+     "sd_model_oos": 0.00943882874681985,
+     "sd_shot": 0.0035549552077008854,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.011161411954448992
+    }
+   },
+   "weights": {
+    "w0": 0.18145256638686152,
+    "w1": 0.605595464543123,
+    "w2": 0.19225357487924982,
+    "w3": 0.020697553777274023
+   }
+  },
+  {
+   "description": "KM r=3 (393 CZ), XpXm DD a résekben (twirl nélkül)",
+   "duration_us": 15.860000000000047,
+   "group": "dd",
+   "id": "dd|XpXm",
+   "n_cz": 393,
+   "n_dd_pulses": 252,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.20188331980377314,
+     "lo": 0.03571933553689957,
+     "pred": 0.11880132767033635,
+     "sd_frames": 0.015745975659978748,
+     "sd_model_oos": 0.038734181161855355,
+     "sd_shot": 0.006963116625773702,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.00022453526923095236
+    },
+    "p_opt_raw": {
+     "hi": 0.07259679387291085,
+     "lo": 0.010903474736253277,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.04175013430458206
+    },
+    "valid": {
+     "hi": 0.43519349380982586,
+     "lo": 0.2676628651769214,
+     "pred": 0.3514281794933736,
+     "sd_frames": 0.003685993240944332,
+     "sd_model_oos": 0.04213998311847522,
+     "sd_shot": 0.006090763345970063,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.00015390621177621293
+    },
+    "w0": {
+     "hi": 0.10595089377767879,
+     "lo": 0.08010878311765253,
+     "pred": 0.09302983844766566,
+     "sd_frames": 0.0008119350770689642,
+     "sd_model_oos": 0.005994336211738964,
+     "sd_shot": 0.0026203966271476234,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 4.033222394112563e-05
+    },
+    "w2": {
+     "hi": 0.1757650419742884,
+     "lo": 0.10278675022919034,
+     "pred": 0.13927589610173938,
+     "sd_frames": 0.0010350734907602652,
+     "sd_model_oos": 0.01832377922970969,
+     "sd_shot": 0.00312341262896026,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 3.758029010294131e-05
+    }
+   },
+   "weights": {
+    "w0": 0.09302983844766566,
+    "w1": 0.7569085721958438,
+    "w2": 0.13927589610173938,
+    "w3": 0.010785615511470857
+   }
+  },
+  {
+   "description": "KM r=3, szinkron XY4",
+   "duration_us": 15.860000000000047,
+   "group": "dd",
+   "id": "dd|XY4",
+   "n_cz": 393,
+   "n_dd_pulses": 404,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.2013387274194086,
+     "lo": 0.03664682651879106,
+     "pred": 0.11899277696909982,
+     "sd_frames": 0.014685942706666861,
+     "sd_model_oos": 0.038734181161855355,
+     "sd_shot": 0.0070062481409963896,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.00010545604877192819
+    },
+    "p_opt_raw": {
+     "hi": 0.07167114372533542,
+     "lo": 0.01105226619592355,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.041361704960629485
+    },
+    "valid": {
+     "hi": 0.4313709099296431,
+     "lo": 0.2638259921708993,
+     "pred": 0.3475984510502712,
+     "sd_frames": 0.0037551066046858615,
+     "sd_model_oos": 0.04213998311847522,
+     "sd_shot": 0.00607534303137265,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 9.272361103804533e-05
+    },
+    "w0": {
+     "hi": 0.10742211637679161,
+     "lo": 0.08155031622801598,
+     "pred": 0.0944862163024038,
+     "sd_frames": 0.0008147357795011886,
+     "sd_model_oos": 0.005994336211738964,
+     "sd_shot": 0.0026387069468779985,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 2.6299675358155207e-05
+    },
+    "w2": {
+     "hi": 0.1762271636402743,
+     "lo": 0.1032385271155854,
+     "pred": 0.13973284537792985,
+     "sd_frames": 0.001069541009632331,
+     "sd_model_oos": 0.01832377922970969,
+     "sd_shot": 0.003127701661597758,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 1.806301572747105e-05
+    }
+   },
+   "weights": {
+    "w0": 0.0944862163024038,
+    "w1": 0.7549499306822272,
+    "w2": 0.13973284537792985,
+    "w3": 0.010830766803283065
+   }
+  },
+  {
+   "description": "KM r=3, a gyűrűn eltolt (staggered) XY4",
+   "duration_us": 15.860000000000047,
+   "group": "dd",
+   "id": "dd|XY4s",
+   "n_cz": 393,
+   "n_dd_pulses": 404,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.20203679224777085,
+     "lo": 0.03861973722829945,
+     "pred": 0.12032826473803515,
+     "sd_frames": 0.013710215811973384,
+     "sd_model_oos": 0.038734181161855355,
+     "sd_shot": 0.007040565957720792,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0001224259418460136
+    },
+    "p_opt_raw": {
+     "hi": 0.07195348910530042,
+     "lo": 0.011687583048764254,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.04182053607703234
+    },
+    "valid": {
+     "hi": 0.43129826561999457,
+     "lo": 0.26380917514762886,
+     "pred": 0.3475537203838117,
+     "sd_frames": 0.003589508952560582,
+     "sd_model_oos": 0.04213998311847522,
+     "sd_shot": 0.006075160371564819,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 9.931983902196549e-05
+    },
+    "w0": {
+     "hi": 0.10731551915136418,
+     "lo": 0.08146078954136117,
+     "pred": 0.09438815434636268,
+     "sd_frames": 0.000783213977969684,
+     "sd_model_oos": 0.005994336211738964,
+     "sd_shot": 0.0026374801086805756,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 8.481572392474214e-06
+    },
+    "w2": {
+     "hi": 0.1763338264922146,
+     "lo": 0.10335361252936112,
+     "pred": 0.13984371951078786,
+     "sd_frames": 0.0010277458760721263,
+     "sd_model_oos": 0.01832377922970969,
+     "sd_shot": 0.003128740646941132,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 3.8399459050142756e-05
+    }
+   },
+   "weights": {
+    "w0": 0.09438815434636268,
+    "w1": 0.7549383723892419,
+    "w2": 0.13984371951078786,
+    "w3": 0.010829121983819667
+   }
+  },
+  {
+   "description": "út-keverő (út 01-12, keresett elrendezés, újrahangolt rámpa), 349 CZ, twirl nélkül",
+   "duration_us": 15.06400000000004,
+   "group": "path",
+   "id": "path|path349",
+   "n_cz": 349,
+   "n_dd_pulses": 0,
+   "predicted": {
+    "p_opt_post": {
+     "hi": 0.1893802104212805,
+     "lo": 0.03181941415218796,
+     "pred": 0.11059981228673423,
+     "sd_frames": 0.008679565873943099,
+     "sd_model_oos": 0.038734181161855355,
+     "sd_shot": 0.0063160484278086,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "p_opt_raw": {
+     "hi": 0.07732746742324097,
+     "lo": 0.011448187034391474,
+     "note": "érvényes x utószűrt P(opt); a sáv a két sáv relatív szórásainak négyzetes összegéből (függetlenség feltevésével)",
+     "pred": 0.04438782722881622
+    },
+    "valid": {
+     "hi": 0.48486965407410987,
+     "lo": 0.3178048950243839,
+     "pred": 0.4013372745492469,
+     "sd_frames": 0.0012074033914583455,
+     "sd_model_oos": 0.04213998311847522,
+     "sd_shot": 0.006253458243851109,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w0": {
+     "hi": 0.10484555528358154,
+     "lo": 0.07884747350335937,
+     "pred": 0.09184651439347045,
+     "sd_frames": 0.0011249649859068982,
+     "sd_model_oos": 0.005994336211738964,
+     "sd_shot": 0.0026053757430807368,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    },
+    "w2": {
+     "hi": 0.15476613548838292,
+     "lo": 0.08179897525235055,
+     "pred": 0.11828255537036673,
+     "sd_frames": 0.0014951536148903354,
+     "sd_model_oos": 0.01832377922970969,
+     "sd_shot": 0.0029132950070826806,
+     "sd_twirl_impl": 0.0,
+     "sd_zz_envelope": 0.0
+    }
+   },
+   "weights": {
+    "w0": 0.09184651439347045,
+    "w1": 0.7816032950589294,
+    "w2": 0.11828255537036673,
+    "w3": 0.008267279749833299
+   }
+  }
+ ],
+ "band_method": {
+  "groups": {
+   "R3": [
+    "run5|R3",
+    "run6|R3",
+    "run7|R3"
+   ],
+   "all": [
+    "run5|R3",
+    "run6|R3",
+    "run7|R3",
+    "run5|W",
+    "run6|W",
+    "run5|R6",
+    "run5|R8"
+   ],
+   "wait": [
+    "run5|S2",
+    "run5|S3",
+    "run5|WD16"
+   ]
+  },
+  "oos_residual_stats_M0_R3_groups": {
+   "p_opt_post": {
+    "bias": -0.005765544235258875,
+    "max_abs": 0.03506685454790298,
+    "n": 3,
+    "rms": 0.025822787441236904
+   },
+   "valid": {
+    "bias": -0.017576169015656767,
+    "max_abs": 0.0482855252070703,
+    "n": 3,
+    "rms": 0.02809332207898348
+   },
+   "w0": {
+    "bias": -0.002392616123357861,
+    "max_abs": 0.006895464090013792,
+    "n": 3,
+    "rms": 0.0039962241411593095
+   },
+   "w2": {
+    "bias": -0.0024390329908700373,
+    "max_abs": 0.015975918803923822,
+    "n": 3,
+    "rms": 0.01221585281980646
+   }
+  },
+  "oos_residual_stats_M0_all_groups": {
+   "p_opt_post": {
+    "bias": -0.02337220554079872,
+    "max_abs": 0.08525306681680384,
+    "n": 7,
+    "rms": 0.04272120358781961
+   },
+   "valid": {
+    "bias": -0.012003466480364952,
+    "max_abs": 0.06323088190243789,
+    "n": 7,
+    "rms": 0.0404780778838147
+   },
+   "w0": {
+    "bias": -0.002934220447296005,
+    "max_abs": 0.013975261223637687,
+    "n": 7,
+    "rms": 0.0069583270147778025
+   },
+   "w2": {
+    "bias": 0.0057977139353185695,
+    "max_abs": 0.030432351718536227,
+    "n": 7,
+    "rms": 0.017712605309613483
+   }
+  },
+  "residual_stats_M0_wait_groups": {
+   "p_opt_post": {
+    "bias": -0.03995451714677487,
+    "max_abs": 0.06698716322149238,
+    "n": 2,
+    "rms": 0.04824030881154128
+   },
+   "valid": {
+    "bias": -0.014650639385931799,
+    "max_abs": 0.1582765039853082,
+    "n": 6,
+    "rms": 0.07941694207356442
+   },
+   "w0": {
+    "bias": -0.004601239377612691,
+    "max_abs": 0.024809313801906735,
+    "n": 6,
+    "rms": 0.02103183538617162
+   },
+   "w2": {
+    "bias": 0.03707806175668397,
+    "max_abs": 0.14575999049381672,
+    "n": 6,
+    "rms": 0.07140577594832327
+   }
+  },
+  "residual_stats_M1_wait_groups_in_sample": {
+   "p_opt_post": {
+    "bias": 0.0290120194937135,
+    "max_abs": 0.032716955931480496,
+    "n": 2,
+    "rms": 0.029247629461402608
+   },
+   "valid": {
+    "bias": 0.009568665994473402,
+    "max_abs": 0.059202601645316655,
+    "n": 3,
+    "rms": 0.036400127537249145
+   },
+   "w0": {
+    "bias": -0.00036079647926350505,
+    "max_abs": 0.021931025329066406,
+    "n": 3,
+    "rms": 0.0160354706097738
+   },
+   "w2": {
+    "bias": 0.0022716648309975287,
+    "max_abs": 0.0103696172534965,
+    "n": 3,
+    "rms": 0.0062925524978799
+   }
+  },
+  "text_hu": "sáv = jóslat ± 1,96 * sqrt(modell^2 + ZZ-burkoló^2 + twirl-megvalósítás^2 + randomizáció^2 + lövészaj^2). modell = az M0 modell 5-7. futásra vonatkozó mintán kívüli RMS-maradéka a KM r=3 csoportokon (5., 6., 7. futás), a twirl/DD/út karokra 1,5-szörösen (nincs rájuk mintán kívüli adat); a várakozási karokra az M1 maradéka a stretch/W+várakozás pontokon (ez már mintán belüli!), a \"rot\" karra 1,5-szörösen. ZZ-burkoló: a ZZ-érzékeny karok (várakozás, DD) újraszimulálva 6 és 12 kHz-en (az M1 rács szomszédos pontjai), a legnagyobb eltérés / 1,96. twirl-megvalósítás: a Runtime-szerű karra az összevont és az explicit változat különbségének negyede. A lövészaj 3 x 2048 lövésre számolt."
+ },
+ "model": {
+  "assumed_shots_per_arm": 6144,
+  "calibration": "7. futás (results_hw6) calibration_at_job_time + a futás mért spam_rates-e; ISA/példányok az 5. futás csomagjából (1013,1016,1019) és az isa12/ helyi fordításokból",
+  "channels": [
+   "T1",
+   "T2",
+   "ZZ",
+   "CZ",
+   "G1",
+   "SX",
+   "RO"
+  ],
+  "instances": [
+   1013,
+   1016,
+   1019
+  ],
+  "note_wait_arms": "a várakozási karok a jelölt (432 CZ, H-szendvicses) áramkörön futnak, 1013/1016 példányon; a P(opt) ezek átlaga",
+  "params_M0": {
+   "k_1q": 1.2236102531637036,
+   "k_cz": 0.5400536975685459,
+   "phi_scale": 0.41023287642475725,
+   "sx_over": 0.00901110248168989,
+   "t1_scale": 0.5307431537005176,
+   "zz_khz": 33.135938646298364
+  },
+  "params_M1": {
+   "k_1q": 1.2236102531637036,
+   "k_cz": 0.5400536975685459,
+   "phi_scale": 0.41023287642475725,
+   "sx_over": 0.00901110248168989,
+   "t1_scale": 0.5307431537005176,
+   "zz_khz": 9
+  },
+  "version": "M1"
+ },
+ "run_numbering": {
+  "m0_fit_on": [
+   3,
+   4
+  ],
+  "m0_out_of_sample": [
+   5,
+   6,
+   7
+  ],
+  "m1": "M0 + a ZZ-erősség újrabecslése az 5. futás stretch-adatán (az 5. futás stretch-pontjaira már nem mintán kívüli; a 6-7. futás R3-ra igen)",
+  "note": "A hullam1/twirl_streif/common.py számozása: 3 = results_hw2, 4 = results_hw3, 5 = results_hw4 (stretch, widle), 6 = results_hw5, 7 = results_hw6. A feladat \"4. futás (results_hw4)\" kifejezése a mappa számát jelenti, a futásszám szerint ez az 5. futás."
+ },
+ "status_hu": "Ez még NEM a beküldendő végleges csomag jóslata, csak a modell rögzített kimenete. A terv a QPU-futás előtt még módosulhat; ha módosul, új jóslat és új hash kell. Beküldés nem történt, Runtime-t/hitelesítő adatot nem használtam.",
+ "title": "Q1-típusú 3. hullámú QPU-job: Aer-modell jóslatai (rögzített modellkimenet)"
+}

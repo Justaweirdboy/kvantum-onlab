@@ -1,0 +1,24 @@
+[     4s] built 1/344 T2_3_c_r4__i6000
+[     5s] built 21/344 T2_3_c_r4__i6010
+[     6s] built 41/344 T2_3_c_r4__i6023
+[     8s] built 61/344 T2_3_c_r4__i6033
+[     9s] built 81/344 T2_3_c_r4__i6046
+[    11s] built 101/344 T2_3_c_r4__i6058
+[    12s] built 121/344 T2_3_c_r4__i6070
+[    14s] built 141/344 T2_3_c_r4__i6087
+[    15s] built 161/344 T2_3_c_r4__i6098
+[    16s] built 181/344 L4_c_r3__i6013
+[    18s] built 201/344 L4_c_r3__i6030
+[    19s] built 221/344 L4_c_r3__i6050
+[    20s] built 241/344 L4_c_r3__i6074
+[    22s] built 261/344 L4_c_r3__i6096
+[    23s] built 281/344 L4_c_r3__i6114
+[    24s] built 301/344 L4_c_r3__i6140
+[    26s] built 321/344 L4_c_r3__i6158
+[    27s] built 341/344 L4_c_r3__i6177
+compile done [27s]
+T2_3 c r4 CZ 408 408 us 24.42 24.51 delays not16 0
+T2_3 d r4 CZ 336 336 us 19.63 19.66 delays not16 0
+L4 c r3 CZ 282 282 us 13.4 13.4 delays not16 0
+L4 d r6 CZ 444 444 us 18.48 18.8 delays not16 0
+shots/arm/inst 352; job A: 175 pubs, 62080 shots, model 16.683 s, billed 21.521 s; job B: 175 pubs, 62080 shots, model 16.683 s, billed 21.521 s

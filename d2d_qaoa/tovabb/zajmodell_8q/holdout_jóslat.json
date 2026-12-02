@@ -1,0 +1,205 @@
+{
+ "title": "Vak holdout-jóslat a 8q4-re (M1 és M1+), a 8q4 mért adatainak megnézése ELŐTT",
+ "blind": "a kodolas_8q/csomag4/runs/ mappát, a HARDVER_EREDMENY_8q4.md-t és a 8q4 mért számait idéző fájlokat a jóslat előtt nem nyitottam meg",
+ "models": {
+  "M1": {
+   "source": "predictions_8q4.json per_circuit M1 (fit_M1.json, a 12. futás kalibrációja); a zm8.sim ugyanezt adja (3 áramkörön 0 eltérés)",
+   "params": {
+    "k_cz": 0.54,
+    "t1_scale": 0.53
+   }
+  },
+  "M1+": {
+   "source": "zm8.py, a 12. futás kalibrációja (a 13. futásé a vak mappában van, nem használtam)",
+   "params": {
+    "k_cz": 1.25,
+    "t1_scale": 1.0
+   },
+   "physics": "kalibrált T1 (az M1 t1_scale = 0,53-as, kb. kétszeres T1-gyorsítása helyett) és erősebb, szimmetrikus CZ-depolarizáció (k_cz = 0,54 helyett 1,25): a többlethiba szimmetrikus, nem amplitúdócsillapítás",
+   "fit": {
+    "selection": "rács k_cz ∈ {0,54; 0,8; 1,1; 1,25; 1,4; 1,55; 1,7; 2,0} × t1_scale ∈ {0,53; 0,75; 1,0}; a 10 példányos szimulációk korrekciója (nyers arány, érvényes különbség) a 8q2/8q3 86 példányos, előző futás kalibrációjával készült M1-jóslatára alkalmazva, a 86 példányos hardveres átlaggal összevetve",
+    "chi2_transfer": 156.81655167144478,
+    "chi2_transfer_m1": 1654.5541812518366,
+    "chi2_own_cal_10inst_best": 23.754124389422866,
+    "own_cal_best": {
+     "k_cz": 1.4,
+     "t1_scale": 1.0
+    },
+    "transfer_assumption": "a 10 példányon, a saját futás kalibrációjával mért relatív korrekció (nyers arány, érvényes különbség) kalibrációtól és példánytól független"
+   }
+  },
+  "lapos": {
+   "source": "fizika nélküli összehasonlító: M1 × a kódonkénti hardver/M1 nyers arány, és M1 + a kódonkénti érvényes-különbség (a 8q2/8q3 86 példányos adataiból: c8 a két futás összevonva, b8 a 8q3 b8_r6-ból; minden b8-mélységre ugyanaz)",
+   "params": {
+    "c8": {
+     "ratio_raw": 0.8647761096045149,
+     "dvalid": -0.08521809855959334
+    },
+    "b8": {
+     "ratio_raw": 0.8319747530830136,
+     "dvalid": -0.04419674797509221
+    }
+   }
+  }
+ },
+ "disclosures": [
+  "a t1_scale a rács szélén van (1,0 = a kalibrált T1); afölé nem terjesztettem ki",
+  "az illesztés karonként csak 10 példányt szimulált; a 86 példányos átvitel egy feltevés (lásd fent)",
+  "a kalibráció egy futással késik (a 8q4-hez a 12. futásé); ugyanígy készült a 8q2/8q3 86 példányos M1-jóslata is",
+  "az M1+ az illesztés után is kb. 2–4 ponttal túlbecsüli a c8 érvényes arányát (lásd transfer_fit.json)",
+  "a b8_r8 és b8_r10 mélységen egyik modell sem látott hardveradatot"
+ ],
+ "instances": [
+  1402,
+  1403,
+  1404,
+  1405,
+  1407,
+  1408,
+  1411,
+  1414,
+  1415,
+  1416,
+  1417,
+  1419,
+  1424,
+  1432,
+  1433,
+  1436,
+  1437,
+  1441,
+  1442,
+  1444,
+  1445,
+  1449,
+  1451,
+  1452,
+  1454,
+  1456,
+  1458,
+  1459,
+  1460,
+  1461,
+  1462,
+  1466,
+  1468,
+  1469,
+  1471,
+  1474,
+  1476,
+  1484,
+  1486,
+  1487,
+  1489,
+  1492,
+  1493
+ ],
+ "n_instances": 43,
+ "arms": [
+  "c8_r3",
+  "b8_r6",
+  "b8_r8",
+  "b8_r10"
+ ],
+ "predictions": {
+  "M1": {
+   "arms": {
+    "c8_r3": {
+     "raw": 0.07783323325801793,
+     "valid": 0.7758500577419658
+    },
+    "b8_r6": {
+     "raw": 0.06195618781335721,
+     "valid": 0.7455891207655498
+    },
+    "b8_r8": {
+     "raw": 0.06347393500776985,
+     "valid": 0.7164520670623987
+    },
+    "b8_r10": {
+     "raw": 0.05804715160462861,
+     "valid": 0.6756493806496872
+    }
+   },
+   "deltas": {
+    "b8_r6": 0.01587704544466073,
+    "b8_r8": 0.01435929825024808,
+    "b8_r10": 0.019786081653389315
+   },
+   "profile": {
+    "argmax": 8,
+    "slope_per_layer": -0.0009772590521821489
+   }
+  },
+  "M1+": {
+   "arms": {
+    "c8_r3": {
+     "raw": 0.06674087689294238,
+     "valid": 0.720215427483157
+    },
+    "b8_r6": {
+     "raw": 0.05093126998788169,
+     "valid": 0.690016698592579
+    },
+    "b8_r8": {
+     "raw": 0.048580169102128486,
+     "valid": 0.6465715855234044
+    },
+    "b8_r10": {
+     "raw": 0.041613287587403486,
+     "valid": 0.5982690541630121
+    }
+   },
+   "deltas": {
+    "b8_r6": 0.0158096069050607,
+    "b8_r8": 0.01816070779081391,
+    "b8_r10": 0.025127589305538902
+   },
+   "profile": {
+    "argmax": 6,
+    "slope_per_layer": -0.0023294956001195448
+   }
+  },
+  "lapos": {
+   "arms": {
+    "c8_r3": {
+     "raw": 0.06730832065480949,
+     "valid": 0.6906319591823725
+    },
+    "b8_r6": {
+     "raw": 0.05154598405798268,
+     "valid": 0.7013923727904576
+    },
+    "b8_r8": {
+     "raw": 0.052808711405296575,
+     "valid": 0.6722553190873066
+    },
+    "b8_r10": {
+     "raw": 0.04829376462343315,
+     "valid": 0.6314526326745948
+    }
+   },
+   "deltas": {
+    "b8_r6": 0.01576233659682682,
+    "b8_r8": 0.014499609249512912,
+    "b8_r10": 0.019014556031376337
+   },
+   "profile": {
+    "argmax": 8,
+    "slope_per_layer": -0.0008130548586373757
+   }
+  }
+ },
+ "evaluation": {
+  "primary": "MAE_nyers: a 4 kar példányátlagos nyers P(opt)-jának abszolút hibája (pont) átlagolva. „Az M1+ jobb”, ha MAE_nyers(M1+) ≤ MAE_nyers(M1) − 0,3 pont; „az M1 jobb”, ha MAE_nyers(M1+) ≥ MAE_nyers(M1) + 0,3 pont; különben „nem különböztethető meg”. (0,3 pont ≈ a 43 példányos átlag SE-je.)",
+  "informative": "Mivel az M1 kb. 1 ponttal felülbecsül, szinte bármely lefelé korrekció veri; a tájékoztató összevetés ezért az M1+ a lapos skálázással szemben, a b8_r8 és b8_r10 nyers P(opt)-ján és a mélységprofil meredekségén (ott tér el egy CZ-vezérelt modell egy állandó szorzótól). „Az M1+ jobb a laposnál”, ha a két karon vett átlagos abszolút hibája legalább 0,3 ponttal kisebb, „a lapos jobb”, ha legalább 0,3 ponttal nagyobb, különben „nem különböztethető meg”; a meredekség hibáját mindkettőre közöljük.",
+  "secondary": [
+   "karonként az abszolút hiba nyers P(opt)-ban és érvényes arányban (pont), mindkét modellre; MAE_érvényes ugyanígy",
+   "a mélységprofil: az argmax (r ∈ {6, 8, 10}) egyezik-e a mérttel; a meredekség (pont / réteg, legkisebb négyzetes, a 3 pontra) előjele egyezik-e, és mekkora az eltérés",
+   "a Δ_r = c8_r3 − b8_r példányátlaga: az előjel egyezik-e r-enként, és az abszolút hiba (pont), MAE_Δ a 3 r-re"
+  ],
+  "margin_pp": 0.3,
+  "measured_source": "kodolas_8q/csomag4/runs/fetch_dc6aj6mq4uuc73abamk0/ (a visszaigazolás után; a counts_8q4.json-ból újraszámolva, a manifest dekódolásával, korrekció nélkül, ugyanazokon a 43 példányon)"
+ },
+ "time_s": 1174.7553770542145
+}

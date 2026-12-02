@@ -1,0 +1,62 @@
+
+Gép: FakeKingston (helyi modell, SZÁRAZ FUTÁS)
+régió ring12: [51, 52, 53, 54, 55, 59, 75, 74, 73, 72, 71, 58] (pontszám -2.673, helyezés 1/16 - csak tájékoztatás; a rögzített régió)
+  elrendezés (i. logikai qubit -> fizikai qubit): [52, 53, 55, 71, 72, 74, 58, 73, 75, 51, 54, 59]
+
+áramkör                            régió    CZ (min/med/max 10 magon)  mélység  hossz [us]  csomagbeli CZ
+spam12_zeros                       ring12                       0/0/0        1         2.3              0
+spam12_ones                        ring12                       0/0/0        2         2.3              0
+w_only_r0_seed1013                 ring12                    40/40/40       42         3.6             40
+w_only_r0_seed1016                 ring12                    40/40/40       42         3.6             40
+w_only_r0_seed1019                 ring12                    40/40/40       42         3.6             40
+w_only_r0_seed1020                 ring12                    40/40/40       42         3.6             40
+w_only_r0_seed1021                 ring12                    40/40/40       42         3.6             40
+cp_seq_r3_seed1013                 ring12                 393/408/422      406        16.0            393
+cp_seq_r3_seed1016                 ring12                 393/408/422      411        16.0            393
+cp_seq_r3_seed1019                 ring12                 393/408/422      408        16.0            393
+cp_seq_r3_seed1020                 ring12                 393/408/422      403        15.9            393
+cp_seq_r3_seed1021                 ring12                 393/408/422      406        16.0            393
+cp_seq_r6_seed1013                 ring12                 807/821/845      812        29.4            807
+cp_seq_r6_seed1016                 ring12                 807/821/845      812        29.4            807
+cp_seq_r6_seed1019                 ring12                 807/821/845      815        29.4            807
+cp_seq_r6_seed1020                 ring12                 807/821/845      813        29.3            807
+cp_seq_r6_seed1021                 ring12                 807/821/845      813        29.3            807
+cp_seq_r8_seed1013                 ring12              1089/1112/1129     1083        40.8           1089
+cp_seq_r8_seed1016                 ring12              1089/1112/1129     1086        40.8           1089
+cp_seq_r8_seed1019                 ring12              1089/1112/1129     1083        40.8           1089
+cp_seq_r8_seed1020                 ring12              1089/1112/1129     1083        40.8           1089
+cp_seq_r8_seed1021                 ring12              1089/1112/1129     1086        40.8           1089
+spam12_onehot0                     ring12                       0/0/0        2         2.3              0
+spam12_onehot1                     ring12                       0/0/0        2         2.3              0
+spam12_onehot2                     ring12                       0/0/0        2         2.3              0
+widle12_16us_rep1                  ring12                          40       43        19.6             40
+widle12_16us_rep2                  ring12                          40       43        19.6             40
+widle12_16us_rep3                  ring12                          40       43        19.6             40
+cp_seq_stretch2_r3_seed1013        ring12                         393      409        29.6            393
+cp_seq_stretch2_r3_seed1016        ring12                         393      414        29.6            393
+cp_seq_stretch2_r3_seed1019        ring12                         393      411        29.6            393
+cp_seq_stretch2_r3_seed1020        ring12                         393      406        29.6            393
+cp_seq_stretch2_r3_seed1021        ring12                         393      409        29.6            393
+widle12_8us_rep1                   ring12                          40       43        11.6             40
+widle12_8us_rep2                   ring12                          40       43        11.6             40
+widle12_8us_rep3                   ring12                          40       43        11.6             40
+widle12_32us_rep1                  ring12                          40       43        35.6             40
+widle12_32us_rep2                  ring12                          40       43        35.6             40
+widle12_32us_rep3                  ring12                          40       43        35.6             40
+cp_seq_stretch3_r3_seed1013        ring12                         393      409        43.2            393
+cp_seq_stretch3_r3_seed1016        ring12                         393      414        43.2            393
+cp_seq_stretch3_r3_seed1019        ring12                         393      411        43.2            393
+cp_seq_stretch3_r3_seed1020        ring12                         393      406        43.2            393
+cp_seq_stretch3_r3_seed1021        ring12                         393      409        43.2            393
+widle12_48us_rep1                  ring12                          40       43        51.6             40
+widle12_48us_rep2                  ring12                          40       43        51.6             40
+widle12_48us_rep3                  ring12                          40       43        51.6             40
+
+kar          régió   beállítás                     áramkör  minta  modell [s]  ELSZÁMOLT becslés [s]  időkorlát [s]
+J5_m3test    ring12  DD ki, twirling ki                 47   2048        26.5                   34.2             89
+
+ÖSSZESEN: 1 job, 96256 minta, modellidő 26.5 s, becsült ELSZÁMOLT idő 34 s; a legrosszabb eset (minden job az időkorlátig fut): 89 s.
+A becslés szabálya: elszámolt ~ max(1.047 x modell + 3.95 s, 1.29 x modell), modell = minták x (áramkörhossz + 250 us). EGYETLEN mért jobból kalibrálva (első futás: modell 16,27 s -> elszámolt 21 s); tájékoztató érték.
+Napi keret (--budget-s): 45 s -> BELEFÉR.
+
+Semmit nem küldtem be. Valódi gépre fordítás beküldés nélkül: --real-dryrun; tényleges beküldés: --submit (megerősítést kér: 'igen')

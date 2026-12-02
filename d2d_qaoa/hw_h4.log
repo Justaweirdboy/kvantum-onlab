@@ -1,0 +1,5 @@
+ranking by noisy post-selected P(opt|feasible), ALAP+DD: [(np.float64(0.0738), ('cp_seq', 3)), (np.float64(0.0722), ('cp_exact', 2)), (np.float64(0.0678), ('cp_seq', 4)), (np.float64(0.0634), ('cp_exact', 3)), (np.float64(0.061), ('cp_exact', 1)), (np.float64(0.0607), ('cp_seq', 2)), (np.float64(0.0442), ('cp_exact', 4)), (np.float64(0.0425), ('cp_seq', 1))]
+C:\Users\Laszlo\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\7c157b97-f3fc-480c-a5d8-182f56403182\eccf8ea2-ee7f-4bc9-9af3-f2b03ee34f5f\scratch-2026-11-02-c2f934\d2d_qaoa\d2d_hw.py:175: DeprecationWarning: The property ``qiskit.circuit.quantumcircuit.QuantumCircuit.duration`` is deprecated as of Qiskit 1.3.0. It will be removed in Qiskit 3.0.0.
+  dur = s.duration
+H4 package: 15 circuits, chosen cp_seq r=3 (neighbour r=4); QPU time estimate 16.8 s per job (pure shots), 35.7 jobs per 10 min
+hw report written to C:\Users\Laszlo\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\7c157b97-f3fc-480c-a5d8-182f56403182\eccf8ea2-ee7f-4bc9-9af3-f2b03ee34f5f\scratch-2026-11-02-c2f934\d2d_qaoa\results_hw

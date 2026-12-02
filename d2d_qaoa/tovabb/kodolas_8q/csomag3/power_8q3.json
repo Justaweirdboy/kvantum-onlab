@@ -1,0 +1,94 @@
+{
+ "0.0148": {
+  "0.0": {
+   "p_km_better": 0.025175,
+   "p_pen_better": 0.02497,
+   "p_no_diff": 0.949855,
+   "p_equiv": 1.0,
+   "p_km_and_equiv": 0.025175,
+   "p_nodiff_and_equiv": 0.949855,
+   "p_inconclusive": 0.0,
+   "t975": 1.9882679074772216,
+   "t95": 1.662978499701904
+  },
+  "0.005": {
+   "p_km_better": 0.873165,
+   "p_pen_better": 0.0,
+   "p_no_diff": 0.126835,
+   "p_equiv": 0.9285975,
+   "p_km_and_equiv": 0.8017625,
+   "p_nodiff_and_equiv": 0.126835,
+   "p_inconclusive": 0.0,
+   "t975": 1.9882679074772216,
+   "t95": 1.662978499701904
+  },
+  "0.01": {
+   "p_km_better": 0.9999925,
+   "p_pen_better": 0.0,
+   "p_no_diff": 7.5e-06,
+   "p_equiv": 0.0496625,
+   "p_km_and_equiv": 0.049655,
+   "p_nodiff_and_equiv": 7.5e-06,
+   "p_inconclusive": 0.0,
+   "t975": 1.9882679074772216,
+   "t95": 1.662978499701904
+  },
+  "0.02": {
+   "p_km_better": 1.0,
+   "p_pen_better": 0.0,
+   "p_no_diff": 0.0,
+   "p_equiv": 0.0,
+   "p_km_and_equiv": 0.0,
+   "p_nodiff_and_equiv": 0.0,
+   "p_inconclusive": 0.0,
+   "t975": 1.9882679074772216,
+   "t95": 1.662978499701904
+  }
+ },
+ "0.02": {
+  "0.0": {
+   "p_km_better": 0.025175,
+   "p_pen_better": 0.02497,
+   "p_no_diff": 0.949855,
+   "p_equiv": 0.99691,
+   "p_km_and_equiv": 0.0236275,
+   "p_nodiff_and_equiv": 0.949855,
+   "p_inconclusive": 0.0,
+   "t975": 1.9882679074772216,
+   "t95": 1.662978499701904
+  },
+  "0.005": {
+   "p_km_better": 0.6300875,
+   "p_pen_better": 7.5e-06,
+   "p_no_diff": 0.369905,
+   "p_equiv": 0.7445325,
+   "p_km_and_equiv": 0.3746225,
+   "p_nodiff_and_equiv": 0.3699025,
+   "p_inconclusive": 2.5e-06,
+   "t975": 1.9882679074772216,
+   "t95": 1.662978499701904
+  },
+  "0.01": {
+   "p_km_better": 0.9956625,
+   "p_pen_better": 0.0,
+   "p_no_diff": 0.0043375,
+   "p_equiv": 0.0496625,
+   "p_km_and_equiv": 0.045325,
+   "p_nodiff_and_equiv": 0.0043375,
+   "p_inconclusive": 0.0,
+   "t975": 1.9882679074772216,
+   "t95": 1.662978499701904
+  },
+  "0.02": {
+   "p_km_better": 1.0,
+   "p_pen_better": 0.0,
+   "p_no_diff": 0.0,
+   "p_equiv": 0.0,
+   "p_km_and_equiv": 0.0,
+   "p_nodiff_and_equiv": 0.0,
+   "p_inconclusive": 0.0,
+   "t975": 1.9882679074772216,
+   "t95": 1.662978499701904
+  }
+ }
+}

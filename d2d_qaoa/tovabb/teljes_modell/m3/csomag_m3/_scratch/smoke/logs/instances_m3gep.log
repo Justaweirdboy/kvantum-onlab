@@ -1,0 +1,37 @@
+T2_3: n=2 p=3 m=3 seed_start 20000; tried 2, kept 2 (rej greedy-optimal 0, rej p_rand 0, both 0), seeds 20000..20001 [0s]
+scanned 33 files; used (n, p, m, seed) keys: 2619; overlap with the new instances: 0; raw seed numbers also used under another (n, p, m) (info): 0 []
+  kodolas_8q/csomag2/circuits_manifest_8q2.json: 87
+  kodolas_8q/csomag2/instances_8q2.json: 100
+  kodolas_8q/csomag3/circuits_manifest_8q3.json: 87
+  kodolas_8q/csomag3/instances_8q3.json: 86
+  kodolas_8q/csomag4/circuits_manifest_8q4.json: 44
+  kodolas_8q/csomag4/instances_8q4.json: 43
+  kodolas_8q/csomag/circuits_manifest.json: 3
+  kodolas_8q/csomag/circuits_manifest_v1.json: 3
+  teljes_modell/cikkhu/instances.json: 240
+  teljes_modell/cikkhu/lam16/instances.json: 240
+  teljes_modell/cikkhu_d2/instances.json: 240
+  teljes_modell/cikkhu_oh_L4/instances.json: 240
+  teljes_modell/cikkhu_oh_L5/instances.json: 240
+  teljes_modell/cikkhu_oh_T23/instances.json: 240
+  teljes_modell/cikkhu_szuretlen/instances.json: 240
+  teljes_modell/cikkhu_szuretlen_b/instances.json: 240
+  teljes_modell/csomag_tm1/circuits_manifest_tm1.json: 86
+  teljes_modell/csomag_tm1/instances_tm1.json: 172
+  teljes_modell/csomag_tm2/instances.json: 86
+  teljes_modell/csomag_tm2b/circuits_manifest_tm2b.json: 172
+  teljes_modell/csomag_tm2b/instances.json: 172
+  teljes_modell/csomag_tm3/circuits_manifest_tm3.json: 272
+  teljes_modell/csomag_tm3/instances.json: 272
+  teljes_modell/csomag_tm3b/circuits_manifest_tm3b.json: 171
+  teljes_modell/csomag_tm3b/instances.json: 171
+  teljes_modell/csomag_tm4/circuits_manifest_tm4.json: 516
+  teljes_modell/csomag_tm4/hangolas/instances.json: 40
+  teljes_modell/csomag_tm4/instances.json: 516
+  teljes_modell/csomag_tm4/logs/circuits_manifest_tm4_448_nogo_0204.json: 516
+  teljes_modell/instances.json: 240
+  teljes_modell/m3/instances_m3.json: 280
+  teljes_modell/quick/instances.json: 8
+  teljes_modell/runs_ohL/instances.json: 240
+jobs: {'A': 2}
+instances_m3gep.json written

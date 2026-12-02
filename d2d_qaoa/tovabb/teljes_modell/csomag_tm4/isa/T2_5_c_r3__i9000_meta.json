@@ -1,0 +1,53 @@
+{
+ "name": "T2_5_c_r3__i9000",
+ "n_cz": 644,
+ "cz_all_seeds": [
+  685,
+  653,
+  644,
+  682,
+  656,
+  670,
+  686,
+  648,
+  644,
+  699
+ ],
+ "best_tseed": 8,
+ "n_1q_pulses": 1352,
+ "n_clbits": 12,
+ "duration_us": 25.696,
+ "n_delay_not16": 0,
+ "measured_physical_qubits": [
+  54,
+  53,
+  52,
+  51,
+  59,
+  55,
+  75,
+  74,
+  71,
+  58,
+  73,
+  72
+ ],
+ "layout": [
+  9,
+  6,
+  8,
+  7,
+  10,
+  11,
+  0,
+  1,
+  3,
+  2,
+  4,
+  5
+ ],
+ "ideal_dev": 7.847889005319075e-15,
+ "build_key": "32758a6ddd18d8693386cf63964574a287a3cab5c3708d8a914269bfe38eb08a",
+ "qpy_sha256": "cb5c4d48cd8da446197c6f32a02ad3c964284e37e583ac7521f8b9968e89fbb3",
+ "t12_sha256": "5c72aaadbce6d63bcab6e9c4c6ed9e5480e49769dd61bfb319ecbc9d34dee570"
+}

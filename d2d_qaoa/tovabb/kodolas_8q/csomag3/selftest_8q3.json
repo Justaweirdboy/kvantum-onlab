@@ -1,0 +1,151 @@
+{
+ "t": [
+  1.9882679074772216,
+  1.662978499701904
+ ],
+ "ideal": {
+  "c8": 0.14488797504254114,
+  "c8_ideal": 0.14553977144046337,
+  "z_c8": -0.4390119384758374,
+  "b8": 0.13244469653998867,
+  "b8_ideal": 0.13565683654191013,
+  "z_b8": -2.2280845536802403,
+  "valid_c8": 1.0,
+  "valid_b8": 0.9498546511627907,
+  "valid_b8_ideal": 0.9504811860913179,
+  "z_vb8": -0.6859454084490938,
+  "D1a": "a KM jobb",
+  "D1b": "az ekvivalencia nem mutatható ki"
+ },
+ "m1_sampled": {
+  "delta": 0.012017867271695975,
+  "delta_pred": 0.01344356148441197,
+  "D1a": "a KM jobb",
+  "D1b": "az ekvivalencia nem mutatható ki",
+  "reading": "a KM jobb, és a különbség 1 pontnál nagyobb is lehet: a fő állítás a bináris kódban is áll",
+  "hw_over_m1": [
+   1.006444577941454,
+   1.0304661916358138
+  ]
+ },
+ "branches": {
+  "KM jobb + ekvivalens": {
+   "got": [
+    "a KM jobb",
+    "ekvivalens ±1,0 ponton belül"
+   ],
+   "reading": "a KM jobb, de kevesebb mint 1 ponttal: gyakorlatilag kicsi különbség",
+   "d1a": [
+    0.004573170731707314,
+    0.0035869301811695667,
+    0.005559411282245062
+   ],
+   "d1b": [
+    0.0037482834894445494,
+    0.0053980579739700794
+   ],
+   "szoveg_a": null,
+   "szoveg_b": null
+  },
+  "KM jobb + nem ekv.": {
+   "got": [
+    "a KM jobb",
+    "az ekvivalencia nem mutatható ki"
+   ],
+   "reading": "a KM jobb, és a különbség 1 pontnál nagyobb is lehet: a fő állítás a bináris kódban is áll",
+   "d1a": [
+    0.030487804878048787,
+    0.02950156432751104,
+    0.03147404542858653
+   ],
+   "d1b": [
+    0.02966291763578602,
+    0.03131269212031155
+   ],
+   "szoveg_a": null,
+   "szoveg_b": "A c8 − b8 nyers P(opt)-különbség 90%-os t-intervalluma [2,97 pont; 3,13 pont] nem fér bele a ±1,0 pontos sávba: ekvivalencia ±1,0 ponton belül nem mutatható ki."
+  },
+  "nincs kül. + ekvivalens": {
+   "got": [
+    "nincs kimutatható különbség",
+    "ekvivalens ±1,0 ponton belül"
+   ],
+   "reading": "a két keverő ±1 ponton belül egyforma: a KM-előny a bináris kódban nem jelenik meg",
+   "d1a": [
+    -6.938893903907228e-18,
+    -0.0009862405505377545,
+    0.0009862405505377406
+   ],
+   "d1b": [
+    -0.0008248872422627718,
+    0.0008248872422627579
+   ],
+   "szoveg_a": "A c8 − b8 nyers P(opt)-különbség példányátlaga -0,00 pont, a kétoldali 95%-os t-intervallum [-0,10 pont; 0,10 pont] tartalmazza a 0-t: a KM és a büntetőtagos keverő között ezen a populáción nincs kimutatható különbség. Ez önmagában nem jelenti, hogy egyformák; az ekvivalenciáról a D1b dönt.",
+   "szoveg_b": null
+  },
+  "nincs kül. + nem ekv.": {
+   "got": [
+    "nincs kimutatható különbség",
+    "az ekvivalencia nem mutatható ki"
+   ],
+   "reading": "eldöntetlen",
+   "d1a": [
+    -3.469446951953614e-18,
+    -0.012821127156990728,
+    0.01282112715699072
+   ],
+   "d1b": [
+    -0.01072353414941595,
+    0.010723534149415943
+   ],
+   "szoveg_a": "A c8 − b8 nyers P(opt)-különbség példányátlaga -0,00 pont, a kétoldali 95%-os t-intervallum [-1,28 pont; 1,28 pont] tartalmazza a 0-t: a KM és a büntetőtagos keverő között ezen a populáción nincs kimutatható különbség. Ez önmagában nem jelenti, hogy egyformák; az ekvivalenciáról a D1b dönt.",
+   "szoveg_b": "A c8 − b8 nyers P(opt)-különbség 90%-os t-intervalluma [-1,07 pont; 1,07 pont] nem fér bele a ±1,0 pontos sávba: ekvivalencia ±1,0 ponton belül nem mutatható ki."
+  },
+  "büntető jobb + ekvivalens": {
+   "got": [
+    "a büntetőtagos jobb",
+    "ekvivalens ±1,0 ponton belül"
+   ],
+   "reading": "a büntetőtagos jobb, de kevesebb mint 1 ponttal",
+   "d1a": [
+    -0.005335365853658541,
+    -0.006485979829285915,
+    -0.004184751878031167
+   ],
+   "d1b": [
+    -0.006297734302965102,
+    -0.004372997404351981
+   ],
+   "szoveg_a": null,
+   "szoveg_b": null
+  },
+  "büntető jobb + nem ekv.": {
+   "got": [
+    "a büntetőtagos jobb",
+    "az ekvivalencia nem mutatható ki"
+   ],
+   "reading": "a büntetőtagos jobb, a különbség 1 pontnál nagyobb is lehet",
+   "d1a": [
+    -0.028963414634146346,
+    -0.029949655184684093,
+    -0.0279771740836086
+   ],
+   "d1b": [
+    -0.02978830187640911,
+    -0.02813852739188358
+   ],
+   "szoveg_a": null,
+   "szoveg_b": "A c8 − b8 nyers P(opt)-különbség 90%-os t-intervalluma [-2,98 pont; -2,81 pont] nem fér bele a ±1,0 pontos sávba: ekvivalencia ±1,0 ponton belül nem mutatható ki."
+  }
+ },
+ "stops": {
+  "hiányzó problems kulcs": "a counts fájlból hiányzik a 'problems' kulcs; nem értékelek ki.",
+  "nem üres problems": "a lekérés problémát jelzett: ['x']; nem értékelek ki.",
+  "duplikált pub": "azonos nevű pub kétszer a countsban: b8_r6_gmaxp1__i1253; nem értékelek ki.",
+  "ismeretlen pub": "ismeretlen pub a countsban (nincs a manifestben): ismeretlen_pub; nem értékelek ki.",
+  "hiányzó pub": "hiányzó pub a countsban: b8_r6_gmaxp1__i1255; nem értékelek ki (részleges job = nincs adat).",
+  "lövésszám-eltérés": "a(z) b8_r6_gmaxp1__i1255 lövésszáma 657, a manifest szerint 656; nem értékelek ki.",
+  "N eltér": "a példányszám 85, a rögzített N = 86; nem értékelek ki.",
+  "rossz predictions-hash": "a predictions_8q3.json SHA-256-ja (1d0b2f43bf572bee91c1aaa9e0e498993662224d4480642a081c0e5049b7ef9c) nem egyezik a predictions_8q3.sha256-tal (0000000"
+ }
+}

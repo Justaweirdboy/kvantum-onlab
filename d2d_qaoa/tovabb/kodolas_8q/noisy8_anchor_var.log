@@ -1,0 +1,8 @@
+zz6 {'valid': 38.34, 'p_opt_raw': 4.77, 'p_opt_post': 12.44}
+zz12 {'valid': 38.2, 'p_opt_raw': 4.81, 'p_opt_post': 12.6}
+t1_x0.75 {'valid': 34.79, 'p_opt_raw': 4.24, 'p_opt_post': 12.19}
+t1_x1.67 {'valid': 43.13, 'p_opt_raw': 5.57, 'p_opt_post': 12.93}
+kcz_x0.8 {'valid': 39.93, 'p_opt_raw': 5.06, 'p_opt_post': 12.68}
+kcz_x1.25 {'valid': 36.35, 'p_opt_raw': 4.48, 'p_opt_post': 12.34}
+sx_2x {'valid': 32.47, 'p_opt_raw': 3.86, 'p_opt_post': 11.9}
+Q1 mért {'valid': 37.38, 'p_opt_raw': 4.54, 'p_opt_post': 12.13}
